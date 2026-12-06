@@ -101,57 +101,93 @@
   },
   {
    "level": "A2",
-   "nr": 11,
-   "title": "Travel",
-   "de": "Reisen und Ferien",
+   "nr": 1,
+   "title": "Last weekend",
+   "de": "Vom Wochenende erzählen",
+   "icon": "mug",
+   "color": "#e2a93b",
+   "lesson": "en-a2-01"
+  },
+  {
+   "level": "A2",
+   "nr": 2,
+   "title": "Trips and travel",
+   "de": "Reisen, Erlebnisse",
    "icon": "suitcase",
    "color": "#4a95b3",
-   "lesson": "en-a2-11"
+   "lesson": "en-a2-02"
   },
   {
    "level": "A2",
-   "nr": 12,
-   "title": "At the hotel",
-   "de": "Hotel und Unterkunft",
-   "icon": "key",
-   "color": "#a0b86e",
-   "lesson": "en-a2-12"
+   "nr": 3,
+   "title": "When I was a child",
+   "de": "Kindheit",
+   "icon": "house",
+   "color": "#8bbfd3",
+   "lesson": "en-a2-03"
   },
   {
    "level": "A2",
-   "nr": 13,
-   "title": "At the airport",
-   "de": "Flughafen und Verkehrsmittel",
+   "nr": 4,
+   "title": "What were you doing?",
+   "de": "Erzählen, Hintergrund",
+   "icon": "clock",
+   "color": "#d4b268",
+   "lesson": "en-a2-04"
+  },
+  {
+   "level": "A2",
+   "nr": 5,
+   "title": "Around town",
+   "de": "Wegbeschreibung, Orte, Verkehr",
+   "icon": "chat",
+   "color": "#6b98cf",
+   "lesson": "en-a2-05"
+  },
+  {
+   "level": "A2",
+   "nr": 6,
+   "title": "Health",
+   "de": "Gesundheit, Arzt, Ratschläge",
+   "icon": "plaster",
+   "color": "#bf5a62",
+   "lesson": "en-a2-06"
+  },
+  {
+   "level": "A2",
+   "nr": 7,
+   "title": "Plans",
+   "de": "Pläne, Verabredungen",
    "icon": "plane",
    "color": "#6c6aa0",
-   "lesson": "en-a2-13"
+   "lesson": "en-a2-07"
   },
   {
    "level": "A2",
-   "nr": 14,
-   "title": "Work",
-   "de": "Beruf und Arbeitsplatz",
+   "nr": 8,
+   "title": "Home sweet home",
+   "de": "Wohnen",
+   "icon": "key",
+   "color": "#a0b86e",
+   "lesson": "en-a2-08"
+  },
+  {
+   "level": "A2",
+   "nr": 9,
+   "title": "Celebrations",
+   "de": "Feste, Bräuche",
+   "icon": "bag",
+   "color": "#c46aa0",
+   "lesson": "en-a2-09"
+  },
+  {
+   "level": "A2",
+   "nr": 10,
+   "title": "Work and study",
+   "de": "Beruf, Lebenslauf, Telefonieren",
    "icon": "brief",
    "color": "#7fc1ad",
-   "lesson": "en-a2-14"
-  },
-  {
-   "level": "A2",
-   "nr": 15,
-   "title": "Health",
-   "de": "Gesundheit und Körper",
-   "icon": "heart",
-   "color": "#bf5a62",
-   "lesson": "en-a2-15"
-  },
-  {
-   "level": "A2",
-   "nr": 16,
-   "title": "At the doctor's",
-   "de": "Arztbesuche",
-   "icon": "plaster",
-   "color": "#9b8bd0",
-   "lesson": "en-a2-16"
+   "lesson": "en-a2-10"
   },
   {
    "level": "B1",

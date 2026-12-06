@@ -85,6 +85,12 @@ async def run(b, lang, fails):
     step = await pg.evaluate("() => LV_TEST.step()")
     if not str(step).startswith('task'): fails.append(f'{lang}: «Gezielt üben» startet keine Übung ({step})')
     await pg.screenshot(path=T + f't-{lang}-coachdrill.png', full_page=True)
+    # Stufentest A1 (simulierter Durchlauf mit den richtigen Antworten gibt es im Lektionstest; hier: Start, erste Aufgabe, Abbruch)
+    await pg.evaluate("() => { P = null; view = 'courses'; lvSel = 'A1'; render(); }")
+    if 'Stufentest A1' not in await pg.inner_text('main'): fails.append(f'{lang}: Stufentest A1 fehlt in der Kursübersicht')
+    await pg.click('main [data-act=levelTest][data-l=A1]')
+    if not str(await pg.evaluate("() => LV_TEST.step()")).startswith('task'): fails.append(f'{lang}: Stufentest startet nicht')
+    if await pg.evaluate("() => P.l.tasks.length") != 30: fails.append(f'{lang}: Stufentest hat nicht 30 Aufgaben')
     # Ansichten ohne «undefined»
     for v in ['talk', 'listen', 'placement', 'coach', 'practice']:
         await pg.evaluate("v => { P = null; TK = null; HV = null; PT = null; view = v; render(); }", v); txt = await pg.inner_text('main')

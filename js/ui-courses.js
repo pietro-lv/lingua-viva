@@ -8,5 +8,7 @@ function courses(){
  return `<h1>${L.name}</h1><p class="mute">${L.variant} · angelehnt an den GER, kein offizieller Sprachnachweis</p>
  <div class="seg" style="margin:14px 0 8px">${['A1','A2','B1','B2'].map(l => `<button data-act="lv" data-l="${l}" aria-pressed="${lvSel === l}">${l}</button>`).join('')}</div>
  <div class="carousel" id="car">${us.map(unitCard).join('')}</div>
+ ${levelTestCard(lvSel)}
  <div class="dots"><button class="x" data-act="car" data-d="-1" aria-label="Zurück">‹</button><span class="note">${us.length} Einheiten · seitlich wischen</span><button class="x" data-act="car" data-d="1" aria-label="Weiter">›</button></div>`;
 }
+

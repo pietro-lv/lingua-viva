@@ -19,7 +19,7 @@ const act = {
  next(){ P.i = Math.min(P.i + 1, P.steps.length - 1); P.sel = null; P.inp = ''; P.tok = []; P.showText = false; P.m = {l:null, done:[], err:0, sh:null}; P.t = P.t || Date.now(); render(); },
  quit(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Lektion verlassen?</h3><p class="note">Bereits gelöste Übungen bleiben in deiner Statistik.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Weiterlernen</button><button class="btn sp" data-act="quitYes">Verlassen</button></div></div></div>`; render(); },
  quitYes(){ dialog = null; P = null; view = 'courses'; render(); },
- finish(){ view = P && P.l.coach ? 'coach' : 'home'; P = null; render(); },
+ finish(){ view = P && P.l.levelTest ? 'courses' : P && P.l.coach ? 'coach' : 'home'; P = null; render(); },
  pick(b){ P.sel = +b.dataset.i; render(true); },
  showText(){ P.showText = true; render(); },
  key(b){ const a = $('#ans') || $('#dans'); if (!a) return; const s = a.selectionStart ?? a.value.length, e = a.selectionEnd ?? s; a.value = a.value.slice(0, s) + b.dataset.k + a.value.slice(e); if (P) P.inp = a.value; if (D) D.inp = a.value; a.focus(); try { a.setSelectionRange(s + 1, s + 1); } catch (x) {} },

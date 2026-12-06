@@ -108,57 +108,93 @@
   },
   {
    "level": "A2",
-   "nr": 11,
+   "nr": 1,
+   "title": "El fin de semana pasado",
+   "de": "Das letzte Wochenende",
+   "icon": "mug",
+   "color": "#e2a93b",
+   "lesson": "es-a2-01"
+  },
+  {
+   "level": "A2",
+   "nr": 2,
    "title": "De viaje",
-   "de": "Reisen und Ferien",
+   "de": "Auf Reisen",
    "icon": "suitcase",
    "color": "#4a95b3",
-   "lesson": "es-a2-11"
+   "lesson": "es-a2-02"
   },
   {
    "level": "A2",
-   "nr": 12,
-   "title": "El hotel",
-   "de": "Hotel und Unterkunft",
-   "icon": "key",
-   "color": "#a0b86e",
-   "lesson": "es-a2-12"
+   "nr": 3,
+   "title": "Cuando era niño",
+   "de": "Als ich ein Kind war",
+   "icon": "house",
+   "color": "#8bbfd3",
+   "lesson": "es-a2-03"
   },
   {
    "level": "A2",
-   "nr": 13,
-   "title": "El aeropuerto",
-   "de": "Flughafen und Verkehrsmittel",
+   "nr": 4,
+   "title": "Ayer y siempre",
+   "de": "Gestern und immer",
+   "icon": "clock",
+   "color": "#d4b268",
+   "lesson": "es-a2-04"
+  },
+  {
+   "level": "A2",
+   "nr": 5,
+   "title": "En la ciudad",
+   "de": "In der Stadt",
+   "icon": "chat",
+   "color": "#6b98cf",
+   "lesson": "es-a2-05"
+  },
+  {
+   "level": "A2",
+   "nr": 6,
+   "title": "La salud",
+   "de": "Gesundheit",
+   "icon": "plaster",
+   "color": "#bf5a62",
+   "lesson": "es-a2-06"
+  },
+  {
+   "level": "A2",
+   "nr": 7,
+   "title": "Planes y futuro",
+   "de": "Pläne und Zukunft",
    "icon": "plane",
    "color": "#6c6aa0",
-   "lesson": "es-a2-13"
+   "lesson": "es-a2-07"
   },
   {
    "level": "A2",
-   "nr": 14,
-   "title": "El trabajo",
-   "de": "Beruf und Arbeitsplatz",
+   "nr": 8,
+   "title": "La casa y el hogar",
+   "de": "Wohnen und Zuhause",
+   "icon": "key",
+   "color": "#a0b86e",
+   "lesson": "es-a2-08"
+  },
+  {
+   "level": "A2",
+   "nr": 9,
+   "title": "Ropa, fiestas y costumbres",
+   "de": "Kleidung, Feste und Bräuche",
+   "icon": "bag",
+   "color": "#c46aa0",
+   "lesson": "es-a2-09"
+  },
+  {
+   "level": "A2",
+   "nr": 10,
+   "title": "Trabajo y estudios",
+   "de": "Beruf und Studium",
    "icon": "brief",
    "color": "#7fc1ad",
-   "lesson": "es-a2-14"
-  },
-  {
-   "level": "A2",
-   "nr": 15,
-   "title": "La salud",
-   "de": "Gesundheit und Körper",
-   "icon": "heart",
-   "color": "#bf5a62",
-   "lesson": "es-a2-15"
-  },
-  {
-   "level": "A2",
-   "nr": 16,
-   "title": "En el médico",
-   "de": "Arztbesuche",
-   "icon": "plaster",
-   "color": "#9b8bd0",
-   "lesson": "es-a2-16"
+   "lesson": "es-a2-10"
   },
   {
    "level": "B1",

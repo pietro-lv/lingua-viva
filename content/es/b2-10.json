@@ -1,0 +1,677 @@
+{
+ "id": "es-b2-10",
+ "lang": "es",
+ "level": "B2",
+ "nr": 10,
+ "title": "Repaso B2",
+ "de": "Zusammenfassen, Reden und Schreiben",
+ "minutes": 14,
+ "can": [
+  "Kann einen klar gegliederten Aufsatz mit Einleitung, Hauptteil und Schluss planen und schreiben.",
+  "Kann einen Text mündlich und schriftlich zusammenfassen und dabei Quellen und Hauptideen benennen.",
+  "Kann die wichtigsten Strukturen der Stufe B2 (subjuntivo, Konditionalsätze, Passiv, indirekte Rede) sicher einsetzen.",
+  "Kann eigene Fehler erkennen und mit Hilfe von Rückmeldung verbessern."
+ ],
+ "goal": "Du kannst einen Text gliedern, zusammenfassen und die wichtigsten Strukturen von B2 sicher anwenden.",
+ "intro": "Pietro bereitet in Lima einen Aufsatz für den Spanischkurs vor: Im Dorf oder in der Stadt leben. Lucía hilft ihm, den Text zu gliedern und den Schluss zu schreiben.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, ¿cómo va tu ensayo para el curso? El tema era vivir en un pueblo o en la ciudad, ¿verdad?",
+   "de": "Pietro, wie läuft dein Aufsatz für den Kurs? Das Thema war, im Dorf oder in der Stadt zu leben, nicht wahr?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí. Ya escribí la introducción, pero el desarrollo me cuesta. Quisiera que me ayudaras a ordenar las ideas.",
+   "de": "Ja. Die Einleitung habe ich schon geschrieben, aber der Hauptteil fällt mir schwer. Ich möchte, dass du mir hilfst, die Ideen zu ordnen."
+  },
+  {
+   "who": "Lucía",
+   "text": "Primero, plantea la pregunta con claridad. ¿Cuál es la idea principal que quieres defender?",
+   "de": "Zuerst: Stell die Frage klar. Was ist die Hauptidee, die du verteidigen willst?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Que en un pueblo se vive con más calma, aunque en la ciudad se encuentren más oportunidades.",
+   "de": "Dass man im Dorf ruhiger lebt, auch wenn man in der Stadt mehr Möglichkeiten findet."
+  },
+  {
+   "who": "Lucía",
+   "text": "Bien. Cada párrafo debe tener una sola idea. Menciona un ejemplo concreto, como tu pueblo en Suiza, y señala qué ventajas tenía.",
+   "de": "Gut. Jeder Absatz sollte nur eine Idee haben. Erwähne ein konkretes Beispiel, wie dein Dorf in der Schweiz, und weise darauf hin, welche Vorteile es hatte."
+  },
+  {
+   "who": "Pietro",
+   "text": "En mi pueblo todos se conocían. Si hubiera crecido en una ciudad grande, probablemente habría tenido más oportunidades, pero también más prisa.",
+   "de": "In meinem Dorf kannten sich alle. Wäre ich in einer grossen Stadt aufgewachsen, hätte ich wahrscheinlich mehr Möglichkeiten gehabt, aber auch mehr Eile."
+  },
+  {
+   "who": "Lucía",
+   "text": "Perfecto, eso es un buen enfoque personal. Ahora destaca lo más importante: lo que más te enseñó vivir en Bogotá.",
+   "de": "Perfekt, das ist ein guter persönlicher Ansatz. Jetzt hebe das Wichtigste hervor: das, was dich das Leben in Bogotá am meisten gelehrt hat."
+  },
+  {
+   "who": "Pietro",
+   "text": "Aprendí que la comunidad importa más que el lugar. Además, se dice que los pueblos están desapareciendo, pero no creo que sea cierto.",
+   "de": "Ich habe gelernt, dass die Gemeinschaft wichtiger ist als der Ort. Ausserdem sagt man, die Dörfer würden verschwinden, aber ich glaube nicht, dass das stimmt."
+  },
+  {
+   "who": "Lucía",
+   "text": "Excelente. Y para la conclusión, resume tus ideas sin repetirlas. Puedes empezar con «En definitiva» o «Para concluir».",
+   "de": "Ausgezeichnet. Und für den Schluss: Fasse deine Ideen zusammen, ohne sie zu wiederholen. Du kannst mit «Zusammenfassend» oder «Zum Schluss» beginnen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entonces voy a concluir así: aunque sea difícil elegir, lo importante es sentirse en casa. ¿Quieres ver el resumen?",
+   "de": "Dann schliesse ich so: Auch wenn es schwer ist zu wählen, ist das Wichtigste, sich zu Hause zu fühlen. Möchtest du die Zusammenfassung sehen?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Claro, pero antes de que lo entregues, léemelo en voz alta. Si hubieras empezado antes, ya estarías listo, pero no pasa nada.",
+   "de": "Klar, aber bevor du ihn abgibst, lies ihn mir laut vor. Hättest du früher angefangen, wärst du jetzt schon fertig, aber das macht nichts."
+  },
+  {
+   "who": "Pietro",
+   "text": "Tienes razón, ¡qué lástima! Ojalá hubiera empezado la semana pasada. De todos modos, mañana lo habré terminado y el viernes lo leeré en clase.",
+   "de": "Du hast recht, wie schade! Hätte ich doch letzte Woche angefangen. Jedenfalls werde ich morgen fertig sein, und am Freitag lese ich ihn im Kurs vor."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-resumir",
+   "text": "resumir",
+   "de": "zusammenfassen",
+   "type": "Verb",
+   "note": "Regelmässig. «resumir un texto». Das Substantiv: «el resumen». «en resumen» = zusammenfassend.",
+   "ex": "Voy a resumir el texto en diez líneas.",
+   "exde": "Ich werde den Text in zehn Zeilen zusammenfassen.",
+   "emoji": "📋"
+  },
+  {
+   "id": "es-concluir",
+   "text": "concluir",
+   "de": "schliessen, folgern",
+   "type": "Verb",
+   "note": "Unregelmässig wie «construir»: concluyo, concluyes; indefinido: concluyó, concluyeron. Das Substantiv: «la conclusión».",
+   "ex": "Concluyó que el proyecto era posible.",
+   "exde": "Er folgerte, dass das Projekt machbar war.",
+   "emoji": "🏁"
+  },
+  {
+   "id": "es-destacar",
+   "text": "destacar",
+   "de": "hervorheben",
+   "type": "Verb",
+   "note": "Vor e wird c zu qu: «destaque». «Cabe destacar que …» = Es ist hervorzuheben, dass … Auch: sich hervortun.",
+   "ex": "Quiero destacar la importancia de la comunidad.",
+   "exde": "Ich möchte die Bedeutung der Gemeinschaft hervorheben.",
+   "emoji": "🔦"
+  },
+  {
+   "id": "es-el-resumen",
+   "text": "el resumen",
+   "de": "die Zusammenfassung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los resúmenes",
+   "note": "Mehrzahl: «los resúmenes» (mit Akzent, Betonung auf -sú-). «en resumen» = kurz gesagt.",
+   "ex": "Escribí un resumen de una página.",
+   "exde": "Ich habe eine einseitige Zusammenfassung geschrieben.",
+   "emoji": "📑"
+  },
+  {
+   "id": "es-la-conclusion",
+   "text": "la conclusión",
+   "de": "der Schluss, die Schlussfolgerung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las conclusiones",
+   "note": "Endung -ión: weiblich. «llegar a la conclusión de que …» = zum Schluss kommen, dass … «en conclusión» = zum Schluss.",
+   "ex": "La conclusión del ensayo es clara.",
+   "exde": "Die Schlussfolgerung des Aufsatzes ist klar.",
+   "emoji": "🔚"
+  },
+  {
+   "id": "es-el-ensayo",
+   "text": "el ensayo",
+   "de": "der Aufsatz, der Essay",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los ensayos",
+   "note": "Auch die Probe (Theater, Orchester): «el ensayo general». Das Verb «ensayar» heisst proben.",
+   "ex": "Tengo que entregar un ensayo el viernes.",
+   "exde": "Ich muss am Freitag einen Aufsatz abgeben.",
+   "emoji": "🧾"
+  },
+  {
+   "id": "es-el-parrafo",
+   "text": "el párrafo",
+   "de": "der Absatz",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los párrafos",
+   "note": "Betonung auf der ersten Silbe: PÁ-rra-fo. «punto y aparte» = neuer Absatz.",
+   "ex": "Cada párrafo tiene una sola idea.",
+   "exde": "Jeder Absatz hat nur eine Idee.",
+   "emoji": "¶"
+  },
+  {
+   "id": "es-la-introduccion",
+   "text": "la introducción",
+   "de": "die Einleitung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las introducciones",
+   "note": "Endung -ción: weiblich. Gegenteil: «la conclusión». Mehrzahl: «las introducciones».",
+   "ex": "La introducción presenta el tema.",
+   "exde": "Die Einleitung stellt das Thema vor.",
+   "emoji": "🔰"
+  },
+  {
+   "id": "es-el-desarrollo",
+   "text": "el desarrollo",
+   "de": "der Hauptteil, die Entwicklung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los desarrollos",
+   "note": "Das Verb: «desarrollar». Auch Entwicklung: «el desarrollo sostenible» (nachhaltige Entwicklung).",
+   "ex": "En el desarrollo explico mis tres argumentos.",
+   "exde": "Im Hauptteil erkläre ich meine drei Argumente.",
+   "emoji": "🌿"
+  },
+  {
+   "id": "es-mencionar",
+   "text": "mencionar",
+   "de": "erwähnen",
+   "type": "Verb",
+   "note": "Regelmässig. «mencionar un ejemplo». «como se mencionó» = wie erwähnt. Das Substantiv: «la mención».",
+   "ex": "No mencionó su nombre en el texto.",
+   "exde": "Er erwähnte seinen Namen im Text nicht.",
+   "emoji": "🔖"
+  },
+  {
+   "id": "es-senalar",
+   "text": "señalar",
+   "de": "hinweisen auf, aufzeigen",
+   "type": "Verb",
+   "note": "Regelmässig. «señalar que …» = darauf hinweisen, dass … Auch mit dem Finger zeigen: «señalar la puerta».",
+   "ex": "El autor señala que hay dos opciones.",
+   "exde": "Der Autor weist darauf hin, dass es zwei Möglichkeiten gibt.",
+   "emoji": "👉"
+  },
+  {
+   "id": "es-plantear",
+   "text": "plantear",
+   "de": "aufwerfen, darlegen",
+   "type": "Verb",
+   "note": "Regelmässig. «plantear una pregunta / un problema / una idea». Gehobener als «proponer».",
+   "ex": "Planteó una pregunta interesante en clase.",
+   "exde": "Er warf im Unterricht eine interessante Frage auf.",
+   "emoji": "🧩"
+  },
+  {
+   "id": "es-el-enfoque",
+   "text": "el enfoque",
+   "de": "der Ansatz, die Perspektive",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los enfoques",
+   "note": "Mehrzahl: «los enfoques». «un enfoque nuevo / personal». Das Verb: «enfocar» (fokussieren).",
+   "ex": "Su enfoque es muy original.",
+   "exde": "Ihr Ansatz ist sehr originell.",
+   "emoji": "🎯"
+  },
+  {
+   "id": "es-la-idea-principal",
+   "text": "la idea principal",
+   "de": "die Hauptidee",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ideas principales",
+   "note": "«principal» gilt für männlich und weiblich. Auch «la idea central». Gegenteil: «las ideas secundarias».",
+   "ex": "¿Cuál es la idea principal del texto?",
+   "exde": "Was ist die Hauptidee des Textes?",
+   "emoji": "💡"
+  }
+ ],
+ "grammar": "<h2>Wiederholung: subjuntivo und Konditionalsätze</h2><p>Auf B2 hast du zwei grosse Bereiche gelernt: <b>wann der subjuntivo steht</b> und <b>wie man Bedingungen bildet</b>. Hier die Übersicht:</p><table><tr><th>Lektion</th><th>Auslöser</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>1</td><td>Bedingung (en caso de que, a menos que, con tal de que)</td><td>Firmo <b>con tal de que me paguen</b> a tiempo.</td><td>Ich unterschreibe, sofern man mich pünktlich bezahlt.</td></tr><tr><td>3</td><td>Gefühl (me alegra que, temo que)</td><td>Me alegra que <b>hayas venido</b>.</td><td>Es freut mich, dass du gekommen bist.</td></tr><tr><td>4</td><td>aunque (offen oder egal)</td><td>Aunque <b>sea</b> caro, lo compro.</td><td>Auch wenn es teuer ist, kaufe ich es.</td></tr><tr><td>4</td><td>negar que</td><td>Niego que <b>sea</b> cierto.</td><td>Ich bestreite, dass es stimmt.</td></tr><tr><td>6</td><td>Relativsatz (unbekannt)</td><td>Busco a alguien que <b>sepa</b> de plantas.</td><td>Ich suche jemanden, der sich mit Pflanzen auskennt.</td></tr><tr><td>7</td><td>Zeit in der Zukunft (cuando, hasta que, antes de que)</td><td>Cuando <b>termine</b> el mes, publicaremos la oferta.</td><td>Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot.</td></tr><tr><td>8</td><td>Vermutung (puede que, quizá)</td><td>Puede que <b>sea</b> el mismo artista.</td><td>Es kann sein, dass es derselbe Künstler ist.</td></tr></table><table><tr><th>Art der Bedingung</th><th>si-Teil</th><th>Folge</th><th>Beispiel</th></tr><tr><td>möglich</td><td>presente</td><td>futuro / presente</td><td>Si <b>tengo</b> tiempo, <b>viajaré</b>.</td></tr><tr><td>ausgedacht (jetzt)</td><td>subjuntivo imperfecto</td><td>condicional</td><td>Si <b>tuviera</b> tiempo, <b>viajaría</b>.</td></tr><tr><td>nicht geschehen (Vergangenheit)</td><td>subjuntivo pluscuamperfecto</td><td>condicional perfecto</td><td>Si <b>hubiera tenido</b> tiempo, <b>habría viajado</b>.</td></tr></table><p>Merke: Nach «si» (ausgedacht) steht <b>nie</b> das condicional. Und bei Wunsch oder Bitte in der Vergangenheit rutscht der Nebensatz in den imperfecto: «Quisiera que me <b>ayudaras</b>», «Me pidió que <b>verificara</b>».</p><h2>Wiederholung: Passiv, «se» und indirekte Rede</h2><table><tr><th>Struktur</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Passiv mit ser (Schrift)</td><td>El informe <b>fue publicado</b> ayer.</td><td>Der Bericht wurde gestern veröffentlicht.</td></tr><tr><td>se pasivo (Sache)</td><td>Se <b>mencionan</b> tres ejemplos.</td><td>Drei Beispiele werden erwähnt.</td></tr><tr><td>se impersonal (Person)</td><td>Se <b>entrevistó a</b> los vecinos.</td><td>Man befragte die Nachbarn.</td></tr><tr><td>indirekte Rede</td><td>Dijo que <b>había terminado</b> / que <b>terminaría</b>.</td><td>Er sagte, er habe fertig / er werde fertig sein.</td></tr><tr><td>futuro perfecto</td><td>Para el viernes lo <b>habré terminado</b>.</td><td>Bis Freitag werde ich es fertig haben.</td></tr></table><p>Hilfreich beim Zusammenfassen sind <b>Berichtsverben</b> im Präsens: «El autor <b>señala</b> que …», «El texto <b>destaca</b> que …», «La autora <b>menciona</b> que …». Im Präsens bleibt die Zeit unverändert, du musst keine Zeitverschiebung beachten.</p><h2>Textstruktur: Einleitung, Hauptteil, Schluss</h2><table><tr><th>Teil</th><th>Aufgabe</th><th>Wendungen</th></tr><tr><td><b>Introducción</b></td><td>Thema vorstellen, Frage aufwerfen</td><td>En este texto voy a hablar de … / Hoy en día … / Quisiera plantear una pregunta: …</td></tr><tr><td><b>Desarrollo</b></td><td>Argumente ordnen, Beispiele nennen</td><td>En primer lugar … / Además … / Por un lado … por otro … / Por ejemplo … / Sin embargo …</td></tr><tr><td><b>Conclusión</b></td><td>zusammenfassen, Standpunkt bekräftigen</td><td>En definitiva … / En conclusión … / Para concluir … / En resumen …</td></tr></table><p>Faustregeln: <b>Ein Absatz (un párrafo) = eine Idee.</b> Jede Behauptung bekommt ein Beispiel oder einen Beleg. Zum Zusammenfassen nimmst du <b>resumir</b>, <b>destacar</b> (hervorheben) und <b>señalar</b> (hinweisen) und gibst die Hauptidee (<b>la idea principal</b>) in eigenen Worten wieder, ohne Details zu wiederholen. Lies deinen Text laut, bevor du ihn abgibst: Der Rhythmus verrät, wo Verbinder fehlen.</p>",
+ "tags": {
+  "es-b2-repaso-subj": [
+   "Wiederholung subjuntivo und Konditional",
+   "Bedingung, Gefühl, aunque, negar que, unbekannter Relativsatz, Zukunft nach cuando; si + imperfecto + condicional; hubiera + habría."
+  ],
+  "es-b2-repaso-pasiva": [
+   "Wiederholung Passiv und indirekte Rede",
+   "ser + Partizip, se pasivo (Verb nach der Sache), se impersonal (a + Person), dijo que + imperfecto/condicional."
+  ],
+  "es-b2-estructura-texto": [
+   "Textstruktur und Zusammenfassung",
+   "Einleitung, Hauptteil, Schluss; en primer lugar, en definitiva; ein Absatz = eine Idee; resumir, destacar, señalar."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-parrafo"
+   ],
+   "q": "Was bedeutet «el párrafo»?",
+   "opts": [
+    "die Seite",
+    "der Satz",
+    "der Absatz",
+    "der Titel"
+   ],
+   "a": 2,
+   "explain": "«el párrafo» ist der Absatz. Die Seite heisst «la página», der Satz «la oración» oder «la frase»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-resumir",
+    "es-concluir",
+    "es-destacar",
+    "es-mencionar",
+    "es-senalar"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "resumir",
+     "zusammenfassen"
+    ],
+    [
+     "concluir",
+     "schliessen"
+    ],
+    [
+     "destacar",
+     "hervorheben"
+    ],
+    [
+     "mencionar",
+     "erwähnen"
+    ],
+    [
+     "señalar",
+     "hinweisen auf"
+    ]
+   ],
+   "explain": "resumir (zusammenfassen), concluir (schliessen), destacar (hervorheben), mencionar (erwähnen), señalar (hinweisen auf)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-ensayo",
+    "es-el-resumen",
+    "es-la-introduccion",
+    "es-el-enfoque"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el ensayo",
+   "opts": [
+    "es-la-introduccion",
+    "es-el-enfoque",
+    "es-el-ensayo",
+    "es-el-resumen"
+   ],
+   "a": 2,
+   "explain": "«el ensayo» ist der Aufsatz. «el resumen» ist die Zusammenfassung, «la introducción» die Einleitung, «el enfoque» der Ansatz."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-repaso-subj",
+   "words": [],
+   "q": "Ergänze den subjuntivo imperfecto von «ayudar» (tú):",
+   "before": "Quisiera que me",
+   "after": "a ordenar las ideas.",
+   "de": "Ich möchte, dass du mir hilfst, die Ideen zu ordnen.",
+   "answers": [
+    "ayudaras",
+    "ayudases"
+   ],
+   "wrongs": {
+    "ayudes": "Nach «quisiera que» steht der subjuntivo imperfecto: «ayudaras». «ayudes» ist der presente.",
+    "ayudas": "Nach «quisiera que» steht der subjuntivo, nicht der Indikativ: «ayudaras».",
+    "ayudarías": "Das condicional steht nie nach «que» in einem Wunschsatz: «ayudaras»."
+   },
+   "explain": "Nach «quisiera que» (höfliche Form) steht der subjuntivo imperfecto: «ayudaras»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-repaso-subj",
+   "words": [
+    "es-la-idea-principal"
+   ],
+   "q": "Ergänze das condicional perfecto von «haber» (yo):",
+   "before": "Si hubiera crecido en una ciudad, probablemente",
+   "after": "tenido más oportunidades.",
+   "de": "Wäre ich in einer Stadt aufgewachsen, hätte ich wahrscheinlich mehr Möglichkeiten gehabt.",
+   "answers": [
+    "habría",
+    "hubiera"
+   ],
+   "wrongs": {
+    "había": "Das ist das pluscuamperfecto des Indikativs. Die Folge braucht das condicional perfecto: «habría tenido».",
+    "he": "Das perfecto passt nicht zu einer Folge, die nicht geschehen ist: «habría tenido».",
+    "habré": "Das futuro perfecto gehört in die Zukunft. Hier: «habría tenido»."
+   },
+   "explain": "Die Folge der irrealen Vergangenheit: habría + Partizip («habría tenido»)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-repaso-subj",
+   "words": [
+    "es-el-desarrollo"
+   ],
+   "q": "Ergänze den subjuntivo von «terminar» (yo):",
+   "before": "Voy a escribir hasta que",
+   "after": "el ensayo.",
+   "de": "Ich werde schreiben, bis ich den Aufsatz fertig habe.",
+   "answers": [
+    "termine"
+   ],
+   "wrongs": {
+    "termino": "Für eine künftige Handlung steht nach «hasta que» der subjuntivo: «termine».",
+    "terminaré": "Nach «hasta que» steht nie das futuro. Richtig: «termine».",
+    "terminaba": "Das imperfecto passt zu Vergangenem. Hier ist die Handlung künftig: «termine»."
+   },
+   "explain": "Nach «hasta que» steht für Künftiges der subjuntivo: «termine»."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-estructura-texto",
+   "words": [
+    "es-el-desarrollo",
+    "es-la-conclusion"
+   ],
+   "q": "Welchen Teil eines Aufsatzes nennt man «el desarrollo»?",
+   "opts": [
+    "den Titel",
+    "den Hauptteil",
+    "die Einleitung",
+    "den Schluss"
+   ],
+   "a": 1,
+   "explain": "«el desarrollo» ist der Hauptteil mit den Argumenten. Davor steht «la introducción», danach «la conclusión»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-estructura-texto",
+   "words": [
+    "es-resumir",
+    "es-concluir"
+   ],
+   "q": "Bilde den Satz: «Zum Schluss werde ich meine Hauptideen zusammenfassen.»",
+   "tokens": [
+    "Para",
+    "concluir,",
+    "voy",
+    "a",
+    "resumir",
+    "mis",
+    "ideas",
+    "principales.",
+    "resumen"
+   ],
+   "answers": [
+    "Para concluir, voy a resumir mis ideas principales.",
+    "Voy a resumir mis ideas principales para concluir."
+   ],
+   "de": "Zum Schluss werde ich meine Hauptideen zusammenfassen.",
+   "explain": "«para concluir» eröffnet den Schluss. «resumir» ist das Verb; «resumen» wäre das Substantiv."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-estructura-texto",
+   "words": [
+    "es-el-parrafo",
+    "es-la-idea-principal"
+   ],
+   "q": "Bilde den Satz: «Jeder Absatz sollte nur eine Hauptidee haben.»",
+   "tokens": [
+    "Cada",
+    "párrafo",
+    "debe",
+    "tener",
+    "una",
+    "sola",
+    "idea",
+    "principal.",
+    "párrafos"
+   ],
+   "answers": [
+    "Cada párrafo debe tener una sola idea principal."
+   ],
+   "de": "Jeder Absatz sollte nur eine Hauptidee haben.",
+   "explain": "«cada» steht mit der Einzahl: «cada párrafo», nicht «párrafos»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-repaso-pasiva",
+   "words": [
+    "es-mencionar"
+   ],
+   "q": "Übersetze:",
+   "de": "Es werden drei Beispiele erwähnt.",
+   "answers": [
+    "Se mencionan tres ejemplos.",
+    "Se mencionan tres casos.",
+    "Se señalan tres ejemplos.",
+    "Se señalan tres casos.",
+    "Se destacan tres ejemplos.",
+    "Se destacan tres casos.",
+    "Tres ejemplos son mencionados.",
+    "Tres ejemplos son señalados.",
+    "Tres casos son mencionados.",
+    "Tres casos son señalados."
+   ],
+   "wrongs": {
+    "se menciona tres ejemplos": "Das Verb richtet sich nach der Sache in der Mehrzahl: «se mencionan»."
+   },
+   "explain": "Beim «se pasivo» richtet sich das Verb nach der Sache: «tres ejemplos» ist Mehrzahl, also «se mencionan»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-repaso-subj",
+   "words": [
+    "es-el-ensayo"
+   ],
+   "q": "Übersetze:",
+   "de": "Wenn ich früher angefangen hätte, hätte ich den Aufsatz schon abgegeben.",
+   "answers": [
+    "Si yo hubiera empezado antes, ya habría entregado el ensayo.",
+    "Si yo hubiera empezado antes, ya habría entregado el trabajo.",
+    "Si yo hubiera empezado antes, ya hubiera entregado el ensayo.",
+    "Si yo hubiera empezado antes, ya hubiera entregado el trabajo.",
+    "Si yo hubiese empezado antes, ya habría entregado el ensayo.",
+    "Si yo hubiese empezado antes, ya habría entregado el trabajo.",
+    "Si yo hubiese empezado antes, ya hubiera entregado el ensayo.",
+    "Si yo hubiese empezado antes, ya hubiera entregado el trabajo.",
+    "Si hubiera empezado antes, ya habría entregado el ensayo.",
+    "Si hubiera empezado antes, ya habría entregado el trabajo.",
+    "Si hubiera empezado antes, ya hubiera entregado el ensayo.",
+    "Si hubiera empezado antes, ya hubiera entregado el trabajo.",
+    "Si hubiese empezado antes, ya habría entregado el ensayo.",
+    "Si hubiese empezado antes, ya habría entregado el trabajo.",
+    "Si hubiese empezado antes, ya hubiera entregado el ensayo.",
+    "Si hubiese empezado antes, ya hubiera entregado el trabajo.",
+    "Si yo hubiera empezado antes, ya lo habría entregado.",
+    "Si yo hubiera empezado antes, ya lo hubiera entregado.",
+    "Si yo hubiese empezado antes, ya lo habría entregado.",
+    "Si yo hubiese empezado antes, ya lo hubiera entregado.",
+    "Si hubiera empezado antes, ya lo habría entregado.",
+    "Si hubiera empezado antes, ya lo hubiera entregado.",
+    "Si hubiese empezado antes, ya lo habría entregado.",
+    "Si hubiese empezado antes, ya lo hubiera entregado.",
+    "Ya habría entregado el ensayo si yo hubiera empezado antes.",
+    "Ya habría entregado el ensayo si yo hubiese empezado antes.",
+    "Ya habría entregado el ensayo si hubiera empezado antes.",
+    "Ya habría entregado el ensayo si hubiese empezado antes.",
+    "Ya habría entregado el trabajo si yo hubiera empezado antes.",
+    "Ya habría entregado el trabajo si yo hubiese empezado antes.",
+    "Ya habría entregado el trabajo si hubiera empezado antes.",
+    "Ya habría entregado el trabajo si hubiese empezado antes.",
+    "Ya hubiera entregado el ensayo si yo hubiera empezado antes.",
+    "Ya hubiera entregado el ensayo si yo hubiese empezado antes.",
+    "Ya hubiera entregado el ensayo si hubiera empezado antes.",
+    "Ya hubiera entregado el ensayo si hubiese empezado antes.",
+    "Ya hubiera entregado el trabajo si yo hubiera empezado antes.",
+    "Ya hubiera entregado el trabajo si yo hubiese empezado antes.",
+    "Ya hubiera entregado el trabajo si hubiera empezado antes.",
+    "Ya hubiera entregado el trabajo si hubiese empezado antes."
+   ],
+   "wrongs": {
+    "si habria empezado antes ya habria entregado el ensayo": "Nach «si» steht nie «habría». Richtig ist «hubiera empezado»."
+   },
+   "explain": "si-Teil: «hubiera empezado»; Folge: «habría entregado». Nie «si habría»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-repaso-subj",
+   "words": [
+    "es-el-ensayo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Cuando termine el curso, habré escrito tres ensayos.",
+   "answers": [
+    "Wenn der Kurs zu Ende ist, werde ich drei Aufsätze geschrieben haben.",
+    "Wenn der Kurs zu Ende ist, werde ich drei Essays geschrieben haben.",
+    "Wenn der Kurs beendet ist, werde ich drei Aufsätze geschrieben haben.",
+    "Wenn der Kurs beendet ist, werde ich drei Essays geschrieben haben.",
+    "Wenn der Kurs vorbei ist, werde ich drei Aufsätze geschrieben haben.",
+    "Wenn der Kurs vorbei ist, werde ich drei Essays geschrieben haben.",
+    "Sobald der Kurs zu Ende ist, werde ich drei Aufsätze geschrieben haben.",
+    "Sobald der Kurs zu Ende ist, werde ich drei Essays geschrieben haben.",
+    "Sobald der Kurs beendet ist, werde ich drei Aufsätze geschrieben haben.",
+    "Sobald der Kurs beendet ist, werde ich drei Essays geschrieben haben.",
+    "Sobald der Kurs vorbei ist, werde ich drei Aufsätze geschrieben haben.",
+    "Sobald der Kurs vorbei ist, werde ich drei Essays geschrieben haben.",
+    "Wenn der Kurs zu Ende ist, habe ich drei Aufsätze geschrieben.",
+    "Wenn der Kurs zu Ende ist, habe ich drei Essays geschrieben.",
+    "Wenn der Kurs beendet ist, habe ich drei Aufsätze geschrieben.",
+    "Wenn der Kurs beendet ist, habe ich drei Essays geschrieben.",
+    "Wenn der Kurs vorbei ist, habe ich drei Aufsätze geschrieben.",
+    "Wenn der Kurs vorbei ist, habe ich drei Essays geschrieben.",
+    "Sobald der Kurs zu Ende ist, habe ich drei Aufsätze geschrieben.",
+    "Sobald der Kurs zu Ende ist, habe ich drei Essays geschrieben.",
+    "Sobald der Kurs beendet ist, habe ich drei Aufsätze geschrieben.",
+    "Sobald der Kurs beendet ist, habe ich drei Essays geschrieben.",
+    "Sobald der Kurs vorbei ist, habe ich drei Aufsätze geschrieben.",
+    "Sobald der Kurs vorbei ist, habe ich drei Essays geschrieben."
+   ],
+   "toDe": true,
+   "explain": "«cuando termine» (subjuntivo, Zukunft) + «habré escrito» (futuro perfecto): bis dahin wird alles geschrieben sein."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-repaso-pasiva",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Se dice que los pueblos están desapareciendo.",
+   "opts": [
+    "Se sabe que los pueblos están creciendo.",
+    "Se dice que los pueblos están desapareciendo.",
+    "Dijo que los pueblos estaban desapareciendo.",
+    "Se dice que los pueblos van a desaparecer."
+   ],
+   "optsDe": [
+    "Man weiss, dass die Dörfer wachsen.",
+    "Man sagt, dass die Dörfer verschwinden.",
+    "Er sagte, dass die Dörfer verschwanden.",
+    "Man sagt, dass die Dörfer verschwinden werden."
+   ],
+   "a": 1,
+   "explain": "«se dice que» + Indikativ (Präsens): «están desapareciendo» = verschwinden gerade. «dijo que» wäre Vergangenheit."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-repaso-subj",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Si hubiera empezado antes, ya habría terminado.",
+   "opts": [
+    "Si empezara antes, ya terminaría.",
+    "Si empiezo antes, ya habré terminado.",
+    "Si hubiera empezado antes, ya habría terminado.",
+    "Cuando empiece antes, ya habré terminado."
+   ],
+   "optsDe": [
+    "Würde ich früher anfangen, wäre ich schon fertig.",
+    "Wenn ich früher anfange, bin ich schon fertig gewesen.",
+    "Hätte ich früher angefangen, wäre ich schon fertig.",
+    "Wenn ich früher anfange, werde ich schon fertig sein."
+   ],
+   "a": 2,
+   "explain": "«hubiera empezado … habría terminado»: irreale Vergangenheit, beide Teile zusammengesetzt."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-estructura-texto",
+   "words": [
+    "es-plantear",
+    "es-la-introduccion"
+   ],
+   "q": "Lucía fragt nach deinem Aufsatz. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "¿Cómo vas a empezar tu ensayo?",
+     "de": "Wie wirst du deinen Aufsatz beginnen?"
+    }
+   ],
+   "opts": [
+    "Voy a comprar pan mañana.",
+    "Se venden periódicos aquí.",
+    "Voy a plantear una pregunta clara en la introducción."
+   ],
+   "optsDe": [
+    "Ich werde morgen Brot kaufen.",
+    "Hier werden Zeitungen verkauft.",
+    "Ich werde in der Einleitung eine klare Frage aufwerfen."
+   ],
+   "a": 2,
+   "explain": "Lucía fragt nach dem Anfang. Die passende Antwort nennt die Einleitung und was du dort tust."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-repaso-subj",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Antes",
+    "de",
+    "que",
+    "lo",
+    "entregas,",
+    "léemelo",
+    "en",
+    "voz",
+    "alta."
+   ],
+   "a": 4,
+   "fix": "entregues",
+   "de": "Bevor du ihn abgibst, lies ihn mir laut vor.",
+   "explain": "«antes de que» verlangt immer den subjuntivo: «entregues», nie «entregas»."
+  }
+ ]
+}

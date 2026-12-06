@@ -268,14 +268,14 @@
    "opts": [
     "rumor",
     "comunicado",
-    "reportaje",
-    "lector"
+    "lector",
+    "reportaje"
    ],
    "optsDe": [
     "Gerücht",
     "Mitteilung",
-    "Reportage",
-    "Leser"
+    "Leser",
+    "Reportage"
    ],
    "a": 0,
    "explain": "«un rumor» ist ein Gerücht, das niemand bestätigt hat. «un comunicado» wäre eine offizielle Mitteilung."
@@ -330,9 +330,9 @@
    "say": "el comunicado",
    "opts": [
     "es-el-comunicado",
-    "es-la-columna",
+    "es-el-reportero",
     "es-el-lector",
-    "es-el-reportero"
+    "es-la-columna"
    ],
    "a": 0,
    "explain": "«el comunicado» ist die offizielle Mitteilung. «la columna» ist die Kolumne, «el lector» der Leser, «el reportero» der Reporter."
@@ -406,11 +406,11 @@
    "words": [],
    "q": "Welche Regel gilt bei «se» + Sache («se venden libros»)?",
    "opts": [
-    "Das Verb richtet sich nach der Sache: Einzahl oder Mehrzahl",
+    "Das Verb steht immer in der Mehrzahl",
     "Das Verb steht immer in der Einzahl",
-    "Das Verb steht immer in der Mehrzahl"
+    "Das Verb richtet sich nach der Sache: Einzahl oder Mehrzahl"
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Beim «se pasivo» ist die Sache das Subjekt: «se vende un libro», «se venden libros». «Se vende libros» ist ein häufiger Fehler."
   },
   {
@@ -513,7 +513,7 @@
    "words": [
     "es-la-portada"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Mi vecina me dijo que había leído la noticia en la portada.",
    "answers": [
     "Meine Nachbarin sagte mir, sie habe die Nachricht auf der Titelseite gelesen.",
@@ -538,14 +538,14 @@
    "opts": [
     "Dijo que llegaría al día siguiente.",
     "Dice que llega mañana.",
-    "Dijo que llegó ayer.",
-    "Dijo que había llegado el día anterior."
+    "Dijo que había llegado el día anterior.",
+    "Dijo que llegó ayer."
    ],
    "optsDe": [
     "Er sagte, er werde am nächsten Tag ankommen.",
     "Er sagt, er kommt morgen an.",
-    "Er sagte, er sei gestern angekommen.",
-    "Er sagte, er sei am Vortag angekommen."
+    "Er sagte, er sei am Vortag angekommen.",
+    "Er sagte, er sei gestern angekommen."
    ],
    "a": 0,
    "explain": "«llegaría» ist das condicional (aus «llegaré»), «al día siguiente» heisst am nächsten Tag."
@@ -562,18 +562,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "La prensa seria desmiente la noticia falsa.",
    "opts": [
-    "La prensa seria desmiente la noticia falsa.",
-    "La prensa seria publica la noticia falsa.",
     "La prensa seria verifica la noticia falsa.",
-    "La prensa seria comparte la noticia falsa."
+    "La prensa seria comparte la noticia falsa.",
+    "La prensa seria desmiente la noticia falsa.",
+    "La prensa seria publica la noticia falsa."
    ],
    "optsDe": [
-    "Die seriöse Presse dementiert die Falschmeldung.",
-    "Die seriöse Presse veröffentlicht die Falschmeldung.",
     "Die seriöse Presse überprüft die Falschmeldung.",
-    "Die seriöse Presse teilt die Falschmeldung."
+    "Die seriöse Presse teilt die Falschmeldung.",
+    "Die seriöse Presse dementiert die Falschmeldung.",
+    "Die seriöse Presse veröffentlicht die Falschmeldung."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«desmentir» heisst dementieren. «publicar» (veröffentlichen) und «compartir» (teilen) sähen anders aus."
   },
   {
@@ -594,13 +594,13 @@
    ],
    "opts": [
     "Todavía no. Antes de creerlo, hay que verificar la fuente.",
-    "Sí, el agua es muy importante para la vida.",
-    "No, no tengo ninguna columna."
+    "No, no tengo ninguna columna.",
+    "Sí, el agua es muy importante para la vida."
    ],
    "optsDe": [
     "Noch nicht. Bevor man es glaubt, muss man die Quelle überprüfen.",
-    "Ja, Wasser ist sehr wichtig für das Leben.",
-    "Nein, ich habe keine Kolumne."
+    "Nein, ich habe keine Kolumne.",
+    "Ja, Wasser ist sehr wichtig für das Leben."
    ],
    "a": 0,
    "explain": "Carlos erzählt etwas aus zweiter Hand. Die vernünftige Antwort fragt nach der Quelle."

@@ -1,0 +1,643 @@
+{
+ "id": "es-b2-09",
+ "lang": "es",
+ "level": "B2",
+ "nr": 9,
+ "title": "Expresiones",
+ "de": "Redewendungen, Register und Humor",
+ "minutes": 14,
+ "can": [
+  "Kann gebräuchliche Redewendungen und Sprichwörter verstehen und selbst einsetzen.",
+  "Kann zwischen formellem und umgangssprachlichem Register wechseln und regionale Unterschiede einordnen.",
+  "Kann Verkleinerungsformen und Verstärkungen (-ito, -ísimo) richtig bilden und deren Wirkung einschätzen.",
+  "Kann Humor, Ironie und Witze in einfachen Fällen verstehen."
+ ],
+ "goal": "Du kannst Redewendungen, Verkleinerungen und Register bewusst einsetzen und einfachen Humor verstehen.",
+ "intro": "Es ist Abend in Bogotá. Pietro vermisst seine Familie, und Carlos erzählt ihm Redewendungen, Sprichwörter und Witze aus dem Alltag.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, te veo pensativo esta noche. ¿Todo bien?",
+   "de": "Pietro, du wirkst heute Abend nachdenklich. Alles gut?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, es que echo de menos a mi hermana y a sus hijos. Ahorita ya estarán durmiendo allá, con la diferencia de hora.",
+   "de": "Ja, ich vermisse meine Schwester und ihre Kinder. Jetzt werden sie dort schon schlafen, wegen des Zeitunterschieds."
+  },
+  {
+   "who": "Carlos",
+   "text": "Es normal. Cambiando de tema: Marta me contó que ayer metiste la pata con un cliente.",
+   "de": "Das ist normal. Themenwechsel: Marta hat mir erzählt, dass du gestern bei einem Kunden ins Fettnäpfchen getreten bist."
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, le hablé de tú al señor Londoño, que es mayor. ¡Qué vergüenza! Me quedé hecho polvo todo el día.",
+   "de": "Ja, ich habe Herrn Londoño geduzt, der älter ist. Wie peinlich! Ich war den ganzen Tag fix und fertig."
+  },
+  {
+   "who": "Carlos",
+   "text": "No pasa nada. A él le dio igual: se rio y dijo que podías tutearlo.",
+   "de": "Es ist nichts passiert. Ihm war es egal: Er lachte und sagte, du könntest ihn duzen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entonces el registro formal no siempre es obligatorio. Pero en una carta siempre hay que usar «usted». Ni modo, así son las reglas.",
+   "de": "Also ist die formelle Sprache nicht immer Pflicht. Aber in einem Brief muss man immer «usted» verwenden. Da kann man nichts machen, so sind die Regeln."
+  },
+  {
+   "who": "Carlos",
+   "text": "Exacto. Y como dice el refrán: «Más vale tarde que nunca». Mejor aprenderlo ahora que cometer el mismo error otra vez.",
+   "de": "Genau. Und wie das Sprichwort sagt: «Besser spät als nie». Besser jetzt lernen, als denselben Fehler nochmals zu machen."
+  },
+  {
+   "who": "Pietro",
+   "text": "En mi país también hay refranes: «La práctica hace al maestro». Pero aquí tienen más sabor.",
+   "de": "In meinem Land gibt es auch Sprichwörter: «Übung macht den Meister». Aber hier haben sie mehr Würze."
+  },
+  {
+   "who": "Carlos",
+   "text": "Y los chistes, ¿los entiendes? Te cuento uno, y no es broma: ¿Por qué está triste el libro de matemáticas? Porque tiene muchos problemas.",
+   "de": "Und die Witze, verstehst du die? Ich erzähle dir einen, und das ist kein Scherz: Warum ist das Mathebuch traurig? Weil es viele Probleme hat."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Ja, ja! Buenísimo. Pero ahora no me tomes el pelo: ¿es verdad que «ahorita» puede significar en cinco minutos o en tres horas?",
+   "de": "Haha! Hervorragend. Aber jetzt nimm mich nicht auf den Arm: Stimmt es, dass «ahorita» in fünf Minuten oder in drei Stunden bedeuten kann?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Es verdad. «Ahorita llego» a veces quiere decir «llego cuando pueda». Estoy harto de esperar a los que lo dicen.",
+   "de": "Das stimmt. «Ahorita llego» heisst manchmal «ich komme, wenn ich kann». Ich habe es satt, auf die zu warten, die das sagen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entonces hoy aprendí que el registro importa, que «ahorita» no es siempre «ahora» y que aprender español no es pan comido. ¡Pero con amigos como tú, no cuesta un ojo de la cara!",
+   "de": "Also habe ich heute gelernt, dass das Register wichtig ist, dass «ahorita» nicht immer «jetzt» heisst und dass Spanischlernen kein Kinderspiel ist. Aber mit Freunden wie dir kostet es kein Vermögen!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-echar-de-menos",
+   "text": "echar de menos",
+   "de": "vermissen",
+   "type": "Wendung",
+   "note": "In Lateinamerika sagt man oft «extrañar» (extraño a mi familia). Wie «echar» konjugiert: echo, echas, echa. Mit «a» vor Personen.",
+   "ex": "Echo de menos a mi hermana.",
+   "exde": "Ich vermisse meine Schwester.",
+   "emoji": "💔"
+  },
+  {
+   "id": "es-tomar-el-pelo",
+   "text": "tomar el pelo",
+   "de": "auf den Arm nehmen",
+   "type": "Wendung",
+   "note": "Wörtlich «das Haar nehmen». «Me estás tomando el pelo» = Du nimmst mich auf den Arm. Meist freundlich gemeint.",
+   "ex": "No me tomes el pelo: eso es imposible.",
+   "exde": "Nimm mich nicht auf den Arm: Das ist unmöglich.",
+   "emoji": "🤥"
+  },
+  {
+   "id": "es-el-refran",
+   "text": "el refrán",
+   "de": "das Sprichwort",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los refranes",
+   "note": "Mehrzahl: «los refranes». Gleichbedeutend: «el dicho». Man leitet es oft ein: «Como dice el refrán, …».",
+   "ex": "Como dice el refrán, más vale tarde que nunca.",
+   "exde": "Wie das Sprichwort sagt: Besser spät als nie.",
+   "emoji": "🗨️"
+  },
+  {
+   "id": "es-el-chiste",
+   "text": "el chiste",
+   "de": "der Witz",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los chistes",
+   "note": "«contar un chiste» = einen Witz erzählen. «un chiste malo» = ein schlechter Witz. Die Pointe heisst «el remate».",
+   "ex": "Me contó un chiste muy gracioso.",
+   "exde": "Er erzählte mir einen sehr lustigen Witz.",
+   "emoji": "😂"
+  },
+  {
+   "id": "es-la-broma",
+   "text": "la broma",
+   "de": "der Scherz, der Spass",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las bromas",
+   "note": "«en broma» = im Scherz. «Es una broma» = Das war ein Scherz. «gastar una broma» = einen Streich spielen.",
+   "ex": "Lo dije en broma, no te enojes.",
+   "exde": "Ich habe es im Spass gesagt, sei nicht böse.",
+   "emoji": "🃏"
+  },
+  {
+   "id": "es-meter-la-pata",
+   "text": "meter la pata",
+   "de": "ins Fettnäpfchen treten",
+   "type": "Wendung",
+   "note": "Wörtlich «das Bein hineinstecken». Umgangssprachlich: etwas Unpassendes sagen oder tun. «Metí la pata» = Ich habe es verbockt.",
+   "ex": "Metí la pata al decirle eso.",
+   "exde": "Ich bin ins Fettnäpfchen getreten, als ich ihm das sagte.",
+   "emoji": "🦶"
+  },
+  {
+   "id": "es-ser-pan-comido",
+   "text": "ser pan comido",
+   "de": "kinderleicht sein",
+   "type": "Wendung",
+   "note": "Wörtlich «gegessenes Brot sein». Umgangssprachlich. Gegenteil: «costar trabajo» (Mühe kosten).",
+   "ex": "El examen fue pan comido.",
+   "exde": "Die Prüfung war ein Kinderspiel.",
+   "emoji": "🥖"
+  },
+  {
+   "id": "es-estar-hecho-polvo",
+   "text": "estar hecho polvo",
+   "de": "fix und fertig sein",
+   "type": "Wendung",
+   "note": "Wörtlich «zu Staub gemacht sein». Das Adjektiv passt sich an: «estoy hecha polvo». Körperlich oder seelisch.",
+   "ex": "Después del viaje estaba hecho polvo.",
+   "exde": "Nach der Reise war ich fix und fertig.",
+   "emoji": "😵"
+  },
+  {
+   "id": "es-costar-un-ojo-de-la-cara",
+   "text": "costar un ojo de la cara",
+   "de": "ein Vermögen kosten",
+   "type": "Wendung",
+   "note": "Wörtlich «ein Auge des Gesichts kosten». «costar» hat den Stammwechsel o → ue: cuesta, cuestan.",
+   "ex": "Ese reloj cuesta un ojo de la cara.",
+   "exde": "Diese Uhr kostet ein Vermögen.",
+   "emoji": "💰"
+  },
+  {
+   "id": "es-dar-igual",
+   "text": "dar igual",
+   "de": "egal sein",
+   "type": "Wendung",
+   "note": "Wird wie «gustar» gebaut: «Me da igual» = Es ist mir egal. Auch «dar lo mismo»; in Mexiko sehr üblich: «Me da lo mismo».",
+   "ex": "A mí me da igual cuál elijas.",
+   "exde": "Mir ist es egal, welchen du auswählst.",
+   "emoji": "🤷"
+  },
+  {
+   "id": "es-ni-modo",
+   "text": "ni modo",
+   "de": "da kann man nichts machen, was soll’s",
+   "type": "Wendung",
+   "note": "Typisch mexikanisch, aber auch anderswo verstanden: «Ni modo» = Pech gehabt, man kann es nicht ändern.",
+   "ex": "No hay entradas: ni modo, iremos otro día.",
+   "exde": "Es gibt keine Karten: Pech, wir gehen an einem anderen Tag.",
+   "emoji": "🙃"
+  },
+  {
+   "id": "es-ahorita",
+   "text": "ahorita",
+   "de": "gleich, gerade eben",
+   "type": "Adverb",
+   "note": "Verkleinerungsform von «ahora». In Mexiko und Kolumbien «gleich», «gerade eben» oder «bald», je nach Zusammenhang. «Ahorita voy» = Ich komme gleich.",
+   "ex": "Ahorita te llamo.",
+   "exde": "Ich rufe dich gleich an.",
+   "emoji": "🕒"
+  },
+  {
+   "id": "es-estar-harto-de",
+   "text": "estar harto de",
+   "de": "die Nase voll haben von",
+   "type": "Wendung",
+   "note": "Mit «de»: «estoy harto de esperar». Das Adjektiv passt sich an: «harta». Stärker als «estar cansado de».",
+   "ex": "Estoy harto de esperar el autobús.",
+   "exde": "Ich habe es satt, auf den Bus zu warten.",
+   "emoji": "😫"
+  },
+  {
+   "id": "es-el-registro",
+   "text": "el registro",
+   "de": "das Sprachregister, die Stilebene",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los registros",
+   "note": "Auch Register oder Eintrag («el registro civil» = Zivilstandsamt). «registro formal / informal». «cambiar de registro» = den Ton wechseln.",
+   "ex": "En una carta se usa un registro formal.",
+   "exde": "In einem Brief verwendet man ein formelles Register.",
+   "emoji": "🎚️"
+  }
+ ],
+ "grammar": "<h2>Feste Wendungen: nie wörtlich übersetzen</h2><p>Redewendungen haben eine <b>feste Form</b> und eine <b>übertragene Bedeutung</b>. Du lernst sie als ganze Einheit. Das Verb kannst du aber konjugieren: «Me <b>estás tomando</b> el pelo», «Metí la pata».</p><table><tr><th>Spanisch</th><th>Wörtlich</th><th>Bedeutung</th></tr><tr><td><b>tomar el pelo</b> a alguien</td><td>das Haar nehmen</td><td>jemanden auf den Arm nehmen</td></tr><tr><td><b>meter la pata</b></td><td>das Bein hineinstecken</td><td>ins Fettnäpfchen treten</td></tr><tr><td><b>ser pan comido</b></td><td>gegessenes Brot sein</td><td>kinderleicht sein</td></tr><tr><td><b>estar hecho polvo</b></td><td>zu Staub gemacht sein</td><td>fix und fertig sein</td></tr><tr><td><b>costar un ojo de la cara</b></td><td>ein Auge des Gesichts kosten</td><td>ein Vermögen kosten</td></tr><tr><td><b>dar igual</b></td><td>gleich geben</td><td>egal sein</td></tr><tr><td><b>echar de menos</b></td><td>als weniger hinauswerfen</td><td>vermissen</td></tr></table><p><b>Dar igual</b> wird wie <b>gustar</b> gebaut: «Me da igual», «Le da igual». <b>Estar hecho polvo</b> passt sich an die Person an («estoy hecha polvo»). Auch <b>Sprichwörter</b> («refranes») sind fest: «Más vale tarde que nunca», «No hay mal que por bien no venga» (Jedes Unglück hat sein Gutes). Man leitet sie mit «como dice el refrán» ein.</p><h2>Register: formell und umgangssprachlich</h2><p>Mit <b>Registern</b> passt du deine Sprache an Person und Situation an. Auf B2 wechselst du bewusst:</p><table><tr><th>Situation</th><th>formell</th><th>informell</th></tr><tr><td>Anrede</td><td><b>usted</b>, «señor / señora»</td><td><b>tú</b> (in manchen Ländern auch «vos»), Vorname</td></tr><tr><td>Bitte</td><td><b>¿Podría</b> ayudarme, por favor?</td><td>¿<b>Me ayudas</b>?</td></tr><tr><td>Entschuldigung</td><td><b>Disculpe</b> las molestias.</td><td><b>Perdona</b>.</td></tr><tr><td>Zustimmung</td><td>Estoy de acuerdo.</td><td><b>¡Va!</b> (Mexiko), <b>¡Listo!</b> (Kolumbien)</td></tr><tr><td>positive Wertung</td><td>Es muy agradable.</td><td><b>¡Qué padre!</b> (Mexiko), <b>¡Qué chévere!</b> (Kolumbien, Peru)</td></tr><tr><td>Arbeit</td><td>el trabajo</td><td><b>la chamba</b> (Mexiko, Peru)</td></tr><tr><td>Gespräch</td><td>la conversación</td><td><b>la plática</b> (Mexiko)</td></tr></table><p>Umgangssprache ist oft <b>regional</b>. Benutze sie nur mit Freunden und nur, wenn du sie sicher kennst: Mit Fremden, Vorgesetzten und in Briefen bleibst du formell. Bist du unsicher, sprich zunächst mit «usted»; die andere Person sagt dir dann oft «tutéame».</p><h2>Verkleinerung und Verstärkung</h2><table><tr><th>Form</th><th>Beispiel</th><th>Deutsch / Wirkung</th></tr><tr><td><b>-ito / -ita</b></td><td>un moment<b>ito</b>, aho<b>rita</b>, poqu<b>ito</b></td><td>ein Momentchen, gleich, ein bisschen: klein oder freundlich</td></tr><tr><td><b>-cito / -cita</b> (nach n, r, e)</td><td>un caf<b>ecito</b>, un pueb<b>lecito</b>, una mujer<b>cita</b></td><td>ein Käffchen, ein Dörfchen</td></tr><tr><td><b>-ísimo / -ísima</b></td><td>bueno → <b>buenísimo</b>, rico → <b>riquísimo</b>, fácil → <b>facilísimo</b></td><td>hervorragend, köstlich, sehr leicht</td></tr><tr><td>muy, súper, bien</td><td><b>muy</b> rápido, <b>súper</b> bueno, <b>bien</b> bonito (Mexiko)</td><td>sehr schnell, super gut, richtig schön</td></tr><tr><td>Wiederholung</td><td>poquito a poquito, café café</td><td>Schritt für Schritt, richtiger Kaffee</td></tr></table><p>Vor <b>-ísimo</b> fällt der letzte Vokal weg, und die Schreibung ändert sich: <b>rico → riquísimo</b> (c → qu), <b>largo → larguísimo</b> (g → gu). Das Adjektiv richtet sich nach dem Substantiv: «la comida estuvo riquísima». «Muy» und «-ísimo» zusammen sind unnötig doppelt («muy buenísimo»). Verkleinerungen können auch <b>mildern</b>: «¿Me das un momentito?» klingt freundlicher als «¿Me das un momento?».</p>",
+ "tags": {
+  "es-b2-expresiones": [
+   "feste Wendungen",
+   "tomar el pelo, meter la pata, ser pan comido, estar hecho polvo, dar igual: nie wörtlich übersetzen; das Verb wird konjugiert."
+  ],
+  "es-b2-registro": [
+   "formell und informell",
+   "usted / tú, ¿podría …? / ¿me ayudas?; Umgangssprache ist regional (chévere, padre, chamba, ahorita): nur mit Freunden."
+  ],
+  "es-b2-diminutivo": [
+   "Verkleinerung und Verstärkung",
+   "-ito/-cito (momentito, cafecito); -ísimo mit Rechtschreibung (riquísimo, larguísimo) und Angleichung (riquísima)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-registro"
+   ],
+   "q": "Was ist mit «el registro» in der Sprache gemeint?",
+   "opts": [
+    "ein Fehler",
+    "ein Witz",
+    "ein Sprichwort",
+    "die Stilebene: formell oder umgangssprachlich"
+   ],
+   "a": 3,
+   "explain": "«el registro» ist die Stilebene. Mit «usted» und «¿Podría …?» sprichst du formell, mit «tú» und «¿Me ayudas?» informell."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-tomar-el-pelo",
+    "es-meter-la-pata",
+    "es-ser-pan-comido",
+    "es-estar-hecho-polvo",
+    "es-costar-un-ojo-de-la-cara"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "tomar el pelo",
+     "auf den Arm nehmen"
+    ],
+    [
+     "meter la pata",
+     "ins Fettnäpfchen treten"
+    ],
+    [
+     "ser pan comido",
+     "kinderleicht sein"
+    ],
+    [
+     "estar hecho polvo",
+     "fix und fertig sein"
+    ],
+    [
+     "costar un ojo de la cara",
+     "ein Vermögen kosten"
+    ]
+   ],
+   "explain": "tomar el pelo (auf den Arm nehmen), meter la pata (ins Fettnäpfchen treten), ser pan comido (kinderleicht sein), estar hecho polvo (fix und fertig sein), costar un ojo de la cara (ein Vermögen kosten)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-chiste",
+    "es-el-refran",
+    "es-la-broma",
+    "es-el-registro"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el chiste",
+   "opts": [
+    "es-la-broma",
+    "es-el-refran",
+    "es-el-registro",
+    "es-el-chiste"
+   ],
+   "a": 3,
+   "explain": "«el chiste» ist der Witz (lachendes Gesicht). «el refrán» ist das Sprichwort, «la broma» der Scherz, «el registro» die Stilebene."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-tomar-el-pelo"
+   ],
+   "q": "Ergänze das gerundio von «tomar»:",
+   "before": "Me estás",
+   "after": "el pelo, ¿verdad?",
+   "de": "Du nimmst mich auf den Arm, nicht wahr?",
+   "answers": [
+    "tomando"
+   ],
+   "wrongs": {
+    "tomar": "Nach «estás» brauchst du das gerundio: «tomando».",
+    "tomado": "Das ist das Partizip. Mit «estás» steht das gerundio: «tomando».",
+    "tomas": "«estás tomas» geht nicht. Entweder «me tomas el pelo» oder «me estás tomando el pelo»."
+   },
+   "explain": "«estar» + gerundio: «estás tomando». Die Redewendung «tomar el pelo» bleibt fest, nur das Verb wird konjugiert."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-dar-igual"
+   ],
+   "q": "Ergänze das Verb:",
+   "before": "A mí me",
+   "after": "igual cuál elijas.",
+   "de": "Mir ist es egal, welchen du auswählst.",
+   "answers": [
+    "da"
+   ],
+   "wrongs": {
+    "doy": "«dar igual» wird wie «gustar» gebaut: Der Gegenstand ist das Subjekt, deshalb «da».",
+    "gusta": "«gustar» passt nicht. Die Redewendung heisst «dar igual»: «me da igual».",
+    "es": "«me es igual» ist nicht üblich. Die feste Wendung heisst «me da igual»."
+   },
+   "explain": "«dar igual» wird wie «gustar» gebaut: «me da igual», «te da igual»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-diminutivo",
+   "words": [],
+   "q": "Bilde die Verkleinerungsform von «momento»:",
+   "before": "¿Me das un",
+   "after": "?",
+   "de": "Gibst du mir ein Momentchen?",
+   "answers": [
+    "momentito",
+    "momentico"
+   ],
+   "wrongs": {
+    "momentocito": "Bei Wörtern auf -o fällt das «o» weg: «moment-ito».",
+    "momentillo": "«-illo» ist in Lateinamerika selten. Üblich ist «momentito»."
+   },
+   "explain": "«momento» endet auf -o: Du hängst -ito an («momentito»). In Kolumbien auch «momentico»."
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "tag": "es-b2-diminutivo",
+   "words": [],
+   "q": "Ergänze die Verstärkung von «rico» mit -ísimo:",
+   "before": "La comida estuvo",
+   "after": ".",
+   "de": "Das Essen war köstlich.",
+   "answers": [
+    "riquísima"
+   ],
+   "wrongs": {
+    "ricísima": "Vor -ísima wird «c» zu «qu», damit das «k» erhalten bleibt: «riquísima».",
+    "riquísimo": "Das Adjektiv richtet sich nach «la comida»: weiblich, also «riquísima».",
+    "muy rica": "Das ist richtig, aber verlangt war die Form mit -ísimo: «riquísima»."
+   },
+   "explain": "Vor -ísima wird «c» zu «qu»: rico → riquísimo. Das Adjektiv richtet sich nach «la comida»: riquísima."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-el-refran"
+   ],
+   "q": "Bilde den Satz: «Wie das Sprichwort sagt: Besser spät als nie.»",
+   "tokens": [
+    "Como",
+    "dice",
+    "el",
+    "refrán,",
+    "más",
+    "vale",
+    "tarde",
+    "que",
+    "nunca.",
+    "mejor"
+   ],
+   "answers": [
+    "Como dice el refrán, más vale tarde que nunca.",
+    "Más vale tarde que nunca, como dice el refrán."
+   ],
+   "de": "Wie das Sprichwort sagt: Besser spät als nie.",
+   "explain": "«más vale tarde que nunca» ist ein fester Spruch. «mejor» passt nicht in diese Form."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-estar-harto-de",
+    "es-ahorita"
+   ],
+   "q": "Bilde den Satz: «Ich habe es satt, auf die zu warten, die sagen: Ahorita llego.»",
+   "tokens": [
+    "Estoy",
+    "harto",
+    "de",
+    "esperar",
+    "a",
+    "los",
+    "que",
+    "dicen",
+    "ahorita",
+    "llego.",
+    "hartos"
+   ],
+   "answers": [
+    "Estoy harto de esperar a los que dicen ahorita llego."
+   ],
+   "de": "Ich habe es satt, auf die zu warten, die sagen: Ahorita llego.",
+   "explain": "«estar harto de» + Infinitiv. Der Sprecher ist männlich Einzahl: «harto»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-echar-de-menos"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich vermisse meine Schwester und ihre Kinder.",
+   "answers": [
+    "Echo de menos a mi hermana y a sus hijos.",
+    "Echo de menos a mi hermana y a sus niños.",
+    "Extraño a mi hermana y a sus hijos.",
+    "Extraño a mi hermana y a sus niños."
+   ],
+   "explain": "«echar de menos» oder in Lateinamerika «extrañar»; vor Personen steht «a»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-dar-igual"
+   ],
+   "q": "Übersetze:",
+   "de": "Es ist mir egal, welchen Film wir sehen.",
+   "answers": [
+    "Me da igual qué película veamos.",
+    "Me da igual qué película vamos a ver.",
+    "Me da igual qué filme veamos.",
+    "Me da igual qué filme vamos a ver.",
+    "Me da igual cuál película veamos.",
+    "Me da igual cuál película vamos a ver.",
+    "Me da igual cuál filme veamos.",
+    "Me da igual cuál filme vamos a ver.",
+    "Me da lo mismo qué película veamos.",
+    "Me da lo mismo qué película vamos a ver.",
+    "Me da lo mismo qué filme veamos.",
+    "Me da lo mismo qué filme vamos a ver.",
+    "Me da lo mismo cuál película veamos.",
+    "Me da lo mismo cuál película vamos a ver.",
+    "Me da lo mismo cuál filme veamos.",
+    "Me da lo mismo cuál filme vamos a ver."
+   ],
+   "explain": "«me da igual» + indirekte Frage. «qué película» = welchen Film."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-ahorita",
+    "es-estar-hecho-polvo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Ahorita te llamo; estoy hecho polvo después del viaje.",
+   "answers": [
+    "Ich rufe dich gleich an; ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich gleich an; ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich gleich an; ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich gleich an; ich bin nach der Reise kaputt.",
+    "Ich rufe dich nachher an; ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich nachher an; ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich nachher an; ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich nachher an; ich bin nach der Reise kaputt.",
+    "Ich rufe dich später an; ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich später an; ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich später an; ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich später an; ich bin nach der Reise kaputt.",
+    "Ich rufe dich bald an; ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich bald an; ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich bald an; ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich bald an; ich bin nach der Reise kaputt.",
+    "Ich rufe dich gleich an, ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich gleich an, ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich gleich an, ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich gleich an, ich bin nach der Reise kaputt.",
+    "Ich rufe dich nachher an, ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich nachher an, ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich nachher an, ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich nachher an, ich bin nach der Reise kaputt.",
+    "Ich rufe dich später an, ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich später an, ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich später an, ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich später an, ich bin nach der Reise kaputt.",
+    "Ich rufe dich bald an, ich bin nach der Reise fix und fertig.",
+    "Ich rufe dich bald an, ich bin nach der Reise total erschöpft.",
+    "Ich rufe dich bald an, ich bin nach der Reise völlig erledigt.",
+    "Ich rufe dich bald an, ich bin nach der Reise kaputt."
+   ],
+   "toDe": true,
+   "explain": "«ahorita» = gleich (in Mexiko und Kolumbien); «estar hecho polvo» = fix und fertig sein."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-costar-un-ojo-de-la-cara"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Ese reloj cuesta un ojo de la cara.",
+   "opts": [
+    "Ese reloj cuesta un ojo de la cara.",
+    "Ese reloj es pan comido.",
+    "Ese reloj es muy barato.",
+    "Ese reloj me da igual."
+   ],
+   "optsDe": [
+    "Diese Uhr kostet ein Vermögen.",
+    "Diese Uhr ist kinderleicht.",
+    "Diese Uhr ist sehr billig.",
+    "Diese Uhr ist mir egal."
+   ],
+   "a": 0,
+   "explain": "«costar un ojo de la cara» = ein Vermögen kosten, das Gegenteil von «muy barato»."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-tomar-el-pelo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Me estás tomando el pelo.",
+   "opts": [
+    "Me estás tomando el pelo.",
+    "Te estoy tomando el pelo.",
+    "No me tomes el pelo.",
+    "Me estás cortando el pelo."
+   ],
+   "optsDe": [
+    "Du nimmst mich auf den Arm.",
+    "Ich nehme dich auf den Arm.",
+    "Nimm mich nicht auf den Arm.",
+    "Du schneidest mir die Haare."
+   ],
+   "a": 0,
+   "explain": "«me estás tomando el pelo»: Du bist das Subjekt (estás), ich bin das Objekt (me)."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-expresiones",
+   "words": [
+    "es-meter-la-pata",
+    "es-dar-igual",
+    "es-ni-modo"
+   ],
+   "q": "Carlos hat sich im Namen geirrt. Wie tröstest du ihn?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "Hoy metí la pata: llamé «señora López» a la señora Duarte.",
+     "de": "Heute bin ich ins Fettnäpfchen getreten: Ich habe Señora Duarte «Señora López» genannt."
+    }
+   ],
+   "opts": [
+    "Sí, el chiste fue muy bueno.",
+    "No te preocupes, ni modo: seguro que a ella le da igual.",
+    "Costó un ojo de la cara."
+   ],
+   "optsDe": [
+    "Ja, der Witz war sehr gut.",
+    "Mach dir keine Sorgen, Pech gehabt: Ihr ist es bestimmt egal.",
+    "Es hat ein Vermögen gekostet."
+   ],
+   "a": 1,
+   "explain": "Carlos hat einen Fehler gemacht. Du tröstest ihn mit einer passenden Wendung: «ni modo», «le da igual»."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-diminutivo",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "La",
+    "película",
+    "fue",
+    "buenísimo."
+   ],
+   "a": 3,
+   "fix": "buenísima",
+   "de": "Der Film war hervorragend.",
+   "explain": "Auch bei -ísimo richtet sich das Adjektiv nach dem Substantiv: «la película» → «buenísima»."
+  }
+ ]
+}

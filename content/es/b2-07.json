@@ -263,12 +263,12 @@
    ],
    "q": "Was bedeutet «el ascenso»?",
    "opts": [
-    "die Beförderung",
+    "das Gehalt",
     "der Aufzug",
     "die Kündigung",
-    "das Gehalt"
+    "die Beförderung"
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«el ascenso» ist die Beförderung. Der Aufzug heisst «el ascensor»: ähnlich geschrieben, aber ein anderes Wort."
   },
   {
@@ -320,12 +320,12 @@
    "q": "Welches Bild passt?",
    "say": "la carta de presentación",
    "opts": [
-    "es-la-carta-de-presentacion",
+    "es-el-aumento",
     "es-la-oferta",
     "es-la-vacante",
-    "es-el-aumento"
+    "es-la-carta-de-presentacion"
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«la carta de presentación» ist das Bewerbungsschreiben. «la oferta» ist das Angebot, «la vacante» die freie Stelle, «el aumento» die Erhöhung."
   },
   {
@@ -521,7 +521,7 @@
     "es-la-referencia",
     "es-la-solicitud"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Presenté mi solicitud con una carta de presentación y una referencia.",
    "answers": [
     "Ich reichte meine Bewerbung mit einem Bewerbungsschreiben und einer Referenz ein.",
@@ -542,18 +542,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Para el viernes ya habré enviado la solicitud.",
    "opts": [
-    "Para el viernes ya habré enviado la solicitud.",
-    "Para el viernes ya envié la solicitud.",
     "Para el viernes ya habría enviado la solicitud.",
-    "El viernes envío la solicitud."
+    "El viernes envío la solicitud.",
+    "Para el viernes ya envié la solicitud.",
+    "Para el viernes ya habré enviado la solicitud."
    ],
    "optsDe": [
-    "Bis Freitag werde ich die Bewerbung schon abgeschickt haben.",
-    "Bis Freitag habe ich die Bewerbung schon abgeschickt (ich schickte sie).",
     "Bis Freitag hätte ich die Bewerbung schon abgeschickt.",
-    "Am Freitag schicke ich die Bewerbung ab."
+    "Am Freitag schicke ich die Bewerbung ab.",
+    "Bis Freitag habe ich die Bewerbung schon abgeschickt (ich schickte sie).",
+    "Bis Freitag werde ich die Bewerbung schon abgeschickt haben."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«habré enviado» ist das futuro perfecto: Bis zu einem künftigen Zeitpunkt wird die Handlung abgeschlossen sein."
   },
   {
@@ -566,18 +566,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Cuando termine el mes, publicaremos la oferta.",
    "opts": [
-    "Cuando termine el mes, publicaremos la oferta.",
     "Cuando termina el mes, publicamos la oferta.",
     "Cuando terminó el mes, publicamos la oferta.",
-    "Antes de que termine el mes, publicaremos la oferta."
+    "Antes de que termine el mes, publicaremos la oferta.",
+    "Cuando termine el mes, publicaremos la oferta."
    ],
    "optsDe": [
-    "Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot.",
     "Wenn der Monat zu Ende geht, veröffentlichen wir jeweils das Angebot.",
     "Als der Monat zu Ende war, veröffentlichten wir das Angebot.",
-    "Bevor der Monat zu Ende ist, veröffentlichen wir das Angebot."
+    "Bevor der Monat zu Ende ist, veröffentlichen wir das Angebot.",
+    "Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«cuando termine» (subjuntivo) deutet auf die Zukunft; «antes de que» bedeutet bevor, nicht wenn."
   },
   {
@@ -597,16 +597,16 @@
     }
    ],
    "opts": [
-    "Sí, con mucho gusto. Enviaré la solicitud esta semana.",
     "No, gracias, prefiero el té.",
-    "Sí, el ascensor está roto."
+    "Sí, el ascensor está roto.",
+    "Sí, con mucho gusto. Enviaré la solicitud esta semana."
    ],
    "optsDe": [
-    "Ja, sehr gern. Ich schicke die Bewerbung diese Woche ab.",
     "Nein, danke, ich trinke lieber Tee.",
-    "Ja, der Aufzug ist kaputt."
+    "Ja, der Aufzug ist kaputt.",
+    "Ja, sehr gern. Ich schicke die Bewerbung diese Woche ab."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Señora Ramírez fragt, ob du dich bewerben willst. Du sagst zu und nennst den nächsten Schritt."
   },
   {

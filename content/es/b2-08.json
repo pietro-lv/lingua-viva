@@ -269,12 +269,12 @@
    ],
    "q": "Was ist «el guion» bei einem Film?",
    "opts": [
-    "das Drehbuch",
+    "der Soundtrack",
     "die Besetzung",
-    "die Premiere",
-    "der Soundtrack"
+    "das Drehbuch",
+    "die Premiere"
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«el guion» ist das Drehbuch. «el elenco» ist die Besetzung, «el estreno» die Premiere, «la banda sonora» der Soundtrack."
   },
   {
@@ -327,9 +327,9 @@
    "say": "el mural",
    "opts": [
     "es-el-mural",
-    "es-la-banda-sonora",
     "es-el-cineasta",
-    "es-la-resena"
+    "es-la-resena",
+    "es-la-banda-sonora"
    ],
    "a": 0,
    "explain": "«el mural» ist das Wandgemälde. «la banda sonora» ist der Soundtrack, «el cineasta» der Filmemacher, «la reseña» die Rezension."
@@ -402,16 +402,16 @@
    "words": [],
    "q": "Welcher Satz drückt die grösste Sicherheit aus?",
    "opts": [
+    "A lo mejor es el mismo artista.",
     "Seguramente es el mismo artista.",
-    "Quizá sea el mismo artista.",
-    "A lo mejor es el mismo artista."
+    "Quizá sea el mismo artista."
    ],
    "optsDe": [
+    "Möglicherweise ist es derselbe Künstler.",
     "Es ist bestimmt derselbe Künstler.",
-    "Vielleicht ist es derselbe Künstler.",
-    "Möglicherweise ist es derselbe Künstler."
+    "Vielleicht ist es derselbe Künstler."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«seguramente» heisst bestimmt, «quizá» und «a lo mejor» drücken nur eine Möglichkeit aus."
   },
   {
@@ -500,12 +500,12 @@
    "q": "Übersetze:",
    "de": "Sie liest diesen Roman seit einem Monat.",
    "answers": [
-    "Ella Lleva un mes leyendo esta novela.",
-    "Ella Lleva un mes leyendo la novela.",
-    "Ella Lleva ya un mes leyendo esta novela.",
-    "Ella Lleva ya un mes leyendo la novela.",
+    "Ella lleva un mes leyendo esta novela.",
+    "Ella lleva un mes leyendo la novela.",
     "Lleva un mes leyendo esta novela.",
     "Lleva un mes leyendo la novela.",
+    "Ella lleva ya un mes leyendo esta novela.",
+    "Ella lleva ya un mes leyendo la novela.",
     "Lleva ya un mes leyendo esta novela.",
     "Lleva ya un mes leyendo la novela.",
     "Hace un mes que ella lee esta novela.",
@@ -522,7 +522,7 @@
    "words": [
     "es-el-mural"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Debe de haber costado mucho trabajo pintar ese mural.",
    "answers": [
     "Es muss viel Arbeit gekostet haben, dieses Wandbild zu malen.",
@@ -577,18 +577,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Suelo leer reseñas antes de ir al cine.",
    "opts": [
-    "Suelo leer reseñas antes de ir al cine.",
+    "Voy a leer reseñas antes de ir al cine.",
     "Acabo de leer una reseña antes de ir al cine.",
     "Llevo un año leyendo reseñas antes de ir al cine.",
-    "Voy a leer reseñas antes de ir al cine."
+    "Suelo leer reseñas antes de ir al cine."
    ],
    "optsDe": [
-    "Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe.",
+    "Ich werde Rezensionen lesen, bevor ich ins Kino gehe.",
     "Ich habe gerade eine Rezension gelesen, bevor ich ins Kino ging.",
     "Ich lese seit einem Jahr Rezensionen, bevor ich ins Kino gehe.",
-    "Ich werde Rezensionen lesen, bevor ich ins Kino gehe."
+    "Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«suelo + Infinitiv» heisst gewöhnlich, regelmässig. Die anderen Perífrasis haben eine andere Bedeutung."
   },
   {
@@ -601,18 +601,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Quizá sea el mismo artista que pintó el mural.",
    "opts": [
+    "Seguro que es el mismo artista que pintó el mural.",
     "Quizá sea el mismo artista que pintó el mural.",
     "Quizá sea el mismo artista que pinta el mural.",
-    "Seguro que es el mismo artista que pintó el mural.",
     "No es el mismo artista que pintó el mural."
    ],
    "optsDe": [
+    "Sicher ist es derselbe Künstler, der das Wandbild gemalt hat.",
     "Vielleicht ist es derselbe Künstler, der das Wandbild gemalt hat.",
     "Vielleicht ist es derselbe Künstler, der das Wandbild malt.",
-    "Sicher ist es derselbe Künstler, der das Wandbild gemalt hat.",
     "Es ist nicht derselbe Künstler, der das Wandbild gemalt hat."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«quizá sea» drückt eine Möglichkeit aus. «pintó» (indefinido) ist abgeschlossen, «pinta» (presente) nicht."
   },
   {
@@ -632,16 +632,16 @@
     }
    ],
    "opts": [
-    "Fue muy buena y el público aplaudió de pie.",
     "Sí, suelo leer reseñas los domingos.",
-    "Acabo de comprar leche."
+    "Acabo de comprar leche.",
+    "Fue muy buena y el público aplaudió de pie."
    ],
    "optsDe": [
-    "Es war sehr gut, und das Publikum applaudierte im Stehen.",
     "Ja, ich lese sonntags gewöhnlich Rezensionen.",
-    "Ich habe gerade Milch gekauft."
+    "Ich habe gerade Milch gekauft.",
+    "Es war sehr gut, und das Publikum applaudierte im Stehen."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Carlos fragt nach dem Stück und dem Publikum. Die Antwort beschreibt beides."
   },
   {

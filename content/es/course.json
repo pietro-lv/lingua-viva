@@ -1,308 +1,380 @@
 {
- "lang": "es",
- "name": "Spanisch",
- "variant": "Lateinamerika",
- "ttsLangs": [
-  "es-MX",
-  "es-US",
-  "es-419",
-  "es-CO",
-  "es-AR"
- ],
- "tags": {
-  "tu-usted": [
-   "tú oder usted",
-   "«tú» für Freunde und Familie, «usted» für Fremde und ältere Menschen; die Verbform ändert sich mit (estás / está)."
+  "lang": "es",
+  "name": "Spanisch",
+  "variant": "Lateinamerika",
+  "ttsLangs": [
+    "es-MX",
+    "es-US",
+    "es-419",
+    "es-CO",
+    "es-AR"
+  ],
+  "tags": {
+    "tu-usted": [
+      "tú oder usted",
+      "«tú» für Freunde und Familie, «usted» für Fremde und ältere Menschen; die Verbform ändert sich mit (estás / está)."
+    ]
+  },
+  "units": [
+    {
+      "level": "A1",
+      "nr": 1,
+      "title": "Saludos",
+      "de": "Begrüssen und verabschieden",
+      "icon": "hola",
+      "color": "#e2a93b",
+      "lesson": "es-a1-01"
+    },
+    {
+      "level": "A1",
+      "nr": 2,
+      "title": "Presentarse",
+      "de": "Sich vorstellen",
+      "icon": "badge",
+      "color": "#9bbf5c",
+      "lesson": "es-a1-02"
+    },
+    {
+      "level": "A1",
+      "nr": 3,
+      "title": "Números",
+      "de": "Zahlen und Alter",
+      "icon": "numbers",
+      "color": "#d0583a",
+      "lesson": "es-a1-03"
+    },
+    {
+      "level": "A1",
+      "nr": 4,
+      "title": "La familia",
+      "de": "Familie",
+      "icon": "house",
+      "color": "#8bbfd3",
+      "lesson": "es-a1-04"
+    },
+    {
+      "level": "A1",
+      "nr": 5,
+      "title": "La hora",
+      "de": "Uhrzeit und Wochentage",
+      "icon": "clock",
+      "color": "#6b98cf",
+      "lesson": "es-a1-05"
+    },
+    {
+      "level": "A1",
+      "nr": 6,
+      "title": "El día",
+      "de": "Alltag",
+      "icon": "mug",
+      "color": "#58ad75",
+      "lesson": "es-a1-06"
+    },
+    {
+      "level": "A1",
+      "nr": 7,
+      "title": "El tiempo libre",
+      "de": "Gewohnheiten und Freizeit",
+      "icon": "ball",
+      "color": "#b9594f",
+      "lesson": "es-a1-07"
+    },
+    {
+      "level": "A1",
+      "nr": 8,
+      "title": "Comer y beber",
+      "de": "Essen und Trinken",
+      "icon": "avocado",
+      "color": "#d4b268",
+      "lesson": "es-a1-08"
+    },
+    {
+      "level": "A1",
+      "nr": 9,
+      "title": "De compras",
+      "de": "Einkaufen",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "es-a1-09"
+    },
+    {
+      "level": "A1",
+      "nr": 10,
+      "title": "En el restaurante",
+      "de": "Im Restaurant, Abschluss A1",
+      "icon": "plate",
+      "color": "#5e8fbd",
+      "lesson": "es-a1-10"
+    },
+    {
+      "level": "A2",
+      "nr": 1,
+      "title": "El fin de semana pasado",
+      "de": "Das letzte Wochenende",
+      "icon": "mug",
+      "color": "#e2a93b",
+      "lesson": "es-a2-01"
+    },
+    {
+      "level": "A2",
+      "nr": 2,
+      "title": "De viaje",
+      "de": "Auf Reisen",
+      "icon": "suitcase",
+      "color": "#4a95b3",
+      "lesson": "es-a2-02"
+    },
+    {
+      "level": "A2",
+      "nr": 3,
+      "title": "Cuando era niño",
+      "de": "Als ich ein Kind war",
+      "icon": "house",
+      "color": "#8bbfd3",
+      "lesson": "es-a2-03"
+    },
+    {
+      "level": "A2",
+      "nr": 4,
+      "title": "Ayer y siempre",
+      "de": "Gestern und immer",
+      "icon": "clock",
+      "color": "#d4b268",
+      "lesson": "es-a2-04"
+    },
+    {
+      "level": "A2",
+      "nr": 5,
+      "title": "En la ciudad",
+      "de": "In der Stadt",
+      "icon": "chat",
+      "color": "#6b98cf",
+      "lesson": "es-a2-05"
+    },
+    {
+      "level": "A2",
+      "nr": 6,
+      "title": "La salud",
+      "de": "Gesundheit",
+      "icon": "plaster",
+      "color": "#bf5a62",
+      "lesson": "es-a2-06"
+    },
+    {
+      "level": "A2",
+      "nr": 7,
+      "title": "Planes y futuro",
+      "de": "Pläne und Zukunft",
+      "icon": "plane",
+      "color": "#6c6aa0",
+      "lesson": "es-a2-07"
+    },
+    {
+      "level": "A2",
+      "nr": 8,
+      "title": "La casa y el hogar",
+      "de": "Wohnen und Zuhause",
+      "icon": "key",
+      "color": "#a0b86e",
+      "lesson": "es-a2-08"
+    },
+    {
+      "level": "A2",
+      "nr": 9,
+      "title": "Ropa, fiestas y costumbres",
+      "de": "Kleidung, Feste und Bräuche",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "es-a2-09"
+    },
+    {
+      "level": "A2",
+      "nr": 10,
+      "title": "Trabajo y estudios",
+      "de": "Beruf und Studium",
+      "icon": "brief",
+      "color": "#7fc1ad",
+      "lesson": "es-a2-10"
+    },
+    {
+      "level": "B1",
+      "nr": 1,
+      "title": "Experiencias",
+      "de": "Erfahrungen",
+      "icon": "suitcase",
+      "color": "#e2a93b",
+      "lesson": "es-b1-01"
+    },
+    {
+      "level": "B1",
+      "nr": 2,
+      "title": "Recuerdos",
+      "de": "Erinnerungen",
+      "icon": "heart",
+      "color": "#4a95b3",
+      "lesson": "es-b1-02"
+    },
+    {
+      "level": "B1",
+      "nr": 3,
+      "title": "Mañana será otro día",
+      "de": "Morgen ist ein neuer Tag",
+      "icon": "clock",
+      "color": "#8bbfd3",
+      "lesson": "es-b1-03"
+    },
+    {
+      "level": "B1",
+      "nr": 4,
+      "title": "Me gustaría",
+      "de": "Ich würde gern",
+      "icon": "smile",
+      "color": "#d4b268",
+      "lesson": "es-b1-04"
+    },
+    {
+      "level": "B1",
+      "nr": 5,
+      "title": "Quiero que vengas",
+      "de": "Ich möchte, dass du kommst",
+      "icon": "phone",
+      "color": "#6b98cf",
+      "lesson": "es-b1-05"
+    },
+    {
+      "level": "B1",
+      "nr": 6,
+      "title": "Opiniones",
+      "de": "Meinungen",
+      "icon": "chat",
+      "color": "#bf5a62",
+      "lesson": "es-b1-06"
+    },
+    {
+      "level": "B1",
+      "nr": 7,
+      "title": "Mandatos y consejos",
+      "de": "Aufforderungen und Ratschläge",
+      "icon": "key",
+      "color": "#6c6aa0",
+      "lesson": "es-b1-07"
+    },
+    {
+      "level": "B1",
+      "nr": 8,
+      "title": "En el trabajo",
+      "de": "Im Berufsleben",
+      "icon": "brief",
+      "color": "#a0b86e",
+      "lesson": "es-b1-08"
+    },
+    {
+      "level": "B1",
+      "nr": 9,
+      "title": "Medios y noticias",
+      "de": "Medien und Nachrichten",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "es-b1-09"
+    },
+    {
+      "level": "B1",
+      "nr": 10,
+      "title": "Viajar y vivir",
+      "de": "Reisen und Leben",
+      "icon": "plane",
+      "color": "#7fc1ad",
+      "lesson": "es-b1-10"
+    },
+    {
+      "level": "B2",
+      "nr": 1,
+      "title": "Hipótesis",
+      "de": "Annahmen und Bedingungen",
+      "icon": "suitcase",
+      "color": "#e2a93b",
+      "lesson": "es-b2-01"
+    },
+    {
+      "level": "B2",
+      "nr": 2,
+      "title": "Si hubiera sabido",
+      "de": "Bedauern und irreale Vergangenheit",
+      "icon": "heart",
+      "color": "#4a95b3",
+      "lesson": "es-b2-02"
+    },
+    {
+      "level": "B2",
+      "nr": 3,
+      "title": "Emociones",
+      "de": "Gefühle ausdrücken",
+      "icon": "clock",
+      "color": "#8bbfd3",
+      "lesson": "es-b2-03"
+    },
+    {
+      "level": "B2",
+      "nr": 4,
+      "title": "Debates",
+      "de": "Diskutieren und argumentieren",
+      "icon": "smile",
+      "color": "#d4b268",
+      "lesson": "es-b2-04"
+    },
+    {
+      "level": "B2",
+      "nr": 5,
+      "title": "La prensa",
+      "de": "Medien, Berichte und Quellen",
+      "icon": "phone",
+      "color": "#6b98cf",
+      "lesson": "es-b2-05"
+    },
+    {
+      "level": "B2",
+      "nr": 6,
+      "title": "Sociedad",
+      "de": "Gesellschaft und Umwelt",
+      "icon": "chat",
+      "color": "#bf5a62",
+      "lesson": "es-b2-06"
+    },
+    {
+      "level": "B2",
+      "nr": 7,
+      "title": "El mundo laboral",
+      "de": "Arbeitswelt, Bewerbung und Verhandlung",
+      "icon": "key",
+      "color": "#6c6aa0",
+      "lesson": "es-b2-07"
+    },
+    {
+      "level": "B2",
+      "nr": 8,
+      "title": "Cultura y arte",
+      "de": "Literatur, Film und Kunst",
+      "icon": "brief",
+      "color": "#a0b86e",
+      "lesson": "es-b2-08"
+    },
+    {
+      "level": "B2",
+      "nr": 9,
+      "title": "Expresiones",
+      "de": "Redewendungen, Register und Humor",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "es-b2-09"
+    },
+    {
+      "level": "B2",
+      "nr": 10,
+      "title": "Repaso B2",
+      "de": "Zusammenfassen, Reden und Schreiben",
+      "icon": "plane",
+      "color": "#7fc1ad",
+      "lesson": "es-b2-10"
+    }
   ]
- },
- "units": [
-  {
-   "level": "A1",
-   "nr": 1,
-   "title": "Saludos",
-   "de": "Begrüssen und verabschieden",
-   "icon": "hola",
-   "color": "#e2a93b",
-   "lesson": "es-a1-01"
-  },
-  {
-   "level": "A1",
-   "nr": 2,
-   "title": "Presentarse",
-   "de": "Sich vorstellen",
-   "icon": "badge",
-   "color": "#9bbf5c",
-   "lesson": "es-a1-02"
-  },
-  {
-   "level": "A1",
-   "nr": 3,
-   "title": "Números",
-   "de": "Zahlen und Alter",
-   "icon": "numbers",
-   "color": "#d0583a",
-   "lesson": "es-a1-03"
-  },
-  {
-   "level": "A1",
-   "nr": 4,
-   "title": "La familia",
-   "de": "Familie",
-   "icon": "house",
-   "color": "#8bbfd3",
-   "lesson": "es-a1-04"
-  },
-  {
-   "level": "A1",
-   "nr": 5,
-   "title": "La hora",
-   "de": "Uhrzeit und Wochentage",
-   "icon": "clock",
-   "color": "#6b98cf",
-   "lesson": "es-a1-05"
-  },
-  {
-   "level": "A1",
-   "nr": 6,
-   "title": "El día",
-   "de": "Alltag",
-   "icon": "mug",
-   "color": "#58ad75",
-   "lesson": "es-a1-06"
-  },
-  {
-   "level": "A1",
-   "nr": 7,
-   "title": "El tiempo libre",
-   "de": "Gewohnheiten und Freizeit",
-   "icon": "ball",
-   "color": "#b9594f",
-   "lesson": "es-a1-07"
-  },
-  {
-   "level": "A1",
-   "nr": 8,
-   "title": "Comer y beber",
-   "de": "Essen und Trinken",
-   "icon": "avocado",
-   "color": "#d4b268",
-   "lesson": "es-a1-08"
-  },
-  {
-   "level": "A1",
-   "nr": 9,
-   "title": "De compras",
-   "de": "Einkaufen",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "es-a1-09"
-  },
-  {
-   "level": "A1",
-   "nr": 10,
-   "title": "En el restaurante",
-   "de": "Im Restaurant, Abschluss A1",
-   "icon": "plate",
-   "color": "#5e8fbd",
-   "lesson": "es-a1-10"
-  },
-  {
-   "level": "A2",
-   "nr": 1,
-   "title": "El fin de semana pasado",
-   "de": "Das letzte Wochenende",
-   "icon": "mug",
-   "color": "#e2a93b",
-   "lesson": "es-a2-01"
-  },
-  {
-   "level": "A2",
-   "nr": 2,
-   "title": "De viaje",
-   "de": "Auf Reisen",
-   "icon": "suitcase",
-   "color": "#4a95b3",
-   "lesson": "es-a2-02"
-  },
-  {
-   "level": "A2",
-   "nr": 3,
-   "title": "Cuando era niño",
-   "de": "Als ich ein Kind war",
-   "icon": "house",
-   "color": "#8bbfd3",
-   "lesson": "es-a2-03"
-  },
-  {
-   "level": "A2",
-   "nr": 4,
-   "title": "Ayer y siempre",
-   "de": "Gestern und immer",
-   "icon": "clock",
-   "color": "#d4b268",
-   "lesson": "es-a2-04"
-  },
-  {
-   "level": "A2",
-   "nr": 5,
-   "title": "En la ciudad",
-   "de": "In der Stadt",
-   "icon": "chat",
-   "color": "#6b98cf",
-   "lesson": "es-a2-05"
-  },
-  {
-   "level": "A2",
-   "nr": 6,
-   "title": "La salud",
-   "de": "Gesundheit",
-   "icon": "plaster",
-   "color": "#bf5a62",
-   "lesson": "es-a2-06"
-  },
-  {
-   "level": "A2",
-   "nr": 7,
-   "title": "Planes y futuro",
-   "de": "Pläne und Zukunft",
-   "icon": "plane",
-   "color": "#6c6aa0",
-   "lesson": "es-a2-07"
-  },
-  {
-   "level": "A2",
-   "nr": 8,
-   "title": "La casa y el hogar",
-   "de": "Wohnen und Zuhause",
-   "icon": "key",
-   "color": "#a0b86e",
-   "lesson": "es-a2-08"
-  },
-  {
-   "level": "A2",
-   "nr": 9,
-   "title": "Ropa, fiestas y costumbres",
-   "de": "Kleidung, Feste und Bräuche",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "es-a2-09"
-  },
-  {
-   "level": "A2",
-   "nr": 10,
-   "title": "Trabajo y estudios",
-   "de": "Beruf und Studium",
-   "icon": "brief",
-   "color": "#7fc1ad",
-   "lesson": "es-a2-10"
-  },
-  {
-   "level": "B1",
-   "nr": 1,
-   "title": "Experiencias",
-   "de": "Erfahrungen",
-   "icon": "suitcase",
-   "color": "#e2a93b",
-   "lesson": "es-b1-01"
-  },
-  {
-   "level": "B1",
-   "nr": 2,
-   "title": "Recuerdos",
-   "de": "Erinnerungen",
-   "icon": "heart",
-   "color": "#4a95b3",
-   "lesson": "es-b1-02"
-  },
-  {
-   "level": "B1",
-   "nr": 3,
-   "title": "Mañana será otro día",
-   "de": "Morgen ist ein neuer Tag",
-   "icon": "clock",
-   "color": "#8bbfd3",
-   "lesson": "es-b1-03"
-  },
-  {
-   "level": "B1",
-   "nr": 4,
-   "title": "Me gustaría",
-   "de": "Ich würde gern",
-   "icon": "smile",
-   "color": "#d4b268",
-   "lesson": "es-b1-04"
-  },
-  {
-   "level": "B1",
-   "nr": 5,
-   "title": "Quiero que vengas",
-   "de": "Ich möchte, dass du kommst",
-   "icon": "phone",
-   "color": "#6b98cf",
-   "lesson": "es-b1-05"
-  },
-  {
-   "level": "B1",
-   "nr": 6,
-   "title": "Opiniones",
-   "de": "Meinungen",
-   "icon": "chat",
-   "color": "#bf5a62",
-   "lesson": "es-b1-06"
-  },
-  {
-   "level": "B1",
-   "nr": 7,
-   "title": "Mandatos y consejos",
-   "de": "Aufforderungen und Ratschläge",
-   "icon": "key",
-   "color": "#6c6aa0",
-   "lesson": "es-b1-07"
-  },
-  {
-   "level": "B1",
-   "nr": 8,
-   "title": "En el trabajo",
-   "de": "Im Berufsleben",
-   "icon": "brief",
-   "color": "#a0b86e",
-   "lesson": "es-b1-08"
-  },
-  {
-   "level": "B1",
-   "nr": 9,
-   "title": "Medios y noticias",
-   "de": "Medien und Nachrichten",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "es-b1-09"
-  },
-  {
-   "level": "B1",
-   "nr": 10,
-   "title": "Viajar y vivir",
-   "de": "Reisen und Leben",
-   "icon": "plane",
-   "color": "#7fc1ad",
-   "lesson": "es-b1-10"
-  },
-  {
-   "level": "B2",
-   "nr": 21,
-   "title": "Emergencias",
-   "de": "Notfälle und Hilfe",
-   "icon": "buoy",
-   "color": "#4f7fb0",
-   "lesson": "es-b2-21"
-  },
-  {
-   "level": "B2",
-   "nr": 22,
-   "title": "Cultura",
-   "de": "Kultur und Redewendungen",
-   "icon": "guitar",
-   "color": "#b49a52",
-   "lesson": "es-b2-22"
-  }
- ]
 }

@@ -257,12 +257,12 @@
    ],
    "q": "Was bedeutet «rebatir un argumento»?",
    "opts": [
-    "ein Argument widerlegen",
     "einem Argument zustimmen",
+    "ein Argument widerlegen",
     "ein Argument beginnen",
     "ein Argument übersetzen"
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«rebatir» heisst widerlegen oder entkräften. Wer ein Argument rebate, zeigt, warum es nicht stimmt."
   },
   {
@@ -314,12 +314,12 @@
    "q": "Welches Bild passt?",
    "say": "el debate",
    "opts": [
-    "es-el-debate",
-    "es-la-prueba",
+    "es-la-objecion",
     "es-el-dato",
-    "es-la-objecion"
+    "es-el-debate",
+    "es-la-prueba"
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«el debate» ist die Debatte. «la prueba» ist der Beweis, «el dato» die Angabe, «la objeción» der Einwand."
   },
   {
@@ -400,16 +400,16 @@
    ],
    "q": "Welcher Satz sagt: «Es regnet wirklich, ich gehe trotzdem hinaus»?",
    "opts": [
-    "Aunque llueve, salgo.",
+    "Aunque lloviera, saldría.",
     "Aunque llueva, saldré.",
-    "Aunque lloviera, saldría."
+    "Aunque llueve, salgo."
    ],
    "optsDe": [
-    "Obwohl es regnet, gehe ich hinaus.",
+    "Auch wenn es regnen würde, würde ich hinausgehen.",
     "Auch wenn es regnen sollte, werde ich hinausgehen.",
-    "Auch wenn es regnen würde, würde ich hinausgehen."
+    "Obwohl es regnet, gehe ich hinaus."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Mit dem Indikativ («aunque llueve») stellst du eine Tatsache fest. «llueva» heisst: falls es regnen sollte; «lloviera»: ausgedacht."
   },
   {
@@ -554,7 +554,7 @@
    "words": [
     "es-admitir"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Admito que tienes razón en parte, pero no estoy convencido.",
    "answers": [
     "Ich gebe zu, dass du teilweise recht hast, aber ich bin nicht überzeugt.",
@@ -583,18 +583,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Puesto que no hay pruebas, no estoy convencido.",
    "opts": [
-    "Puesto que no hay pruebas, no estoy convencido.",
-    "Aunque no hay pruebas, estoy convencido.",
+    "Puesto que hay pruebas, estoy convencido.",
     "Como hay pruebas, no estoy convencido.",
-    "Puesto que hay pruebas, estoy convencido."
+    "Aunque no hay pruebas, estoy convencido.",
+    "Puesto que no hay pruebas, no estoy convencido."
    ],
    "optsDe": [
-    "Da es keine Beweise gibt, bin ich nicht überzeugt.",
-    "Obwohl es keine Beweise gibt, bin ich überzeugt.",
+    "Da es Beweise gibt, bin ich überzeugt.",
     "Da es Beweise gibt, bin ich nicht überzeugt.",
-    "Da es Beweise gibt, bin ich überzeugt."
+    "Obwohl es keine Beweise gibt, bin ich überzeugt.",
+    "Da es keine Beweise gibt, bin ich nicht überzeugt."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«puesto que no hay pruebas» = da es keine Beweise gibt. Der Grund erklärt, warum ich nicht überzeugt bin."
   },
   {
@@ -607,18 +607,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Niego que sea la mejor solución.",
    "opts": [
-    "Niego que sea la mejor solución.",
     "Afirmo que es la mejor solución.",
+    "Niego que sea la mejor solución.",
     "Dudo que sea la mejor solución.",
     "Niego que fuera la mejor solución."
    ],
    "optsDe": [
-    "Ich bestreite, dass es die beste Lösung ist.",
     "Ich behaupte, dass es die beste Lösung ist.",
+    "Ich bestreite, dass es die beste Lösung ist.",
     "Ich bezweifle, dass es die beste Lösung ist.",
     "Ich bestritt, dass es die beste Lösung war."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«negar» heisst bestreiten, «afirmar» behaupten und «dudar» bezweifeln. «sea» ist der subjuntivo presente."
   },
   {

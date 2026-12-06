@@ -267,12 +267,12 @@
    ],
    "q": "Was ist «el huerto»?",
    "opts": [
-    "der Gemüsegarten",
     "der Ziergarten",
-    "der Wald",
-    "das Dach"
+    "der Gemüsegarten",
+    "das Dach",
+    "der Wald"
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«el huerto» ist ein Gemüse- oder Nutzgarten. «el jardín» ist der Ziergarten."
   },
   {
@@ -325,9 +325,9 @@
    "say": "el huerto",
    "opts": [
     "es-el-huerto",
+    "es-el-voluntario",
     "es-la-energia-renovable",
-    "es-el-consumo",
-    "es-el-voluntario"
+    "es-el-consumo"
    ],
    "a": 0,
    "explain": "«el huerto» ist der Gemüsegarten. «la energía renovable» ist erneuerbare Energie (Sonne), «el consumo» der Verbrauch, «el voluntario» der Freiwillige."
@@ -401,15 +401,15 @@
    "q": "Welche Form ist richtig? «Las macetas están ___.»",
    "opts": [
     "rotas",
+    "rompidas",
     "rotos",
-    "rota",
-    "rompidas"
+    "rota"
    ],
    "optsDe": [
     "kaputt (weiblich, Mehrzahl)",
+    "(gibt es nicht)",
     "kaputt (männlich, Mehrzahl)",
-    "kaputt (weiblich, Einzahl)",
-    "(gibt es nicht)"
+    "kaputt (weiblich, Einzahl)"
    ],
    "a": 0,
    "explain": "Das Partizip als Adjektiv richtet sich nach dem Substantiv: «las macetas» (weiblich, Mehrzahl) → «rotas». «romper» hat das unregelmässige Partizip «roto»."
@@ -527,7 +527,7 @@
     "es-el-derecho",
     "es-el-deber"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Los ciudadanos de nuestra comunidad tienen derecho a un barrio limpio, pero también el deber de cuidarlo.",
    "answers": [
     "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
@@ -687,15 +687,15 @@
    "say": "Busco a alguien que sepa de plantas.",
    "opts": [
     "Busco a alguien que sepa de plantas.",
-    "Conozco a alguien que sabe de plantas.",
+    "No busco a nadie que sepa de plantas.",
     "Busco a la persona que sabe de plantas.",
-    "No busco a nadie que sepa de plantas."
+    "Conozco a alguien que sabe de plantas."
    ],
    "optsDe": [
     "Ich suche jemanden, der sich mit Pflanzen auskennt.",
-    "Ich kenne jemanden, der sich mit Pflanzen auskennt.",
+    "Ich suche niemanden, der sich mit Pflanzen auskennt.",
     "Ich suche die Person, die sich mit Pflanzen auskennt.",
-    "Ich suche niemanden, der sich mit Pflanzen auskennt."
+    "Ich kenne jemanden, der sich mit Pflanzen auskennt."
    ],
    "a": 0,
    "explain": "«alguien que sepa»: eine noch unbekannte Person, deshalb subjuntivo. «conozco a alguien que sabe» nennt eine bekannte Person."
@@ -708,18 +708,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Una vez terminada la reunión, empezamos a trabajar.",
    "opts": [
-    "Una vez terminada la reunión, empezamos a trabajar.",
+    "Cuando empezó la reunión, terminamos de trabajar.",
     "Antes de terminar la reunión, empezamos a trabajar.",
     "Después de la reunión, terminamos de trabajar.",
-    "Cuando empezó la reunión, terminamos de trabajar."
+    "Una vez terminada la reunión, empezamos a trabajar."
    ],
    "optsDe": [
-    "Sobald die Versammlung beendet ist, fangen wir an zu arbeiten.",
+    "Als die Versammlung begann, hörten wir auf zu arbeiten.",
     "Bevor die Versammlung zu Ende ist, fangen wir an zu arbeiten.",
     "Nach der Versammlung hören wir auf zu arbeiten.",
-    "Als die Versammlung begann, hörten wir auf zu arbeiten."
+    "Sobald die Versammlung beendet ist, fangen wir an zu arbeiten."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«una vez terminada» = sobald (sie) beendet ist. «terminada» richtet sich nach «la reunión»."
   },
   {
@@ -739,16 +739,16 @@
     }
    ],
    "opts": [
-    "Me ofrezco como voluntario. Sé algo de huertos.",
     "Los sábados llueve mucho en Zúrich.",
+    "Me ofrezco como voluntario. Sé algo de huertos.",
     "Me gusta el consumo de agua."
    ],
    "optsDe": [
-    "Ich melde mich freiwillig. Ich verstehe etwas von Gemüsegärten.",
     "Samstags regnet es viel in Zürich.",
+    "Ich melde mich freiwillig. Ich verstehe etwas von Gemüsegärten.",
     "Ich mag den Wasserverbrauch."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "Señora Duarte fragt nach Hilfe. Du bietest dich an («me ofrezco como voluntario»)."
   },
   {

@@ -254,18 +254,18 @@
    ],
    "q": "Welches Wort passt? «Es solo una ___: todavía no sabemos si es verdad.»",
    "opts": [
-    "hipótesis",
     "regla",
     "basura",
-    "luz"
+    "luz",
+    "hipótesis"
    ],
    "optsDe": [
-    "Hypothese",
     "Regel",
     "Müll",
-    "Licht"
+    "Licht",
+    "Hypothese"
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«la hipótesis» ist eine Annahme, die noch nicht bewiesen ist. «la regla» ist die Regel, «la basura» der Müll, «la luz» das Licht."
   },
   {
@@ -357,14 +357,14 @@
    "q": "Welche Form ist richtig? «Si yo ___ tú, hablaría con ella.»",
    "opts": [
     "fuera",
-    "sería",
     "fui",
+    "sería",
     "soy"
    ],
    "optsDe": [
     "wäre (subjuntivo imperfecto)",
-    "würde sein (condicional)",
     "war (indefinido)",
+    "würde sein (condicional)",
     "bin (Gegenwart)"
    ],
    "a": 0,
@@ -517,7 +517,7 @@
    "words": [
     "es-improbable"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Es improbable que nieve en Bogotá.",
    "answers": [
     "Es ist unwahrscheinlich, dass es in Bogotá schneit.",
@@ -535,18 +535,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Si hubiera llegado antes, habría conocido a más gente.",
    "opts": [
+    "Si llego antes, conoceré a más gente.",
     "Si hubiera llegado antes, habría conocido a más gente.",
     "Si llegara antes, conocería a más gente.",
-    "Si llego antes, conoceré a más gente.",
     "Si hubiera llegado antes, conocería a más gente."
    ],
    "optsDe": [
+    "Wenn ich früher komme, lerne ich mehr Leute kennen.",
     "Wäre ich früher gekommen, hätte ich mehr Leute kennengelernt.",
     "Würde ich früher kommen, würde ich mehr Leute kennenlernen.",
-    "Wenn ich früher komme, lerne ich mehr Leute kennen.",
     "Wäre ich früher gekommen, würde ich jetzt mehr Leute kennen."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«hubiera llegado … habría conocido»: irreale Vergangenheit, beide Teile mit Hilfsverb. Die anderen Sätze sprechen über Gegenwart oder Zukunft oder mischen die Zeiten."
   },
   {
@@ -559,18 +559,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Llevo un paraguas, por si acaso.",
    "opts": [
-    "Llevo un paraguas, por si acaso.",
-    "Llevo un paraguas, a menos que llueva.",
     "Llevo un paraguas, con tal de que llueva.",
-    "Llevo un paraguas porque llueve."
+    "Llevo un paraguas, a menos que llueva.",
+    "Llevo un paraguas porque llueve.",
+    "Llevo un paraguas, por si acaso."
    ],
    "optsDe": [
-    "Ich nehme einen Schirm mit, für alle Fälle.",
-    "Ich nehme einen Schirm mit, es sei denn, es regnet.",
     "Ich nehme einen Schirm mit, sofern es regnet.",
-    "Ich nehme einen Schirm mit, weil es regnet."
+    "Ich nehme einen Schirm mit, es sei denn, es regnet.",
+    "Ich nehme einen Schirm mit, weil es regnet.",
+    "Ich nehme einen Schirm mit, für alle Fälle."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«por si acaso» heisst für alle Fälle: Du bist vorsichtig, auch wenn es vielleicht gar nicht regnet."
   },
   {
@@ -590,16 +590,16 @@
     }
    ],
    "opts": [
-    "Me imagino que volvería a casa unas semanas y luego regresaría aquí.",
+    "Ayer la llamé por teléfono.",
     "Sí, mi hermana vive en Suiza desde hace años.",
-    "Ayer la llamé por teléfono."
+    "Me imagino que volvería a casa unas semanas y luego regresaría aquí."
    ],
    "optsDe": [
-    "Ich nehme an, dass ich ein paar Wochen nach Hause zurückkehren und dann wieder hierherkommen würde.",
+    "Gestern habe ich sie angerufen.",
     "Ja, meine Schwester lebt seit Jahren in der Schweiz.",
-    "Gestern habe ich sie angerufen."
+    "Ich nehme an, dass ich ein paar Wochen nach Hause zurückkehren und dann wieder hierherkommen würde."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Carlos fragt «was würdest du tun?». Die passende Antwort nennt eine Handlung im condicional («volvería … regresaría»)."
   },
   {

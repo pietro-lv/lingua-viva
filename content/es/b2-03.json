@@ -258,8 +258,8 @@
    "opts": [
     "die Enttäuschung",
     "die Überraschung",
-    "die Erleichterung",
-    "die Scham"
+    "die Scham",
+    "die Erleichterung"
    ],
    "a": 0,
    "explain": "«la decepción» ist die Enttäuschung. «la sorpresa» ist die Überraschung, «el alivio» die Erleichterung, «la vergüenza» die Scham."
@@ -313,12 +313,12 @@
    "q": "Welches Bild passt?",
    "say": "el miedo",
    "opts": [
-    "es-el-miedo",
     "es-el-orgullo",
+    "es-el-miedo",
     "es-la-esperanza",
     "es-la-tristeza"
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«el miedo» ist die Angst. «el orgullo» ist der Stolz, «la esperanza» die Hoffnung, «la tristeza» die Traurigkeit."
   },
   {
@@ -392,7 +392,7 @@
    "words": [
     "es-temer"
    ],
-   "q": "Pietro freut sich, dass Pietro selbst reisen kann (gleiches Subjekt). Wie sagt man das richtig?",
+   "q": "Pietro freut sich, dass er selbst reisen kann (in beiden Satzteilen dieselbe Person). Wie sagt man das richtig?",
    "opts": [
     "Infinitiv: «Me alegro de poder viajar»",
     "que + subjuntivo: «Me alegro de que pueda viajar»",
@@ -512,7 +512,7 @@
    "words": [
     "es-agradecer"
    ],
-   "q": "Übersetze:",
+   "q": "Übersetze ins Deutsche:",
    "de": "Agradezco que me hayas ayudado.",
    "answers": [
     "Ich danke dir, dass du mir geholfen hast.",
@@ -531,18 +531,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Me alegra que hayas venido.",
    "opts": [
-    "Me alegra que hayas venido.",
     "Me alegra que vengas.",
+    "Me alegra que hayas venido.",
     "Me alegro de venir.",
     "Me alegró que vinieras."
    ],
    "optsDe": [
-    "Es freut mich, dass du gekommen bist.",
     "Es freut mich, dass du kommst.",
+    "Es freut mich, dass du gekommen bist.",
     "Ich freue mich zu kommen.",
     "Es freute mich, dass du kamst."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«hayas venido» ist der perfecto de subjuntivo: Du bist schon gekommen. «vengas» wäre noch offen."
   },
   {
@@ -555,18 +555,18 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Temo que no tengamos tiempo.",
    "opts": [
-    "Temo que no tengamos tiempo.",
     "Espero que tengamos tiempo.",
+    "No temo tener tiempo.",
     "Siento que no tengamos tiempo.",
-    "No temo tener tiempo."
+    "Temo que no tengamos tiempo."
    ],
    "optsDe": [
-    "Ich fürchte, dass wir keine Zeit haben werden.",
     "Ich hoffe, dass wir Zeit haben.",
+    "Ich fürchte nicht, Zeit zu haben.",
     "Es tut mir leid, dass wir keine Zeit haben.",
-    "Ich fürchte nicht, Zeit zu haben."
+    "Ich fürchte, dass wir keine Zeit haben werden."
    ],
-   "a": 0,
+   "a": 3,
    "explain": "«temer» heisst fürchten. «esperar» (hoffen) und «sentir» (bedauern) klingen ähnlich, bedeuten aber etwas anderes."
   },
   {

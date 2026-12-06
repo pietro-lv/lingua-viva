@@ -1,301 +1,373 @@
 {
- "lang": "en",
- "name": "Englisch",
- "variant": "amerikanisch",
- "ttsLangs": [
-  "en-US",
-  "en-CA",
-  "en-GB",
-  "en-AU"
- ],
- "units": [
-  {
-   "level": "A1",
-   "nr": 1,
-   "title": "Hello!",
-   "de": "Begrüssen und verabschieden",
-   "icon": "hello",
-   "color": "#e2a93b",
-   "lesson": "en-a1-01"
-  },
-  {
-   "level": "A1",
-   "nr": 2,
-   "title": "Nice to meet you",
-   "de": "Sich vorstellen",
-   "icon": "badge",
-   "color": "#9bbf5c",
-   "lesson": "en-a1-02"
-  },
-  {
-   "level": "A1",
-   "nr": 3,
-   "title": "Numbers",
-   "de": "Zahlen, Alter, Telefonnummer",
-   "icon": "numbers",
-   "color": "#d0583a",
-   "lesson": "en-a1-03"
-  },
-  {
-   "level": "A1",
-   "nr": 4,
-   "title": "Family",
-   "de": "Familie",
-   "icon": "house",
-   "color": "#8bbfd3",
-   "lesson": "en-a1-04"
-  },
-  {
-   "level": "A1",
-   "nr": 5,
-   "title": "What time is it?",
-   "de": "Uhrzeit und Wochentage",
-   "icon": "clock",
-   "color": "#6b98cf",
-   "lesson": "en-a1-05"
-  },
-  {
-   "level": "A1",
-   "nr": 6,
-   "title": "My day",
-   "de": "Tagesablauf",
-   "icon": "mug",
-   "color": "#58ad75",
-   "lesson": "en-a1-06"
-  },
-  {
-   "level": "A1",
-   "nr": 7,
-   "title": "Free time",
-   "de": "Freizeit und Vorlieben",
-   "icon": "ball",
-   "color": "#b9594f",
-   "lesson": "en-a1-07"
-  },
-  {
-   "level": "A1",
-   "nr": 8,
-   "title": "Food and drink",
-   "de": "Essen und Trinken",
-   "icon": "avocado",
-   "color": "#d4b268",
-   "lesson": "en-a1-08"
-  },
-  {
-   "level": "A1",
-   "nr": 9,
-   "title": "Shopping",
-   "de": "Einkaufen, Preise, Farben",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "en-a1-09"
-  },
-  {
-   "level": "A1",
-   "nr": 10,
-   "title": "At the restaurant",
-   "de": "Im Restaurant",
-   "icon": "plate",
-   "color": "#5e8fbd",
-   "lesson": "en-a1-10"
-  },
-  {
-   "level": "A2",
-   "nr": 1,
-   "title": "Last weekend",
-   "de": "Vom Wochenende erzählen",
-   "icon": "mug",
-   "color": "#e2a93b",
-   "lesson": "en-a2-01"
-  },
-  {
-   "level": "A2",
-   "nr": 2,
-   "title": "Trips and travel",
-   "de": "Reisen, Erlebnisse",
-   "icon": "suitcase",
-   "color": "#4a95b3",
-   "lesson": "en-a2-02"
-  },
-  {
-   "level": "A2",
-   "nr": 3,
-   "title": "When I was a child",
-   "de": "Kindheit",
-   "icon": "house",
-   "color": "#8bbfd3",
-   "lesson": "en-a2-03"
-  },
-  {
-   "level": "A2",
-   "nr": 4,
-   "title": "What were you doing?",
-   "de": "Erzählen, Hintergrund",
-   "icon": "clock",
-   "color": "#d4b268",
-   "lesson": "en-a2-04"
-  },
-  {
-   "level": "A2",
-   "nr": 5,
-   "title": "Around town",
-   "de": "Wegbeschreibung, Orte, Verkehr",
-   "icon": "chat",
-   "color": "#6b98cf",
-   "lesson": "en-a2-05"
-  },
-  {
-   "level": "A2",
-   "nr": 6,
-   "title": "Health",
-   "de": "Gesundheit, Arzt, Ratschläge",
-   "icon": "plaster",
-   "color": "#bf5a62",
-   "lesson": "en-a2-06"
-  },
-  {
-   "level": "A2",
-   "nr": 7,
-   "title": "Plans",
-   "de": "Pläne, Verabredungen",
-   "icon": "plane",
-   "color": "#6c6aa0",
-   "lesson": "en-a2-07"
-  },
-  {
-   "level": "A2",
-   "nr": 8,
-   "title": "Home sweet home",
-   "de": "Wohnen",
-   "icon": "key",
-   "color": "#a0b86e",
-   "lesson": "en-a2-08"
-  },
-  {
-   "level": "A2",
-   "nr": 9,
-   "title": "Celebrations",
-   "de": "Feste, Bräuche",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "en-a2-09"
-  },
-  {
-   "level": "A2",
-   "nr": 10,
-   "title": "Work and study",
-   "de": "Beruf, Lebenslauf, Telefonieren",
-   "icon": "brief",
-   "color": "#7fc1ad",
-   "lesson": "en-a2-10"
-  },
-  {
-   "level": "B1",
-   "nr": 1,
-   "title": "Experiences",
-   "de": "Von Erfahrungen berichten",
-   "icon": "suitcase",
-   "color": "#e2a93b",
-   "lesson": "en-b1-01"
-  },
-  {
-   "level": "B1",
-   "nr": 2,
-   "title": "Memories",
-   "de": "Erinnerungen, Anekdoten",
-   "icon": "heart",
-   "color": "#4a95b3",
-   "lesson": "en-b1-02"
-  },
-  {
-   "level": "B1",
-   "nr": 3,
-   "title": "What will happen?",
-   "de": "Zukunft, Vorhersagen",
-   "icon": "clock",
-   "color": "#8bbfd3",
-   "lesson": "en-b1-03"
-  },
-  {
-   "level": "B1",
-   "nr": 4,
-   "title": "Would you mind?",
-   "de": "Höfliche Bitten, Ratschläge",
-   "icon": "smile",
-   "color": "#d4b268",
-   "lesson": "en-b1-04"
-  },
-  {
-   "level": "B1",
-   "nr": 5,
-   "title": "If I were you",
-   "de": "Zweiter Konditional, Wünsche",
-   "icon": "phone",
-   "color": "#6b98cf",
-   "lesson": "en-b1-05"
-  },
-  {
-   "level": "B1",
-   "nr": 6,
-   "title": "Opinions",
-   "de": "Meinungen, zustimmen, widersprechen",
-   "icon": "chat",
-   "color": "#bf5a62",
-   "lesson": "en-b1-06"
-  },
-  {
-   "level": "B1",
-   "nr": 7,
-   "title": "Rules and instructions",
-   "de": "Regeln, Pflichten, Anweisungen",
-   "icon": "key",
-   "color": "#6c6aa0",
-   "lesson": "en-b1-07"
-  },
-  {
-   "level": "B1",
-   "nr": 8,
-   "title": "At work",
-   "de": "Arbeitsleben, E-Mails, Besprechungen",
-   "icon": "brief",
-   "color": "#a0b86e",
-   "lesson": "en-b1-08"
-  },
-  {
-   "level": "B1",
-   "nr": 9,
-   "title": "News and media",
-   "de": "Nachrichten, Medien, Technik",
-   "icon": "bag",
-   "color": "#c46aa0",
-   "lesson": "en-b1-09"
-  },
-  {
-   "level": "B1",
-   "nr": 10,
-   "title": "Travel and the world",
-   "de": "Reisen, Umwelt, Zusammenfassung B1",
-   "icon": "plane",
-   "color": "#7fc1ad",
-   "lesson": "en-b1-10"
-  },
-  {
-   "level": "B2",
-   "nr": 21,
-   "title": "Emergencies",
-   "de": "Notfälle und Hilfe",
-   "icon": "buoy",
-   "color": "#4f7fb0",
-   "lesson": "en-b2-21"
-  },
-  {
-   "level": "B2",
-   "nr": 22,
-   "title": "Music and culture",
-   "de": "Musik und Kultur",
-   "icon": "guitar",
-   "color": "#b49a52",
-   "lesson": "en-b2-22"
-  }
- ]
+  "lang": "en",
+  "name": "Englisch",
+  "variant": "amerikanisch",
+  "ttsLangs": [
+    "en-US",
+    "en-CA",
+    "en-GB",
+    "en-AU"
+  ],
+  "units": [
+    {
+      "level": "A1",
+      "nr": 1,
+      "title": "Hello!",
+      "de": "Begrüssen und verabschieden",
+      "icon": "hello",
+      "color": "#e2a93b",
+      "lesson": "en-a1-01"
+    },
+    {
+      "level": "A1",
+      "nr": 2,
+      "title": "Nice to meet you",
+      "de": "Sich vorstellen",
+      "icon": "badge",
+      "color": "#9bbf5c",
+      "lesson": "en-a1-02"
+    },
+    {
+      "level": "A1",
+      "nr": 3,
+      "title": "Numbers",
+      "de": "Zahlen, Alter, Telefonnummer",
+      "icon": "numbers",
+      "color": "#d0583a",
+      "lesson": "en-a1-03"
+    },
+    {
+      "level": "A1",
+      "nr": 4,
+      "title": "Family",
+      "de": "Familie",
+      "icon": "house",
+      "color": "#8bbfd3",
+      "lesson": "en-a1-04"
+    },
+    {
+      "level": "A1",
+      "nr": 5,
+      "title": "What time is it?",
+      "de": "Uhrzeit und Wochentage",
+      "icon": "clock",
+      "color": "#6b98cf",
+      "lesson": "en-a1-05"
+    },
+    {
+      "level": "A1",
+      "nr": 6,
+      "title": "My day",
+      "de": "Tagesablauf",
+      "icon": "mug",
+      "color": "#58ad75",
+      "lesson": "en-a1-06"
+    },
+    {
+      "level": "A1",
+      "nr": 7,
+      "title": "Free time",
+      "de": "Freizeit und Vorlieben",
+      "icon": "ball",
+      "color": "#b9594f",
+      "lesson": "en-a1-07"
+    },
+    {
+      "level": "A1",
+      "nr": 8,
+      "title": "Food and drink",
+      "de": "Essen und Trinken",
+      "icon": "avocado",
+      "color": "#d4b268",
+      "lesson": "en-a1-08"
+    },
+    {
+      "level": "A1",
+      "nr": 9,
+      "title": "Shopping",
+      "de": "Einkaufen, Preise, Farben",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "en-a1-09"
+    },
+    {
+      "level": "A1",
+      "nr": 10,
+      "title": "At the restaurant",
+      "de": "Im Restaurant",
+      "icon": "plate",
+      "color": "#5e8fbd",
+      "lesson": "en-a1-10"
+    },
+    {
+      "level": "A2",
+      "nr": 1,
+      "title": "Last weekend",
+      "de": "Vom Wochenende erzählen",
+      "icon": "mug",
+      "color": "#e2a93b",
+      "lesson": "en-a2-01"
+    },
+    {
+      "level": "A2",
+      "nr": 2,
+      "title": "Trips and travel",
+      "de": "Reisen, Erlebnisse",
+      "icon": "suitcase",
+      "color": "#4a95b3",
+      "lesson": "en-a2-02"
+    },
+    {
+      "level": "A2",
+      "nr": 3,
+      "title": "When I was a child",
+      "de": "Kindheit",
+      "icon": "house",
+      "color": "#8bbfd3",
+      "lesson": "en-a2-03"
+    },
+    {
+      "level": "A2",
+      "nr": 4,
+      "title": "What were you doing?",
+      "de": "Erzählen, Hintergrund",
+      "icon": "clock",
+      "color": "#d4b268",
+      "lesson": "en-a2-04"
+    },
+    {
+      "level": "A2",
+      "nr": 5,
+      "title": "Around town",
+      "de": "Wegbeschreibung, Orte, Verkehr",
+      "icon": "chat",
+      "color": "#6b98cf",
+      "lesson": "en-a2-05"
+    },
+    {
+      "level": "A2",
+      "nr": 6,
+      "title": "Health",
+      "de": "Gesundheit, Arzt, Ratschläge",
+      "icon": "plaster",
+      "color": "#bf5a62",
+      "lesson": "en-a2-06"
+    },
+    {
+      "level": "A2",
+      "nr": 7,
+      "title": "Plans",
+      "de": "Pläne, Verabredungen",
+      "icon": "plane",
+      "color": "#6c6aa0",
+      "lesson": "en-a2-07"
+    },
+    {
+      "level": "A2",
+      "nr": 8,
+      "title": "Home sweet home",
+      "de": "Wohnen",
+      "icon": "key",
+      "color": "#a0b86e",
+      "lesson": "en-a2-08"
+    },
+    {
+      "level": "A2",
+      "nr": 9,
+      "title": "Celebrations",
+      "de": "Feste, Bräuche",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "en-a2-09"
+    },
+    {
+      "level": "A2",
+      "nr": 10,
+      "title": "Work and study",
+      "de": "Beruf, Lebenslauf, Telefonieren",
+      "icon": "brief",
+      "color": "#7fc1ad",
+      "lesson": "en-a2-10"
+    },
+    {
+      "level": "B1",
+      "nr": 1,
+      "title": "Experiences",
+      "de": "Von Erfahrungen berichten",
+      "icon": "suitcase",
+      "color": "#e2a93b",
+      "lesson": "en-b1-01"
+    },
+    {
+      "level": "B1",
+      "nr": 2,
+      "title": "Memories",
+      "de": "Erinnerungen, Anekdoten",
+      "icon": "heart",
+      "color": "#4a95b3",
+      "lesson": "en-b1-02"
+    },
+    {
+      "level": "B1",
+      "nr": 3,
+      "title": "What will happen?",
+      "de": "Zukunft, Vorhersagen",
+      "icon": "clock",
+      "color": "#8bbfd3",
+      "lesson": "en-b1-03"
+    },
+    {
+      "level": "B1",
+      "nr": 4,
+      "title": "Would you mind?",
+      "de": "Höfliche Bitten, Ratschläge",
+      "icon": "smile",
+      "color": "#d4b268",
+      "lesson": "en-b1-04"
+    },
+    {
+      "level": "B1",
+      "nr": 5,
+      "title": "If I were you",
+      "de": "Zweiter Konditional, Wünsche",
+      "icon": "phone",
+      "color": "#6b98cf",
+      "lesson": "en-b1-05"
+    },
+    {
+      "level": "B1",
+      "nr": 6,
+      "title": "Opinions",
+      "de": "Meinungen, zustimmen, widersprechen",
+      "icon": "chat",
+      "color": "#bf5a62",
+      "lesson": "en-b1-06"
+    },
+    {
+      "level": "B1",
+      "nr": 7,
+      "title": "Rules and instructions",
+      "de": "Regeln, Pflichten, Anweisungen",
+      "icon": "key",
+      "color": "#6c6aa0",
+      "lesson": "en-b1-07"
+    },
+    {
+      "level": "B1",
+      "nr": 8,
+      "title": "At work",
+      "de": "Arbeitsleben, E-Mails, Besprechungen",
+      "icon": "brief",
+      "color": "#a0b86e",
+      "lesson": "en-b1-08"
+    },
+    {
+      "level": "B1",
+      "nr": 9,
+      "title": "News and media",
+      "de": "Nachrichten, Medien, Technik",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "en-b1-09"
+    },
+    {
+      "level": "B1",
+      "nr": 10,
+      "title": "Travel and the world",
+      "de": "Reisen, Umwelt, Zusammenfassung B1",
+      "icon": "plane",
+      "color": "#7fc1ad",
+      "lesson": "en-b1-10"
+    },
+    {
+      "level": "B2",
+      "nr": 1,
+      "title": "Hypotheses",
+      "de": "Annahmen und Bedingungen",
+      "icon": "suitcase",
+      "color": "#e2a93b",
+      "lesson": "en-b2-01"
+    },
+    {
+      "level": "B2",
+      "nr": 2,
+      "title": "If only",
+      "de": "Bedauern und Wünsche",
+      "icon": "heart",
+      "color": "#4a95b3",
+      "lesson": "en-b2-02"
+    },
+    {
+      "level": "B2",
+      "nr": 3,
+      "title": "Feelings",
+      "de": "Gefühle ausdrücken",
+      "icon": "clock",
+      "color": "#8bbfd3",
+      "lesson": "en-b2-03"
+    },
+    {
+      "level": "B2",
+      "nr": 4,
+      "title": "Debates",
+      "de": "Diskutieren und argumentieren",
+      "icon": "smile",
+      "color": "#d4b268",
+      "lesson": "en-b2-04"
+    },
+    {
+      "level": "B2",
+      "nr": 5,
+      "title": "The press",
+      "de": "Medien, Berichte und Kritik",
+      "icon": "phone",
+      "color": "#6b98cf",
+      "lesson": "en-b2-05"
+    },
+    {
+      "level": "B2",
+      "nr": 6,
+      "title": "Society",
+      "de": "Gesellschaft und Umwelt",
+      "icon": "chat",
+      "color": "#bf5a62",
+      "lesson": "en-b2-06"
+    },
+    {
+      "level": "B2",
+      "nr": 7,
+      "title": "The world of work",
+      "de": "Bewerbung und Verhandeln",
+      "icon": "key",
+      "color": "#6c6aa0",
+      "lesson": "en-b2-07"
+    },
+    {
+      "level": "B2",
+      "nr": 8,
+      "title": "Culture and art",
+      "de": "Literatur, Film und Kunst",
+      "icon": "brief",
+      "color": "#a0b86e",
+      "lesson": "en-b2-08"
+    },
+    {
+      "level": "B2",
+      "nr": 9,
+      "title": "Idioms and register",
+      "de": "Redewendungen und Sprachebene",
+      "icon": "bag",
+      "color": "#c46aa0",
+      "lesson": "en-b2-09"
+    },
+    {
+      "level": "B2",
+      "nr": 10,
+      "title": "B2 review",
+      "de": "Zusammenfassen, Reden und Schreiben",
+      "icon": "plane",
+      "color": "#7fc1ad",
+      "lesson": "en-b2-10"
+    }
+  ]
 }

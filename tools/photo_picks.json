@@ -289,11 +289,11 @@
  },
  {
   "id": "water",
-  "file": "Glass-of-water.jpg",
+  "file": "Glass of water ouside.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Glas Wasser"
+  "motiv": "Glas Wasser auf einem Tisch"
  },
  {
   "id": "coffee",
@@ -395,7 +395,7 @@
   "id": "menu",
   "file": "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
   "ar": 1.3333,
-  "fx": 0.5,
+  "fx": 0.0,
   "fy": 0.5,
   "motiv": "Speisekarte auf einem Restauranttisch"
  },
@@ -473,11 +473,11 @@
  },
  {
   "id": "dinner",
-  "file": "05464 Die moderne Küche in Polen, 2011.jpg",
+  "file": "Candle light dinner (306970309).jpg",
   "ar": 1.3333,
   "fx": 0.5,
-  "fy": 0.6,
-  "motiv": "Gedeckter Esstisch mit Kerzen am Abend"
+  "fy": 0.7,
+  "motiv": "Gedeckter Tisch mit Kerzen am Abend"
  },
  {
   "id": "house",

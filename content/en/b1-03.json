@@ -1,0 +1,605 @@
+{
+ "id": "en-b1-03",
+ "lang": "en",
+ "level": "B1",
+ "nr": 3,
+ "title": "What will happen?",
+ "de": "Zukunft, Vorhersagen",
+ "minutes": 14,
+ "can": [
+  "Kann mit «will», «going to» und dem present continuous über die Zukunft sprechen und Vorhersagen machen.",
+  "Kann mit dem first conditional sagen, was geschieht, wenn eine Bedingung eintritt.",
+  "Kann mit «may», «might», «probably» und «definitely» ausdrücken, wie sicher etwas ist."
+ ],
+ "goal": "Du kannst Vorhersagen machen, über Pläne und Möglichkeiten sprechen und sagen, was passiert, wenn etwas eintrifft.",
+ "intro": "Emma und Pietro lesen im Büro den Wetterbericht: Am Wochenende soll es schneien, und Emmas Bruder Jake kommt zu Besuch. Die beiden überlegen, was passieren könnte.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Have you seen the weather forecast, Pietro? It says it's going to snow this weekend.",
+   "de": "Hast du den Wetterbericht gesehen, Pietro? Er sagt, dass es dieses Wochenende schneien wird."
+  },
+  {
+   "who": "Pietro",
+   "text": "Really? I think it will be very cold, too. I've never seen real Chicago snow.",
+   "de": "Wirklich? Ich glaube, es wird auch sehr kalt. Ich habe noch nie richtigen Chicago-Schnee gesehen."
+  },
+  {
+   "who": "Emma",
+   "text": "Then you're in for a surprise! My brother Jake is coming from Seattle on Saturday.",
+   "de": "Dann erlebst du eine Überraschung! Mein Bruder Jake kommt am Samstag aus Seattle."
+  },
+  {
+   "who": "Pietro",
+   "text": "That's great! What are you doing with him?",
+   "de": "Das ist toll! Was macht ihr mit ihm?"
+  },
+  {
+   "who": "Emma",
+   "text": "We're meeting for lunch on Sunday. Do you want to come?",
+   "de": "Wir treffen uns am Sonntag zum Mittagessen. Möchtest du kommen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I'd love to! But what if the snow stops the planes?",
+   "de": "Sehr gern! Aber was ist, wenn der Schnee die Flugzeuge aufhält?"
+  },
+  {
+   "who": "Emma",
+   "text": "If the snow is too heavy, he'll arrive a day later. It's unlikely, but it may happen. He'll call me tonight if there's a problem.",
+   "de": "Wenn der Schnee zu stark ist, kommt er einen Tag später an. Das ist unwahrscheinlich, aber es kann passieren. Er ruft mich heute Abend an, wenn es ein Problem gibt."
+  },
+  {
+   "who": "Pietro",
+   "text": "I hope he arrives on time. I think we'll have a great weekend, whatever happens.",
+   "de": "Ich hoffe, er kommt pünktlich an. Ich glaube, wir haben ein tolles Wochenende, was auch passiert."
+  },
+  {
+   "who": "Emma",
+   "text": "I'm sure we will. If the weather is bad, we'll go to the museum. Jake loves art.",
+   "de": "Da bin ich sicher. Wenn das Wetter schlecht ist, gehen wir ins Museum. Jake liebt Kunst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Then I'll show him the Art Institute! I've already been there once.",
+   "de": "Dann zeige ich ihm das Art Institute! Ich war schon einmal dort."
+  },
+  {
+   "who": "Emma",
+   "text": "He'll like that. Do you think you'll stay in Chicago next year?",
+   "de": "Das wird ihm gefallen. Glaubst du, dass du nächstes Jahr in Chicago bleibst?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I don't know yet. Perhaps I'll stay a little longer, or I'll go back to Zurich. It's too early to be certain.",
+   "de": "Ich weiss es noch nicht. Vielleicht bleibe ich etwas länger, oder ich gehe zurück nach Zürich. Es ist noch zu früh, um sicher zu sein."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-future",
+   "text": "future",
+   "de": "die Zukunft",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FJU-tscher›. «in the future» heisst in der Zukunft. Als Adjektiv: future plans (Zukunftspläne). Das Gegenteil ist «the past».",
+   "ex": "What are your plans for the future?",
+   "exde": "Was sind deine Pläne für die Zukunft?",
+   "emoji": "🔮"
+  },
+  {
+   "id": "en-prediction",
+   "text": "prediction",
+   "de": "die Vorhersage, die Prognose",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pri-DIK-schen›. Das Verb heisst «predict». Eine Prognose, was passieren wird: My prediction is that it will snow.",
+   "ex": "My prediction is that it will be cold.",
+   "exde": "Meine Prognose ist, dass es kalt wird.",
+   "emoji": "📈"
+  },
+  {
+   "id": "en-certain",
+   "text": "certain",
+   "de": "sicher",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹SÖR-ten›. «certain» heisst sicher im Sinne von gewiss: I'm certain (Ich bin sicher). Das Gegenteil ist «uncertain». Das Substantiv «certainty» braucht man selten.",
+   "ex": "I'm not certain about next year.",
+   "exde": "Beim nächsten Jahr bin ich nicht sicher.",
+   "emoji": "✔️"
+  },
+  {
+   "id": "en-forecast",
+   "text": "forecast",
+   "de": "die Vorhersage (Wetter)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FOR-käst›, Betonung vorne. «weather forecast» ist der Wetterbericht. Es gibt auch das Verb «forecast», aber meist sagt man «The forecast says …».",
+   "ex": "The forecast says it will snow.",
+   "exde": "Der Wetterbericht sagt, dass es schneien wird.",
+   "emoji": "🌤️",
+   "photoHint": "weather forecast map on a screen"
+  },
+  {
+   "id": "en-chance",
+   "text": "chance",
+   "de": "die Chance, die Möglichkeit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹tschäns›. «a chance of snow» ist die Möglichkeit von Schnee. Im Wetterbericht: «There's a 50 percent chance of snow.» Auch «Gelegenheit» heisst «chance»: This is your chance!",
+   "ex": "There's a good chance of snow tomorrow.",
+   "exde": "Morgen besteht eine gute Chance auf Schnee.",
+   "emoji": "🎲"
+  },
+  {
+   "id": "en-likely",
+   "text": "likely",
+   "de": "wahrscheinlich",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹LAIK-li›. «It's likely to snow» heisst Es wird wahrscheinlich schneien. «likely» ist ein Adjektiv, «probably» das Adverb.",
+   "ex": "It's likely to snow on Saturday.",
+   "exde": "Es wird am Samstag wahrscheinlich schneien.",
+   "emoji": "👍"
+  },
+  {
+   "id": "en-unlikely",
+   "text": "unlikely",
+   "de": "unwahrscheinlich",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹an-LAIK-li›. Das Gegenteil von «likely». It's unlikely that he will come (Es ist unwahrscheinlich, dass er kommt).",
+   "ex": "It's unlikely that the plane will be late.",
+   "exde": "Es ist unwahrscheinlich, dass das Flugzeug zu spät ist.",
+   "emoji": "👎"
+  },
+  {
+   "id": "en-hope",
+   "text": "hope",
+   "de": "hoffen",
+   "type": "Verb",
+   "note": "Aussprache: ‹houp›. «I hope (that) he arrives on time» (Ich hoffe, dass er pünktlich ankommt). Nach «hope» steht oft das Präsens, auch wenn es um die Zukunft geht. Kurz: «I hope so.» (Ich hoffe es.)",
+   "ex": "I hope the flight will be on time.",
+   "exde": "Ich hoffe, der Flug ist pünktlich.",
+   "emoji": "🤞"
+  },
+  {
+   "id": "en-expect",
+   "text": "expect",
+   "de": "erwarten, rechnen mit",
+   "type": "Verb",
+   "note": "Aussprache: ‹ik-SPEKT›. Das Verb meint, dass etwas wahrscheinlich ist: I expect it will snow (Ich rechne damit, dass es schneit). Für ein Warten auf Besuch sagt man «expect» auch: We expect guests.",
+   "ex": "I expect the weekend will be cold.",
+   "exde": "Ich rechne damit, dass das Wochenende kalt wird.",
+   "emoji": "🧐"
+  },
+  {
+   "id": "en-guess",
+   "text": "guess",
+   "de": "schätzen, vermuten, glauben",
+   "type": "Verb",
+   "note": "Aussprache: ‹ges›, das u spricht man nicht. «I guess so» (Ich glaube schon) klingt amerikanisch und locker. Als Substantiv: an educated guess (eine begründete Vermutung).",
+   "ex": "I guess he will arrive on Saturday.",
+   "exde": "Ich schätze, er kommt am Samstag an.",
+   "emoji": "🤷"
+  },
+  {
+   "id": "en-definitely",
+   "text": "definitely",
+   "de": "bestimmt, auf jeden Fall",
+   "type": "Adverb",
+   "note": "Aussprache: ‹DEF-i-nit-li›. Das Wort ist sehr sicher. Es steht nach «will» (will definitely) und vor «won't» (definitely won't): It definitely won't rain.",
+   "ex": "We'll definitely go to the museum.",
+   "exde": "Wir gehen auf jeden Fall ins Museum.",
+   "emoji": "💯"
+  },
+  {
+   "id": "en-perhaps",
+   "text": "perhaps",
+   "de": "vielleicht",
+   "type": "Adverb",
+   "note": "Aussprache: ‹per-HÄPS›. «perhaps» ist etwas formeller als «maybe» und steht oft am Satzanfang: Perhaps he will come. Beide Wörter sind richtig.",
+   "ex": "Perhaps you'll decide to stay.",
+   "exde": "Vielleicht entscheidest du dich zu bleiben.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "en-snow",
+   "text": "snow",
+   "de": "der Schnee; schneien",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹snou›. Als Substantiv nicht zählbar: a lot of snow (viel Schnee). Als Verb: It snows. / It's snowing. Das Adjektiv heisst «snowy» (verschneit).",
+   "ex": "I've never seen so much snow.",
+   "exde": "Ich habe noch nie so viel Schnee gesehen.",
+   "emoji": "❄️",
+   "photoHint": "snow covered street in a city"
+  }
+ ],
+ "grammar": "<h2>will, going to oder present continuous?</h2>\n<p>Im Englischen gibt es mehrere Wege, über die Zukunft zu sprechen. Sie unterscheiden sich im Grund, den du hast. Im Deutschen sagst du meist einfach das Präsens («Jake kommt am Samstag»).</p>\n<table><tr><th>Form</th><th>Wann?</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>will</b> + Grundform</td><td>Meinung, Vorhersage ohne Beweis; spontaner Entschluss; Versprechen</td><td>I think it <b>will be</b> cold. / I<b>'ll show</b> him the museum.</td><td>Ich glaube, es wird kalt. / Ich zeige ihm das Museum.</td></tr>\n<tr><td><b>be going to</b> + Grundform</td><td>Absicht oder Vorhersage mit Beweis, den du jetzt siehst</td><td>Look at the sky! It's <b>going to snow</b>.</td><td>Schau dir den Himmel an! Es wird gleich schneien.</td></tr>\n<tr><td><b>present continuous</b></td><td>fest verabredet, organisiert</td><td>Jake <b>is coming</b> on Saturday.</td><td>Jake kommt am Samstag (steht fest).</td></tr></table>\n<p>Der Unterschied ist oft klein. Merke: <b>will</b> für «Ich glaube, es wird so», <b>going to</b> für «Ich sehe, dass es so kommt» und für Pläne, <b>present continuous</b> für Termine mit Zeit und Ort. «I think … will» und «I hope … will» sind sehr häufig.</p>\n<h2>First conditional: wenn … dann</h2>\n<p>Mit dem <b>first conditional</b> sagst du, was passieren wird, wenn eine <b>mögliche</b> Bedingung eintrifft. Im <b>if</b>-Satz steht das <b>present simple</b>, im Hauptsatz <b>will</b> + Grundform.</p>\n<table><tr><th>if-Satz (Bedingung)</th><th>Hauptsatz (Folge)</th><th>Deutsch</th></tr>\n<tr><td>If it <b>snows</b>,</td><td>we <b>will stay</b> at home.</td><td>Wenn es schneit, bleiben wir zu Hause.</td></tr>\n<tr><td>If the flight <b>is</b> late,</td><td>Jake <b>will take</b> the train.</td><td>Wenn der Flug zu spät ist, nimmt Jake den Zug.</td></tr>\n<tr><td>What <b>will</b> you do</td><td>if it <b>snows</b>?</td><td>Was machst du, wenn es schneit?</td></tr></table>\n<p>Falsch ist «If it <b>will</b> snow, …»: Nach <b>if</b> steht kein will, auch wenn es um die Zukunft geht. Steht der if-Satz am Anfang, setzt du ein <b>Komma</b>; steht er hinten, brauchst du keines: «We'll stay home if it snows.»</p>\n<h2>may und might: vielleicht</h2>\n<p>Wenn du nicht sicher bist, nimmst du <b>may</b> oder <b>might</b> + Grundform. Beide gelten für alle Personen ohne -s («He might come»). <b>might</b> klingt etwas unsicherer. Die Verneinung ist <b>may not</b> / <b>might not</b>.</p>\n<table><tr><th>Sicherheit</th><th>Ausdruck</th><th>Beispiel</th></tr>\n<tr><td>sicher ja</td><td>will definitely</td><td>We <b>will definitely</b> go.</td></tr>\n<tr><td>wahrscheinlich ja</td><td>will probably / is likely to</td><td>It <b>will probably</b> snow. / It's <b>likely to</b> snow.</td></tr>\n<tr><td>möglich</td><td>may / might / perhaps / maybe</td><td>He <b>might</b> change his plans. <b>Perhaps</b> he'll come.</td></tr>\n<tr><td>wahrscheinlich nein</td><td>probably won't / is unlikely to</td><td>It <b>probably won't</b> snow. / It's <b>unlikely</b> to snow.</td></tr>\n<tr><td>sicher nein</td><td>definitely won't</td><td>It <b>definitely won't</b> snow.</td></tr></table>\n<p><b>probably</b> und <b>definitely</b> stehen nach <b>will</b>, aber vor <b>won't</b>: «It will probably snow», aber «It probably won't snow».</p>",
+ "tags": {
+  "en-b1-future-forms": [
+   "will, going to, present continuous",
+   "will für Meinungen und spontane Entschlüsse, going to für Pläne und Anzeichen, present continuous für feste Verabredungen mit Zeit."
+  ],
+  "en-b1-first-conditional": [
+   "First conditional",
+   "if + present simple, will + Grundform: If it snows, we will stay home. Nach «if» kein «will»."
+  ],
+  "en-b1-may-might": [
+   "may und might",
+   "may/might + Grundform, nie mit -s und nie mit «to». Wahrscheinlichkeit: definitely will, probably will, might, probably won't, definitely won't."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-snow"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "snow",
+   "opts": [
+    "en-snow",
+    "en-rain",
+    "en-storm",
+    "en-lake"
+   ],
+   "a": 0,
+   "explain": "«snow» ist der Schnee, gesprochen ‹snou›. «rain» ist der Regen, «storm» das Gewitter, «lake» der See."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-future-forms",
+   "words": [
+    "en-forecast"
+   ],
+   "q": "Emma sieht draussen schwere, dunkle Wolken und sagt:",
+   "opts": [
+    "Look at those clouds! It's going to snow.",
+    "Look at those clouds! I'll snow.",
+    "Look at those clouds! It's snowing tomorrow."
+   ],
+   "optsDe": [
+    "Schau dir diese Wolken an! Es wird schneien.",
+    "Schau dir diese Wolken an! Ich schneie.",
+    "Schau dir diese Wolken an! Es schneit morgen."
+   ],
+   "a": 0,
+   "explain": "Emma sieht etwas, das auf die Zukunft hinweist: Dann sagst du «going to». «I'll snow» ergibt keinen Sinn (ich schneie), und «is snowing tomorrow» wäre ein fester Termin."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-future",
+    "en-certain",
+    "en-unlikely",
+    "en-hope",
+    "en-expect"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "future",
+     "die Zukunft"
+    ],
+    [
+     "certain",
+     "sicher"
+    ],
+    [
+     "unlikely",
+     "unwahrscheinlich"
+    ],
+    [
+     "hope",
+     "hoffen"
+    ],
+    [
+     "expect",
+     "erwarten, rechnen mit"
+    ]
+   ],
+   "explain": "future = Zukunft, certain = sicher, unlikely = unwahrscheinlich, hope = hoffen, expect = erwarten."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-first-conditional",
+   "words": [
+    "en-snow"
+   ],
+   "q": "Ergänze:",
+   "before": "If it",
+   "after": "tomorrow, we'll go to the museum.",
+   "de": "Wenn es morgen schneit, gehen wir ins Museum.",
+   "answers": [
+    "snows",
+    "is snowing"
+   ],
+   "wrongs": {
+    "will snow": "Nach «if» steht kein «will». Im if-Satz brauchst du das present simple: snows.",
+    "snow": "Zu «it» gehört «snows» mit -s: If it snows …",
+    "would snow": "«would» gehört zum zweiten Konditional (Lektion 5). Hier steht im if-Satz das present simple: snows."
+   },
+   "explain": "First conditional: im if-Satz present simple (snows), im Hauptsatz will + Grundform (we'll go)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-first-conditional",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "If Jake's flight is late, he",
+   "after": "take the train.",
+   "de": "Wenn Jakes Flug Verspätung hat, nimmt er den Zug.",
+   "answers": [
+    "will"
+   ],
+   "wrongs": {
+    "would": "«would» gehört zum zweiten Konditional (Lektion 5). Nach «if + present» steht im Hauptsatz «will».",
+    "is": "Im Hauptsatz brauchst du «will» + Grundform: he will take. Mit «is» bräuchte es «taking».",
+    "wills": "«will» hat nie ein -s: he will take.",
+    "going": "Mit «going» fehlt «is» und «to»: he is going to take. Hier fehlt nur «will»."
+   },
+   "explain": "Nach «if + present simple» steht im Hauptsatz «will» + Grundform: If the flight is late, he will take the train."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-may-might",
+   "words": [
+    "en-perhaps"
+   ],
+   "q": "Ergänze:",
+   "before": "I don't know yet. I",
+   "after": "stay in Chicago a little longer.",
+   "de": "Ich weiss es noch nicht. Vielleicht bleibe ich in Chicago etwas länger.",
+   "answers": [
+    "might",
+    "may"
+   ],
+   "wrongs": {
+    "will": "«will» heisst, du bist sicher. Mit «I don't know yet» passt «might» oder «may» (vielleicht).",
+    "might to": "«might» steht ohne «to»: I might stay.",
+    "mights": "«might» bekommt nie ein -s: I might stay.",
+    "am": "«am» bräuchte «staying»: I am staying. Für «vielleicht» brauchst du «might» oder «may»."
+   },
+   "explain": "«might» oder «may» + Grundform drücken aus, dass etwas möglich, aber nicht sicher ist."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-first-conditional",
+   "words": [],
+   "q": "Bilde den Satz: «Wenn es schneit, gehen wir ins Museum.»",
+   "tokens": [
+    "If",
+    "it",
+    "snows,",
+    "we",
+    "will",
+    "go",
+    "to",
+    "the",
+    "museum.",
+    "snow"
+   ],
+   "answers": [
+    "If it snows, we will go to the museum."
+   ],
+   "de": "Wenn es schneit, gehen wir ins Museum.",
+   "explain": "Nach «if» steht das present simple (snows), im Hauptsatz «will go». Das Komma setzt du nach dem if-Satz."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-future-forms",
+   "words": [],
+   "q": "Bilde den Satz: «Jake kommt am Samstag nach Chicago.»",
+   "tokens": [
+    "Jake",
+    "is",
+    "coming",
+    "to",
+    "Chicago",
+    "on",
+    "Saturday.",
+    "will"
+   ],
+   "answers": [
+    "Jake is coming to Chicago on Saturday."
+   ],
+   "de": "Jake kommt am Samstag nach Chicago.",
+   "explain": "Eine feste Verabredung mit Zeit sagst du im present continuous: is coming."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-first-conditional",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Wenn es dieses Wochenende schneit, bleiben wir zu Hause.",
+   "answers": [
+    "If it snows this weekend, we will stay at home.",
+    "If it snows this weekend, we'll stay at home.",
+    "If it snows this weekend, we will stay home.",
+    "If it snows this weekend, we'll stay home.",
+    "If it snows on the weekend, we will stay at home.",
+    "If it snows on the weekend, we'll stay at home.",
+    "If it snows on the weekend, we will stay home.",
+    "If it snows on the weekend, we'll stay home.",
+    "If it snows at the weekend, we will stay at home.",
+    "If it snows at the weekend, we'll stay at home.",
+    "If it snows at the weekend, we will stay home.",
+    "If it snows at the weekend, we'll stay home.",
+    "We will stay at home if it snows this weekend.",
+    "We'll stay at home if it snows this weekend.",
+    "We will stay home if it snows this weekend.",
+    "We'll stay home if it snows this weekend."
+   ],
+   "wrongs": {
+    "if it will snow this weekend we will stay at home": "Nach «if» steht kein «will». Im if-Satz brauchst du das present simple: If it snows …",
+    "if it snows this weekend we stay at home": "Im Hauptsatz des first conditional steht «will»: we will stay at home.",
+    "if it snow this weekend we will stay at home": "Zu «it» gehört «snows» mit -s."
+   },
+   "explain": "First conditional: if + present simple (it snows), Hauptsatz mit will (we will stay)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-future-forms",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Ich glaube, es wird sehr kalt sein.",
+   "answers": [
+    "I think it will be very cold.",
+    "I think it'll be very cold.",
+    "I think it is going to be very cold.",
+    "I think it's going to be very cold."
+   ],
+   "wrongs": {
+    "i think it will very cold": "Nach «will» steht «be»: it will be very cold.",
+    "i think it is very cold": "Das wäre «ist sehr kalt». Für die Zukunft brauchst du «will be» oder «is going to be».",
+    "i think it will is very cold": "Nach «will» steht die Grundform: will be, nicht «will is»."
+   },
+   "explain": "Eine Vorhersage nach «I think» sagst du mit «will» oder «going to». Nach «will» steht die Grundform: will be."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-perhaps",
+    "en-certain"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Perhaps it will snow, but I'm not certain.",
+   "answers": [
+    "Vielleicht schneit es, aber ich bin nicht sicher.",
+    "Vielleicht schneit es, aber ich bin mir nicht sicher.",
+    "Vielleicht wird es schneien, aber ich bin nicht sicher.",
+    "Vielleicht wird es schneien, aber ich bin mir nicht sicher.",
+    "Es schneit vielleicht, aber ich bin nicht sicher.",
+    "Es schneit vielleicht, aber ich bin mir nicht sicher.",
+    "Eventuell schneit es, aber ich bin nicht sicher.",
+    "Eventuell schneit es, aber ich bin mir nicht sicher."
+   ],
+   "toDe": true,
+   "explain": "«perhaps» heisst «vielleicht» und «certain» sicher. «I'm not certain» sagst du, wenn du unsicher bist."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-may-might",
+   "words": [
+    "en-forecast",
+    "en-definitely"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The forecast says it will probably snow tomorrow.",
+   "opts": [
+    "The forecast says it will probably snow tomorrow.",
+    "The forecast says it definitely won't snow tomorrow.",
+    "The forecast says it might snow tomorrow."
+   ],
+   "optsDe": [
+    "Der Wetterbericht sagt, dass es morgen wahrscheinlich schneit.",
+    "Der Wetterbericht sagt, dass es morgen bestimmt nicht schneit.",
+    "Der Wetterbericht sagt, dass es morgen vielleicht schneit."
+   ],
+   "a": 0,
+   "explain": "Du hast «will probably» gehört: wahrscheinlich. «definitely won't» wäre sicher nicht, «might» nur möglich."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Jake is coming on Saturday.",
+   "opts": [
+    "Jake is coming on Saturday.",
+    "Jake is coming on Sunday.",
+    "Jake isn't coming on Saturday."
+   ],
+   "optsDe": [
+    "Jake kommt am Samstag.",
+    "Jake kommt am Sonntag.",
+    "Jake kommt am Samstag nicht."
+   ],
+   "a": 0,
+   "explain": "Du hast «is coming» und «Saturday» gehört. Achte auf den Tag und auf das «isn't» bei der Verneinung."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-future-forms",
+   "words": [
+    "en-prediction",
+    "en-chance",
+    "en-guess"
+   ],
+   "q": "Emma fragt dich nach deiner Prognose. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "What's your prediction? Will Jake's flight arrive on time?",
+     "de": "Was ist deine Prognose? Kommt Jakes Flug pünktlich an?"
+    }
+   ],
+   "opts": [
+    "I guess so, but there's a chance it will be late.",
+    "Yes, it arrived on time yesterday.",
+    "I'm going to the museum."
+   ],
+   "optsDe": [
+    "Ich glaube schon, aber es besteht die Chance, dass er Verspätung hat.",
+    "Ja, er ist gestern pünktlich angekommen.",
+    "Ich gehe ins Museum."
+   ],
+   "a": 0,
+   "explain": "Emma fragt nach einer Vorhersage. «I guess so» ist vorsichtig und amerikanisch. Die zweite Antwort spricht von gestern, die dritte passt nicht zur Frage."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-may-might",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Jake",
+    "might",
+    "arrives",
+    "on",
+    "Sunday",
+    "instead."
+   ],
+   "a": 2,
+   "fix": "arrive",
+   "de": "Jake kommt vielleicht stattdessen am Sonntag an.",
+   "explain": "Nach «might» steht die Grundform ohne -s: might arrive, nicht «might arrives»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-may-might",
+   "words": [
+    "en-likely",
+    "en-unlikely",
+    "en-chance"
+   ],
+   "q": "Welcher Satz sagt: Es ist wahrscheinlich, dass es schneit?",
+   "opts": [
+    "It's likely to snow.",
+    "It's unlikely to snow.",
+    "There's no chance of snow."
+   ],
+   "optsDe": [
+    "Es wird wahrscheinlich schneien.",
+    "Es wird wahrscheinlich nicht schneien.",
+    "Es besteht keine Chance auf Schnee."
+   ],
+   "a": 0,
+   "explain": "«likely» heisst wahrscheinlich. «unlikely» heisst unwahrscheinlich, und «no chance» heisst, es besteht keine Möglichkeit."
+  }
+ ]
+}

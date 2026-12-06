@@ -1,0 +1,602 @@
+{
+ "id": "es-b1-03",
+ "lang": "es",
+ "level": "B1",
+ "nr": 3,
+ "title": "Mañana será otro día",
+ "de": "Morgen ist ein neuer Tag",
+ "minutes": 14,
+ "can": [
+  "Kann Pläne und Vorhersagen für die Zukunft mit dem futuro ausdrücken.",
+  "Kann Vermutungen anstellen («Estará en la cocina», «Serán las ocho»).",
+  "Kann mit «si» mögliche Bedingungen und ihre Folgen nennen.",
+  "Kann Wahrscheinlichkeit mit «probablemente», «seguramente», «quizá» und «tal vez» ausdrücken."
+ ],
+ "goal": "Du kannst über Zukünftiges sprechen, Vermutungen äussern und sagen, was passiert, wenn etwas eintritt.",
+ "intro": "Pietro und Ana planen in Ciudad de México einen Ausflug. Weil für morgen ein Gewitter angesagt ist, überlegen sie, was sie je nach Wetter tun werden.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "Pietro, ¿ya viste el pronóstico? Mañana habrá tormenta.",
+   "de": "Pietro, hast du schon den Wetterbericht gesehen? Morgen wird es ein Gewitter geben."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿De verdad? Entonces no iremos a Xochimilco.",
+   "de": "Wirklich? Dann werden wir nicht nach Xochimilco fahren."
+  },
+  {
+   "who": "Ana",
+   "text": "Depende del clima. Si no llueve por la mañana, saldremos temprano.",
+   "de": "Das hängt vom Wetter ab. Wenn es am Morgen nicht regnet, brechen wir früh auf."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y si llueve?",
+   "de": "Und wenn es regnet?"
+  },
+  {
+   "who": "Ana",
+   "text": "Si llueve, visitaremos el Museo de Antropología. Será más tranquilo y tendremos tiempo para hablar de tus planes.",
+   "de": "Wenn es regnet, besuchen wir das Anthropologische Museum. Es wird ruhiger sein, und wir werden Zeit haben, über deine Pläne zu sprechen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Buena idea. Todavía no he decidido cuánto tiempo me quedaré.",
+   "de": "Gute Idee. Ich habe noch nicht entschieden, wie lange ich bleiben werde."
+  },
+  {
+   "who": "Ana",
+   "text": "¿Y qué harás después?",
+   "de": "Und was wirst du danach tun?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Probablemente me quedaré varios meses más. Tal vez viajaré también a Perú con Lucía.",
+   "de": "Wahrscheinlich bleibe ich noch einige Monate. Vielleicht reise ich auch mit Lucía nach Peru."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Qué bien! Te prometo que antes te enseñaré todos mis lugares favoritos.",
+   "de": "Wie schön! Ich verspreche dir, dass ich dir vorher alle meine Lieblingsorte zeigen werde."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias, Ana. Oye, ¿dónde estará mi celular? No lo encuentro.",
+   "de": "Danke, Ana. Hör mal, wo mag mein Handy sein? Ich finde es nicht."
+  },
+  {
+   "who": "Ana",
+   "text": "Estará en la cocina. Seguramente lo dejaste allí cuando preparaste el té.",
+   "de": "Es wird in der Küche sein. Du hast es bestimmt dort gelassen, als du den Tee gemacht hast."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Sí, aquí está! Siempre pierdo todo.",
+   "de": "Ja, hier ist es! Ich verliere immer alles."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-futuro",
+   "text": "el futuro",
+   "de": "die Zukunft",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los futuros",
+   "note": "Auch Name der Zeitform: «el futuro» (Futur). «en el futuro» = in Zukunft.",
+   "ex": "No sé qué haré en el futuro.",
+   "exde": "Ich weiss nicht, was ich in Zukunft tun werde.",
+   "emoji": "🔮"
+  },
+  {
+   "id": "es-la-prediccion",
+   "text": "la predicción",
+   "de": "die Vorhersage, die Prognose",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las predicciones",
+   "note": "Endung -ción ist immer weiblich: la predicción, las predicciones. Verb: predecir (vorhersagen).",
+   "ex": "La predicción para mañana es lluvia.",
+   "exde": "Die Vorhersage für morgen ist Regen.",
+   "emoji": "📈"
+  },
+  {
+   "id": "es-el-pronostico",
+   "text": "el pronóstico",
+   "de": "die Wettervorhersage, die Prognose",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pronósticos",
+   "note": "«el pronóstico del tiempo» ist der Wetterbericht. In Spanien oft «la previsión».",
+   "ex": "Según el pronóstico, mañana hará calor.",
+   "exde": "Laut Wetterbericht wird es morgen heiss sein.",
+   "emoji": "🌦️"
+  },
+  {
+   "id": "es-el-clima",
+   "text": "el clima",
+   "de": "das Klima, das Wetter",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los climas",
+   "note": "In Lateinamerika sagt man oft «el clima» auch für das Wetter. «el tiempo» heisst Zeit und Wetter. «Hace buen tiempo» = Das Wetter ist schön.",
+   "ex": "El clima de Ciudad de México es agradable.",
+   "exde": "Das Klima in Mexiko-Stadt ist angenehm.",
+   "emoji": "🌡️"
+  },
+  {
+   "id": "es-la-tormenta",
+   "text": "la tormenta",
+   "de": "der Sturm, das Gewitter",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tormentas",
+   "note": "In der Regenzeit gibt es in vielen Städten fast jeden Nachmittag «tormentas». Mehrzahl: las tormentas.",
+   "ex": "Esta tarde habrá tormenta.",
+   "exde": "Heute Nachmittag wird es ein Gewitter geben.",
+   "emoji": "⛈️",
+   "photoHint": "thunderstorm clouds"
+  },
+  {
+   "id": "es-la-nube",
+   "text": "la nube",
+   "de": "die Wolke",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las nubes",
+   "note": "«nublado» heisst bewölkt: «Está nublado.» (Es ist bewölkt.)",
+   "ex": "Hay muchas nubes sobre las montañas.",
+   "exde": "Über den Bergen sind viele Wolken.",
+   "emoji": "☁️",
+   "photoHint": "clouds sky"
+  },
+  {
+   "id": "es-probablemente",
+   "text": "probablemente",
+   "de": "wahrscheinlich",
+   "type": "Adverb",
+   "note": "Kommt von «probable» (wahrscheinlich). Gebrauch mit dem Indikativ: «Probablemente llegará tarde.»",
+   "ex": "Probablemente iré al mercado.",
+   "exde": "Ich gehe wahrscheinlich auf den Markt.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "es-seguramente",
+   "text": "seguramente",
+   "de": "bestimmt, sicherlich",
+   "type": "Adverb",
+   "note": "Etwas schwächer als «sin duda»: «seguramente» heisst «ziemlich sicher, ich nehme an».",
+   "ex": "Seguramente llegarán temprano.",
+   "exde": "Sie kommen bestimmt früh an.",
+   "emoji": "👍"
+  },
+  {
+   "id": "es-quiza",
+   "text": "quizá",
+   "de": "vielleicht",
+   "type": "Adverb",
+   "note": "Gleich wie «quizás» aus A2, mit oder ohne -s. Beides ist richtig. Nach «quizá» steht oft der subjuntivo (Lektion 5); mit dem futuro hörst du es auch.",
+   "ex": "Quizá viajaré a Cusco.",
+   "exde": "Vielleicht reise ich nach Cusco.",
+   "emoji": "🤷"
+  },
+  {
+   "id": "es-tal-vez",
+   "text": "tal vez",
+   "de": "vielleicht",
+   "type": "Adverb",
+   "note": "Zwei Wörter, wörtlich «ein Mal». In Lateinamerika gleich häufig wie «quizá». Nach «tal vez» steht oft der subjuntivo (Lektion 5).",
+   "ex": "Tal vez me quedaré hasta el verano.",
+   "exde": "Vielleicht bleibe ich bis zum Sommer.",
+   "emoji": "💭"
+  },
+  {
+   "id": "es-decidir",
+   "text": "decidir",
+   "de": "entscheiden, beschliessen",
+   "type": "Verb",
+   "note": "Regelmässig. Partizip: decidido. «decidir + Infinitiv» = beschliessen, etwas zu tun: «decidí quedarme».",
+   "ex": "Todavía no he decidido nada.",
+   "exde": "Ich habe noch nichts entschieden.",
+   "emoji": "⚖️"
+  },
+  {
+   "id": "es-prometer",
+   "text": "prometer",
+   "de": "versprechen",
+   "type": "Verb",
+   "note": "Regelmässig. «Te prometo que» + futuro: «Te prometo que llegaré a las ocho.»",
+   "ex": "Te prometo que te llamaré mañana.",
+   "exde": "Ich verspreche dir, dass ich dich morgen anrufen werde.",
+   "emoji": "🤞"
+  },
+  {
+   "id": "es-depender-de",
+   "text": "depender de",
+   "de": "abhängen von",
+   "type": "Verb",
+   "note": "Immer mit «de»: «depende de» und «de + el» wird zu «del». «Depende.» allein heisst «Kommt darauf an.»",
+   "ex": "Depende del clima.",
+   "exde": "Das hängt vom Wetter ab.",
+   "emoji": "⚖️"
+  }
+ ],
+ "grammar": "<h2>Das futuro: die unregelmässigen Stämme</h2><p>Die Endungen des futuro kennst du aus A2: <b>-é, -ás, -á, -emos, -án</b>, angehängt an den Infinitiv. Bei einigen häufigen Verben ändert sich der <b>Stamm</b>, die Endungen bleiben gleich.</p><table><tr><th>Infinitiv</th><th>Stamm</th><th>yo</th><th>Deutsch</th></tr><tr><td>tener</td><td><b>tendr-</b></td><td>tendré</td><td>ich werde haben</td></tr><tr><td>poder</td><td><b>podr-</b></td><td>podré</td><td>ich werde können</td></tr><tr><td>querer</td><td><b>querr-</b></td><td>querré</td><td>ich werde wollen</td></tr><tr><td>saber</td><td><b>sabr-</b></td><td>sabré</td><td>ich werde wissen</td></tr><tr><td>haber</td><td><b>habr-</b></td><td>habrá (es wird geben)</td><td>es wird geben</td></tr><tr><td>salir</td><td><b>saldr-</b></td><td>saldré</td><td>ich werde ausgehen</td></tr><tr><td>venir</td><td><b>vendr-</b></td><td>vendré</td><td>ich werde kommen</td></tr><tr><td>poner</td><td><b>pondr-</b></td><td>pondré</td><td>ich werde stellen</td></tr><tr><td>hacer</td><td><b>har-</b></td><td>haré</td><td>ich werde machen</td></tr><tr><td>decir</td><td><b>dir-</b></td><td>diré</td><td>ich werde sagen</td></tr></table><p>Bei «haber» brauchst du fast nur die Form <b>habrá</b>: «Mañana habrá tormenta.» (Morgen wird es ein Gewitter geben.) «tendrá», «saldremos», «vendrán» funktionieren wie die anderen Personen: Stamm + Endung. Alle Formen ausser «nosotros» haben den Akzent auf der Endung.</p><h2>Vermutungen: futuro und Wahrscheinlichkeit</h2><p>Mit dem futuro kannst du nicht nur sagen, was <b>sein wird</b>, sondern auch, was du <b>gerade vermutest</b>. Das deutsche «wohl» oder «wird wohl» übersetzt du so:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>¿Dónde <b>estará</b> mi celular?</td><td>Wo mag mein Handy sein?</td></tr><tr><td><b>Estará</b> en la cocina.</td><td>Es wird wohl in der Küche sein.</td></tr><tr><td><b>Serán</b> las ocho.</td><td>Es ist wohl acht Uhr.</td></tr><tr><td>Carlos <b>tendrá</b> unos cuarenta años.</td><td>Carlos ist wohl etwa vierzig.</td></tr><tr><td><b>Probablemente</b> llegará tarde.</td><td>Er kommt wahrscheinlich spät.</td></tr><tr><td><b>Seguramente</b> lo dejaste allí.</td><td>Du hast es bestimmt dort gelassen.</td></tr><tr><td><b>Quizá</b> / <b>Tal vez</b> viajaré a Perú.</td><td>Vielleicht reise ich nach Peru.</td></tr></table><p>Mit <b>probablemente</b> und <b>seguramente</b> steht der Indikativ. Nach <b>quizá</b> und <b>tal vez</b> hörst du oft den subjuntivo; den lernst du in Lektion 5. Bis dahin reicht der Indikativ, wie in «Tal vez me quedaré».</p><h2>Wenn …, dann: si + Gegenwart + futuro</h2><p>Für mögliche Bedingungen in der Zukunft steht nach <b>si</b> die <b>Gegenwart</b>, im Hauptsatz das <b>futuro</b>.</p><table><tr><th>Bedingung (si + Gegenwart)</th><th>Folge (futuro)</th><th>Deutsch</th></tr><tr><td><b>Si llueve</b>,</td><td>visitaremos el museo.</td><td>Wenn es regnet, besuchen wir das Museum.</td></tr><tr><td><b>Si no llueve</b>,</td><td>saldremos temprano.</td><td>Wenn es nicht regnet, brechen wir früh auf.</td></tr><tr><td><b>Si tengo tiempo</b>,</td><td>te llamaré.</td><td>Wenn ich Zeit habe, rufe ich dich an.</td></tr></table><p>Typischer Fehler: «si lloverá» (nach «si» nie das futuro!). Richtig: <b>si llueve</b>. Die Reihenfolge darfst du tauschen: «Saldremos temprano si no llueve.» Im Alltag sagt man nach «si» + Gegenwart auch einfach die Gegenwart: «Si quieres, vamos.» (Wenn du willst, gehen wir.)</p>",
+ "tags": {
+  "es-b1-futuro-irreg": [
+   "unregelmässiges futuro",
+   "Stamm ändert sich: tendr-, podr-, saldr-, vendr-, har-, dir-, habr-. Endungen immer -é, -ás, -á, -emos, -án."
+  ],
+  "es-b1-vermutung": [
+   "Vermutung mit futuro",
+   "estará = wird wohl sein, serán las ocho = es ist wohl acht. probablemente und seguramente mit Indikativ."
+  ],
+  "es-b1-si-futuro": [
+   "si + Gegenwart + futuro",
+   "Nach «si» steht die Gegenwart (si llueve), nie das futuro (nicht: si lloverá). Im Hauptsatz das futuro."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-pronostico",
+    "es-el-clima"
+   ],
+   "q": "Was heisst «el pronóstico del tiempo»?",
+   "opts": [
+    "der Wetterbericht",
+    "der Sturm",
+    "die Zukunft",
+    "die Entscheidung"
+   ],
+   "a": 0,
+   "explain": "«el pronóstico» ist die Vorhersage; «el pronóstico del tiempo» ist der Wetterbericht."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-futuro",
+    "es-la-prediccion",
+    "es-probablemente",
+    "es-seguramente",
+    "es-quiza"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el futuro",
+     "die Zukunft"
+    ],
+    [
+     "la predicción",
+     "die Vorhersage"
+    ],
+    [
+     "probablemente",
+     "wahrscheinlich"
+    ],
+    [
+     "seguramente",
+     "bestimmt"
+    ],
+    [
+     "quizá",
+     "vielleicht"
+    ]
+   ],
+   "explain": "el futuro (Zukunft), la predicción (Vorhersage, weiblich), probablemente (wahrscheinlich), seguramente (bestimmt), quizá (vielleicht)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-tormenta",
+    "es-la-nube"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la tormenta",
+   "opts": [
+    "es-la-tormenta",
+    "es-la-nube",
+    "es-el-calor",
+    "es-la-playa"
+   ],
+   "a": 0,
+   "explain": "«la tormenta» ist das Gewitter oder der Sturm. «la nube» ist die Wolke, «el calor» die Hitze."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-futuro-irreg",
+   "words": [
+    "es-el-futuro"
+   ],
+   "q": "Ergänze das futuro von «tener» (yo):",
+   "before": "Mañana",
+   "after": "mucho trabajo.",
+   "de": "Morgen werde ich viel Arbeit haben.",
+   "answers": [
+    "tendré"
+   ],
+   "wrongs": {
+    "teneré": "«tener» ist im futuro unregelmässig: Der Stamm heisst «tendr-», also «tendré».",
+    "tengo": "Gefragt ist das futuro: «tendré» (ich werde haben).",
+    "tendría": "«tendría» ist eine andere Zeit (das condicional kommt in Lektion 4). Für «ich werde haben» brauchst du «tendré»."
+   },
+   "explain": "«tener» hat im futuro den Stamm «tendr-»: tendré. Die Endung ist wie bei den regelmässigen Verben."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-futuro-irreg",
+   "words": [
+    "es-prometer"
+   ],
+   "q": "Ergänze das futuro von «decir» (yo):",
+   "before": "Te prometo que mañana te",
+   "after": "la verdad.",
+   "de": "Ich verspreche dir, dass ich dir morgen die Wahrheit sagen werde.",
+   "answers": [
+    "diré"
+   ],
+   "wrongs": {
+    "deciré": "«decir» ist im futuro unregelmässig: Der Stamm heisst «dir-», also «diré».",
+    "digo": "Gefragt ist das futuro: «diré»."
+   },
+   "explain": "«decir» hat im futuro den Stamm «dir-»: diré."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-vermutung",
+   "words": [
+    "es-el-futuro"
+   ],
+   "q": "Ergänze das futuro von «estar» (Vermutung):",
+   "before": "¿Dónde",
+   "after": "mi celular?",
+   "de": "Wo mag mein Handy sein?",
+   "answers": [
+    "estará"
+   ],
+   "wrongs": {
+    "está": "«¿Dónde está mi celular?» heisst «Wo ist mein Handy?». Mit «estará» fragst du dich: Wo mag es wohl sein?",
+    "estaba": "«estaba» ist die Vergangenheit. Für eine Vermutung über jetzt brauchst du das futuro: «estará»."
+   },
+   "explain": "Mit dem futuro drückst du eine Vermutung über die Gegenwart aus: «¿Dónde estará …?» heisst «Wo mag … sein?»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-si-futuro",
+   "words": [
+    "es-depender-de"
+   ],
+   "q": "Ergänze die richtige Form von «tener» nach «si» (nosotros):",
+   "before": "Si",
+   "after": "tiempo, visitaremos Xochimilco.",
+   "de": "Wenn wir Zeit haben, besuchen wir Xochimilco.",
+   "answers": [
+    "tenemos"
+   ],
+   "wrongs": {
+    "tendremos": "Nach «si» steht nie das futuro. Richtig ist die Gegenwart: «si tenemos».",
+    "tengamos": "«tengamos» ist der subjuntivo (Lektion 5). Nach «si» mit möglicher Zukunft steht die Gegenwart: «tenemos».",
+    "teníamos": "«teníamos» ist die Vergangenheit. Hier brauchst du die Gegenwart: «si tenemos»."
+   },
+   "explain": "Nach «si» steht die Gegenwart: «si tenemos». Das futuro steht im anderen Satzteil: «visitaremos»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-si-futuro",
+   "words": [
+    "es-el-clima"
+   ],
+   "q": "Bilde den Satz: «Wenn es nicht regnet, brechen wir früh auf.»",
+   "tokens": [
+    "Si",
+    "no",
+    "llueve,",
+    "saldremos",
+    "temprano.",
+    "saldrán"
+   ],
+   "answers": [
+    "Si no llueve, saldremos temprano.",
+    "Saldremos temprano si no llueve."
+   ],
+   "de": "Wenn es nicht regnet, brechen wir früh auf.",
+   "explain": "«si» + Gegenwart (no llueve), danach das futuro (saldremos). Die Reihenfolge der Teile darfst du tauschen."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-futuro-irreg",
+   "words": [
+    "es-probablemente"
+   ],
+   "q": "Bilde den Satz: «Wahrscheinlich bleibe ich noch einige Monate.»",
+   "tokens": [
+    "Probablemente",
+    "me",
+    "quedaré",
+    "varios",
+    "meses.",
+    "quedo"
+   ],
+   "answers": [
+    "Probablemente me quedaré varios meses.",
+    "Me quedaré varios meses probablemente."
+   ],
+   "de": "Wahrscheinlich bleibe ich noch einige Monate.",
+   "explain": "«quedarse» ist regelmässig im futuro: me quedaré. «probablemente» steht vorn oder hinten."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-futuro-irreg",
+   "words": [
+    "es-la-tormenta",
+    "es-probablemente"
+   ],
+   "q": "Übersetze:",
+   "de": "Morgen wird es wahrscheinlich ein Gewitter geben.",
+   "answers": [
+    "Mañana habrá tormenta probablemente.",
+    "Probablemente mañana habrá tormenta.",
+    "Mañana probablemente habrá tormenta.",
+    "Probablemente habrá tormenta mañana.",
+    "Mañana habrá una tormenta probablemente.",
+    "Probablemente mañana habrá una tormenta.",
+    "Mañana probablemente habrá una tormenta.",
+    "Probablemente habrá una tormenta mañana.",
+    "Habrá tormenta mañana probablemente."
+   ],
+   "explain": "«habrá» (von «haber») heisst «es wird geben». «probablemente» kann vorne oder hinten stehen."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-depender-de",
+    "es-el-clima"
+   ],
+   "q": "Übersetze:",
+   "de": "Das hängt vom Wetter ab.",
+   "answers": [
+    "Depende del clima.",
+    "Eso depende del clima.",
+    "Esto depende del clima.",
+    "Depende del tiempo.",
+    "Eso depende del tiempo."
+   ],
+   "explain": "«depender» braucht immer «de»: «de + el» wird zu «del»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-vermutung",
+   "words": [
+    "es-seguramente"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Seguramente Ana tendrá hambre.",
+   "answers": [
+    "Ana hat bestimmt Hunger.",
+    "Ana hat sicher Hunger.",
+    "Ana wird bestimmt Hunger haben.",
+    "Ana wird sicher Hunger haben.",
+    "Ana hat sicherlich Hunger.",
+    "Ana wird wohl Hunger haben.",
+    "Ana hat wohl Hunger.",
+    "Bestimmt hat Ana Hunger.",
+    "Sicher hat Ana Hunger."
+   ],
+   "toDe": true,
+   "explain": "Mit «seguramente» und dem futuro (tendrá) vermutest du etwas: «bestimmt», «wohl»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-la-tormenta"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Mañana habrá tormenta.",
+   "opts": [
+    "Mañana habrá tormenta.",
+    "Mañana había tormenta.",
+    "Mañana hubo tormenta.",
+    "Ayer hubo tormenta."
+   ],
+   "optsDe": [
+    "Morgen wird es ein Gewitter geben.",
+    "Morgen gab es ein Gewitter. (falsche Zeit)",
+    "Morgen gab es ein Gewitter (einmalig). (falsche Zeit)",
+    "Gestern gab es ein Gewitter."
+   ],
+   "a": 0,
+   "explain": "«habrá» ist das futuro von «haber»: Es wird ein Gewitter geben. «había» wäre die Vergangenheit."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-vermutung",
+   "words": [
+    "es-decidir",
+    "es-tal-vez"
+   ],
+   "q": "Ana fragt dich nach deinen Plänen. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "¿Ya has decidido cuánto tiempo te quedarás?",
+     "de": "Hast du schon entschieden, wie lange du bleiben wirst?"
+    }
+   ],
+   "opts": [
+    "Todavía no. Tal vez me quedaré hasta el verano.",
+    "Sí, ayer comí pollo.",
+    "No, no tengo hermanos."
+   ],
+   "optsDe": [
+    "Noch nicht. Vielleicht bleibe ich bis zum Sommer.",
+    "Ja, gestern habe ich Hähnchen gegessen.",
+    "Nein, ich habe keine Geschwister."
+   ],
+   "a": 0,
+   "explain": "Ana fragt, ob du schon entschieden hast. Die passende Antwort nennt eine Unsicherheit: «Todavía no. Tal vez me quedaré …»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-si-futuro",
+   "words": [
+    "es-depender-de"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Si",
+    "lloverá",
+    "mañana,",
+    "iremos",
+    "al",
+    "museo."
+   ],
+   "a": 1,
+   "fix": "llueve",
+   "de": "Wenn es morgen regnet, gehen wir ins Museum.",
+   "explain": "Nach «si» steht die Gegenwart: «si llueve». Das futuro gehört in den anderen Satzteil."
+  },
+  {
+   "id": "t16",
+   "type": "gap",
+   "tag": "es-b1-futuro-irreg",
+   "words": [
+    "es-el-futuro"
+   ],
+   "q": "Ergänze das futuro von «hacer» (ella):",
+   "before": "Ana",
+   "after": "la cena para nosotros.",
+   "de": "Ana wird das Abendessen für uns machen.",
+   "answers": [
+    "hará"
+   ],
+   "wrongs": {
+    "hacerá": "«hacer» ist im futuro unregelmässig: Der Stamm heisst «har-», also «hará».",
+    "hace": "Gefragt ist das futuro: «hará»."
+   },
+   "explain": "«hacer» hat im futuro den Stamm «har-»: hará."
+  }
+ ]
+}

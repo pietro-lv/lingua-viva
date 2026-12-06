@@ -1,0 +1,605 @@
+{
+ "id": "es-b1-02",
+ "lang": "es",
+ "level": "B1",
+ "nr": 2,
+ "title": "Recuerdos",
+ "de": "Erinnerungen",
+ "minutes": 14,
+ "can": [
+  "Kann eine Anekdote aus der Vergangenheit in einfacher, zusammenhängender Form erzählen.",
+  "Kann mit dem pluscuamperfecto sagen, was schon vor einem anderen Ereignis geschehen war.",
+  "Kann Erzählwörter wie «al principio», «entonces», «de pronto» und «por fin» verwenden.",
+  "Kann ausdrücken, woran er sich erinnert oder was er vergessen hat."
+ ],
+ "goal": "Du kannst eine kleine Geschichte aus der Vergangenheit erzählen und dabei imperfecto, indefinido und pluscuamperfecto richtig mischen.",
+ "intro": "Pietro besucht in Bogotá Señora López, seine ältere Nachbarin. Sie zeigt ihm ein Fotoalbum und erzählt von ihrem ersten Tag im Viertel.",
+ "dialog": [
+  {
+   "who": "Señora López",
+   "text": "Pietro, mira este álbum. Son fotos de mi juventud en este barrio.",
+   "de": "Pietro, schau dir dieses Album an. Das sind Fotos aus meiner Jugend in diesem Viertel."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué bonitas! ¿Usted se acuerda de todos sus vecinos?",
+   "de": "Wie schön! Erinnern Sie sich an alle Ihre Nachbarn?"
+  },
+  {
+   "who": "Señora López",
+   "text": "Casi de todos. Recuerdo una anécdota de mi primer día aquí.",
+   "de": "Fast an alle. Ich erinnere mich an eine Anekdote von meinem ersten Tag hier."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué interesante! ¿Qué pasó?",
+   "de": "Wie interessant! Was ist passiert?"
+  },
+  {
+   "who": "Señora López",
+   "text": "Al principio estaba muy nerviosa, porque no conocía a nadie. Un día, cuando llegué a casa, una vecina ya había dejado un pastel en mi puerta.",
+   "de": "Am Anfang war ich sehr nervös, weil ich niemanden kannte. Eines Tages, als ich nach Hause kam, hatte eine Nachbarin schon einen Kuchen vor meine Tür gestellt."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué amable! ¿Y qué hizo usted?",
+   "de": "Wie freundlich! Und was haben Sie gemacht?"
+  },
+  {
+   "who": "Señora López",
+   "text": "Fui a su casa para dar las gracias, y de pronto empezó a llover muy fuerte. Entonces nos quedamos hablando toda la tarde.",
+   "de": "Ich ging zu ihr, um mich zu bedanken, und plötzlich fing es heftig an zu regnen. Also blieben wir den ganzen Nachmittag im Gespräch."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué bonita historia!",
+   "de": "Was für eine schöne Geschichte!"
+  },
+  {
+   "who": "Señora López",
+   "text": "Por fin me sentí en casa. Y tú, ¿tienes alguna anécdota de tus primeros días en Bogotá?",
+   "de": "Endlich fühlte ich mich zu Hause. Und du, hast du eine Anekdote aus deinen ersten Tagen in Bogotá?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí. Cuando llegué, ya había olvidado la mitad del vocabulario. ¡Me asusté mucho!",
+   "de": "Ja. Als ich ankam, hatte ich schon die Hälfte des Wortschatzes vergessen. Ich bin sehr erschrocken!"
+  },
+  {
+   "who": "Señora López",
+   "text": "Y ahora hablas muy bien. Con el tiempo uno se ríe de esos miedos.",
+   "de": "Und jetzt sprichst du sehr gut. Mit der Zeit lacht man über solche Ängste."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es verdad, señora. Ahora ya tengo mis propias anécdotas de este barrio.",
+   "de": "Das stimmt, Señora. Jetzt habe ich schon meine eigenen Anekdoten aus diesem Viertel."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-recordar",
+   "text": "recordar",
+   "de": "sich erinnern an, erinnern",
+   "type": "Verb",
+   "note": "Unregelmässig: recuerdo, recuerdas (o wird ue). Ohne Präposition: «recuerdo mi infancia». Auch: jemanden an etwas erinnern.",
+   "ex": "Recuerdo muy bien ese día.",
+   "exde": "Ich erinnere mich sehr gut an diesen Tag.",
+   "emoji": "🧠"
+  },
+  {
+   "id": "es-acordarse-de",
+   "text": "acordarse de",
+   "de": "sich erinnern an",
+   "type": "Verb",
+   "note": "Reflexiv, mit «de»: me acuerdo de, te acuerdas de, se acuerda de (o wird ue). «Acordarse» braucht immer «de»; «recordar» nie.",
+   "ex": "Me acuerdo de mi primer día en Bogotá.",
+   "exde": "Ich erinnere mich an meinen ersten Tag in Bogotá.",
+   "emoji": "💭"
+  },
+  {
+   "id": "es-olvidar",
+   "text": "olvidar",
+   "de": "vergessen",
+   "type": "Verb",
+   "note": "Mit Objekt ohne Präposition: «olvidé la llave». Reflexiv mit «de»: «me olvidé de la llave» (beides heisst vergessen).",
+   "ex": "Nunca olvidaré este viaje.",
+   "exde": "Ich werde diese Reise nie vergessen.",
+   "emoji": "🫥"
+  },
+  {
+   "id": "es-la-anecdota",
+   "text": "la anécdota",
+   "de": "die Anekdote, die kleine Geschichte",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las anécdotas",
+   "note": "Betonung auf der zweiten Silbe: a-NÉC-do-ta (Akzent!). Man «cuenta» eine anécdota.",
+   "ex": "Mi abuela cuenta una anécdota graciosa.",
+   "exde": "Meine Grossmutter erzählt eine lustige Anekdote.",
+   "emoji": "📖"
+  },
+  {
+   "id": "es-la-juventud",
+   "text": "la juventud",
+   "de": "die Jugend",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Endet auf -d und ist trotzdem weiblich: la juventud. Mehrzahl selten. «de joven» heisst «als junger Mensch».",
+   "ex": "En mi juventud jugaba al fútbol.",
+   "exde": "In meiner Jugend habe ich Fussball gespielt.",
+   "emoji": "🧒"
+  },
+  {
+   "id": "es-el-album",
+   "text": "el álbum",
+   "de": "das Album",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los álbumes",
+   "note": "Betonung auf «ál»: Akzent. Mehrzahl: los álbumes. Ein Fotoalbum: «un álbum de fotos».",
+   "ex": "Mi madre guarda un álbum de fotos.",
+   "exde": "Meine Mutter bewahrt ein Fotoalbum auf.",
+   "emoji": "📔",
+   "photoHint": "photo album"
+  },
+  {
+   "id": "es-el-barrio",
+   "text": "el barrio",
+   "de": "das Viertel, die Nachbarschaft",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los barrios",
+   "note": "In Lateinamerika sehr gebräuchlich: «mi barrio» ist die nähere Umgebung, wo man wohnt. «el vecindario» ist formeller.",
+   "ex": "En mi barrio hay una panadería muy buena.",
+   "exde": "In meinem Viertel gibt es eine sehr gute Bäckerei.",
+   "emoji": "🏘️",
+   "photoHint": "neighborhood street Latin America"
+  },
+  {
+   "id": "es-el-vecino",
+   "text": "el vecino / la vecina",
+   "de": "der Nachbar / die Nachbarin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los vecinos",
+   "note": "Beim Erzählen oft in Verbindung mit «de al lado» (nebenan): «la vecina de al lado».",
+   "ex": "La vecina de al lado es muy amable.",
+   "exde": "Die Nachbarin nebenan ist sehr freundlich.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "es-al-principio",
+   "text": "al principio",
+   "de": "am Anfang, anfangs",
+   "type": "Wendung",
+   "note": "Gegenstück: «al final» (am Ende). Nicht mit «en el principio» verwechseln, das klingt nach Bibel oder Buch.",
+   "ex": "Al principio no entendía nada.",
+   "exde": "Am Anfang verstand ich nichts.",
+   "emoji": "🏁"
+  },
+  {
+   "id": "es-entonces",
+   "text": "entonces",
+   "de": "dann, damals, also",
+   "type": "Adverb",
+   "note": "Je nach Satz: «damals» (entonces vivía aquí) oder «dann» (entonces llegó ella) oder «also». Im Alltag auch Füllwort: «¿Entonces?».",
+   "ex": "Entonces llegó una vecina con un pastel.",
+   "exde": "Dann kam eine Nachbarin mit einem Kuchen.",
+   "emoji": "➡️"
+  },
+  {
+   "id": "es-de-pronto",
+   "text": "de pronto",
+   "de": "plötzlich",
+   "type": "Wendung",
+   "note": "Bedeutet dasselbe wie «de repente» (A2). Danach steht meist das indefinido: «de pronto sonó el teléfono».",
+   "ex": "De pronto empezó a llover.",
+   "exde": "Plötzlich begann es zu regnen.",
+   "emoji": "⚡"
+  },
+  {
+   "id": "es-por-fin",
+   "text": "por fin",
+   "de": "endlich, schliesslich",
+   "type": "Wendung",
+   "note": "Zeigt Erleichterung: «¡Por fin!» (Endlich!). Auch «al fin». Ähnlich, aber neutraler: «finalmente».",
+   "ex": "Por fin llegó el autobús.",
+   "exde": "Endlich kam der Bus.",
+   "emoji": "😮‍💨"
+  },
+  {
+   "id": "es-reirse",
+   "text": "reírse",
+   "de": "lachen",
+   "type": "Verb",
+   "note": "Unregelmässig: me río, te ríes, se ríe, nos reímos, se ríen (Akzent auf í). Indefinido: se rió. «reírse de» = lachen über.",
+   "ex": "Todos nos reímos de la broma.",
+   "exde": "Wir haben alle über den Witz gelacht.",
+   "emoji": "😂"
+  },
+  {
+   "id": "es-asustarse",
+   "text": "asustarse",
+   "de": "erschrecken, Angst bekommen",
+   "type": "Verb",
+   "note": "Reflexiv: me asusté, te asustaste. «asustar» ohne «se» heisst «jemandem Angst machen». «el susto» ist der Schreck.",
+   "ex": "Me asusté mucho con el ruido.",
+   "exde": "Ich bin über das Geräusch sehr erschrocken.",
+   "emoji": "😨"
+  }
+ ],
+ "grammar": "<h2>Eine Geschichte erzählen: drei Vergangenheiten</h2><p>Du kennst das <b>indefinido</b> und das <b>imperfecto</b> aus A2. Jetzt kommt eine dritte Zeit dazu, mit der du sagst, was <b>schon vorher</b> passiert war: das <b>pluscuamperfecto</b>.</p><table><tr><th>Zeit</th><th>Wofür?</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>imperfecto</td><td>Hintergrund, Zustand, Gewohnheit</td><td><b>Estaba</b> muy nerviosa.</td><td>Ich war sehr nervös.</td></tr><tr><td>indefinido</td><td>Handlung, die die Geschichte weiterbringt</td><td><b>Llegó</b> una vecina.</td><td>Eine Nachbarin kam.</td></tr><tr><td>pluscuamperfecto</td><td>war schon vorher geschehen</td><td>Ella ya <b>había dejado</b> un pastel.</td><td>Sie hatte schon einen Kuchen hingestellt.</td></tr></table><h2>Das pluscuamperfecto: había + Partizip</h2><p>Du nimmst <b>haber im imperfecto</b> und das Partizip, das du schon kennst (inklusive hecho, visto, escrito …). Das Partizip bleibt immer gleich.</p><table><tr><th>Person</th><th>haber</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>yo</td><td><b>había</b></td><td>había olvidado</td><td>ich hatte vergessen</td></tr><tr><td>tú</td><td><b>habías</b></td><td>habías salido</td><td>du warst ausgegangen</td></tr><tr><td>él, ella, usted</td><td><b>había</b></td><td>había llegado</td><td>er, sie war angekommen</td></tr><tr><td>nosotros</td><td><b>habíamos</b></td><td>habíamos comido</td><td>wir hatten gegessen</td></tr><tr><td>ustedes, ellos</td><td><b>habían</b></td><td>habían salido</td><td>sie waren gegangen</td></tr></table><p>Typisch ist die Kombination mit <b>ya</b> oder <b>nunca</b>: «Cuando llegué, ya <b>habían salido</b>.» (Als ich ankam, waren sie schon gegangen.) «Nunca <b>había visto</b> un volcán.» (Ich hatte noch nie einen Vulkan gesehen.) Aufpassen: «había» (ich/er/sie) und «habían» (sie, mehrere) unterscheiden sich nur durch das n. Im Deutschen sagst du oft «war» statt «hatte»: «war schon gegangen» = «había salido».</p><h2>Erzählwörter und Erinnern</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>al principio</b></td><td>am Anfang</td></tr><tr><td><b>entonces</b></td><td>dann, damals</td></tr><tr><td><b>de pronto</b> / de repente</td><td>plötzlich</td></tr><tr><td><b>por fin</b></td><td>endlich</td></tr><tr><td><b>al final</b></td><td>am Ende</td></tr><tr><td><b>un día</b></td><td>eines Tages</td></tr></table><p>Für «sich erinnern» gibt es zwei Verben: <b>recordar</b> ohne Präposition («Recuerdo mi primer día.») und <b>acordarse de</b> mit «de» («Me acuerdo de mi primer día.»). Beide sind unregelmässig: o wird ue. «olvidar» heisst vergessen («Olvidé la llave.»); «olvidarse de» ist dasselbe («Me olvidé de la llave.»). Nützlich beim Erzählen: <b>no … a nadie</b> (niemanden): «No conocía a nadie.»</p>",
+ "tags": {
+  "es-b1-pluscuamperfecto": [
+   "pluscuamperfecto",
+   "había/habías/había/habíamos/habían + Partizip. Für das, was vor einer anderen vergangenen Handlung schon geschehen war. Das Partizip bleibt gleich."
+  ],
+  "es-b1-erzaehlen": [
+   "Geschichten erzählen",
+   "imperfecto = Hintergrund, indefinido = Handlung, pluscuamperfecto = vorher geschehen. Erzählwörter: al principio, entonces, de pronto, por fin."
+  ],
+  "es-b1-recordar": [
+   "recordar und acordarse de",
+   "recordar ohne Präposition, acordarse mit «de»: recuerdo mi infancia, me acuerdo de mi infancia. Beide mit o → ue."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-asustarse"
+   ],
+   "q": "Was heisst «asustarse»?",
+   "opts": [
+    "erschrecken",
+    "sich erinnern",
+    "lachen",
+    "vergessen"
+   ],
+   "a": 0,
+   "explain": "«asustarse» heisst erschrecken oder Angst bekommen. «el susto» ist der Schreck."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-al-principio",
+    "es-entonces",
+    "es-por-fin",
+    "es-la-anecdota",
+    "es-la-juventud"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "al principio",
+     "am Anfang"
+    ],
+    [
+     "entonces",
+     "dann"
+    ],
+    [
+     "por fin",
+     "endlich"
+    ],
+    [
+     "la anécdota",
+     "die Anekdote"
+    ],
+    [
+     "la juventud",
+     "die Jugend"
+    ]
+   ],
+   "explain": "al principio (am Anfang), entonces (dann), por fin (endlich), la anécdota (die Anekdote), la juventud (die Jugend, weiblich)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-album"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el álbum",
+   "opts": [
+    "es-el-album",
+    "es-el-barrio",
+    "es-la-playa",
+    "es-la-llave"
+   ],
+   "a": 0,
+   "explain": "«el álbum» ist das Album. «el barrio» ist das Viertel, «la llave» der Schlüssel."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-pluscuamperfecto",
+   "words": [
+    "es-el-vecino",
+    "es-olvidar"
+   ],
+   "q": "Ergänze «haber» im imperfecto (ella):",
+   "before": "Cuando llegué, ella ya",
+   "after": "preparado el café.",
+   "de": "Als ich ankam, hatte sie schon den Kaffee gemacht.",
+   "answers": [
+    "había"
+   ],
+   "wrongs": {
+    "ha": "«ha» gehört zum perfecto (bis jetzt). Für «schon vorher geschehen» brauchst du «había».",
+    "habían": "«habían» ist Mehrzahl (sie, mehrere). Hier ist es «ella»: «había».",
+    "hubo": "«hubo» gibt es nur für «es gab». Für das pluscuamperfecto brauchst du «había»."
+   },
+   "explain": "Das pluscuamperfecto: «había» + Partizip. Für «ella» heisst es «había», nicht «ha» (das wäre das perfecto)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-pluscuamperfecto",
+   "words": [
+    "es-el-vecino"
+   ],
+   "q": "Ergänze «haber» im imperfecto (ellos):",
+   "before": "Cuando llegamos, los vecinos ya",
+   "after": "salido.",
+   "de": "Als wir ankamen, waren die Nachbarn schon gegangen.",
+   "answers": [
+    "habían"
+   ],
+   "wrongs": {
+    "había": "«los vecinos» ist Mehrzahl, also «habían» (mit n).",
+    "han": "«han» ist das perfecto. Für das pluscuamperfecto brauchst du «habían».",
+    "habíamos": "«habíamos» gehört zu «nosotros». Die Nachbarn sind «ellos»: «habían»."
+   },
+   "explain": "Die Nachbarn sind mehrere: «habían». Das Partizip «salido» bleibt gleich."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-recordar",
+   "words": [
+    "es-acordarse-de",
+    "es-recordar"
+   ],
+   "q": "Ergänze die Präposition:",
+   "before": "Me acuerdo",
+   "after": "mi primer día aquí.",
+   "de": "Ich erinnere mich an meinen ersten Tag hier.",
+   "answers": [
+    "de"
+   ],
+   "wrongs": {
+    "a": "Nach «acordarse» steht «de», nicht «a».",
+    "en": "«acordarse en» gibt es nicht. Es heisst «acordarse de».",
+    "por": "«por» passt hier nicht. Es heisst «acordarse de»."
+   },
+   "explain": "«acordarse» braucht «de»: me acuerdo de. (Bei «recordar» steht keine Präposition: recuerdo mi primer día.)"
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-erzaehlen",
+   "words": [
+    "es-de-pronto"
+   ],
+   "q": "Ergänze das passende Erzählwort:",
+   "before": "Estaba tranquilo en casa y",
+   "after": "sonó el teléfono.",
+   "de": "Ich war ruhig zu Hause, und plötzlich klingelte das Telefon.",
+   "answers": [
+    "de pronto",
+    "de repente"
+   ],
+   "wrongs": {
+    "por fin": "«por fin» heisst «endlich». Hier passiert etwas Unerwartetes: «de pronto» (plötzlich).",
+    "al principio": "«al principio» heisst «am Anfang». Hier passt «de pronto» (plötzlich)."
+   },
+   "explain": "«de pronto» (oder «de repente») heisst plötzlich: etwas Unerwartetes unterbricht."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-pluscuamperfecto",
+   "words": [
+    "es-el-vecino"
+   ],
+   "q": "Bilde den Satz: «Als ich ankam, waren sie schon gegangen.»",
+   "tokens": [
+    "Cuando",
+    "llegué,",
+    "ya",
+    "habían",
+    "salido.",
+    "había"
+   ],
+   "answers": [
+    "Cuando llegué, ya habían salido.",
+    "Ya habían salido cuando llegué."
+   ],
+   "de": "Als ich ankam, waren sie schon gegangen.",
+   "explain": "«Ya habían salido» sagt, dass sie schon vorher gegangen waren. «habían» + Partizip, dazwischen steht nichts ausser «ya»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-erzaehlen",
+   "words": [
+    "es-al-principio"
+   ],
+   "q": "Bilde den Satz: «Am Anfang war ich sehr nervös.»",
+   "tokens": [
+    "Al",
+    "principio",
+    "estaba",
+    "muy",
+    "nervioso.",
+    "estuve"
+   ],
+   "answers": [
+    "Al principio estaba muy nervioso.",
+    "Estaba muy nervioso al principio."
+   ],
+   "de": "Am Anfang war ich sehr nervös.",
+   "explain": "Hintergrund und Gefühl stehen im imperfecto: «estaba»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-pluscuamperfecto",
+   "words": [
+    "es-olvidar",
+    "es-el-album"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich hatte das Album schon vergessen.",
+   "answers": [
+    "Ya había olvidado el álbum.",
+    "Había olvidado el álbum ya.",
+    "Ya me había olvidado del álbum.",
+    "Me había olvidado del álbum."
+   ],
+   "explain": "«haber» im imperfecto + Partizip. «olvidarse de» (mit «de») ist eine gleichwertige Variante."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-erzaehlen",
+   "words": [
+    "es-al-principio",
+    "es-el-barrio"
+   ],
+   "q": "Übersetze:",
+   "de": "Am Anfang kannte ich niemanden in diesem Viertel.",
+   "answers": [
+    "Al principio no conocía a nadie en este barrio.",
+    "Al principio no conocía a nadie en el barrio.",
+    "Al principio yo no conocía a nadie en este barrio.",
+    "No conocía a nadie en este barrio al principio."
+   ],
+   "explain": "«no … a nadie» heisst «niemanden». Im Hintergrund steht das imperfecto: «no conocía»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-pluscuamperfecto",
+   "words": [
+    "es-el-vecino"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Cuando llegué, la vecina ya había salido.",
+   "answers": [
+    "Als ich ankam, war die Nachbarin schon gegangen.",
+    "Als ich ankam, war die Nachbarin schon weg.",
+    "Als ich kam, war die Nachbarin schon gegangen.",
+    "Als ich ankam, war die Nachbarin bereits gegangen.",
+    "Als ich ankam, hatte die Nachbarin schon das Haus verlassen."
+   ],
+   "toDe": true,
+   "explain": "«ya había salido» heisst «war schon gegangen» (oder «hatte schon das Haus verlassen»)."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-olvidar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Cuando llegué, ya había salido.",
+   "opts": [
+    "Cuando llegué, ya había salido.",
+    "Cuando llegué, ya salió.",
+    "Cuando llegué, ya salía.",
+    "Cuando llegué, ya sale."
+   ],
+   "optsDe": [
+    "Als ich ankam, war er schon gegangen.",
+    "Als ich ankam, ging er schon weg.",
+    "Als ich ankam, war er gerade dabei wegzugehen.",
+    "Als ich ankomme, geht er schon."
+   ],
+   "a": 0,
+   "explain": "«había salido» ist das pluscuamperfecto: schon vorher gegangen. «salió» ist das indefinido, «salía» das imperfecto."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-erzaehlen",
+   "words": [
+    "es-acordarse-de",
+    "es-al-principio"
+   ],
+   "q": "Señora López fragt dich nach deinen ersten Tagen. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora López",
+     "text": "¿Te acuerdas de tu primer día en Bogotá?",
+     "de": "Erinnerst du dich an deinen ersten Tag in Bogotá?"
+    }
+   ],
+   "opts": [
+    "Sí, claro. Al principio estaba nervioso, pero todo salió bien.",
+    "No, mañana voy al mercado.",
+    "Sí, tengo cuarenta años."
+   ],
+   "optsDe": [
+    "Ja, klar. Am Anfang war ich nervös, aber es lief alles gut.",
+    "Nein, morgen gehe ich auf den Markt.",
+    "Ja, ich bin vierzig Jahre alt."
+   ],
+   "a": 0,
+   "explain": "Sie fragt, ob du dich erinnerst («¿Te acuerdas de …?»). Die passende Antwort erzählt von damals: «Al principio estaba nervioso …»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "akzent",
+   "words": [
+    "es-reirse"
+   ],
+   "q": "Ein Wort ist falsch geschrieben. Tippe es an.",
+   "tokens": [
+    "Todos",
+    "nos",
+    "reimos",
+    "de",
+    "la",
+    "anécdota."
+   ],
+   "a": 2,
+   "fix": "reímos",
+   "de": "Wir haben alle über die Anekdote gelacht.",
+   "explain": "«reímos» braucht den Akzent auf dem «í»: nos reímos (Wir haben gelacht)."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-recordar",
+   "words": [
+    "es-recordar",
+    "es-acordarse-de"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "Recuerdo de mi juventud.",
+    "Me acuerdo de mi juventud.",
+    "Me acuerdo mi juventud.",
+    "Recuerdo en mi juventud."
+   ],
+   "optsDe": [
+    "Ich erinnere mich an meine Jugend. (falsch: «recordar» mit «de»)",
+    "Ich erinnere mich an meine Jugend.",
+    "Ich erinnere mich an meine Jugend. (falsch: «acordarse» ohne «de»)",
+    "Ich erinnere mich in meiner Jugend. (falsch)"
+   ],
+   "a": 1,
+   "explain": "«recordar» steht ohne Präposition, «acordarse» braucht «de»."
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "id": "en-b1-04",
+ "lang": "en",
+ "level": "B1",
+ "nr": 4,
+ "title": "Would you mind?",
+ "de": "Höfliche Bitten, Ratschläge",
+ "minutes": 13,
+ "can": [
+  "Kann höfliche Bitten und Fragen nach Erlaubnis formulieren und darauf passend antworten.",
+  "Kann mit «should», «ought to» und «had better» Ratschläge geben und um Rat bitten.",
+  "Kann mit «I wish» einen einfachen Wunsch ausdrücken."
+ ],
+ "goal": "Du kannst höflich bitten, um Erlaubnis fragen, Ratschläge geben und einen einfachen Wunsch ausdrücken.",
+ "intro": "Pietro bittet seine Kollegin Megan im Büro um zwei kleine Gefallen. Dabei bekommt er Ratschläge für den Winter in Chicago.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Megan, excuse me. Could I ask you a favor?",
+   "de": "Megan, entschuldige. Könnte ich dich um einen Gefallen bitten?"
+  },
+  {
+   "who": "Megan",
+   "text": "Of course. What do you need?",
+   "de": "Natürlich. Was brauchst du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Would you mind checking my English before the meeting? I'm still a little nervous.",
+   "de": "Würde es dir etwas ausmachen, mein Englisch vor dem Meeting durchzusehen? Ich bin noch etwas nervös."
+  },
+  {
+   "who": "Megan",
+   "text": "Not at all. Send it to me, and I'll look at it this afternoon.",
+   "de": "Überhaupt nicht. Schick es mir, ich sehe es mir heute Nachmittag an."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thank you! And may I borrow your pen? I left mine at home.",
+   "de": "Danke! Und darf ich mir deinen Stift ausleihen? Ich habe meinen zu Hause gelassen."
+  },
+  {
+   "who": "Megan",
+   "text": "Sure, here you are. By the way, would you like some advice about the weather? You'd better buy a warm coat. It's going to get colder.",
+   "de": "Klar, bitte sehr. Übrigens, möchtest du einen Rat zum Wetter? Du kaufst besser einen warmen Mantel. Es wird noch kälter."
+  },
+  {
+   "who": "Pietro",
+   "text": "I know. I only have a light jacket. Can you recommend a good store?",
+   "de": "Ich weiss. Ich habe nur eine leichte Jacke. Kannst du ein gutes Geschäft empfehlen?"
+  },
+  {
+   "who": "Megan",
+   "text": "I suggest going to State Street this weekend. You should also look for a sale. Coats are cheaper now.",
+   "de": "Ich schlage vor, am Wochenende zur State Street zu gehen. Du solltest auch nach einem Ausverkauf schauen. Mäntel sind jetzt günstiger."
+  },
+  {
+   "who": "Pietro",
+   "text": "That's good advice. I wish I had more time. I always have so much to do.",
+   "de": "Das ist ein guter Rat. Ich wünschte, ich hätte mehr Zeit. Ich habe immer so viel zu tun."
+  },
+  {
+   "who": "Megan",
+   "text": "Then you ought to ask Emma to go with you. She loves shopping, and she can offer you a second opinion.",
+   "de": "Dann solltest du Emma bitten, mit dir zu gehen. Sie liebt Einkaufen, und sie kann dir eine zweite Meinung bieten."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good idea. I'll ask her now. Thanks a lot, Megan!",
+   "de": "Gute Idee. Ich frage sie jetzt. Vielen Dank, Megan!"
+  },
+  {
+   "who": "Megan",
+   "text": "No problem. But don't wait too long. You'd better go before Saturday, or the best coats will be gone.",
+   "de": "Kein Problem. Aber warte nicht zu lange. Du gehst besser vor Samstag, sonst sind die besten Mäntel weg."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-request",
+   "text": "request",
+   "de": "die Bitte, die Anfrage",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ri-KWEST›, Betonung hinten. «make a request» heisst eine Bitte äussern. Als Verb: to request (um etwas bitten, eher formell). «on request» heisst auf Wunsch.",
+   "ex": "I have a small request.",
+   "exde": "Ich habe eine kleine Bitte.",
+   "emoji": "🙏"
+  },
+  {
+   "id": "en-advice",
+   "text": "advice",
+   "de": "der Rat, die Ratschläge",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹äd-WAIS›, mit stimmlosem s. Achtung: «advice» ist nicht zählbar, es gibt kein «an advice» und kein «advices». Man sagt «some advice» oder «a piece of advice». Das Verb «advise» (‹äd-WAIS›, mit weichem s) schreibt man mit s.",
+   "ex": "Can you give me some advice?",
+   "exde": "Kannst du mir einen Rat geben?",
+   "emoji": "💡"
+  },
+  {
+   "id": "en-suggest",
+   "text": "suggest",
+   "de": "vorschlagen",
+   "type": "Verb",
+   "note": "Aussprache: ‹se-DSCHEST›. Nach «suggest» steht die -ing-Form oder ein Nebensatz: I suggest going downtown. / I suggest we go downtown. Nicht «suggest to go». Das Substantiv heisst «suggestion».",
+   "ex": "I suggest going downtown.",
+   "exde": "Ich schlage vor, in die Stadt zu gehen.",
+   "emoji": "💬"
+  },
+  {
+   "id": "en-mind",
+   "text": "mind",
+   "de": "etwas dagegen haben",
+   "type": "Verb",
+   "note": "Aussprache: ‹maind›. «Would you mind …?» heisst Würde es dir etwas ausmachen …? Die höfliche Zusage ist «Not at all» oder «No, go ahead», denn «Yes» würde heissen: Es macht mir etwas aus. «Never mind» heisst: Macht nichts, vergiss es.",
+   "ex": "Would you mind helping me?",
+   "exde": "Würdest du mir bitte helfen?",
+   "emoji": "😌"
+  },
+  {
+   "id": "en-favor",
+   "text": "favor",
+   "de": "der Gefallen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FEI-ver›. Man tut jemandem einen Gefallen: do someone a favor (nicht «make»). Britisch schreibt man «favour». Typische Frage: Could you do me a favor?",
+   "ex": "Could you do me a favor?",
+   "exde": "Könntest du mir einen Gefallen tun?",
+   "emoji": "🤝"
+  },
+  {
+   "id": "en-borrow",
+   "text": "borrow",
+   "de": "sich ausleihen",
+   "type": "Verb",
+   "note": "Aussprache: ‹BOR-ou›. «borrow» heisst, dass du dir etwas von jemandem nimmst: Can I borrow your pen? Wer etwas gibt, «lends» es. Auf Deutsch heisst beides «leihen».",
+   "ex": "May I borrow your pen?",
+   "exde": "Darf ich mir deinen Stift ausleihen?",
+   "emoji": "📥"
+  },
+  {
+   "id": "en-lend",
+   "text": "lend",
+   "de": "leihen, verleihen",
+   "type": "Verb",
+   "note": "Aussprache: ‹lend›. Formen: lend, lent, lent. «lend» heisst, dass du jemandem etwas gibst: Could you lend me your pen? Merke: Ich borge von dir (borrow), du leihst mir (lend).",
+   "ex": "Could you lend me ten dollars?",
+   "exde": "Könntest du mir zehn Dollar leihen?",
+   "emoji": "📤"
+  },
+  {
+   "id": "en-permission",
+   "text": "permission",
+   "de": "die Erlaubnis",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹per-MI-schen›. «ask for permission» heisst um Erlaubnis bitten. Nicht zählbar. Mit «May I …?» oder «Could I …?» fragst du nach Erlaubnis.",
+   "ex": "You need permission to park here.",
+   "exde": "Du brauchst eine Erlaubnis, um hier zu parken.",
+   "emoji": "📝"
+  },
+  {
+   "id": "en-polite",
+   "text": "polite",
+   "de": "höflich",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹pe-LAIT›. Das Gegenteil ist «impolite» oder «rude» (unhöflich). «Would you mind …?» ist sehr höflich, «Give me …» ist unhöflich.",
+   "ex": "Megan is always polite.",
+   "exde": "Megan ist immer höflich.",
+   "emoji": "🎩"
+  },
+  {
+   "id": "en-recommend",
+   "text": "recommend",
+   "de": "empfehlen",
+   "type": "Verb",
+   "note": "Aussprache: ‹rek-e-MEND›. Achtung beim Schreiben: zwei m, ein c. «recommend» kann man mit einer Sache verwenden: Can you recommend a good store? Mit einer Handlung: I recommend going early.",
+   "ex": "Can you recommend a good store?",
+   "exde": "Kannst du ein gutes Geschäft empfehlen?",
+   "emoji": "👌"
+  },
+  {
+   "id": "en-offer",
+   "text": "offer",
+   "de": "anbieten; das Angebot",
+   "type": "Verb",
+   "note": "Aussprache: ‹O-fer›. «Can I offer you a coffee?» heisst Darf ich dir einen Kaffee anbieten? Als Substantiv: a special offer (ein Sonderangebot). Mit «Would you like …?» sagst du ähnlich höflich.",
+   "ex": "Megan offered to help me.",
+   "exde": "Megan hat angeboten, mir zu helfen.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "en-had-better",
+   "text": "had better",
+   "de": "sollte besser, müsste besser",
+   "type": "Wendung",
+   "note": "Aussprache: ‹häd-BET-er›, meist als «you'd better». Stärker als «should»: Es klingt wie eine Warnung, sonst gibt es Ärger. Nach «had better» steht die Grundform ohne «to»; die Verneinung heisst «had better not».",
+   "ex": "You'd better go before the weekend.",
+   "exde": "Du gehst besser vor dem Wochenende.",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "en-coat",
+   "text": "coat",
+   "de": "der Mantel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kout›. Im Winter braucht man in Chicago einen «warm coat». Eine kürzere Jacke heisst «jacket». Auch «a coat of paint» gibt es (ein Anstrich), aber das brauchst du selten.",
+   "ex": "I need a warm coat for the winter.",
+   "exde": "Ich brauche für den Winter einen warmen Mantel.",
+   "emoji": "🧥",
+   "photoHint": "winter coat on a hanger"
+  }
+ ],
+ "grammar": "<h2>Höflich bitten und um Erlaubnis fragen</h2>\n<p>Im Englischen hörst du die Höflichkeit an der Form der Bitte. Je länger und vorsichtiger die Frage, desto höflicher.</p>\n<table><tr><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>Can you …?</b> (locker)</td><td>Can you help me?</td><td>Kannst du mir helfen?</td></tr>\n<tr><td><b>Could you …?</b> (höflich)</td><td>Could you lend me your pen?</td><td>Könntest du mir deinen Stift leihen?</td></tr>\n<tr><td><b>Would you mind</b> + -ing (sehr höflich)</td><td>Would you mind checking my English?</td><td>Würde es dir etwas ausmachen, mein Englisch durchzusehen?</td></tr>\n<tr><td><b>May I / Could I / Can I</b> + Grundform (Erlaubnis)</td><td>May I borrow your pen?</td><td>Darf ich mir deinen Stift ausleihen?</td></tr></table>\n<p><b>May I</b> ist am höflichsten, <b>Can I</b> am lockersten. Als Antwort auf «Would you mind …?» sagst du <b>Not at all</b> oder <b>No, go ahead</b> (gern). Ein «Yes» würde heissen: «Ja, es macht mir etwas aus.» Darum antwortest du auf «Would you mind …?» nie mit «Yes, of course»! Wenn du zusagst, sagst du auch «Sure» oder «No problem». Eine Absage klingt so: «I'm sorry, I can't.»</p>\n<h2>Ratschläge: should, ought to, had better</h2>\n<p>Für einen Rat brauchst du eines dieser Wörter. Danach steht die Grundform.</p>\n<table><tr><th>Form</th><th>Stärke</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>should</b> / <b>shouldn't</b></td><td>normal</td><td>You <b>should</b> buy a warm coat.</td><td>Du solltest einen warmen Mantel kaufen.</td></tr>\n<tr><td><b>ought to</b></td><td>wie should, etwas förmlicher</td><td>You <b>ought to</b> ask Emma.</td><td>Du solltest Emma fragen.</td></tr>\n<tr><td><b>had better</b></td><td>stark, mit Warnung</td><td>You<b>'d better</b> go before Saturday.</td><td>Du gehst besser vor Samstag (sonst gibt es Ärger).</td></tr>\n<tr><td><b>I suggest</b> + -ing</td><td>Vorschlag</td><td>I <b>suggest going</b> to State Street.</td><td>Ich schlage vor, zur State Street zu gehen.</td></tr></table>\n<p><b>had better</b> hat trotz «had» eine Bedeutung für jetzt oder die Zukunft, nicht für die Vergangenheit. Nach «ought to» steht die Grundform, bei «had better» kein «to». <b>advice</b> ist nicht zählbar: «Can you give me <b>some advice</b>?» oder «a <b>piece of</b> advice», aber nicht «an advice».</p>\n<h2>I wish: ein einfacher Wunsch</h2>\n<p>Mit <b>I wish</b> drückst du aus, dass etwas jetzt anders sein sollte. Nach «wish» steht eine Form, die wie die Vergangenheit aussieht, aber für die Gegenwart gilt.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I wish I <b>had</b> more time.</td><td>Ich wünschte, ich hätte mehr Zeit.</td></tr>\n<tr><td>I wish I <b>could</b> speak better English.</td><td>Ich wünschte, ich könnte besser Englisch sprechen.</td></tr>\n<tr><td>I wish it <b>were</b> warmer.</td><td>Ich wünschte, es wäre wärmer.</td></tr></table>\n<p>Falsch ist «I wish I have more time». Mehr zu diesem Muster lernst du in der nächsten Lektion.</p>",
+ "tags": {
+  "en-b1-polite-requests": [
+   "Höfliche Bitten",
+   "Can you … (locker), Could you … (höflich), Would you mind + -ing (sehr höflich), May I … (Erlaubnis). Auf «Would you mind?» antwortest du «Not at all», nie «Yes, of course»."
+  ],
+  "en-b1-advice": [
+   "Ratschläge",
+   "should / ought to + Grundform, had better ohne «to» (mit Warnung). advice ist nicht zählbar: some advice. suggest + -ing, nicht «suggest to go»."
+  ],
+  "en-b1-wish": [
+   "I wish (einfach)",
+   "I wish + past: I wish I had more time (jetzt hätte ich gern). Nicht «I wish I have». could für Fähigkeit: I wish I could …"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-coat"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "coat",
+   "opts": [
+    "en-coat",
+    "en-shirt",
+    "en-shoes",
+    "en-cake"
+   ],
+   "a": 0,
+   "explain": "«coat» ist der Mantel, gesprochen ‹kout›. «shirt» ist das Hemd, «shoes» sind die Schuhe, «cake» ist der Kuchen."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-polite",
+    "en-request"
+   ],
+   "q": "Welche Bitte ist am höflichsten?",
+   "opts": [
+    "Would you mind helping me with this?",
+    "Can you help me with this?",
+    "Help me with this."
+   ],
+   "optsDe": [
+    "Würde es dir etwas ausmachen, mir dabei zu helfen?",
+    "Kannst du mir dabei helfen?",
+    "Hilf mir dabei."
+   ],
+   "a": 0,
+   "explain": "«Would you mind …?» ist die höflichste Form. «Can you …?» ist locker, und «Help me» ohne «please» ist ein Befehl."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-request",
+    "en-advice",
+    "en-favor",
+    "en-borrow",
+    "en-lend",
+    "en-offer"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "request",
+     "die Bitte"
+    ],
+    [
+     "advice",
+     "der Rat"
+    ],
+    [
+     "favor",
+     "der Gefallen"
+    ],
+    [
+     "borrow",
+     "sich ausleihen"
+    ],
+    [
+     "lend",
+     "jemandem etwas leihen"
+    ],
+    [
+     "offer",
+     "anbieten"
+    ]
+   ],
+   "explain": "request = Bitte, advice = Rat, favor = Gefallen, borrow = sich ausleihen, lend = jemandem etwas leihen, offer = anbieten."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-mind"
+   ],
+   "q": "Ergänze:",
+   "before": "Would you mind",
+   "after": "me with my English?",
+   "de": "Würde es dir etwas ausmachen, mir bei meinem Englisch zu helfen?",
+   "answers": [
+    "helping"
+   ],
+   "wrongs": {
+    "help": "Nach «mind» steht die -ing-Form: Would you mind helping …?",
+    "to help": "Nach «mind» steht kein «to», sondern die -ing-Form: helping.",
+    "helped": "Nach «mind» steht die -ing-Form, nicht die Vergangenheit: helping."
+   },
+   "explain": "Nach «Would you mind» folgt immer ein Verb mit -ing: Would you mind helping / closing / checking …?"
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-borrow",
+    "en-permission"
+   ],
+   "q": "Ergänze:",
+   "before": "May I",
+   "after": "your pen? I left mine at home.",
+   "de": "Darf ich mir deinen Stift ausleihen? Ich habe meinen zu Hause gelassen.",
+   "answers": [
+    "borrow"
+   ],
+   "wrongs": {
+    "lend": "«lend» heisst jemandem etwas leihen: Could you lend me your pen? Wenn du dir etwas ausleihst, sagst du «borrow».",
+    "borrowing": "Nach «May I» steht die Grundform: borrow.",
+    "to borrow": "Nach «May I» steht die Grundform ohne «to»: May I borrow …?"
+   },
+   "explain": "«May I borrow …?» bittet um Erlaubnis. Du nimmst dir etwas von jemandem: borrow. Der andere gibt es dir: lend."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-advice",
+   "words": [
+    "en-had-better",
+    "en-coat"
+   ],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "buy a warm coat. It will get colder.",
+   "de": "Du solltest einen warmen Mantel kaufen. Es wird noch kälter.",
+   "answers": [
+    "should",
+    "ought to",
+    "had better"
+   ],
+   "wrongs": {
+    "must": "«must» ist eine Pflicht (Lektion 7). Für einen Rat passen «should», «ought to» oder «had better».",
+    "should to": "«should» steht ohne «to»: should buy.",
+    "ought": "«ought» braucht ein «to»: ought to buy.",
+    "had better to": "Nach «had better» steht die Grundform ohne «to»: had better buy."
+   },
+   "explain": "Einen Rat gibst du mit «should», «ought to» (+ Grundform) oder, stärker, «had better» (ohne «to»)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-mind"
+   ],
+   "q": "Bilde die Frage: «Würden Sie bitte das Fenster schliessen?»",
+   "tokens": [
+    "Would",
+    "you",
+    "mind",
+    "closing",
+    "the",
+    "window?",
+    "close"
+   ],
+   "answers": [
+    "Would you mind closing the window?"
+   ],
+   "de": "Würden Sie bitte das Fenster schliessen?",
+   "explain": "«Would you mind» + Verb mit -ing: closing. «close» ohne -ing wäre hier falsch."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-advice",
+   "words": [
+    "en-had-better"
+   ],
+   "q": "Bilde den Satz: «Du gehst besser vor dem Wochenende.»",
+   "tokens": [
+    "You",
+    "had",
+    "better",
+    "go",
+    "before",
+    "the",
+    "weekend.",
+    "to"
+   ],
+   "answers": [
+    "You had better go before the weekend."
+   ],
+   "de": "Du gehst besser vor dem Wochenende.",
+   "explain": "Nach «had better» steht die Grundform ohne «to»: had better go."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-favor"
+   ],
+   "q": "Übersetze:",
+   "de": "Könnten Sie mir einen Gefallen tun?",
+   "answers": [
+    "Could you do me a favor?",
+    "Could you do me a favour?",
+    "Would you do me a favor?",
+    "Would you do me a favour?",
+    "Could I ask you a favor?",
+    "Could I ask you a favour?"
+   ],
+   "wrongs": {
+    "could you make me a favor": "Einen Gefallen «tut» man auf Englisch: do someone a favor, nicht «make».",
+    "could you do me favor": "Dir fehlt das «a»: do me a favor.",
+    "can you do me a favor": "Für ein «Könnten Sie» passt die höflichere Form «Could you …?» besser; «Can you» ist locker."
+   },
+   "explain": "Einen Gefallen tun heisst «do someone a favor». «Could you …?» ist die höfliche Form."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-advice",
+   "words": [
+    "en-suggest"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich schlage vor, dass wir in die Stadt gehen.",
+   "answers": [
+    "I suggest going downtown.",
+    "I suggest going into town.",
+    "I suggest going to the city.",
+    "I suggest we go downtown.",
+    "I suggest we go into town.",
+    "I suggest we go to the city.",
+    "I suggest that we go downtown.",
+    "I suggest that we go into town.",
+    "I suggest that we go to the city."
+   ],
+   "wrongs": {
+    "i suggest to go downtown": "Nach «suggest» steht nicht «to» + Grundform, sondern -ing (suggest going) oder ein Satz (suggest we go).",
+    "i suggest we to go downtown": "Nach «we» steht die Grundform ohne «to»: I suggest we go downtown.",
+    "i suggest to going downtown": "Nach «suggest» steht -ing ohne «to»: suggest going."
+   },
+   "explain": "«suggest» + -ing (I suggest going …) oder + Nebensatz (I suggest we go …). Nie «suggest to go»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-recommend",
+    "en-advice"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Can you recommend a good store? I need some advice.",
+   "answers": [
+    "Können Sie ein gutes Geschäft empfehlen? Ich brauche einen Rat.",
+    "Können Sie ein gutes Geschäft empfehlen? Ich brauche einen Ratschlag.",
+    "Können Sie ein gutes Geschäft empfehlen? Ich brauche einen Tipp.",
+    "Können Sie ein gutes Laden empfehlen? Ich brauche einen Rat.",
+    "Können Sie ein gutes Laden empfehlen? Ich brauche einen Ratschlag.",
+    "Können Sie ein gutes Laden empfehlen? Ich brauche einen Tipp.",
+    "Kannst du ein gutes Geschäft empfehlen? Ich brauche einen Rat.",
+    "Kannst du ein gutes Geschäft empfehlen? Ich brauche einen Ratschlag.",
+    "Kannst du ein gutes Geschäft empfehlen? Ich brauche einen Tipp.",
+    "Kannst du ein gutes Laden empfehlen? Ich brauche einen Rat.",
+    "Kannst du ein gutes Laden empfehlen? Ich brauche einen Ratschlag.",
+    "Kannst du ein gutes Laden empfehlen? Ich brauche einen Tipp."
+   ],
+   "toDe": true,
+   "explain": "«recommend» heisst empfehlen, «advice» ist der Rat (nicht zählbar: some advice)."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-mind"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Would you mind opening the window?",
+   "opts": [
+    "Would you mind opening the window?",
+    "Would you mind if I opened the window?",
+    "Would you like to open the window?"
+   ],
+   "optsDe": [
+    "Würde es dir etwas ausmachen, das Fenster zu öffnen?",
+    "Würde es dir etwas ausmachen, wenn ich das Fenster öffnete?",
+    "Möchtest du das Fenster öffnen?"
+   ],
+   "a": 0,
+   "explain": "Du hast «Would you mind opening» gehört: Der andere soll das Fenster öffnen. Bei «if I opened» wärst du selbst es, bei «Would you like to» wäre es ein Angebot."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "You'd better go home now.",
+   "opts": [
+    "You'd better go home now.",
+    "You should go home now.",
+    "You'll go home now."
+   ],
+   "optsDe": [
+    "Du gehst jetzt besser nach Hause.",
+    "Du solltest jetzt nach Hause gehen.",
+    "Du gehst jetzt nach Hause."
+   ],
+   "a": 0,
+   "explain": "Du hast «You'd better» gehört: «had better» mit der Kurzform. «should» und «will» klingen ganz anders."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-polite-requests",
+   "words": [
+    "en-mind"
+   ],
+   "q": "Megan bittet dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "Would you mind closing the door? It's cold in here.",
+     "de": "Würde es dir etwas ausmachen, die Tür zu schliessen? Es ist kalt hier."
+    }
+   ],
+   "opts": [
+    "Not at all. I'll close it right away.",
+    "Yes, of course. I'll close it right away.",
+    "Yes, I mind. I'll close it later."
+   ],
+   "optsDe": [
+    "Überhaupt nicht. Ich schliesse sie sofort.",
+    "Ja, natürlich. Ich schliesse sie sofort.",
+    "Ja, es macht mir etwas aus. Ich schliesse sie später."
+   ],
+   "a": 0,
+   "explain": "Auf «Would you mind …?» sagst du «Not at all», wenn du gern hilfst. «Yes, of course» würde bedeuten «Ja, es macht mir etwas aus» und ist ein Missverständnis."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-wish",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "wish",
+    "I",
+    "have",
+    "more",
+    "time."
+   ],
+   "a": 3,
+   "fix": "had",
+   "de": "Ich wünschte, ich hätte mehr Zeit.",
+   "explain": "Nach «I wish» steht eine Form, die wie die Vergangenheit aussieht: I wish I had more time."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-advice",
+   "words": [
+    "en-advice"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "Can you give me some advice?",
+    "Can you give me an advice?",
+    "Can you give me some advices?"
+   ],
+   "optsDe": [
+    "Kannst du mir einen Rat geben?",
+    "Kannst du mir einen Rat geben?",
+    "Kannst du mir einen Rat geben?"
+   ],
+   "a": 0,
+   "explain": "«advice» ist nicht zählbar. Darum gibt es kein «an advice» und keine Mehrzahl «advices». Du sagst «some advice» oder «a piece of advice»."
+  }
+ ]
+}

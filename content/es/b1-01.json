@@ -1,0 +1,611 @@
+{
+ "id": "es-b1-01",
+ "lang": "es",
+ "level": "B1",
+ "nr": 1,
+ "title": "Experiencias",
+ "de": "Erfahrungen",
+ "minutes": 14,
+ "can": [
+  "Kann von eigenen Erfahrungen berichten («He probado …», «Nunca he estado en …»).",
+  "Kann fragen, ob jemand etwas schon einmal gemacht hat («¿Has … alguna vez?»).",
+  "Kann «ya», «todavía no» und «nunca» in einfachen Sätzen richtig verwenden.",
+  "Kann das pretérito perfecto vom pretérito indefinido unterscheiden und häufige unregelmässige Partizipien bilden."
+ ],
+ "goal": "Du kannst erzählen, was du schon erlebt hast und was noch nicht, und weisst, wann du das perfecto und wann das indefinido brauchst.",
+ "intro": "Pietro sitzt in einem Café in Bogotá. Mit Carlos tauscht er aus, was sie schon erlebt haben und was noch nicht.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, ¿alguna vez has probado el ajiaco?",
+   "de": "Pietro, hast du schon einmal Ajiaco probiert?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Todavía no. Pero ya he probado la bandeja paisa y me encantó.",
+   "de": "Noch nicht. Aber die Bandeja paisa habe ich schon probiert, und sie hat mir sehr gut geschmeckt."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Y ya conoces Cartagena?",
+   "de": "Und kennst du Cartagena schon?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, estuve allí en enero. Ha sido una de las mejores aventuras de mi vida.",
+   "de": "Ja, ich war im Januar dort. Es war eines der besten Abenteuer meines Lebens."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Y has subido en el teleférico de Monserrate?",
+   "de": "Und bist du schon mit der Seilbahn auf den Monserrate gefahren?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Todavía no. Dicen que el paisaje es increíble.",
+   "de": "Noch nicht. Man sagt, die Landschaft sei unglaublich."
+  },
+  {
+   "who": "Carlos",
+   "text": "Es verdad. Yo subí el año pasado con mi esposa y vimos toda la ciudad.",
+   "de": "Das stimmt. Ich bin letztes Jahr mit meiner Frau hinaufgefahren, und wir haben die ganze Stadt gesehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Esta semana he descubierto muchas cosas nuevas, pero nunca he visto un volcán.",
+   "de": "Diese Woche habe ich viele neue Dinge entdeckt, aber noch nie habe ich einen Vulkan gesehen."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Nunca? Entonces tienes que ir a Manizales. Yo estuve allí hace tres años y vi el Nevado del Ruiz.",
+   "de": "Nie? Dann musst du nach Manizales fahren. Ich war vor drei Jahren dort und habe den Nevado del Ruiz gesehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y tú has estado en Suiza alguna vez?",
+   "de": "Und warst du schon einmal in der Schweiz?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Nunca, pero mi esposa y yo ya hemos hablado de viajar a los Alpes.",
+   "de": "Nie, aber meine Frau und ich haben schon darüber gesprochen, in die Alpen zu reisen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué buena idea! Yo les enseño las montañas de mi país, y ustedes me llevan al volcán.",
+   "de": "Was für eine gute Idee! Ich zeige euch die Berge meines Landes, und ihr bringt mich zum Vulkan."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-probar",
+   "text": "probar",
+   "de": "probieren, kosten",
+   "type": "Verb",
+   "note": "Unregelmässig: prueba, pruebo (o wird ue). Partizip: probado. Auch «probarse»: etwas anprobieren.",
+   "ex": "¿Has probado el ceviche?",
+   "exde": "Hast du schon Ceviche probiert?",
+   "emoji": "😋"
+  },
+  {
+   "id": "es-conocer",
+   "text": "conocer",
+   "de": "kennen, kennenlernen",
+   "type": "Verb",
+   "note": "Ich kenne: conozco (unregelmässig). Für Personen und Orte, nicht für Wissen (das ist «saber»). Vor Personen steht «a»: conozco a Ana.",
+   "ex": "Conozco Bogotá, pero no conozco Medellín.",
+   "exde": "Ich kenne Bogotá, aber Medellín kenne ich nicht.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-descubrir",
+   "text": "descubrir",
+   "de": "entdecken",
+   "type": "Verb",
+   "note": "Das Partizip ist unregelmässig: descubierto.",
+   "ex": "He descubierto un café muy bonito.",
+   "exde": "Ich habe ein sehr schönes Café entdeckt.",
+   "emoji": "🔍"
+  },
+  {
+   "id": "es-ya",
+   "text": "ya",
+   "de": "schon, bereits",
+   "type": "Adverb",
+   "note": "Steht meist vor dem Verb: «Ya he comido.» In Mexiko oft auch «ya» im Sinn von «jetzt gleich»: «Ya voy!» (Ich komme gleich!).",
+   "ex": "Ya he visitado el centro.",
+   "exde": "Ich habe das Zentrum schon besucht.",
+   "emoji": "✅"
+  },
+  {
+   "id": "es-nunca",
+   "text": "nunca",
+   "de": "nie, noch nie",
+   "type": "Adverb",
+   "note": "Steht «nunca» vor dem Verb, entfällt «no»: «Nunca he viajado en avión.» Steht es danach, braucht es «no»: «No he viajado nunca.»",
+   "ex": "Nunca he visto la nieve.",
+   "exde": "Ich habe noch nie Schnee gesehen.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "es-alguna-vez",
+   "text": "alguna vez",
+   "de": "schon einmal, jemals",
+   "type": "Wendung",
+   "note": "Typisch in Fragen nach Erfahrungen: «¿Has estado alguna vez en …?». Die Antwort «Sí, varias veces» (Ja, mehrmals) oder «Nunca».",
+   "ex": "¿Has bailado salsa alguna vez?",
+   "exde": "Hast du schon einmal Salsa getanzt?",
+   "emoji": "❓"
+  },
+  {
+   "id": "es-todavia-no",
+   "text": "todavía no",
+   "de": "noch nicht",
+   "type": "Wendung",
+   "note": "«todavía» (mit Akzent auf í) heisst «noch». In Lateinamerika sagt man auch oft «aún no» oder «no … todavía».",
+   "ex": "Todavía no he llegado al hotel.",
+   "exde": "Ich bin noch nicht im Hotel angekommen.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "es-la-aventura",
+   "text": "la aventura",
+   "de": "das Abenteuer",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las aventuras",
+   "note": "Weiblich, obwohl es nicht auf eine typische Art endet: la aventura. Das «v» sprichst du weich, fast wie «b».",
+   "ex": "El viaje fue una gran aventura.",
+   "exde": "Die Reise war ein grosses Abenteuer.",
+   "emoji": "🧗"
+  },
+  {
+   "id": "es-el-paisaje",
+   "text": "el paisaje",
+   "de": "die Landschaft",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los paisajes",
+   "note": "Männlich, wie viele Wörter auf -aje: el paisaje, el viaje, el equipaje. Betonung: pai-SA-je.",
+   "ex": "El paisaje de los Andes es increíble.",
+   "exde": "Die Landschaft der Anden ist unglaublich.",
+   "emoji": "🏞️",
+   "photoHint": "mountain landscape Andes"
+  },
+  {
+   "id": "es-la-montana",
+   "text": "la montaña",
+   "de": "der Berg, das Gebirge",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las montañas",
+   "note": "Das «ñ» sprichst du wie «nj». «las montañas» steht oft für das Gebirge. Ein einzelner Gipfel kann auch «el cerro» heissen.",
+   "ex": "Vivo cerca de las montañas.",
+   "exde": "Ich wohne in der Nähe der Berge.",
+   "emoji": "⛰️",
+   "photoHint": "mountains with snow"
+  },
+  {
+   "id": "es-el-volcan",
+   "text": "el volcán",
+   "de": "der Vulkan",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los volcanes",
+   "note": "Betonung auf der letzten Silbe, darum der Akzent: vol-CÁN. Mehrzahl: los volcanes (ohne Akzent).",
+   "ex": "Mexiko tiene muchos volcanes.",
+   "exde": "Mexiko hat viele Vulkane.",
+   "emoji": "🌋",
+   "photoHint": "volcano"
+  },
+  {
+   "id": "es-el-teleferico",
+   "text": "el teleférico",
+   "de": "die Seilbahn",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los teleféricos",
+   "note": "Betonung: te-le-FÉ-ri-co. In Bogotá fährt eine Seilbahn auf den Berg Monserrate.",
+   "ex": "Subimos en el teleférico.",
+   "exde": "Wir sind mit der Seilbahn hinaufgefahren.",
+   "emoji": "🚡",
+   "photoHint": "cable car mountain"
+  },
+  {
+   "id": "es-increible",
+   "text": "increíble",
+   "de": "unglaublich, fantastisch",
+   "type": "Adjektiv",
+   "note": "Gleiche Form für männlich und weiblich: un paisaje increíble, una vista increíble. Mehrzahl: increíbles.",
+   "ex": "La vista desde la montaña es increíble.",
+   "exde": "Die Aussicht vom Berg ist unglaublich.",
+   "emoji": "🤩"
+  },
+  {
+   "id": "es-emocionante",
+   "text": "emocionante",
+   "de": "aufregend, spannend",
+   "type": "Adjektiv",
+   "note": "Gleiche Form für männlich und weiblich. Vorsicht: «emocionado» heisst «gerührt, begeistert».",
+   "ex": "Fue un viaje muy emocionante.",
+   "exde": "Es war eine sehr aufregende Reise.",
+   "emoji": "🎢"
+  }
+ ],
+ "grammar": "<h2>Perfecto oder indefinido?</h2><p>Beide Zeiten erzählen von der Vergangenheit. Die Frage ist: Gehört die Zeit, von der du sprichst, <b>noch zu jetzt</b> (heute, diese Woche, dein Leben), oder ist sie <b>abgeschlossen</b> (gestern, letztes Jahr, im Januar)?</p><table><tr><th></th><th>pretérito perfecto (he + Partizip)</th><th>pretérito indefinido</th></tr><tr><td>Zeit</td><td>noch nicht abgeschlossen, bis jetzt</td><td>abgeschlossen, vorbei</td></tr><tr><td>Signalwörter</td><td>hoy, esta semana, este año, alguna vez, nunca, ya, todavía no</td><td>ayer, el año pasado, en enero, hace tres años, el lunes</td></tr><tr><td>Beispiel</td><td><b>He visto</b> muchas montañas. (in meinem Leben bis jetzt)</td><td><b>Vi</b> el volcán el año pasado. (damals, vorbei)</td></tr><tr><td>Deutsch</td><td>Ich habe viele Berge gesehen.</td><td>Ich habe letztes Jahr den Vulkan gesehen.</td></tr></table><p>Das Perfekt brauchst du vor allem für <b>Erfahrungen</b>: «¿Has probado el ajiaco?» (Hast du es schon einmal probiert?). Sobald du eine genaue vergangene Zeit nennst, wechselst du ins indefinido: «Lo probé en enero.» (Ich habe es im Januar probiert.) Gut zu wissen: In Mexiko und Kolumbien sagen viele im Alltag auch heute das indefinido, wo man in Spanien das perfecto sagt («¿Ya comiste?» statt «¿Ya has comido?»). Du verstehst beides; hier übst du die Formen mit perfecto.</p><h2>ya, todavía no, nunca, alguna vez</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Ya</b> he probado la bandeja paisa.</td><td>Die Bandeja paisa habe ich schon probiert.</td></tr><tr><td><b>Todavía no</b> he probado el ajiaco.</td><td>Das Ajiaco habe ich noch nicht probiert.</td></tr><tr><td><b>Nunca</b> he visto un volcán. / No he visto un volcán <b>nunca</b>.</td><td>Ich habe noch nie einen Vulkan gesehen.</td></tr><tr><td>¿Has estado <b>alguna vez</b> en Perú?</td><td>Warst du schon einmal in Peru?</td></tr><tr><td>Sí, <b>he estado</b> dos veces.</td><td>Ja, ich war zweimal dort.</td></tr></table><p>Zwischen <b>he</b> und dem Partizip steht nichts. Ein Pronomen kommt davor: <b>Lo he probado</b> (Ich habe es probiert), nie «he probado lo». Antwort auf «¿Ya …?»: «Sí, ya.» oder «Todavía no.»</p><h2>Unregelmässige Partizipien</h2><p>Die regelmässigen Partizipien kennst du: <b>-ado</b> und <b>-ido</b>. Diese musst du dir merken:</p><table><tr><th>Infinitiv</th><th>Partizip</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>hacer</td><td><b>hecho</b></td><td>He hecho muchas fotos.</td><td>Ich habe viele Fotos gemacht.</td></tr><tr><td>ver</td><td><b>visto</b></td><td>Nunca he visto la nieve.</td><td>Ich habe noch nie Schnee gesehen.</td></tr><tr><td>escribir</td><td><b>escrito</b></td><td>He escrito un correo.</td><td>Ich habe eine E-Mail geschrieben.</td></tr><tr><td>decir</td><td><b>dicho</b></td><td>Me han dicho la verdad.</td><td>Man hat mir die Wahrheit gesagt.</td></tr><tr><td>abrir</td><td><b>abierto</b></td><td>Han abierto la tienda.</td><td>Sie haben den Laden geöffnet.</td></tr><tr><td>descubrir</td><td><b>descubierto</b></td><td>He descubierto un parque.</td><td>Ich habe einen Park entdeckt.</td></tr><tr><td>volver</td><td><b>vuelto</b></td><td>Ha vuelto de Lima.</td><td>Er ist aus Lima zurückgekommen.</td></tr><tr><td>poner</td><td><b>puesto</b></td><td>He puesto la mesa.</td><td>Ich habe den Tisch gedeckt.</td></tr></table><p>Bei «leer» und «traer» bekommt das Partizip einen Akzent: <b>leído</b>, <b>traído</b> (He leído el libro. – Ich habe das Buch gelesen.).</p>",
+ "tags": {
+  "es-b1-perfecto": [
+   "perfecto oder indefinido",
+   "Perfecto (he + Partizip) bei hoy, esta semana, alguna vez, nunca, ya, todavía no. Indefinido bei ayer, el año pasado, en enero, hace tres años."
+  ],
+  "es-b1-ya-todavia": [
+   "ya, todavía no, nunca",
+   "ya = schon, todavía no = noch nicht, nunca = nie. «nunca» vor dem Verb ohne «no»; nach dem Verb mit «no»."
+  ],
+  "es-b1-participio": [
+   "unregelmässige Partizipien",
+   "hacer → hecho, ver → visto, escribir → escrito, decir → dicho, abrir → abierto, descubrir → descubierto, volver → vuelto, poner → puesto."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-todavia-no"
+   ],
+   "q": "Was heisst «todavía no»?",
+   "opts": [
+    "noch nicht",
+    "schon",
+    "nie",
+    "immer"
+   ],
+   "a": 0,
+   "explain": "«todavía no» heisst «noch nicht». «ya» ist «schon», «nunca» ist «nie»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-probar",
+    "es-conocer",
+    "es-descubrir",
+    "es-la-aventura",
+    "es-el-paisaje"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "probar",
+     "probieren"
+    ],
+    [
+     "conocer",
+     "kennenlernen"
+    ],
+    [
+     "descubrir",
+     "entdecken"
+    ],
+    [
+     "la aventura",
+     "das Abenteuer"
+    ],
+    [
+     "el paisaje",
+     "die Landschaft"
+    ]
+   ],
+   "explain": "probar (probieren), conocer (kennen, kennenlernen), descubrir (entdecken), la aventura (das Abenteuer, weiblich), el paisaje (die Landschaft, männlich)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-volcan",
+    "es-la-montana",
+    "es-el-teleferico"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el volcán",
+   "opts": [
+    "es-el-volcan",
+    "es-la-montana",
+    "es-el-teleferico",
+    "es-la-playa"
+   ],
+   "a": 0,
+   "explain": "«el volcán» ist der Vulkan. «la montaña» ist der Berg, «el teleférico» die Seilbahn."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-perfecto",
+   "words": [
+    "es-alguna-vez",
+    "es-probar"
+   ],
+   "q": "Ergänze das Hilfsverb «haber» (tú):",
+   "before": "¿Alguna vez",
+   "after": "probado el ajiaco?",
+   "de": "Hast du schon einmal Ajiaco probiert?",
+   "answers": [
+    "has"
+   ],
+   "wrongs": {
+    "he": "«he» gehört zu «yo» (ich). Bei «tú» brauchst du «has».",
+    "ha": "«ha» gehört zu «él/ella/usted». Bei «tú» brauchst du «has».",
+    "tienes": "Die Vergangenheit mit dem Partizip bildest du mit «haber», nicht mit «tener»: «has probado»."
+   },
+   "explain": "«tú» braucht «has»: has probado. «he» gehört zu «yo», «ha» zu «él/ella/usted»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-perfecto",
+   "words": [
+    "es-el-volcan"
+   ],
+   "q": "Ergänze das Indefinido von «ver»:",
+   "before": "Hace tres años Carlos",
+   "after": "el Nevado del Ruiz.",
+   "de": "Vor drei Jahren hat Carlos den Nevado del Ruiz gesehen.",
+   "answers": [
+    "vio"
+   ],
+   "wrongs": {
+    "ha visto": "Mit einer genauen Zeitangabe wie «hace tres años» steht das indefinido: «vio».",
+    "veía": "«veía» ist das imperfecto (Gewohnheit, Hintergrund). Für ein abgeschlossenes Ereignis brauchst du «vio».",
+    "vi": "«vi» heisst «ich sah». Für Carlos (él) brauchst du «vio»."
+   },
+   "explain": "Mit «hace tres años» ist die Zeit abgeschlossen: indefinido. «ver» hat die Form «vio» (ohne Akzent)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-ya-todavia",
+   "words": [
+    "es-todavia-no",
+    "es-probar"
+   ],
+   "q": "Ergänze «haber» + Partizip von «probar» (yo):",
+   "before": "Todavía no",
+   "after": "el ajiaco.",
+   "de": "Das Ajiaco habe ich noch nicht probiert.",
+   "answers": [
+    "he probado"
+   ],
+   "wrongs": {
+    "probé": "Bei «todavía no» (bis jetzt) brauchst du das perfecto: «he probado».",
+    "he probar": "Nach «he» steht das Partizip: «probado», nicht der Infinitiv.",
+    "he probada": "Das Partizip im perfecto ändert sich nie: «probado»."
+   },
+   "explain": "«todavía no» (bis jetzt noch nicht) steht mit dem perfecto: he probado."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "es-b1-ya-todavia",
+   "words": [
+    "es-ya",
+    "es-probar"
+   ],
+   "q": "Bilde den Satz: «Die Bandeja paisa habe ich schon probiert.»",
+   "tokens": [
+    "Ya",
+    "he",
+    "probado",
+    "la",
+    "bandeja",
+    "paisa.",
+    "hecho"
+   ],
+   "answers": [
+    "Ya he probado la bandeja paisa.",
+    "He probado ya la bandeja paisa."
+   ],
+   "de": "Die Bandeja paisa habe ich schon probiert.",
+   "explain": "«Ya» steht meist vor «he». Zwischen «he» und «probado» steht nichts."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-perfecto",
+   "words": [
+    "es-alguna-vez"
+   ],
+   "q": "Bilde die Frage: «Warst du schon einmal in Peru?»",
+   "tokens": [
+    "¿Has",
+    "estado",
+    "alguna",
+    "vez",
+    "en",
+    "Perú?",
+    "estás"
+   ],
+   "answers": [
+    "¿Has estado alguna vez en Perú?",
+    "¿Alguna vez has estado en Perú?"
+   ],
+   "de": "Warst du schon einmal in Peru?",
+   "explain": "«estado» ist das Partizip von «estar». «alguna vez» steht vorn oder nach dem Partizip."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "es-b1-ya-todavia",
+   "words": [
+    "es-nunca",
+    "es-el-volcan"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe noch nie einen Vulkan gesehen.",
+   "answers": [
+    "Nunca he visto un volcán.",
+    "No he visto nunca un volcán.",
+    "Nunca he visto ningún volcán."
+   ],
+   "wrongs": {
+    "nunca he veído un volcán": "«ver» hat das unregelmässige Partizip «visto».",
+    "nunca no he visto un volcan": "Steht «nunca» vor dem Verb, entfällt «no»."
+   },
+   "explain": "«nunca» vor dem Verb braucht kein «no»: «Nunca he visto …». «visto» ist das unregelmässige Partizip von «ver»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-paisaje",
+    "es-la-montana",
+    "es-increible"
+   ],
+   "q": "Übersetze:",
+   "de": "Die Landschaft in den Bergen ist unglaublich.",
+   "answers": [
+    "El paisaje en las montañas es increíble.",
+    "El paisaje de las montañas es increíble.",
+    "El paisaje de la montaña es increíble.",
+    "El paisaje en la montaña es increíble."
+   ],
+   "explain": "«el paisaje» ist männlich, «increíble» bleibt für männlich und weiblich gleich."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-conocer"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "¿Ya conoces Cartagena?",
+   "answers": [
+    "Kennst du Cartagena schon?",
+    "Kennst du Cartagena bereits?",
+    "Kennst du schon Cartagena?"
+   ],
+   "toDe": true,
+   "explain": "«conocer» heisst kennen oder kennenlernen. «ya» heisst hier «schon»."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-todavia-no",
+    "es-probar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Todavía no he probado el ajiaco.",
+   "opts": [
+    "Todavía no he probado el ajiaco.",
+    "Todavía no probé el ajiaco.",
+    "Ya he probado el ajiaco.",
+    "Nunca he probado el ajiaco."
+   ],
+   "optsDe": [
+    "Ich habe das Ajiaco noch nicht probiert.",
+    "Ich habe das Ajiaco noch nicht probiert (einmaliges Ereignis, Indefinido).",
+    "Ich habe das Ajiaco schon probiert.",
+    "Ich habe das Ajiaco noch nie probiert."
+   ],
+   "a": 0,
+   "explain": "«Todavía no he probado» heisst «ich habe noch nicht probiert». «Ya» wäre «schon», «nunca» «nie», «probé» das indefinido."
+  },
+  {
+   "id": "t12",
+   "type": "reply",
+   "tag": "es-b1-perfecto",
+   "words": [
+    "es-alguna-vez",
+    "es-la-aventura"
+   ],
+   "q": "Carlos fragt dich nach deinen Erfahrungen. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Has estado alguna vez en Cartagena?",
+     "de": "Warst du schon einmal in Cartagena?"
+    }
+   ],
+   "opts": [
+    "Sí, estuve allí en enero y me encantó.",
+    "Todavía no, tengo hambre.",
+    "Sí, tengo veinte años."
+   ],
+   "optsDe": [
+    "Ja, ich war im Januar dort, und es hat mir sehr gefallen.",
+    "Noch nicht, ich habe Hunger.",
+    "Ja, ich bin zwanzig Jahre alt."
+   ],
+   "a": 0,
+   "explain": "Carlos fragt nach einer Erfahrung («¿Has estado alguna vez …?»). Eine passende Antwort nennt Ort und Zeit: «Sí, estuve allí en enero.»"
+  },
+  {
+   "id": "t13",
+   "type": "error",
+   "tag": "es-b1-participio",
+   "words": [
+    "es-descubrir"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Esta",
+    "semana",
+    "he",
+    "hacido",
+    "muchas",
+    "fotos."
+   ],
+   "a": 3,
+   "fix": "hecho",
+   "de": "Diese Woche habe ich viele Fotos gemacht.",
+   "explain": "«hacer» hat das unregelmässige Partizip «hecho»."
+  },
+  {
+   "id": "t14",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-emocionante"
+   ],
+   "q": "Was heisst «emocionante»?",
+   "opts": [
+    "aufregend",
+    "müde",
+    "gefährlich",
+    "billig"
+   ],
+   "a": 0,
+   "explain": "«emocionante» heisst aufregend oder spannend. Eine Fahrt auf den Berg kann «emocionante» sein."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "es-b1-perfecto",
+   "words": [
+    "es-el-volcan"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "He visto el volcán el año pasado.",
+    "Vi el volcán el año pasado.",
+    "He visto el volcán ayer.",
+    "Veo el volcán el año pasado."
+   ],
+   "optsDe": [
+    "Ich habe den Vulkan letztes Jahr gesehen. (perfecto)",
+    "Ich habe den Vulkan letztes Jahr gesehen. (indefinido)",
+    "Ich habe den Vulkan gestern gesehen. (perfecto)",
+    "Ich sehe den Vulkan letztes Jahr. (Gegenwart)"
+   ],
+   "a": 1,
+   "explain": "Bei «el año pasado» ist die Zeit abgeschlossen: indefinido («vi»). Das perfecto («he visto») passt zu «hoy», «esta semana», «nunca»."
+  }
+ ]
+}

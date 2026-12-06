@@ -1,0 +1,644 @@
+{
+ "id": "es-b1-04",
+ "lang": "es",
+ "level": "B1",
+ "nr": 4,
+ "title": "Me gustaría",
+ "de": "Ich würde gern",
+ "minutes": 14,
+ "can": [
+  "Kann höfliche Bitten und Wünsche mit dem condicional formulieren («¿Podrías …?», «Me gustaría …»).",
+  "Kann einfache Ratschläge geben («Deberías …», «Yo, en tu lugar, …»).",
+  "Kann Vorschläge machen und Einladungen aussprechen.",
+  "Kann das condicional regelmässiger und häufiger unregelmässiger Verben bilden."
+ ],
+ "goal": "Du kannst höflich bitten, Wünsche äussern, Ratschläge geben und jemanden einladen.",
+ "intro": "Pietro möchte von Lima aus nach Cusco reisen. Er bittet Lucía höflich um Rat und um Hilfe bei der Reservierung.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Lucía, ¿podría pedirte un favor?",
+   "de": "Lucía, könnte ich dich um einen Gefallen bitten?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Por supuesto. ¿Qué necesitas?",
+   "de": "Natürlich. Was brauchst du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Me gustaría viajar a Cusco el mes que viene. ¿Qué me aconsejas?",
+   "de": "Ich würde nächsten Monat gern nach Cusco reisen. Was rätst du mir?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Yo, en tu lugar, iría en avión y volvería en tren. El viaje en tren es muy bonito.",
+   "de": "Ich würde an deiner Stelle hinfliegen und mit dem Zug zurückfahren. Die Zugfahrt ist sehr schön."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Podrías sugerir un hotel en el centro?",
+   "de": "Könntest du ein Hotel im Zentrum vorschlagen?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Te sugiero el hotel de mi tía. Yo podría ayudarte con la reserva.",
+   "de": "Ich schlage dir das Hotel meiner Tante vor. Ich könnte dir bei der Reservierung helfen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Sería fantástico. Te agradecería mucho tu ayuda.",
+   "de": "Das wäre fantastisch. Ich wäre dir für deine Hilfe sehr dankbar."
+  },
+  {
+   "who": "Lucía",
+   "text": "Deberías descansar el primer día. Muchas personas sufren el soroche por la altura.",
+   "de": "Du solltest dich am ersten Tag ausruhen. Viele Menschen leiden wegen der Höhe an der Höhenkrankheit."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias por el consejo. ¿Y qué ropa me aconsejas llevar?",
+   "de": "Danke für den Rat. Und welche Kleidung rätst du mir mitzunehmen?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Yo llevaría un abrigo y una chaqueta, porque de noche hace mucho frío.",
+   "de": "Ich würde einen Mantel und eine Jacke mitnehmen, denn nachts ist es sehr kalt."
+  },
+  {
+   "who": "Pietro",
+   "text": "Querría invitarte a cenar a ti y a tu familia, como agradecimiento.",
+   "de": "Ich würde dich und deine Familie gern zum Abendessen einladen, als Dankeschön."
+  },
+  {
+   "who": "Lucía",
+   "text": "Con mucho gusto. Mi familia estaría encantada.",
+   "de": "Sehr gern. Meine Familie würde sich sehr freuen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-invitacion",
+   "text": "la invitación",
+   "de": "die Einladung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las invitaciones",
+   "note": "Endung -ción: immer weiblich. Verb: invitar (A2). «Gracias por la invitación» ist eine höfliche Antwort.",
+   "ex": "Gracias por la invitación a cenar.",
+   "exde": "Danke für die Einladung zum Abendessen.",
+   "emoji": "💌"
+  },
+  {
+   "id": "es-aconsejar",
+   "text": "aconsejar",
+   "de": "raten, einen Rat geben",
+   "type": "Verb",
+   "note": "Regelmässig. «Te aconsejo + Infinitiv»: «Te aconsejo viajar en tren.» Mit Nebensatz («Te aconsejo que …») brauchst du den subjuntivo (Lektion 5).",
+   "ex": "Te aconsejo llevar un abrigo.",
+   "exde": "Ich rate dir, einen Mantel mitzunehmen.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-sugerir",
+   "text": "sugerir",
+   "de": "vorschlagen",
+   "type": "Verb",
+   "note": "Unregelmässig wie «preferir»: sugiero, sugieres, sugiere (e wird ie), aber sugerimos. «Te sugiero + Nomen oder Infinitiv».",
+   "ex": "Te sugiero este hotel.",
+   "exde": "Ich schlage dir dieses Hotel vor.",
+   "emoji": "💡"
+  },
+  {
+   "id": "es-el-consejo",
+   "text": "el consejo",
+   "de": "der Rat, der Ratschlag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los consejos",
+   "note": "Ein Rat heisst im Spanischen zählbar: «un consejo», «unos consejos». «dar un consejo» = einen Rat geben.",
+   "ex": "Gracias por tus consejos.",
+   "exde": "Danke für deine Ratschläge.",
+   "emoji": "📝"
+  },
+  {
+   "id": "es-el-favor",
+   "text": "el favor",
+   "de": "der Gefallen",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los favores",
+   "note": "«¿Me haces un favor?» = Tust du mir einen Gefallen? «por favor» heisst wörtlich «als Gefallen».",
+   "ex": "¿Podría pedirte un favor?",
+   "exde": "Könnte ich dich um einen Gefallen bitten?",
+   "emoji": "🙏"
+  },
+  {
+   "id": "es-reservar",
+   "text": "reservar",
+   "de": "reservieren, buchen",
+   "type": "Verb",
+   "note": "Regelmässig. Für Hotel, Tisch, Flug: «reservar una habitación». Auch «hacer una reserva».",
+   "ex": "Quiero reservar una mesa para dos.",
+   "exde": "Ich möchte einen Tisch für zwei reservieren.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-la-reserva",
+   "text": "la reserva",
+   "de": "die Reservierung, die Buchung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las reservas",
+   "note": "«hacer una reserva» = reservieren. In einem Naturpark heisst «la reserva» auch das Schutzgebiet.",
+   "ex": "Tengo una reserva a nombre de Pietro.",
+   "exde": "Ich habe eine Reservierung auf den Namen Pietro.",
+   "emoji": "🧾"
+  },
+  {
+   "id": "es-el-abrigo",
+   "text": "el abrigo",
+   "de": "der Mantel",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los abrigos",
+   "note": "Für kalte Tage. Die leichtere Jacke ist «la chaqueta». Vorsicht: «abrigar» heisst warm halten, «abrigarse» sich warm anziehen.",
+   "ex": "En la montaña necesitas un abrigo.",
+   "exde": "In den Bergen brauchst du einen Mantel.",
+   "emoji": "🧥",
+   "photoHint": "coat winter clothes"
+  },
+  {
+   "id": "es-el-soroche",
+   "text": "el soroche",
+   "de": "die Höhenkrankheit",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Typisch in den Anden (Peru, Bolivien). Wer in grosser Höhe Kopfschmerzen und Atemnot hat, hat «soroche». Allgemein: «el mal de altura».",
+   "ex": "En Cusco muchas personas sufren el soroche.",
+   "exde": "In Cusco leiden viele Menschen an der Höhenkrankheit.",
+   "emoji": "🏔️"
+  },
+  {
+   "id": "es-me-gustaria",
+   "text": "me gustaría",
+   "de": "ich würde gern, ich möchte",
+   "type": "Wendung",
+   "note": "Höfliche Form von «me gusta». Mit Infinitiv: «Me gustaría viajar». Auch «te gustaría» (würdest du gern) und «le gustaría» (würden Sie gern).",
+   "ex": "Me gustaría conocer Machu Picchu.",
+   "exde": "Ich würde gern Machu Picchu kennenlernen.",
+   "emoji": "😊"
+  },
+  {
+   "id": "es-podria",
+   "text": "¿Podría …?",
+   "de": "Könnte ich …? Könnten Sie …?",
+   "type": "Frage",
+   "note": "Höfliche Bitte mit «poder». Für Freunde: «¿Podrías …?». Mit Infinitiv: «¿Podría usted ayudarme?». Mit «por favor» noch freundlicher.",
+   "ex": "¿Podría abrir la ventana, por favor?",
+   "exde": "Könnten Sie bitte das Fenster öffnen?",
+   "emoji": "🙋"
+  },
+  {
+   "id": "es-en-tu-lugar",
+   "text": "en tu lugar",
+   "de": "an deiner Stelle",
+   "type": "Wendung",
+   "note": "Für Ratschläge: «Yo, en tu lugar, …» + condicional. Höflich zu fremden Personen: «en su lugar» (an Ihrer Stelle).",
+   "ex": "Yo, en tu lugar, descansaría.",
+   "exde": "Ich würde an deiner Stelle ausruhen.",
+   "emoji": "🔄"
+  },
+  {
+   "id": "es-ayudar",
+   "text": "ayudar",
+   "de": "helfen",
+   "type": "Verb",
+   "note": "Mit «a» vor einem Infinitiv: «Me ayuda a cocinar.» Für jemandem helfen: «ayudar a alguien».",
+   "ex": "¿Podrías ayudarme con la reserva?",
+   "exde": "Könntest du mir bei der Reservierung helfen?",
+   "emoji": "🤝"
+  }
+ ],
+ "grammar": "<h2>Das condicional: «würde»</h2><p>Das <b>condicional</b> entspricht dem deutschen «würde». Du hängst die Endungen an den <b>ganzen Infinitiv</b>, genau wie beim futuro. Die Endungen sind die des imperfecto von -er/-ir-Verben: <b>-ía, -ías, -ía, -íamos, -ían</b>. Sie gelten für -ar, -er und -ir gleich, und jede hat einen Akzent auf dem <b>í</b>.</p><table><tr><th>Person</th><th>viajar</th><th>Deutsch</th></tr><tr><td>yo</td><td>viajar<b>ía</b></td><td>ich würde reisen</td></tr><tr><td>tú</td><td>viajar<b>ías</b></td><td>du würdest reisen</td></tr><tr><td>él, ella, usted</td><td>viajar<b>ía</b></td><td>er, sie, Sie würde(n) reisen</td></tr><tr><td>nosotros</td><td>viajar<b>íamos</b></td><td>wir würden reisen</td></tr><tr><td>ustedes, ellos</td><td>viajar<b>ían</b></td><td>ihr, Sie, sie würden reisen</td></tr></table><p>Die unregelmässigen Stämme sind <b>dieselben wie im futuro</b> (Lektion 3): <b>tendría, podría, querría, haría, diría, saldría, vendría, pondría, sabría, habría</b>. «ir» bleibt regelmässig: <b>iría</b>. Typischer Fehler: «hacería» statt <b>haría</b>.</p><h2>Höflich bitten und wünschen</h2><p>Mit dem condicional klingen Bitten und Wünsche weicher. Stufen der Höflichkeit:</p><table><tr><th>Spanisch</th><th>Deutsch</th><th>Wirkung</th></tr><tr><td>¿<b>Puedes</b> abrir la ventana?</td><td>Kannst du das Fenster öffnen?</td><td>direkt, unter Freunden</td></tr><tr><td>¿<b>Podrías</b> abrir la ventana?</td><td>Könntest du das Fenster öffnen?</td><td>höflich (tú)</td></tr><tr><td>¿<b>Podría</b> usted abrir la ventana, por favor?</td><td>Könnten Sie bitte das Fenster öffnen?</td><td>sehr höflich (usted)</td></tr><tr><td><b>Me gustaría</b> viajar a Cusco.</td><td>Ich würde gern nach Cusco reisen.</td><td>Wunsch</td></tr><tr><td><b>Querría</b> invitarte a cenar.</td><td>Ich würde dich gern zum Essen einladen.</td><td>Wunsch, etwas formeller</td></tr><tr><td><b>Te agradecería</b> mucho tu ayuda.</td><td>Ich wäre dir für deine Hilfe sehr dankbar.</td><td>sehr höflich</td></tr></table><p>Aufgepasst: «podría» passt zu yo und zu él/ella/usted. Wer gemeint ist, zeigt der Satz: «¿Podría pedirte un favor?» (Könnte ich dich …) oder «¿Podría usted ayudarme?» (Könnten Sie mir helfen?).</p><h2>Ratschläge und Vorschläge</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Deberías</b> descansar el primer día.</td><td>Du solltest dich am ersten Tag ausruhen.</td></tr><tr><td><b>Podrías</b> visitar el mercado.</td><td>Du könntest den Markt besuchen.</td></tr><tr><td>Yo, <b>en tu lugar</b>, iría en avión.</td><td>An deiner Stelle würde ich fliegen.</td></tr><tr><td>Te <b>aconsejo</b> llevar un abrigo.</td><td>Ich rate dir, einen Mantel mitzunehmen.</td></tr><tr><td>Te <b>sugiero</b> el hotel de mi tía.</td><td>Ich schlage dir das Hotel meiner Tante vor.</td></tr></table><p>Unterschied: «Debes descansar» ist eine Pflicht (du musst), «Deberías descansar» ein freundlicher Rat (du solltest). Nach «aconsejar» oder «sugerir» kannst du mit Infinitiv oder Nomen weitermachen. Mit einem eigenen Satz («Te aconsejo que viajes …») brauchst du den subjuntivo, den lernst du in Lektion 5.</p>",
+ "tags": {
+  "es-b1-condicional": [
+   "condicional",
+   "Infinitiv + -ía, -ías, -ía, -íamos, -ían (würde): viajaría, comería, viviría. Immer mit Akzent auf í."
+  ],
+  "es-b1-cond-irreg": [
+   "unregelmässiges condicional",
+   "Gleiche Stämme wie im futuro: tendría, podría, querría, haría, diría, saldría, vendría, pondría, sabría, habría."
+  ],
+  "es-b1-bitten": [
+   "höflich bitten",
+   "¿Podrías …? (tú), ¿Podría usted …? (usted), Me gustaría …, Querría …, Te agradecería … Das condicional klingt weicher als das Präsens."
+  ],
+  "es-b1-rat": [
+   "Ratschläge geben",
+   "Deberías + Infinitiv (du solltest), en tu lugar + condicional (an deiner Stelle würde ich), Podrías + Infinitiv (du könntest)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-aconsejar"
+   ],
+   "q": "Was heisst «aconsejar»?",
+   "opts": [
+    "raten",
+    "einladen",
+    "reservieren",
+    "danken"
+   ],
+   "a": 0,
+   "explain": "«aconsejar» heisst raten, einen Rat geben. «el consejo» ist der Rat."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-consejo",
+    "es-el-favor",
+    "es-la-invitacion",
+    "es-la-reserva",
+    "es-el-abrigo"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el consejo",
+     "der Rat"
+    ],
+    [
+     "el favor",
+     "der Gefallen"
+    ],
+    [
+     "la invitación",
+     "die Einladung"
+    ],
+    [
+     "la reserva",
+     "die Reservierung"
+    ],
+    [
+     "el abrigo",
+     "der Mantel"
+    ]
+   ],
+   "explain": "el consejo (der Rat), el favor (der Gefallen), la invitación (die Einladung, weiblich), la reserva (die Reservierung), el abrigo (der Mantel)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-abrigo"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el abrigo",
+   "opts": [
+    "es-el-abrigo",
+    "es-la-maleta",
+    "es-la-playa",
+    "es-el-vestido"
+   ],
+   "a": 0,
+   "explain": "«el abrigo» ist der Mantel. «la maleta» ist der Koffer, «la playa» der Strand."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-condicional",
+   "words": [
+    "es-en-tu-lugar",
+    "es-el-abrigo"
+   ],
+   "q": "Ergänze das condicional von «llevar» (yo):",
+   "before": "Yo, en tu lugar,",
+   "after": "un abrigo.",
+   "de": "An deiner Stelle würde ich einen Mantel mitnehmen.",
+   "answers": [
+    "llevaría"
+   ],
+   "wrongs": {
+    "llevaré": "«llevaré» ist das futuro (ich werde mitnehmen). Für «würde ich mitnehmen» brauchst du das condicional: «llevaría».",
+    "llevo": "«llevo» ist die Gegenwart. Für einen höflichen Rat brauchst du das condicional: «llevaría».",
+    "llevaba": "«llevaba» ist das imperfecto (ich trug). Für «würde ich mitnehmen» brauchst du «llevaría»."
+   },
+   "explain": "Für einen Rat «an deiner Stelle würde ich» brauchst du das condicional: llevaría (Infinitiv + -ía)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-cond-irreg",
+   "words": [
+    "es-reservar",
+    "es-la-reserva"
+   ],
+   "q": "Ergänze das condicional von «hacer» (yo):",
+   "before": "Yo",
+   "after": "la reserva por ti.",
+   "de": "Ich würde die Reservierung für dich machen.",
+   "answers": [
+    "haría"
+   ],
+   "wrongs": {
+    "hacería": "«hacer» ist unregelmässig: Der Stamm heisst «har-», also «haría».",
+    "haré": "«haré» ist das futuro (ich werde machen). Für «würde ich machen» brauchst du «haría».",
+    "hago": "«hago» ist die Gegenwart. Gefragt ist das condicional: «haría»."
+   },
+   "explain": "«hacer» hat denselben Stamm wie im futuro: «har-». Im condicional also «haría»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-bitten",
+   "words": [
+    "es-podria",
+    "es-el-favor"
+   ],
+   "q": "Ergänze die höfliche Form von «poder» (yo):",
+   "before": "Lucía, ¿",
+   "after": "pedirte un favor?",
+   "de": "Lucía, könnte ich dich um einen Gefallen bitten?",
+   "answers": [
+    "podría"
+   ],
+   "wrongs": {
+    "puedo": "«puedo» ist die direkte Gegenwart. Höflicher klingt das condicional: «podría».",
+    "podré": "«podré» ist das futuro (ich werde können). Für eine höfliche Bitte brauchst du «podría».",
+    "podrías": "«podrías» gehört zu «tú». Pietro fragt für sich selbst (yo): «podría»."
+   },
+   "explain": "Höflich bittest du mit dem condicional: «¿Podría …?» (Könnte ich …?). Bei «yo» und «él/ella/usted» ist die Form gleich."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-rat",
+   "words": [
+    "es-en-tu-lugar"
+   ],
+   "q": "Ergänze «deber» als freundlichen Rat (tú):",
+   "before": "Tú",
+   "after": "descansar el primer día.",
+   "de": "Du solltest dich am ersten Tag ausruhen.",
+   "answers": [
+    "deberías"
+   ],
+   "wrongs": {
+    "debes": "«debes» heisst «du musst» und klingt wie eine Pflicht. Für einen freundlichen Rat brauchst du «deberías».",
+    "debería": "«debería» gehört zu yo oder él/ella. Zu «tú» sagst du «deberías», mit s.",
+    "deber": "Der Infinitiv ist keine Verbform. Für «du solltest» brauchst du «deberías»."
+   },
+   "explain": "Ein freundlicher Rat («du solltest») heisst «deberías». «debes» ist eine Pflicht («du musst»)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-bitten",
+   "words": [
+    "es-me-gustaria"
+   ],
+   "q": "Bilde den Satz: «Ich würde nächsten Monat gern nach Cusco reisen.»",
+   "tokens": [
+    "Me",
+    "gustaría",
+    "viajar",
+    "a",
+    "Cusco",
+    "el",
+    "mes",
+    "que",
+    "viene.",
+    "gusta"
+   ],
+   "answers": [
+    "Me gustaría viajar a Cusco el mes que viene.",
+    "El mes que viene me gustaría viajar a Cusco."
+   ],
+   "de": "Ich würde nächsten Monat gern nach Cusco reisen.",
+   "explain": "«Me gustaría» + Infinitiv drückt einen höflichen Wunsch aus. «el mes que viene» steht vorn oder hinten."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-bitten",
+   "words": [
+    "es-podria",
+    "es-sugerir"
+   ],
+   "q": "Bilde die Frage: «Könntest du ein Hotel im Zentrum vorschlagen?»",
+   "tokens": [
+    "¿Podrías",
+    "sugerir",
+    "un",
+    "hotel",
+    "en",
+    "el",
+    "centro?",
+    "puedes"
+   ],
+   "answers": [
+    "¿Podrías sugerir un hotel en el centro?"
+   ],
+   "de": "Könntest du ein Hotel im Zentrum vorschlagen?",
+   "explain": "«¿Podrías …?» ist die höfliche Bitte an «tú». Danach folgt der Infinitiv: sugerir."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-condicional",
+   "words": [
+    "es-en-tu-lugar"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich würde nach Cusco fliegen und mit dem Zug zurückfahren.",
+   "answers": [
+    "Iría a Cusco en avión y volvería en tren.",
+    "Iría a Cusco en avión y regresaría en tren.",
+    "Yo iría a Cusco en avión y volvería en tren.",
+    "Yo iría a Cusco en avión y regresaría en tren.",
+    "Viajaría a Cusco en avión y volvería en tren.",
+    "Viajaría a Cusco en avión y regresaría en tren.",
+    "Yo viajaría a Cusco en avión y volvería en tren.",
+    "Yo viajaría a Cusco en avión y regresaría en tren."
+   ],
+   "explain": "«iría» und «volvería» sind condicional von «ir» und «volver». «ir» ist regelmässig: iría."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-bitten",
+   "words": [
+    "es-ayudar",
+    "es-podria"
+   ],
+   "q": "Übersetze (höflich, usted):",
+   "de": "Könnten Sie mir bitte helfen?",
+   "answers": [
+    "Por favor, ¿me podría ayudar?",
+    "Por favor, ¿podría ayudarme?",
+    "¿Me podría ayudar por favor?",
+    "¿Me podría ayudar, por favor?",
+    "¿Podría ayudarme por favor?",
+    "¿Podría ayudarme usted por favor?",
+    "¿Podría ayudarme usted, por favor?",
+    "¿Podría ayudarme, por favor?",
+    "¿Podría usted ayudarme por favor?",
+    "¿Podría usted ayudarme, por favor?"
+   ],
+   "explain": "Die höfliche Bitte an «usted» beginnt mit «¿Podría …?». «ayudar» + Pronomen: «ayudarme» (mir helfen)."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-rat",
+   "words": [
+    "es-en-tu-lugar",
+    "es-aconsejar"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Yo, en tu lugar, descansaría el primer día.",
+   "answers": [
+    "An deiner Stelle würde ich am ersten Tag ausruhen.",
+    "An deiner Stelle würde ich mich am ersten Tag ausruhen.",
+    "An deiner Stelle würde ich am ersten Tag ruhen.",
+    "An deiner Stelle würde ich mich am ersten Tag erholen.",
+    "An deiner Stelle würde ich am ersten Tag mich ausruhen.",
+    "An deiner Stelle würde ich den ersten Tag ausruhen.",
+    "An deiner Stelle würde ich mich den ersten Tag ausruhen.",
+    "Ich würde an deiner Stelle am ersten Tag ausruhen.",
+    "Ich würde an deiner Stelle mich am ersten Tag ausruhen.",
+    "Ich würde an deiner Stelle am ersten Tag ruhen.",
+    "Ich würde an deiner Stelle mich am ersten Tag erholen.",
+    "Ich würde an deiner Stelle am ersten Tag mich ausruhen.",
+    "Ich würde an deiner Stelle den ersten Tag ausruhen.",
+    "Ich würde an deiner Stelle mich den ersten Tag ausruhen."
+   ],
+   "toDe": true,
+   "explain": "«Yo, en tu lugar, …» heisst «An deiner Stelle würde ich …». «descansaría» ist das condicional von «descansar»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-me-gustaria",
+    "es-la-invitacion"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Me gustaría invitarte a cenar.",
+   "opts": [
+    "Me gustaría invitarte a cenar.",
+    "Me gusta invitarte a cenar.",
+    "Me gustó invitarte a cenar.",
+    "Me gustaría invitarlo a cenar."
+   ],
+   "optsDe": [
+    "Ich würde dich gern zum Abendessen einladen.",
+    "Ich lade dich gern zum Abendessen ein.",
+    "Es hat mir gefallen, dich zum Abendessen einzuladen.",
+    "Ich würde ihn gern zum Abendessen einladen."
+   ],
+   "a": 0,
+   "explain": "«Me gustaría» heisst «ich würde gern». «Me gusta» wäre «ich mag», «me gustó» «es hat mir gefallen»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-bitten",
+   "words": [
+    "es-podria"
+   ],
+   "q": "Lucía bittet dich um etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "¿Podrías cerrar la ventana, por favor? Tengo frío.",
+     "de": "Könntest du bitte das Fenster schliessen? Mir ist kalt."
+    }
+   ],
+   "opts": [
+    "Claro, ahora mismo la cierro.",
+    "Me gustaría un café, gracias.",
+    "No, ayer no llovió."
+   ],
+   "optsDe": [
+    "Klar, ich schliesse es gleich.",
+    "Ich würde gern einen Kaffee haben, danke.",
+    "Nein, gestern hat es nicht geregnet."
+   ],
+   "a": 0,
+   "explain": "Lucía bittet dich höflich um einen Gefallen. Die passende Antwort sagt zu und handelt: «Claro, ahora mismo la cierro.»"
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-condicional",
+   "words": [
+    "es-en-tu-lugar"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Yo,",
+    "en",
+    "tu",
+    "lugar,",
+    "iré",
+    "en",
+    "avión."
+   ],
+   "a": 4,
+   "fix": "iría",
+   "de": "An deiner Stelle würde ich mit dem Flugzeug reisen.",
+   "explain": "Für einen Rat «an deiner Stelle würde ich» braucht es das condicional: «iría». «iré» ist das futuro."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-soroche"
+   ],
+   "q": "Was ist «el soroche»?",
+   "opts": [
+    "die Höhenkrankheit",
+    "ein Reisebüro",
+    "ein Mantel",
+    "eine Reservierung"
+   ],
+   "a": 0,
+   "explain": "«el soroche» ist die Höhenkrankheit, typisch in den Anden, zum Beispiel in Cusco."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-rat",
+   "words": [
+    "es-sugerir",
+    "es-aconsejar"
+   ],
+   "q": "Welcher Satz ist ein freundlicher Rat («du solltest»)?",
+   "opts": [
+    "Deberías descansar.",
+    "Debes descansar.",
+    "Debo descansar.",
+    "Descansaban."
+   ],
+   "optsDe": [
+    "Du solltest dich ausruhen.",
+    "Du musst dich ausruhen.",
+    "Ich muss mich ausruhen.",
+    "Sie ruhten sich aus."
+   ],
+   "a": 0,
+   "explain": "«Deberías» ist der freundliche Rat. «Debes» ist eine Pflicht, «deber» der Infinitiv."
+  }
+ ]
+}

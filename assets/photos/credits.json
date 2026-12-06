@@ -133,5 +133,755 @@
    1.0,
    0.5
   ]
+ },
+ {
+  "id": "countries-map",
+  "motiv": "Landkarte von Mittelamerika und der Karibik mit Ländergrenzen",
+  "file": "File:Central America and the Caribbean Political Map CIA World Factbook.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_America_and_the_Caribbean_Political_Map_CIA_World_Factbook.png",
+  "artist": "Central Intelligence Agency (CIA)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Central America and the Caribbean Political Map CIA World Factbook.png",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "city",
+  "motiv": "Skyline von Bogotá, Kolumbien",
+  "file": "File:Skyline downtown Bogota.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_downtown_Bogota.jpg",
+  "artist": "Tijs Zwinkels",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Skyline downtown Bogota.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "birthday-cake",
+  "motiv": "Geburtstagstorte mit Zahlenkerzen",
+  "file": "File:Tim Tams and Nuts on a Birthday Cake With Candles.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Tams_and_Nuts_on_a_Birthday_Cake_With_Candles.jpg",
+  "artist": "Brassluff",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Tim Tams and Nuts on a Birthday Cake With Candles.jpg",
+   1.3333,
+   0.5,
+   0.4
+  ]
+ },
+ {
+  "id": "phone-keypad",
+  "motiv": "Tastenfeld eines Telefons",
+  "file": "File:Telephone keypad.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Telephone_keypad.jpg",
+  "artist": "Maksym Kozlenko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Telephone keypad.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "smartphone",
+  "motiv": "Hand hält ein Smartphone",
+  "file": "File:Smartphone Use.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+  "artist": "Océanos y dados",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Smartphone Use.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "at-sign",
+  "motiv": "At-Zeichen @ (E-Mail)",
+  "file": "File:At-dynamic-color.png",
+  "page": "https://commons.wikimedia.org/wiki/File:At-dynamic-color.png",
+  "artist": "Vijay Verma",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "At-dynamic-color.png",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "family",
+  "motiv": "Familie als Silhouette am Strand bei Sonnenuntergang",
+  "file": "File:Sunset, Family 2016 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset,_Family_2016_01.jpg",
+  "artist": "Paul Harrison",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Sunset, Family 2016 01.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "father-son",
+  "motiv": "Vater und Sohn auf einer Brücke, von hinten",
+  "file": "File:D.C. Booth Historic NFH father son 15 November 2021.png",
+  "page": "https://commons.wikimedia.org/wiki/File:D.C._Booth_Historic_NFH_father_son_15_November_2021.png",
+  "artist": "April Gregory/USFWS",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "D.C. Booth Historic NFH father son 15 November 2021.png",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "grandfather",
+  "motiv": "Älterer Mann mit Gehstock, von hinten",
+  "file": "File:Elderly man walking with a stick and one hand on his back.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_man_walking_with_a_stick_and_one_hand_on_his_back.jpg",
+  "artist": "William Murphy",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Elderly man walking with a stick and one hand on his back.jpg",
+   1.3333,
+   0.5,
+   0.45
+  ]
+ },
+ {
+  "id": "clock",
+  "motiv": "Wanduhr",
+  "file": "File:Wall clock quartz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_clock_quartz.jpg",
+  "artist": "Sridhar Rao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Wall clock quartz.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "morning",
+  "motiv": "Morgennebel bei Sonnenaufgang in Xochimilco, Mexiko",
+  "file": "File:Sunrise in Xochimilco (Amanecer en Xochimilco) 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Xochimilco_(Amanecer_en_Xochimilco)_2.jpg",
+  "artist": "Juan Manuel Gomez Ruano",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Sunrise in Xochimilco (Amanecer en Xochimilco) 2.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "night",
+  "motiv": "Hochhäuser von Monterrey, Mexiko, bei Nacht",
+  "file": "File:Monterrey Rascacielos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monterrey_Rascacielos.jpg",
+  "artist": "Lex hdz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Monterrey Rascacielos.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "shower",
+  "motiv": "Duschkopf mit Wasserstrahl",
+  "file": "File:High speed shower filtered.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:High_speed_shower_filtered.jpg",
+  "artist": "JovanCormac",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "High speed shower filtered.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "breakfast",
+  "motiv": "Frühstückstisch mit Kaffee, Orangensaft und Brot",
+  "file": "File:Riad Ariha breakfast.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riad_Ariha_breakfast.jpg",
+  "artist": "Flavio Ferrari",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Riad Ariha breakfast.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "bed",
+  "motiv": "Gemachtes Bett mit Kissen",
+  "file": "File:Hotel beds.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hotel_beds.jpg",
+  "artist": "Sridhar Rao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Hotel beds.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "study-desk",
+  "motiv": "Schreibtisch mit Büchern und Notizen",
+  "file": "File:New Desk in use (15550685686).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Desk_in_use_(15550685686).jpg",
+  "artist": "brewbooks from near Seattle, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "New Desk in use (15550685686).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "bus",
+  "motiv": "Stadtbus in Bogotá, Kolumbien",
+  "file": "File:Bogotá bus SITP en localidad de Los Mártires.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_bus_SITP_en_localidad_de_Los_M%C3%A1rtires.JPG",
+  "artist": "Felipe Restrepo Acosta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Bogotá bus SITP en localidad de Los Mártires.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "office",
+  "motiv": "Grossraumbüro mit Schreibtischen und Computern",
+  "file": "File:Open Plan Office of Editors in Seznam cz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg",
+  "artist": "Mojmir Churavy",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Open Plan Office of Editors in Seznam cz.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "soccer-ball",
+  "motiv": "Fussball auf dem Spielfeld",
+  "file": "File:Soccer Ball (27181880724).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Soccer_Ball_(27181880724).jpg",
+  "artist": "USARJ NCO CORPS",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Soccer Ball (27181880724).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "swimming-pool",
+  "motiv": "Schwimmbecken mit Schwimmern in den Bahnen",
+  "file": "File:Public Swimming Pool in Melbourne VIC Australia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg",
+  "artist": "KeepActive Australia from Melbourne, VIC, Australia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Public Swimming Pool in Melbourne VIC Australia.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "open-book",
+  "motiv": "Aufgeschlagenes Buch auf einem Holztisch",
+  "file": "File:Open book with apples placed on a wooden table in a bright indoor setting.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Open_book_with_apples_placed_on_a_wooden_table_in_a_bright_indoor_setting.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Open book with apples placed on a wooden table in a bright indoor setting.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "headphones",
+  "motiv": "Kopfhörer",
+  "file": "File:AudioQuest NightHawk Carbon headphones (33582571334).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AudioQuest_NightHawk_Carbon_headphones_(33582571334).jpg",
+  "artist": "david falkner from Birmingham, England",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "AudioQuest NightHawk Carbon headphones (33582571334).jpg",
+   1.3333,
+   0.5,
+   0.45
+  ]
+ },
+ {
+  "id": "cinema",
+  "motiv": "Kinosaal mit roten Sitzen und Leinwand",
+  "file": "File:RZ Metro Movie Theater interior 2023-03 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RZ_Metro_Movie_Theater_interior_2023-03_(2).jpg",
+  "artist": "Razgrad",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "RZ Metro Movie Theater interior 2023-03 (2).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "beach",
+  "motiv": "Sandstrand mit Wellen",
+  "file": "File:Tropical Ocean Waves Crashing On Sandy Beach Coastline Indonesia Travel Background.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tropical_Ocean_Waves_Crashing_On_Sandy_Beach_Coastline_Indonesia_Travel_Background.jpg",
+  "artist": "Undeka 11",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Tropical Ocean Waves Crashing On Sandy Beach Coastline Indonesia Travel Background.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "cooking",
+  "motiv": "Kochtopf mit Gemüse auf dem Herd",
+  "file": "File:A pot of rape cooking on stove.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_pot_of_rape_cooking_on_stove.jpg",
+  "artist": "Olgatladi2020",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "A pot of rape cooking on stove.jpg",
+   1.3333,
+   0.5,
+   0.55
+  ]
+ },
+ {
+  "id": "walking",
+  "motiv": "Spaziergang auf einem Weg unter Bäumen, von hinten",
+  "file": "File:Woman walking down path (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_walking_down_path_(Unsplash).jpg",
+  "artist": "Biel Morro bielmb",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Woman walking down path (Unsplash).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "park",
+  "motiv": "Park mit Bäumen und Bank",
+  "file": "File:City Park New Orleans Sept 2017 - 10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_Park_New_Orleans_Sept_2017_-_10.jpg",
+  "artist": "Infrogmation of New Orleans",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "City Park New Orleans Sept 2017 - 10.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "coffee",
+  "motiv": "Tasse Kaffee",
+  "file": "File:A small cup of coffee.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+  "artist": "Julius Schorzman",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "A small cup of coffee.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "orange-juice",
+  "motiv": "Orangensaft wird in ein Glas gegossen",
+  "file": "File:Orange juice 1 edit1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg",
+  "artist": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Orange juice 1 edit1.jpg",
+   1.3333,
+   0.5,
+   0.6
+  ]
+ },
+ {
+  "id": "bread",
+  "motiv": "Brotlaibe im Regal einer Bäckerei",
+  "file": "File:Loaves of Bread (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg",
+  "artist": "Clark Young clark1",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Loaves of Bread (Unsplash).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "rice",
+  "motiv": "Schale mit gekochtem weissem Reis",
+  "file": "File:Steamed rice in bowl 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steamed_rice_in_bowl_01.jpg",
+  "artist": "Anna Frodesiak",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Steamed rice in bowl 01.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "black-beans",
+  "motiv": "Gekochte schwarze Bohnen",
+  "file": "File:Guiso de frijoles negros.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guiso_de_frijoles_negros.jpg",
+  "artist": "Juan Emilio Prades Bel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Guiso de frijoles negros.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "roast-chicken",
+  "motiv": "Gebratenes Huhn auf einem Teller",
+  "file": "File:Max's Roasted Chicken - Evan Swigart.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+  "artist": "Evan Swigart from Chicago, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Max's Roasted Chicken - Evan Swigart.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "tortillas",
+  "motiv": "Stapel Maistortillas",
+  "file": "File:Tortillas de maiz blanco (México) 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tortillas_de_maiz_blanco_(M%C3%A9xico)_01.jpg",
+  "artist": "ProtoplasmaKid",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Tortillas de maiz blanco (México) 01.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "clothing-shop",
+  "motiv": "Kleiderladen mit Kleidern vor dem Eingang",
+  "file": "File:StoreZipolite.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:StoreZipolite.JPG",
+  "artist": "AlejandroLinaresGarcia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "StoreZipolite.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "market",
+  "motiv": "Marktstand mit Obst und Gemüse",
+  "file": "File:Tlacolula Market 230122 24.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tlacolula_Market_230122_24.jpg",
+  "artist": "Bluerasberry",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Tlacolula Market 230122 24.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "shirts",
+  "motiv": "Hemden auf Kleiderbügeln",
+  "file": "File:Button down dress shirts for men.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Button_down_dress_shirts_for_men.jpg",
+  "artist": "Modern Fellows",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Button down dress shirts for men.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "shoes",
+  "motiv": "Paar schwarze Lederschuhe",
+  "file": "File:Mens' ballroom shoes, Eurodance CZ.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mens%27_ballroom_shoes,_Eurodance_CZ.jpg",
+  "artist": "Martin Kozák",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Mens' ballroom shoes, Eurodance CZ.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "restaurant",
+  "motiv": "Speisesaal eines Restaurants mit gedeckten Tischen",
+  "file": "File:Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_room_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "waiter-tray",
+  "motiv": "Kellner trägt ein Tablett mit Kaffee und Wasser",
+  "file": "File:Waiter carries a tray with drinks and desserts in a cafe.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Waiter_carries_a_tray_with_drinks_and_desserts_in_a_cafe.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Waiter carries a tray with drinks and desserts in a cafe.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "soup",
+  "motiv": "Suppe in einer Schale",
+  "file": "File:Sopa de tortilla estilo Querétaro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_estilo_Quer%C3%A9taro.jpg",
+  "artist": "Pabliotecario",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Sopa de tortilla estilo Querétaro.jpg",
+   1.3333,
+   0.5,
+   0.6
+  ]
+ },
+ {
+  "id": "steak",
+  "motiv": "Gegrilltes Rindfleisch auf einem Teller",
+  "file": "File:Entrecôte at restaurant Grill it! Tapiola Garden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrec%C3%B4te_at_restaurant_Grill_it!_Tapiola_Garden.jpg",
+  "artist": "JIP",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Entrecôte at restaurant Grill it! Tapiola Garden.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "grilled-fish",
+  "motiv": "Gebratener Fisch mit Zitrone",
+  "file": "File:Grilled Fish with Wild Greens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grilled_Fish_with_Wild_Greens.jpg",
+  "artist": "Christin568",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Grilled Fish with Wild Greens.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "salad",
+  "motiv": "Gemischter Salat in einer Schale",
+  "file": "File:Salad on the house.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salad_on_the_house.jpg",
+  "artist": "E4024",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Salad on the house.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "flan",
+  "motiv": "Flan mit Karamell",
+  "file": "File:Postre dulce, flan con caramelo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Postre_dulce,_flan_con_caramelo.jpg",
+  "artist": "Juan Emilio Prades Bel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Postre dulce, flan con caramelo.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "bill",
+  "motiv": "Restaurantrechnung",
+  "file": "File:Bill Vishwanand 2026-01-28.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bill_Vishwanand_2026-01-28.jpg",
+  "artist": "Sakurakat",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Bill Vishwanand 2026-01-28.jpg",
+   1.3333,
+   0.5,
+   0.4
+  ]
+ },
+ {
+  "id": "toilet-sign",
+  "motiv": "Wegweiser zur Toilette",
+  "file": "File:Toilet sign typeface curving wooden wall Aarhus City Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toilet_sign_typeface_curving_wooden_wall_Aarhus_City_Hall.jpg",
+  "artist": "Ciara Ní Riain",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Toilet sign typeface curving wooden wall Aarhus City Hall.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "alarm-clock",
+  "motiv": "Wecker auf einem Holzbrett am Fenster",
+  "file": "File:Classic alarm clock 20180513.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg",
+  "artist": "Santeri Viinamäki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Classic alarm clock 20180513.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "water",
+  "motiv": "Glas Wasser auf einem Tisch",
+  "file": "File:Glass of water ouside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_water_ouside.jpg",
+  "artist": "Kurt Kaiser",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Glass of water ouside.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "menu",
+  "motiv": "Speisekarte auf einem Restauranttisch",
+  "file": "File:DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DZ6_2642_An_intimate_table_for_two_soft_light_fresh_orchids_and_a_menu_waiting_to_be_opened.jpg",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+   1.3333,
+   0.0,
+   0.5
+  ]
  }
 ]

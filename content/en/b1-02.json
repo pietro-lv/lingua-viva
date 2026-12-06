@@ -1,0 +1,597 @@
+{
+ "id": "en-b1-02",
+ "lang": "en",
+ "level": "B1",
+ "nr": 2,
+ "title": "Memories",
+ "de": "Erinnerungen, Anekdoten",
+ "minutes": 14,
+ "can": [
+  "Kann Erinnerungen und Anekdoten erzählen und mit «at first», «then», «finally» und «in the end» ordnen.",
+  "Kann mit dem past perfect sagen, was schon vorher passiert war.",
+  "Kann mit «used to» und «would» beschreiben, wie etwas früher war."
+ ],
+ "goal": "Du kannst Erinnerungen erzählen, sagen, was vorher geschehen war, und beschreiben, wie es früher war.",
+ "intro": "Mrs. Miller zeigt Pietro ihr altes Fotoalbum und erzählt, wie sie Frank kennengelernt hat. Pietro erzählt von seinem ersten Tag in Chicago.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Come in, Pietro! I've found our old photo album. Look at this picture.",
+   "de": "Kommen Sie herein, Pietro! Ich habe unser altes Fotoalbum gefunden. Schauen Sie sich dieses Bild an."
+  },
+  {
+   "who": "Pietro",
+   "text": "Is that you and Frank at your wedding? You both look so young!",
+   "de": "Sind das Sie und Frank bei Ihrer Hochzeit? Sie sehen beide so jung aus!"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Yes, that was a long time ago. We were neighbors as children, but at first I thought Frank was very serious. Then he told me a funny story, and I laughed so much that I missed my bus!",
+   "de": "Ja, das ist lange her. Wir waren als Kinder Nachbarn, aber zuerst fand ich Frank sehr ernst. Dann erzählte er mir eine lustige Geschichte, und ich habe so sehr gelacht, dass ich meinen Bus verpasst habe!"
+  },
+  {
+   "who": "Pietro",
+   "text": "That's a lovely memory! Did you meet often afterwards?",
+   "de": "Das ist eine schöne Erinnerung! Haben Sie sich danach oft getroffen?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Yes. We used to walk along the lake every Sunday, and we would talk for hours.",
+   "de": "Ja. Wir sind früher jeden Sonntag am See spaziert und haben stundenlang geredet."
+  },
+  {
+   "who": "Pietro",
+   "text": "That reminds me of my childhood. In summer, my grandparents and I would swim in the lake until it got dark.",
+   "de": "Das erinnert mich an meine Kindheit. Im Sommer sind meine Grosseltern und ich im See geschwommen, bis es dunkel wurde."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "How lovely! Do you remember your first day in Chicago?",
+   "de": "Wie schön! Erinnern Sie sich an Ihren ersten Tag in Chicago?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Of course! When I arrived at the apartment, I realized that I had lost my key.",
+   "de": "Natürlich! Als ich bei der Wohnung ankam, merkte ich, dass ich meinen Schlüssel verloren hatte."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Oh no! What did you do?",
+   "de": "Oh nein! Was haben Sie gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I waited outside for an hour. Finally, the landlord came, and in the end everything was fine.",
+   "de": "Ich habe eine Stunde draussen gewartet. Endlich kam der Vermieter, und am Ende war alles gut."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "I'll never forget my first winter here, either. I missed my family so much!",
+   "de": "Meinen ersten Winter hier werde ich auch nie vergessen. Ich habe meine Familie so sehr vermisst!"
+  },
+  {
+   "who": "Pietro",
+   "text": "I miss my family sometimes, too. But now I have many good memories of Chicago, thanks to you.",
+   "de": "Ich vermisse meine Familie manchmal auch. Aber jetzt habe ich viele schöne Erinnerungen an Chicago, dank Ihnen."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-memory",
+   "text": "memory",
+   "de": "die Erinnerung; das Gedächtnis",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MEM-e-ri›. Mehrzahl: memories. «a happy memory» ist eine schöne Erinnerung. Auch das Gedächtnis heisst «memory»: I have a good memory for faces.",
+   "ex": "This photo is a happy memory.",
+   "exde": "Dieses Foto ist eine schöne Erinnerung.",
+   "emoji": "💭"
+  },
+  {
+   "id": "en-remember",
+   "text": "remember",
+   "de": "sich erinnern (an)",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-MEM-ber›. Im Englischen gibt es kein «sich»: I remember you (Ich erinnere mich an dich). Das Gegenteil ist «forget».",
+   "ex": "Do you remember your first day?",
+   "exde": "Erinnerst du dich an deinen ersten Tag?",
+   "emoji": "🧠"
+  },
+  {
+   "id": "en-forget",
+   "text": "forget",
+   "de": "vergessen",
+   "type": "Verb",
+   "note": "Aussprache: ‹for-GET›. Formen: forget, forgot, forgotten. «I'll never forget it» (Das vergesse ich nie) sagt man oft nach einem schönen oder schlimmen Erlebnis.",
+   "ex": "I'll never forget that evening.",
+   "exde": "Diesen Abend werde ich nie vergessen.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "en-remind",
+   "text": "remind",
+   "de": "erinnern (an)",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-MAIND›. «remind someone of something» heisst jemanden an etwas erinnern, weil es ähnlich ist: This photo reminds me of Zurich. Auch: «remind someone to do something» (daran erinnern, etwas zu tun).",
+   "ex": "This song reminds me of my grandparents.",
+   "exde": "Dieses Lied erinnert mich an meine Grosseltern.",
+   "emoji": "🔔"
+  },
+  {
+   "id": "en-realize",
+   "text": "realize",
+   "de": "merken, erkennen, begreifen",
+   "type": "Verb",
+   "note": "Aussprache: ‹RI-e-lais›. Achtung, falscher Freund: «realize» heisst nicht «realisieren» (verwirklichen), sondern «merken, plötzlich begreifen». Britisch schreibt man «realise».",
+   "ex": "I realized that I had lost my key.",
+   "exde": "Ich merkte, dass ich meinen Schlüssel verloren hatte.",
+   "emoji": "💡"
+  },
+  {
+   "id": "en-miss",
+   "text": "miss",
+   "de": "vermissen; verpassen",
+   "type": "Verb",
+   "note": "Aussprache: ‹mis›. Zwei Bedeutungen: Menschen oder Orte vermissen (I miss my family) und etwas verpassen (miss the bus). Der Zusammenhang zeigt, was gemeint ist.",
+   "ex": "I missed my bus this morning.",
+   "exde": "Ich habe heute Morgen meinen Bus verpasst.",
+   "emoji": "🚌"
+  },
+  {
+   "id": "en-laugh",
+   "text": "laugh",
+   "de": "lachen",
+   "type": "Verb",
+   "note": "Aussprache: ‹läf›, das «gh» spricht man wie «f». «laugh at» heisst über etwas lachen. Ein Lächeln ist «smile», lautes Lachen «laugh».",
+   "ex": "We laughed so much!",
+   "exde": "Wir haben so viel gelacht!",
+   "emoji": "😂"
+  },
+  {
+   "id": "en-photo-album",
+   "text": "photo album",
+   "de": "das Fotoalbum",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FOU-tou-äl-bem›. Mehrzahl: photo albums. Fotos zeigt man in einem «album», auf dem Handy in der «photo gallery».",
+   "ex": "Mrs. Miller found her old photo album.",
+   "exde": "Mrs. Miller hat ihr altes Fotoalbum gefunden.",
+   "emoji": "📖",
+   "photoHint": "open photo album with old photographs"
+  },
+  {
+   "id": "en-at-first",
+   "text": "at first",
+   "de": "zuerst, am Anfang",
+   "type": "Wendung",
+   "note": "Aussprache: ‹ät-FÖRST›. «at first» steht am Anfang einer Geschichte und deutet an, dass es später anders wurde: At first I was shy, but then … Nicht verwechseln mit «first» (als Erstes, zuerst in einer Reihenfolge).",
+   "ex": "At first, I thought he was boring.",
+   "exde": "Zuerst fand ich ihn langweilig.",
+   "emoji": "🥇"
+  },
+  {
+   "id": "en-finally",
+   "text": "finally",
+   "de": "endlich, schliesslich",
+   "type": "Adverb",
+   "note": "Aussprache: ‹FAI-ne-li›. «finally» sagt, dass etwas nach langem Warten passiert ist: Finally, the bus came. Es steht oft am Satzanfang, mit Komma.",
+   "ex": "Finally, the landlord arrived.",
+   "exde": "Endlich kam der Vermieter.",
+   "emoji": "🏁"
+  },
+  {
+   "id": "en-in-the-end",
+   "text": "in the end",
+   "de": "am Ende, schliesslich",
+   "type": "Wendung",
+   "note": "Aussprache: ‹in-dhi-END›. Das Ergebnis nach einer Entwicklung: In the end, everything was fine. Nicht mit «at the end of» verwechseln: at the end of the day (am Ende des Tages).",
+   "ex": "In the end, everything was fine.",
+   "exde": "Am Ende war alles gut.",
+   "emoji": "🎬"
+  },
+  {
+   "id": "en-afterwards",
+   "text": "afterwards",
+   "de": "danach, nachher",
+   "type": "Adverb",
+   "note": "Aussprache: ‹ÄF-ter-werds›. «afterwards» braucht kein Objekt: We had dinner, and afterwards we walked home. Mit Objekt sagst du «after»: after dinner. Amerikaner sagen oft «afterward».",
+   "ex": "Afterwards, we walked along the lake.",
+   "exde": "Danach sind wir dem See entlang spaziert.",
+   "emoji": "➡️"
+  },
+  {
+   "id": "en-lose",
+   "text": "lose",
+   "de": "verlieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹lus›. Formen: lose, lost, lost. Achtung bei der Schreibung: «lose» (verlieren) hat ein o, «loose» (locker) zwei. Auch ein Spiel verlieren: lose a game.",
+   "ex": "I lost my key on the first day.",
+   "exde": "Ich habe am ersten Tag meinen Schlüssel verloren.",
+   "emoji": "🔑"
+  }
+ ],
+ "grammar": "<h2>Past perfect: had + Partizip</h2>\n<p>Wenn du in der Vergangenheit erzählst und etwas war <b>schon vorher</b> passiert, brauchst du das <b>past perfect</b>. Du bildest es mit <b>had</b> + <b>past participle</b>. Es ist die «Vorvergangenheit», im Deutschen das Plusquamperfekt («ich hatte verloren»).</p>\n<table><tr><th>Satzart</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Aussage</td><td>I <b>had lost</b> my key.</td><td>Ich hatte meinen Schlüssel verloren.</td></tr>\n<tr><td>Verneinung</td><td>She <b>hadn't seen</b> the photo before.</td><td>Sie hatte das Foto vorher nicht gesehen.</td></tr>\n<tr><td>Frage</td><td><b>Had</b> the landlord <b>left</b>?</td><td>War der Vermieter schon gegangen?</td></tr>\n<tr><td>Kurzantwort</td><td>Yes, he <b>had</b>. / No, he <b>hadn't</b>.</td><td>Ja. / Nein.</td></tr></table>\n<p>Der Vergleich zeigt den Unterschied: «When I arrived, the landlord <b>left</b>» (Er ging, als ich kam) gegen «When I arrived, the landlord <b>had left</b>» (Er war schon weg). Das past perfect passt oft zu <b>already</b>, <b>just</b>, <b>never</b>, <b>before</b> und <b>by the time</b>. «had» ist für alle Personen gleich, die Kurzform ist <b>'d</b> («I'd lost»). Beachte: Du brauchst das past perfect nur, wenn die Reihenfolge wichtig ist. Folgen die Ereignisse einfach aufeinander, genügt das past simple: «I arrived, and then the landlord came.»</p>\n<h2>used to und would: wie es früher war</h2>\n<p>Für Gewohnheiten und Zustände, die vorbei sind, sagst du <b>used to</b> + Grundform. Für <b>wiederkehrende Handlungen</b> geht auch <b>would</b> + Grundform, meist wenn schon klar ist, dass du von früher sprichst.</p>\n<table><tr><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>used to</td><td>We <b>used to</b> walk along the lake.</td><td>Wir sind früher am See spaziert.</td></tr>\n<tr><td>used to (Zustand)</td><td>I <b>used to</b> be very shy.</td><td>Ich war früher sehr schüchtern.</td></tr>\n<tr><td>would (Handlung)</td><td>We <b>would</b> talk for hours.</td><td>Wir haben dann stundenlang geredet.</td></tr>\n<tr><td>Verneinung</td><td>I <b>didn't use to</b> like fish.</td><td>Früher mochte ich keinen Fisch.</td></tr>\n<tr><td>Frage</td><td><b>Did</b> you <b>use to</b> live there?</td><td>Hast du früher dort gewohnt?</td></tr></table>\n<p><b>would</b> geht nur bei Handlungen, die sich wiederholt haben: «We would swim every summer.» Bei Zuständen (be, have, like, know, live) sagst du <b>used to</b>: «I used to be shy» (nicht «I would be shy»). In der Verneinung und in der Frage nach «did» schreibst du <b>use to</b> ohne -d. Etwas, das nur einmal passiert ist, sagst du im past simple: «We went to Seattle in May.»</p>\n<h2>Wörter zum Erzählen</h2>\n<p>Mit diesen Wörtern bringst du Ordnung in eine Geschichte.</p>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th></tr>\n<tr><td><b>at first</b></td><td>zuerst, anfangs</td><td><b>At first</b>, I was shy.</td></tr>\n<tr><td><b>then / after that</b></td><td>dann, danach</td><td><b>Then</b> we went home.</td></tr>\n<tr><td><b>suddenly</b></td><td>plötzlich</td><td><b>Suddenly</b>, the lights went out.</td></tr>\n<tr><td><b>afterwards / later</b></td><td>danach, später</td><td>We had dinner, and <b>afterwards</b> we walked.</td></tr>\n<tr><td><b>finally</b></td><td>endlich (nach Warten)</td><td><b>Finally</b>, the bus came.</td></tr>\n<tr><td><b>in the end</b></td><td>am Ende, schliesslich</td><td><b>In the end</b>, everything was fine.</td></tr></table>\n<p>«At first» und «in the end» passen gut zusammen: <b>At first</b> I didn't like it, but <b>in the end</b> I loved it.</p>",
+ "tags": {
+  "en-b1-past-perfect": [
+   "Past perfect",
+   "had + Partizip für das, was schon vorher passiert war: When I arrived, he had already left. Nicht «has» und nicht «did»."
+  ],
+  "en-b1-used-would": [
+   "used to und would",
+   "used to für Gewohnheiten und Zustände von früher, would nur für wiederholte Handlungen. Bei Zuständen: used to be, nicht would be. Verneinung/Frage: didn't use to."
+  ],
+  "en-b1-story-words": [
+   "Wörter zum Erzählen",
+   "at first, then, suddenly, afterwards, finally, in the end bringen Ordnung in eine Geschichte. at first ≠ first, in the end ≠ at the end of."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-photo-album"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "photo album",
+   "opts": [
+    "en-photo-album",
+    "en-gift",
+    "en-card",
+    "en-cake"
+   ],
+   "a": 0,
+   "explain": "«photo album» ist das Fotoalbum, gesprochen ‹FOU-tou-äl-bem›. «gift» ist das Geschenk, «card» die Karte, «cake» der Kuchen."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-past-perfect",
+   "words": [
+    "en-lose"
+   ],
+   "q": "Du kommst zum Bahnhof, und der Zug ist schon weg. Welcher Satz passt?",
+   "opts": [
+    "When I arrived, the train had already left.",
+    "When I arrived, the train has already left.",
+    "When I arrived, the train was already leaving."
+   ],
+   "optsDe": [
+    "Als ich ankam, war der Zug schon abgefahren.",
+    "Als ich ankam, ist der Zug schon abgefahren.",
+    "Als ich ankam, fuhr der Zug gerade ab."
+   ],
+   "a": 0,
+   "explain": "Der Zug war schon vor deiner Ankunft abgefahren: die frühere Handlung steht im past perfect (had left). «has left» gehört zur Gegenwart, «was leaving» hiesse, er fuhr gerade ab."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-remember",
+    "en-forget",
+    "en-miss",
+    "en-laugh",
+    "en-realize"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "remember",
+     "sich erinnern"
+    ],
+    [
+     "forget",
+     "vergessen"
+    ],
+    [
+     "miss",
+     "vermissen"
+    ],
+    [
+     "laugh",
+     "lachen"
+    ],
+    [
+     "realize",
+     "merken, erkennen"
+    ]
+   ],
+   "explain": "remember = sich erinnern, forget = vergessen, miss = vermissen (oder verpassen), laugh = lachen, realize = merken (nicht «realisieren»!)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-past-perfect",
+   "words": [
+    "en-lose",
+    "en-realize"
+   ],
+   "q": "Ergänze:",
+   "before": "When Pietro got home, he realized that he",
+   "after": "lost his key.",
+   "de": "Als Pietro nach Hause kam, merkte er, dass er seinen Schlüssel verloren hatte.",
+   "answers": [
+    "had"
+   ],
+   "wrongs": {
+    "has": "«has» gehört zum present perfect. Der Verlust war schon vor dem Merken passiert: past perfect mit «had».",
+    "have": "«have» gehört zum present perfect. Für die frühere Handlung in der Vergangenheit brauchst du «had».",
+    "did": "«did» braucht die Grundform (did lose). Mit «lost» brauchst du «had» (past perfect).",
+    "was": "«was lost» heisst «war verloren» und passt nicht zu «his key». Hier braucht es «had lost»."
+   },
+   "explain": "Zuerst hat er den Schlüssel verloren, dann hat er es gemerkt. Die frühere Handlung steht im past perfect: had lost."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-used-would",
+   "words": [
+    "en-remember"
+   ],
+   "q": "Ergänze:",
+   "before": "We",
+   "after": "walk along the lake every Sunday.",
+   "de": "Wir sind früher jeden Sonntag am See spaziert.",
+   "answers": [
+    "used to",
+    "would"
+   ],
+   "wrongs": {
+    "use to": "In einer Aussage heisst es «used to» mit -d. «use to» schreibt man nur nach «did» (Frage, Verneinung).",
+    "used": "Nach «used» fehlt das «to»: used to walk.",
+    "would to": "«would» steht ohne «to»: would walk. Mit «to» brauchst du «used to»."
+   },
+   "explain": "«used to» + Grundform: eine Gewohnheit von früher. In einer Aussage mit «-d», nach «did» ohne. Auch «would» passt, weil das Spazieren sich wiederholt hat."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-used-would",
+   "words": [
+    "en-laugh"
+   ],
+   "q": "Ergänze:",
+   "before": "Every summer, my grandparents and I",
+   "after": "swim in the lake until it got dark.",
+   "de": "Jeden Sommer sind meine Grosseltern und ich im See geschwommen, bis es dunkel wurde.",
+   "answers": [
+    "would",
+    "used to"
+   ],
+   "wrongs": {
+    "will": "«will» ist die Zukunft. Für wiederkehrende Handlungen von früher: would oder used to.",
+    "did": "«did swim» wäre ein einzelner Vorgang in der Vergangenheit. Für Gewohnheiten von früher: would oder used to.",
+    "had": "«had» wäre past perfect und bräuchte «swum». Für Gewohnheiten von früher: would oder used to.",
+    "use to": "In einer Aussage heisst es «used to» mit -d."
+   },
+   "explain": "Eine Handlung, die sich jeden Sommer wiederholt hat: «would» oder «used to» + Grundform."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-past-perfect",
+   "words": [],
+   "q": "Bilde den Satz: «Ich war vorher noch nie in Chicago gewesen.»",
+   "tokens": [
+    "I",
+    "had",
+    "never",
+    "been",
+    "to",
+    "Chicago",
+    "before.",
+    "have"
+   ],
+   "answers": [
+    "I had never been to Chicago before."
+   ],
+   "de": "Ich war vorher noch nie in Chicago gewesen.",
+   "explain": "Past perfect: had + Partizip. «never» steht zwischen «had» und dem Partizip «been»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-story-words",
+   "words": [
+    "en-finally"
+   ],
+   "q": "Bilde den Satz: «Endlich kam der Bus, und wir fuhren nach Hause.»",
+   "tokens": [
+    "Finally,",
+    "the",
+    "bus",
+    "came,",
+    "and",
+    "we",
+    "went",
+    "home.",
+    "goes"
+   ],
+   "answers": [
+    "Finally, the bus came, and we went home."
+   ],
+   "de": "Endlich kam der Bus, und wir fuhren nach Hause.",
+   "explain": "«finally» steht am Satzanfang mit Komma. Beide Verben stehen im past simple: came, went."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-past-perfect",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Als ich nach Hause kam, hatte Emma schon gegessen.",
+   "answers": [
+    "When I got home, Emma had already eaten.",
+    "When I came home, Emma had already eaten.",
+    "When I arrived home, Emma had already eaten.",
+    "Emma had already eaten when I got home.",
+    "Emma had already eaten when I came home.",
+    "Emma had already eaten when I arrived home."
+   ],
+   "wrongs": {
+    "when i got home emma has already eaten": "Die frühere Handlung braucht das past perfect: had eaten, nicht «has eaten».",
+    "when i got home emma had already ate": "Nach «had» steht das Partizip: eaten, nicht «ate».",
+    "when i got home emma had already eat": "Nach «had» steht das Partizip: eaten, nicht «eat»."
+   },
+   "explain": "Emma hat zuerst gegessen, dann kam Pietro: past perfect (had eaten) für die frühere Handlung, past simple (got home) für die spätere."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-used-would",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Früher sind wir jeden Sommer an den See gefahren.",
+   "answers": [
+    "We used to go to the lake every summer.",
+    "We would go to the lake every summer.",
+    "Every summer we used to go to the lake.",
+    "Every summer we would go to the lake.",
+    "We used to drive to the lake every summer.",
+    "We would drive to the lake every summer."
+   ],
+   "wrongs": {
+    "we use to go to the lake every summer": "In einer Aussage heisst es «used to» mit -d.",
+    "we used to going to the lake every summer": "Nach «used to» (früher) steht die Grundform: used to go.",
+    "we were going to the lake every summer": "«were going» wäre past continuous (gerade am Fahren). Für «früher regelmässig» brauchst du «used to» oder «would»."
+   },
+   "explain": "Wiederholte Handlungen in der Vergangenheit: «used to go» oder «would go». Nach «used to» steht die Grundform."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-remind",
+    "en-memory"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "This photo reminds me of a happy memory.",
+   "answers": [
+    "Dieses Foto erinnert mich an eine schöne Erinnerung.",
+    "Dieses Foto erinnert mich an eine glückliche Erinnerung.",
+    "Dieses Foto erinnert mich an eine fröhliche Erinnerung.",
+    "Dieses Foto erinnert mich an eine tolle Erinnerung.",
+    "Dieses Bild erinnert mich an eine schöne Erinnerung.",
+    "Dieses Bild erinnert mich an eine glückliche Erinnerung.",
+    "Dieses Bild erinnert mich an eine fröhliche Erinnerung."
+   ],
+   "toDe": true,
+   "explain": "«remind someone of something» heisst jemanden an etwas erinnern, «memory» ist die Erinnerung."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-past-perfect",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "He had just arrived.",
+   "opts": [
+    "He had just arrived.",
+    "He has just arrived.",
+    "He had just left."
+   ],
+   "optsDe": [
+    "Er war gerade angekommen.",
+    "Er ist gerade angekommen.",
+    "Er war gerade gegangen."
+   ],
+   "a": 0,
+   "explain": "Du hast «had just arrived» gehört: past perfect, er war gerade angekommen. «has» wäre present perfect, und «left» heisst «gegangen»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-at-first",
+    "en-in-the-end",
+    "en-afterwards"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "At first, I didn't like it, but in the end I loved it.",
+   "opts": [
+    "At first, I didn't like it, but in the end I loved it.",
+    "At first, I loved it, but in the end I didn't like it.",
+    "At first, I didn't like it, but afterwards I forgot it."
+   ],
+   "optsDe": [
+    "Zuerst mochte ich es nicht, aber am Ende habe ich es geliebt.",
+    "Zuerst habe ich es geliebt, aber am Ende mochte ich es nicht.",
+    "Zuerst mochte ich es nicht, aber danach habe ich es vergessen."
+   ],
+   "a": 0,
+   "explain": "«at first … but in the end»: Zuerst mochtest du es nicht, am Ende hast du es geliebt. Die Reihenfolge der Gefühle ist der Schlüssel."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-past-perfect",
+   "words": [
+    "en-remember",
+    "en-lose"
+   ],
+   "q": "Mrs. Miller fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "Do you remember your first day in Chicago?",
+     "de": "Erinnern Sie sich an Ihren ersten Tag in Chicago?"
+    }
+   ],
+   "opts": [
+    "Of course! I had lost my key, so I waited outside for an hour.",
+    "Of course! I had lose my key, so I waited outside for an hour.",
+    "Of course! I have lost my key last week, so I waited outside."
+   ],
+   "optsDe": [
+    "Natürlich! Ich hatte meinen Schlüssel verloren und habe deshalb eine Stunde draussen gewartet.",
+    "Natürlich! Ich hatte meinen Schlüssel verloren und habe deshalb eine Stunde draussen gewartet.",
+    "Natürlich! Ich habe letzte Woche meinen Schlüssel verloren und habe draussen gewartet."
+   ],
+   "a": 0,
+   "explain": "Nach «had» steht das Partizip: lost, nicht «lose». «have lost … last week» mischt das present perfect mit einer genauen Zeit."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-past-perfect",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "When",
+    "we",
+    "arrived,",
+    "the",
+    "movie",
+    "has",
+    "already",
+    "started."
+   ],
+   "a": 5,
+   "fix": "had",
+   "de": "Als wir ankamen, hatte der Film schon angefangen.",
+   "explain": "Der Film hatte schon angefangen, bevor wir ankamen: past perfect mit «had started», nicht «has started»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-used-would",
+   "words": [],
+   "q": "Welcher Satz geht nicht?",
+   "opts": [
+    "I would be very shy as a child.",
+    "We would walk along the lake every Sunday.",
+    "He would buy me a toy every summer."
+   ],
+   "optsDe": [
+    "Als Kind war ich sehr schüchtern.",
+    "Wir sind jeden Sonntag am See spaziert.",
+    "Er hat mir jeden Sommer ein Spielzeug gekauft."
+   ],
+   "a": 0,
+   "explain": "«be shy» ist ein Zustand, und für Zustände brauchst du «used to»: I used to be very shy. «would» geht nur bei Handlungen, die sich wiederholt haben (walk, buy)."
+  }
+ ]
+}

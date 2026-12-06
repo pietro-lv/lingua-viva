@@ -1,0 +1,603 @@
+{
+ "id": "en-b1-01",
+ "lang": "en",
+ "level": "B1",
+ "nr": 1,
+ "title": "Experiences",
+ "de": "Von Erfahrungen berichten",
+ "minutes": 13,
+ "can": [
+  "Kann über Erfahrungen berichten und mit «Have you ever …?» fragen, was jemand schon erlebt hat.",
+  "Kann mit «already», «yet», «just» und «never» sagen, was schon, noch nicht oder gerade passiert ist.",
+  "Kann das present perfect und das past simple unterscheiden und Einzelheiten einer Erfahrung erzählen."
+ ],
+ "goal": "Du kannst von deinen Erfahrungen erzählen, danach fragen und sagen, was du schon, noch nicht oder gerade getan hast.",
+ "intro": "Emma fragt Pietro im Büro in Chicago, was er in der Stadt schon erlebt hat. Dabei planen die beiden einen gemeinsamen Abend.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, you've been in Chicago for a while now. Have you tried deep-dish pizza yet?",
+   "de": "Pietro, du bist jetzt schon eine Weile in Chicago. Hast du schon Deep-Dish-Pizza probiert?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I have! I've already eaten it twice. The first time, I ate too much, and I couldn't move afterwards.",
+   "de": "Ja! Ich habe sie schon zweimal gegessen. Beim ersten Mal habe ich zu viel gegessen und konnte mich danach nicht mehr bewegen."
+  },
+  {
+   "who": "Emma",
+   "text": "Ha! Have you ever been to the top of the Willis Tower?",
+   "de": "Ha! Warst du schon einmal ganz oben im Willis Tower?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I went up last Sunday. I stood on the glass floor, and the view was amazing.",
+   "de": "Ja, ich bin letzten Sonntag hinaufgefahren. Ich stand auf dem Glasboden, und die Aussicht war fantastisch."
+  },
+  {
+   "who": "Emma",
+   "text": "I've only been there once. I was so scared that I didn't look down!",
+   "de": "Ich war erst einmal dort. Ich hatte so viel Angst, dass ich nicht nach unten geschaut habe!"
+  },
+  {
+   "who": "Pietro",
+   "text": "I was scared, too. Have you ever been to a jazz club?",
+   "de": "Ich hatte auch Angst. Warst du schon einmal in einem Jazzclub?"
+  },
+  {
+   "who": "Emma",
+   "text": "No, I've never been to one. Have you?",
+   "de": "Nein, ich war noch nie in einem. Und du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, not yet. But Mrs. Miller has just told me about a small club near her house.",
+   "de": "Nein, noch nicht. Aber Mrs. Miller hat mir gerade von einem kleinen Club in der Nähe ihres Hauses erzählt."
+  },
+  {
+   "who": "Emma",
+   "text": "So far you've done a lot! Have you made any mistakes?",
+   "de": "Bisher hast du schon viel gemacht! Hast du auch Fehler gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Of course. Last week I took the wrong train and went to the wrong part of the city.",
+   "de": "Natürlich. Letzte Woche habe ich den falschen Zug genommen und bin in den falschen Stadtteil gefahren."
+  },
+  {
+   "who": "Emma",
+   "text": "That's part of the adventure! Let's go to the jazz club together on Friday.",
+   "de": "Das gehört zum Abenteuer! Gehen wir am Freitag zusammen in den Jazzclub."
+  },
+  {
+   "who": "Pietro",
+   "text": "Great idea! Then we can both try it for the first time.",
+   "de": "Gute Idee! Dann können wir es beide zum ersten Mal ausprobieren."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-try",
+   "text": "try",
+   "de": "probieren, versuchen",
+   "type": "Verb",
+   "note": "Aussprache: ‹trai›. «try» heisst Essen probieren oder etwas versuchen. Das Partizip heisst «tried» (‹traid›). Eine typische Chicago-Spezialität ist die «deep-dish pizza», eine sehr hohe Pizza aus der Form.",
+   "ex": "Have you tried deep-dish pizza?",
+   "exde": "Hast du schon Deep-Dish-Pizza probiert?",
+   "emoji": "😋"
+  },
+  {
+   "id": "en-ever",
+   "text": "ever",
+   "de": "jemals, schon einmal",
+   "type": "Adverb",
+   "note": "Aussprache: ‹EW-er›. «ever» steht fast nur in Fragen und Verneinungen und fragt nach der Lebenserfahrung: Have you ever …? (Hast du schon einmal …?). In Aussagen sagst du «never».",
+   "ex": "Have you ever been to a jazz club?",
+   "exde": "Warst du schon einmal in einem Jazzclub?",
+   "emoji": "❓"
+  },
+  {
+   "id": "en-never",
+   "text": "never",
+   "de": "nie, noch nie",
+   "type": "Adverb",
+   "note": "Aussprache: ‹NEW-er›. «never» ist schon verneinend, deshalb kommt kein «not» dazu: I've never tried it (nicht «I haven't never»). Es steht zwischen «have» und dem Partizip.",
+   "ex": "I've never been to a jazz club.",
+   "exde": "Ich war noch nie in einem Jazzclub.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "en-already",
+   "text": "already",
+   "de": "schon, bereits",
+   "type": "Adverb",
+   "note": "Aussprache: ‹ol-RE-di›. «already» steht in Aussagen, meist zwischen «have» und dem Partizip: I've already eaten. Es drückt aus, dass etwas früher fertig war, als man dachte.",
+   "ex": "I've already eaten it twice.",
+   "exde": "Ich habe sie schon zweimal gegessen.",
+   "emoji": "✅"
+  },
+  {
+   "id": "en-yet",
+   "text": "yet",
+   "de": "schon, noch (nicht)",
+   "type": "Adverb",
+   "note": "Aussprache: ‹jet›. «yet» steht in Fragen und Verneinungen am Satzende: Have you tried it yet? – Not yet. In Verneinungen heisst es «noch nicht», in Fragen «schon».",
+   "ex": "I haven't booked a table yet.",
+   "exde": "Ich habe noch keinen Tisch reserviert.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "en-just",
+   "text": "just",
+   "de": "gerade (eben)",
+   "type": "Adverb",
+   "note": "Aussprache: ‹dschast›. «just» steht zwischen «have» und dem Partizip und sagt, dass etwas vor ganz kurzer Zeit passiert ist: I've just arrived. Auch «nur» heisst «just» (just a minute).",
+   "ex": "Mrs. Miller has just called me.",
+   "exde": "Mrs. Miller hat mich gerade angerufen.",
+   "emoji": "⚡"
+  },
+  {
+   "id": "en-once",
+   "text": "once",
+   "de": "einmal",
+   "type": "Adverb",
+   "note": "Aussprache: ‹wans›, mit w am Anfang. Wie oft? once (einmal), twice (zweimal), dann three times, four times. «once» kann auch «früher einmal» heissen: I once lived in Bern.",
+   "ex": "I've been there only once.",
+   "exde": "Ich war nur einmal dort.",
+   "emoji": "1️⃣"
+  },
+  {
+   "id": "en-twice",
+   "text": "twice",
+   "de": "zweimal",
+   "type": "Adverb",
+   "note": "Aussprache: ‹twais›. Ab drei sagst du «three times», «four times». Frage dazu: How many times have you …? (Wie oft hast du …?).",
+   "ex": "We've eaten there twice.",
+   "exde": "Wir haben dort zweimal gegessen.",
+   "emoji": "2️⃣"
+  },
+  {
+   "id": "en-so-far",
+   "text": "so far",
+   "de": "bisher, bis jetzt",
+   "type": "Wendung",
+   "note": "Aussprache: ‹sou-FAR›. «so far» steht oft am Satzanfang oder am Ende und passt zum present perfect: So far, so good (Bis jetzt, so gut).",
+   "ex": "So far, I've enjoyed Chicago very much.",
+   "exde": "Bisher hat mir Chicago sehr gefallen.",
+   "emoji": "📍"
+  },
+  {
+   "id": "en-adventure",
+   "text": "adventure",
+   "de": "das Abenteuer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ed-WEN-tscher›, Betonung auf der zweiten Silbe. Achtung: Das «d» am Anfang gehört dazu. Das Adjektiv heisst «adventurous» (abenteuerlustig).",
+   "ex": "Moving to Chicago was a big adventure.",
+   "exde": "Der Umzug nach Chicago war ein grosses Abenteuer.",
+   "emoji": "🧭"
+  },
+  {
+   "id": "en-mistake",
+   "text": "mistake",
+   "de": "der Fehler, der Irrtum",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹mi-STEIK›, Betonung hinten. Man «macht» einen Fehler mit «make a mistake» (nicht «do»). Ein Fehler in einer Rechnung oder beim Schreiben heisst auch «mistake».",
+   "ex": "Everybody makes mistakes.",
+   "exde": "Jeder macht Fehler.",
+   "emoji": "❌"
+  },
+  {
+   "id": "en-view",
+   "text": "view",
+   "de": "die Aussicht, der Blick",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹wju›. «view» ist die Aussicht von einem Ort aus: a view of the lake (ein Blick auf den See). Auch «Meinung» kann «view» heissen, dazu später mehr.",
+   "ex": "The view from the tower was amazing.",
+   "exde": "Die Aussicht vom Turm war fantastisch.",
+   "emoji": "🌆",
+   "photoHint": "city skyline view from a skyscraper"
+  },
+  {
+   "id": "en-jazz-club",
+   "text": "jazz club",
+   "de": "der Jazzclub",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dschäs-klab›. In Chicago gibt es viele kleine Jazzclubs mit Livemusik. «live music» ist Musik, die vor deinen Augen gespielt wird.",
+   "ex": "Mrs. Miller knows a small jazz club.",
+   "exde": "Mrs. Miller kennt einen kleinen Jazzclub.",
+   "emoji": "🎷",
+   "photoHint": "small jazz club stage with saxophone"
+  }
+ ],
+ "grammar": "<h2>Present perfect oder past simple?</h2>\n<p>Im Deutschen sagst du fast immer das Perfekt: «Ich <b>bin</b> dort <b>gewesen</b>», «Ich <b>bin</b> gestern dort <b>gewesen</b>». Im Englischen musst du unterscheiden. Das <b>present perfect</b> (have/has + Partizip) schaut von <b>jetzt</b> zurück: Es geht um eine Erfahrung oder um etwas, das bis heute zählt, und die Zeit ist nicht genannt. Das <b>past simple</b> erzählt von einem Zeitpunkt, der vorbei ist und genannt wird.</p>\n<table><tr><th>Zeitform</th><th>Wann?</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>present perfect</td><td>Erfahrung, Zeit nicht genannt; bis jetzt</td><td>I <b>have been</b> to the tower. / <b>Have</b> you <b>tried</b> it?</td><td>Ich war schon auf dem Turm. / Hast du es probiert?</td></tr>\n<tr><td>past simple</td><td>genaue Zeit: yesterday, last Sunday, two weeks ago, in 2019</td><td>I <b>went</b> up the tower <b>last Sunday</b>.</td><td>Ich bin letzten Sonntag hinaufgefahren.</td></tr></table>\n<p>Typisch ist der Wechsel: Du fragst mit dem present perfect («Have you ever been …?») und erzählst die Einzelheiten im past simple: «Yes, I <b>went</b> last Sunday, and the view <b>was</b> amazing.» Mit <b>When …?</b> und mit Zeitangaben wie <b>last week</b> oder <b>ago</b> steht immer das past simple: «When did you go?» Falsch ist «I have been there last Sunday».</p>\n<h2>ever, never, already, yet, just</h2>\n<p>Diese kleinen Wörter gehören zum present perfect. Sie stehen an festen Plätzen.</p>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Platz im Satz</th><th>Beispiel</th></tr>\n<tr><td><b>ever</b></td><td>jemals</td><td>Frage: vor dem Partizip</td><td>Have you <b>ever</b> been to a jazz club?</td></tr>\n<tr><td><b>never</b></td><td>nie, noch nie</td><td>vor dem Partizip, kein «not»</td><td>I've <b>never</b> been to one.</td></tr>\n<tr><td><b>already</b></td><td>schon (früher als gedacht)</td><td>Aussage: vor dem Partizip (oder am Ende)</td><td>I've <b>already</b> eaten it twice.</td></tr>\n<tr><td><b>yet</b></td><td>schon (Frage), noch nicht (Verneinung)</td><td>am Ende</td><td>Have you tried it <b>yet</b>? / I haven't tried it <b>yet</b>.</td></tr>\n<tr><td><b>just</b></td><td>gerade eben</td><td>vor dem Partizip</td><td>Mrs. Miller has <b>just</b> called.</td></tr></table>\n<p>Die Kurzantwort «Not yet.» (Noch nicht.) brauchst du oft. Im amerikanischen Alltag hörst du auch das past simple mit diesen Wörtern («Did you eat yet?», «I already ate»). Das gilt als richtig, in diesem Kurs üben wir aber die Form mit dem present perfect.</p>\n<h2>been oder gone? Und wie oft?</h2>\n<p><b>been</b> heisst: war dort und ist wieder zurück. <b>gone</b> heisst: ist hingegangen und ist noch dort. «Wie oft?» sagst du mit <b>once</b> (einmal), <b>twice</b> (zweimal), <b>three times</b> (dreimal) und fragst <b>How many times</b> have you …? Bei unregelmässigen Verben brauchst du das Partizip:</p>\n<table><tr><th>Grundform</th><th>Partizip</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>be</td><td><b>been</b></td><td>I've <b>been</b> to Seattle.</td><td>Ich war in Seattle.</td></tr>\n<tr><td>go</td><td><b>gone</b></td><td>Emma has <b>gone</b> home.</td><td>Emma ist nach Hause gegangen (und noch dort).</td></tr>\n<tr><td>eat</td><td><b>eaten</b></td><td>I've <b>eaten</b> it twice.</td><td>Ich habe es zweimal gegessen.</td></tr>\n<tr><td>take</td><td><b>taken</b></td><td>I've <b>taken</b> many photos.</td><td>Ich habe viele Fotos gemacht.</td></tr>\n<tr><td>do</td><td><b>done</b></td><td>We've <b>done</b> a lot.</td><td>Wir haben viel gemacht.</td></tr>\n<tr><td>see</td><td><b>seen</b></td><td>I've <b>seen</b> that movie.</td><td>Ich habe diesen Film gesehen.</td></tr></table>\n<p><b>So far</b> (bisher) sagt, dass die Zeit bis jetzt gemeint ist: «So far, I've made only one mistake.»</p>",
+ "tags": {
+  "en-b1-perfect-or-past": [
+   "Present perfect oder past simple",
+   "Zeit nicht genannt oder bis jetzt: present perfect (Have you ever …?). Genaue Zeit (last Sunday, ago, When …?): past simple."
+  ],
+  "en-b1-ever-never": [
+   "ever, never, already, yet, just",
+   "ever in Fragen, never ohne «not», already in Aussagen, yet am Ende (Frage/Verneinung), just = gerade eben. Alle vor dem Partizip ausser yet."
+  ],
+  "en-b1-participles": [
+   "been, gone, Partizipien",
+   "been = war und ist zurück, gone = ist noch dort. Partizipien: eaten, taken, done, seen, gone, been. Nicht «I have saw»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-view"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "view",
+   "opts": [
+    "en-view",
+    "en-lake",
+    "en-museum",
+    "en-beach"
+   ],
+   "a": 0,
+   "explain": "«view» ist die Aussicht, gesprochen ‹wju›. «lake» ist der See, «museum» das Museum, «beach» der Strand."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-perfect-or-past",
+   "words": [
+    "en-jazz-club"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "I went to the jazz club last night.",
+    "I have been to the jazz club last night.",
+    "I have went to the jazz club last night."
+   ],
+   "optsDe": [
+    "Ich war gestern Abend im Jazzclub.",
+    "Ich war gestern Abend im Jazzclub.",
+    "Ich war gestern Abend im Jazzclub."
+   ],
+   "a": 0,
+   "explain": "Mit «last night» (genaue Zeit) brauchst du das past simple: I went. «have been» passt nur ohne genaue Zeit, und «have went» gibt es nicht (Partizip: gone)."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-try",
+    "en-adventure",
+    "en-mistake",
+    "en-once",
+    "en-so-far"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "try",
+     "probieren"
+    ],
+    [
+     "adventure",
+     "das Abenteuer"
+    ],
+    [
+     "mistake",
+     "der Fehler"
+    ],
+    [
+     "once",
+     "einmal"
+    ],
+    [
+     "so far",
+     "bisher"
+    ]
+   ],
+   "explain": "try = probieren, adventure = Abenteuer, mistake = Fehler, once = einmal, so far = bisher."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-ever"
+   ],
+   "q": "Ergänze:",
+   "before": "Have you",
+   "after": "been to a jazz club?",
+   "de": "Warst du schon einmal in einem Jazzclub?",
+   "answers": [
+    "ever"
+   ],
+   "wrongs": {
+    "never": "«never» heisst «nie» und ist schon verneinend. In einer Frage nach der Erfahrung brauchst du «ever» (jemals).",
+    "yet": "«yet» steht am Ende der Frage: Have you been to a jazz club yet? Hier suchen wir das Wort vor «been».",
+    "just": "«just» heisst «gerade eben». Die Frage will aber wissen, ob du irgendwann einmal dort warst: «ever»."
+   },
+   "explain": "In Fragen nach einer Erfahrung steht «ever» (jemals) vor dem Partizip: Have you ever been …?"
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-yet"
+   ],
+   "q": "Ergänze:",
+   "before": "I haven't tried deep-dish pizza",
+   "after": ".",
+   "de": "Ich habe noch keine Deep-Dish-Pizza probiert.",
+   "answers": [
+    "yet"
+   ],
+   "wrongs": {
+    "already": "«already» heisst «schon» und steht in Aussagen. Für «noch nicht» brauchst du «yet» am Satzende.",
+    "ever": "«ever» heisst «jemals» und steht in Fragen. Für «noch nicht» brauchst du «yet».",
+    "never": "«never» ist schon verneinend: I've never tried it. Nach «haven't» steht «yet»."
+   },
+   "explain": "«noch nicht» heisst «not yet». «yet» steht in Verneinungen und Fragen am Ende des Satzes."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-just"
+   ],
+   "q": "Ergänze:",
+   "before": "Mrs. Miller has",
+   "after": "told me about a jazz club.",
+   "de": "Mrs. Miller hat mir gerade von einem Jazzclub erzählt.",
+   "answers": [
+    "just"
+   ],
+   "wrongs": {
+    "already": "«already» heisst «schon». Der Satz sagt aber «gerade eben»: just.",
+    "yet": "«yet» steht am Satzende und passt in Fragen oder Verneinungen, nicht hier.",
+    "never": "«never» heisst «nie». Der Satz sagt, dass sie es gerade eben getan hat: just.",
+    "ever": "«ever» heisst «jemals» und steht in Fragen. Für «gerade eben» brauchst du «just»."
+   },
+   "explain": "«just» zwischen «has» und dem Partizip heisst «gerade eben»: has just told."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-never",
+    "en-jazz-club"
+   ],
+   "q": "Bilde den Satz: «Ich war noch nie in einem Jazzclub.»",
+   "tokens": [
+    "I've",
+    "never",
+    "been",
+    "to",
+    "a",
+    "jazz",
+    "club.",
+    "ever"
+   ],
+   "answers": [
+    "I've never been to a jazz club."
+   ],
+   "de": "Ich war noch nie in einem Jazzclub.",
+   "explain": "«never» steht zwischen «I've» und dem Partizip «been». «never» ist schon verneinend, ein zusätzliches «not» wäre falsch."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-already",
+    "en-twice"
+   ],
+   "q": "Bilde den Satz: «Emma war schon zweimal auf dem Turm.»",
+   "tokens": [
+    "Emma",
+    "has",
+    "already",
+    "been",
+    "to",
+    "the",
+    "tower",
+    "twice.",
+    "have"
+   ],
+   "answers": [
+    "Emma has already been to the tower twice.",
+    "Emma has been to the tower twice already."
+   ],
+   "de": "Emma war schon zweimal auf dem Turm.",
+   "explain": "«already» steht meist zwischen «has» und dem Partizip, kann aber auch am Ende stehen. Zu «Emma» (3. Person) gehört «has», nicht «have»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-perfect-or-past",
+   "words": [
+    "en-ever",
+    "en-jazz-club"
+   ],
+   "q": "Übersetze:",
+   "de": "Bist du schon einmal in einem Jazzclub gewesen?",
+   "answers": [
+    "Have you ever been to a jazz club?",
+    "Have you ever been in a jazz club?"
+   ],
+   "wrongs": {
+    "have you ever be to a jazz club": "Nach «have» steht das Partizip: been, nicht «be».",
+    "are you ever been to a jazz club": "Das present perfect bildest du mit «have», nicht mit «are»: Have you ever been …?",
+    "did you ever been to a jazz club": "Nach «did» steht die Grundform, und für diese Erfahrungsfrage nimmst du das present perfect: Have you ever been …?"
+   },
+   "explain": "Eine Frage nach der Erfahrung ohne Zeitangabe verlangt das present perfect: Have you ever been to …?"
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-perfect-or-past",
+   "words": [
+    "en-view"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich war letzten Sonntag auf dem Turm.",
+   "answers": [
+    "I was at the tower last Sunday.",
+    "I was on the tower last Sunday.",
+    "I was at the top of the tower last Sunday.",
+    "I went to the tower last Sunday.",
+    "I went up the tower last Sunday.",
+    "I visited the tower last Sunday."
+   ],
+   "wrongs": {
+    "i have been at the tower last sunday": "Mit «last Sunday» (genaue Zeit) steht das past simple: I was …, nicht «I have been».",
+    "i have been to the tower last sunday": "Mit «last Sunday» (genaue Zeit) steht das past simple: I was …, nicht «I have been»."
+   },
+   "explain": "«last Sunday» ist eine genaue Zeit in der Vergangenheit. Dann brauchst du das past simple: I was / I went."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-so-far",
+    "en-mistake"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "So far, I haven't made any mistakes.",
+   "answers": [
+    "Bisher habe ich keine Fehler gemacht.",
+    "Bis jetzt habe ich keine Fehler gemacht.",
+    "Bisher habe ich noch keine Fehler gemacht.",
+    "Bis jetzt habe ich noch keine Fehler gemacht.",
+    "Ich habe bisher keine Fehler gemacht.",
+    "Ich habe bis jetzt keine Fehler gemacht.",
+    "Ich habe bisher noch keine Fehler gemacht.",
+    "Ich habe bis jetzt noch keine Fehler gemacht."
+   ],
+   "toDe": true,
+   "explain": "«so far» heisst «bisher» oder «bis jetzt», «make a mistake» einen Fehler machen."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-yet",
+    "en-already"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I haven't tried it yet.",
+   "opts": [
+    "I haven't tried it yet.",
+    "I've already tried it.",
+    "I've never tried it."
+   ],
+   "optsDe": [
+    "Ich habe es noch nicht probiert.",
+    "Ich habe es schon probiert.",
+    "Ich habe es noch nie probiert."
+   ],
+   "a": 0,
+   "explain": "Du hast «haven't … yet» gehört: noch nicht. «already» wäre «schon», «never» «nie»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-jazz-club"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I went to the jazz club last Friday.",
+   "opts": [
+    "I went to the jazz club last Friday.",
+    "I've been to the jazz club twice.",
+    "I'm going to the jazz club next Friday."
+   ],
+   "optsDe": [
+    "Ich war letzten Freitag im Jazzclub.",
+    "Ich war schon zweimal im Jazzclub.",
+    "Ich gehe nächsten Freitag in den Jazzclub."
+   ],
+   "a": 0,
+   "explain": "Du hast «went» und «last Friday» gehört: past simple mit genauer Zeit. «I've been … twice» ist present perfect, «I'm going … next Friday» die Zukunft."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-ever-never",
+   "words": [
+    "en-mistake",
+    "en-once"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Have you ever made a big mistake at work?",
+     "de": "Hast du bei der Arbeit schon einmal einen grossen Fehler gemacht?"
+    }
+   ],
+   "opts": [
+    "Yes, once. I came late to an important meeting.",
+    "Yes, I've made one last week.",
+    "No, I haven't never made one."
+   ],
+   "optsDe": [
+    "Ja, einmal. Ich bin zu einem wichtigen Meeting zu spät gekommen.",
+    "Ja, letzte Woche habe ich einen gemacht.",
+    "Nein, noch nie."
+   ],
+   "a": 0,
+   "explain": "Auf «Have you ever …?» antwortest du mit der Erfahrung und erzählst Einzelheiten im past simple. «last week» passt nicht zum present perfect, und «haven't never» ist eine doppelte Verneinung."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-participles",
+   "words": [
+    "en-already"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "have",
+    "already",
+    "saw",
+    "that",
+    "movie."
+   ],
+   "a": 3,
+   "fix": "seen",
+   "de": "Ich habe diesen Film schon gesehen.",
+   "explain": "Nach «have» steht das Partizip: seen. «saw» ist die Form des past simple."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-participles",
+   "words": [
+    "en-try"
+   ],
+   "q": "Emma ist nicht im Büro. Sie ist zum Arzt gegangen und noch dort. Welcher Satz passt?",
+   "opts": [
+    "Emma has gone to the doctor.",
+    "Emma has been to the doctor.",
+    "Emma has went to the doctor."
+   ],
+   "optsDe": [
+    "Emma ist zum Arzt gegangen (und noch dort).",
+    "Emma war beim Arzt (und ist zurück).",
+    "Emma ist zum Arzt gegangen."
+   ],
+   "a": 0,
+   "explain": "«gone» heisst: ist hingegangen und noch dort. «been» würde heissen: war dort und ist zurück. «has went» ist falsch, das Partizip von «go» ist «gone»."
+  }
+ ]
+}

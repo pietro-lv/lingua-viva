@@ -1,0 +1,601 @@
+{
+ "id": "en-a2-02",
+ "lang": "en",
+ "level": "A2",
+ "nr": 2,
+ "title": "Trips and travel",
+ "de": "Reisen, Erlebnisse",
+ "minutes": 15,
+ "can": [
+  "Kann in einfachen Sätzen über eine Reise berichten und sagen, was er gesehen, gegessen und gekauft hat.",
+  "Kann einfache Fragen zu einer vergangenen Reise stellen und beantworten.",
+  "Kann auf einer Reise einfache Wörter zu Flughafen, Hotel und Gepäck verstehen und verwenden."
+ ],
+ "goal": "Du kannst von einer Reise erzählen und Fragen dazu mit «Did you …?» stellen und beantworten.",
+ "intro": "Pietro ist von einem Wochenende in Seattle zurück nach Chicago gekommen. Im Büro fragt Emma neugierig nach, wie die Reise zu ihrem Bruder Jake war.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, you're back! Did you enjoy Seattle?",
+   "de": "Pietro, du bist zurück! Hat dir Seattle gefallen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I loved it! I went on Friday evening. The flight took four hours.",
+   "de": "Ja, es hat mir sehr gefallen! Ich bin am Freitagabend hingefahren. Der Flug hat vier Stunden gedauert."
+  },
+  {
+   "who": "Emma",
+   "text": "Did Jake meet you at the airport?",
+   "de": "Hat Jake dich am Flughafen abgeholt?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, he did. But I didn't stay with him. I stayed at a hotel.",
+   "de": "Ja, hat er. Aber ich habe nicht bei ihm übernachtet. Ich habe in einem Hotel übernachtet."
+  },
+  {
+   "who": "Emma",
+   "text": "Did you see the Space Needle?",
+   "de": "Hast du die Space Needle gesehen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Of course! I took a lot of photos. And we ate fresh fish at the market.",
+   "de": "Natürlich! Ich habe viele Fotos gemacht. Und wir haben auf dem Markt frischen Fisch gegessen."
+  },
+  {
+   "who": "Emma",
+   "text": "Did you buy something for me?",
+   "de": "Hast du etwas für mich gekauft?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes! I bought coffee for you and for Mrs. Miller.",
+   "de": "Ja! Ich habe Kaffee für dich und für Mrs. Miller gekauft."
+  },
+  {
+   "who": "Emma",
+   "text": "Did you see the mountains, too?",
+   "de": "Hast du auch die Berge gesehen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, I didn't. It rained all weekend. But I enjoyed the trip!",
+   "de": "Nein. Es hat das ganze Wochenende geregnet. Aber die Reise hat mir gefallen!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-trip",
+   "text": "trip",
+   "de": "die Reise, der Ausflug",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹trip›. Eine «trip» ist meist kurz: a trip to Seattle (ein Ausflug nach Seattle). Man sagt «have a nice trip» (gute Reise).",
+   "ex": "We took a trip to Seattle.",
+   "exde": "Wir haben eine Reise nach Seattle gemacht.",
+   "emoji": "🧳"
+  },
+  {
+   "id": "en-flight",
+   "text": "flight",
+   "de": "der Flug",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹flait›. Das «gh» spricht man nicht. Ein Flug dauert: «The flight took four hours.»",
+   "ex": "The flight took four hours.",
+   "exde": "Der Flug hat vier Stunden gedauert.",
+   "emoji": "✈️",
+   "photoHint": "airplane in the sky"
+  },
+  {
+   "id": "en-airport",
+   "text": "airport",
+   "de": "der Flughafen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ER-pohrt›. In Chicago gibt es zwei grosse Flughäfen: O'Hare und Midway.",
+   "ex": "Jake met me at the airport.",
+   "exde": "Jake hat mich am Flughafen abgeholt.",
+   "emoji": "🛫",
+   "photoHint": "airport terminal interior"
+  },
+  {
+   "id": "en-hotel",
+   "text": "hotel",
+   "de": "das Hotel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹hou-TEL›, Betonung hinten, mit h am Anfang und langem o.",
+   "ex": "We stayed at a small hotel.",
+   "exde": "Wir haben in einem kleinen Hotel übernachtet.",
+   "emoji": "🏨",
+   "photoHint": "hotel building exterior"
+  },
+  {
+   "id": "en-luggage",
+   "text": "luggage",
+   "de": "das Gepäck",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LAG-idsch›. Nicht zählbar, ohne Mehrzahl: my luggage, nicht «luggages». Auch «bags» oder amerikanisch «baggage» sind möglich.",
+   "ex": "We took our luggage to the hotel.",
+   "exde": "Wir haben unser Gepäck ins Hotel gebracht.",
+   "emoji": "🧳",
+   "photoHint": "suitcase luggage at airport"
+  },
+  {
+   "id": "en-ticket",
+   "text": "ticket",
+   "de": "das Ticket, die Fahrkarte, die Eintrittskarte",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TIK-et›. Gilt für Flug, Zug, Museum und Kino.",
+   "ex": "I bought a ticket at the airport.",
+   "exde": "Ich habe am Flughafen ein Ticket gekauft.",
+   "emoji": "🎫",
+   "photoHint": "paper plane ticket and boarding pass"
+  },
+  {
+   "id": "en-enjoy",
+   "text": "enjoy",
+   "de": "geniessen, Spass haben an",
+   "type": "Verb",
+   "note": "Aussprache: ‹in-DSCHOI›. Past: enjoyed ‹in-DSCHOID›. «Did you enjoy it?» heisst: Hat es dir gefallen? Nach «enjoy» steht immer etwas: enjoy it, enjoy the trip.",
+   "ex": "Did you enjoy the trip?",
+   "exde": "Hat dir die Reise gefallen?",
+   "emoji": "😊"
+  },
+  {
+   "id": "en-vacation",
+   "text": "vacation",
+   "de": "der Urlaub, die Ferien",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹vej-KEJ-schen›. Amerikanisch. Britisch sagt man «holiday». In den USA heisst «holiday» ein Feiertag (mehr in Lektion 9).",
+   "ex": "We went on vacation last year.",
+   "exde": "Wir sind letztes Jahr in den Urlaub gefahren.",
+   "emoji": "🏖️"
+  },
+  {
+   "id": "en-go",
+   "text": "go",
+   "de": "gehen, fahren, reisen",
+   "type": "Verb",
+   "note": "Aussprache: ‹gou›. Past: went ‹went› (unregelmässig!). «go» heisst auch fahren oder fliegen: I went to Seattle.",
+   "ex": "Pietro went to Seattle on Friday.",
+   "exde": "Pietro ist am Freitag nach Seattle gefahren.",
+   "emoji": "🚶"
+  },
+  {
+   "id": "en-buy",
+   "text": "buy",
+   "de": "kaufen",
+   "type": "Verb",
+   "note": "Aussprache: ‹bai›. Past: bought ‹boot›, mit langem o. Das «gh» spricht man nicht.",
+   "ex": "I bought coffee for Mrs. Miller.",
+   "exde": "Ich habe Kaffee für Mrs. Miller gekauft.",
+   "emoji": "🛍️"
+  },
+  {
+   "id": "en-see",
+   "text": "see",
+   "de": "sehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹sii›. Past: saw ‹soo›. «see» heisst: etwas mit den Augen wahrnehmen. Etwas absichtlich anschauen heisst «watch» oder «look at».",
+   "ex": "We saw the Space Needle.",
+   "exde": "Wir haben die Space Needle gesehen.",
+   "emoji": "👀"
+  },
+  {
+   "id": "en-take",
+   "text": "take",
+   "de": "nehmen, brauchen, bringen",
+   "type": "Verb",
+   "note": "Aussprache: ‹tejk›. Past: took ‹tuk›. Auch: take photos (Fotos machen), take a bus (einen Bus nehmen), «It took four hours» (es dauerte vier Stunden).",
+   "ex": "I took a lot of photos.",
+   "exde": "Ich habe viele Fotos gemacht.",
+   "emoji": "📸"
+  },
+  {
+   "id": "en-eat",
+   "text": "eat",
+   "de": "essen",
+   "type": "Verb",
+   "note": "Aussprache: ‹iit›. Past: ate ‹ejt› (amerikanisch). Nicht mit «eight» ‹ejt› verwechseln: es klingt genau gleich!",
+   "ex": "We ate fish at the market.",
+   "exde": "Wir haben auf dem Markt Fisch gegessen.",
+   "emoji": "🍴"
+  }
+ ],
+ "grammar": "<h2>Unregelmässige Verben im past simple</h2>\n<p>Viele wichtige Verben bekommen kein -ed. Ihre Vergangenheit ist eine eigene Form, die du als Paar lernst. Dafür ist sie für alle Personen gleich: <b>I went, you went, she went</b>.</p>\n<table><tr><th>Grundform</th><th>Past simple</th><th>Deutsch</th></tr>\n<tr><td>go</td><td>I <b>went</b> to Seattle.</td><td>Ich bin nach Seattle gefahren.</td></tr>\n<tr><td>have</td><td>We <b>had</b> a nice trip.</td><td>Wir hatten eine schöne Reise.</td></tr>\n<tr><td>see</td><td>He <b>saw</b> the lake.</td><td>Er sah den See.</td></tr>\n<tr><td>buy</td><td>I <b>bought</b> a ticket.</td><td>Ich habe ein Ticket gekauft.</td></tr>\n<tr><td>eat</td><td>We <b>ate</b> fish.</td><td>Wir haben Fisch gegessen.</td></tr>\n<tr><td>take</td><td>She <b>took</b> a photo.</td><td>Sie hat ein Foto gemacht.</td></tr></table>\n<p>Weitere, die du bald brauchst: <b>come → came</b> (kommen), <b>get → got</b> (bekommen), <b>make → made</b> (machen). Lerne sie immer im ganzen Satz.</p>\n<h2>Fragen mit did</h2>\n<p>Im past simple brauchst du für Fragen das Hilfsverb <b>did</b>. Danach steht die <b>Grundform</b>, nicht die Vergangenheit. Das «did» zeigt schon, dass es vorbei ist.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>Did</b> you <b>enjoy</b> the trip?</td><td>Hat dir die Reise gefallen?</td></tr>\n<tr><td><b>Did</b> Jake <b>meet</b> you at the airport?</td><td>Hat Jake dich am Flughafen abgeholt?</td></tr>\n<tr><td>What <b>did</b> you <b>buy</b>?</td><td>Was hast du gekauft?</td></tr>\n<tr><td>Where <b>did</b> you <b>stay</b>?</td><td>Wo hast du übernachtet?</td></tr></table>\n<p>Kurze Antworten: <b>Yes, I did.</b> (Ja.) <b>No, I didn't.</b> (Nein.) Typischer Fehler: «Did you went?» Richtig: <b>Did you go?</b></p>\n<h2>Verneinung mit didn't</h2>\n<p>Verneint wird mit <b>didn't</b> (= did not) und der <b>Grundform</b>. Bei regelmässigen und unregelmässigen Verben gleich:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I <b>didn't</b> stay with Jake.</td><td>Ich habe nicht bei Jake übernachtet.</td></tr>\n<tr><td>We <b>didn't</b> see the mountains.</td><td>Wir haben die Berge nicht gesehen.</td></tr>\n<tr><td>She <b>didn't</b> buy a ticket.</td><td>Sie hat kein Ticket gekauft.</td></tr></table>\n<p>Falsch ist «I didn't saw» oder «I didn't bought». Das Past steckt schon in «didn't», danach folgt die Grundform: <b>I didn't see</b>, <b>I didn't buy</b>.</p>",
+ "tags": {
+  "en-a2-irregular-past": [
+   "Unregelmässiges past simple",
+   "go → went, have → had, see → saw, buy → bought, eat → ate, take → took. Diese Formen lernst du als Paar; sie gelten für alle Personen."
+  ],
+  "en-a2-did-questions": [
+   "Fragen mit did",
+   "Did + Person + Grundform: Did you go? Nie «Did you went». Kurzantwort: Yes, I did. / No, I didn't."
+  ],
+  "en-a2-didnt": [
+   "Verneinung mit didn't",
+   "didn't + Grundform: I didn't see. Nie «I didn't saw»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-airport"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "airport",
+   "opts": [
+    "en-hotel",
+    "en-airport",
+    "en-restaurant",
+    "en-museum"
+   ],
+   "a": 1,
+   "explain": "«airport» ist der Flughafen, gesprochen ‹ER-pohrt›. «hotel» ist das Hotel, «restaurant» das Restaurant, «museum» das Museum."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-go"
+   ],
+   "q": "Pietro ist nach Seattle gefahren. Wie heisst «go» im past simple?",
+   "opts": [
+    "goed",
+    "went",
+    "goes"
+   ],
+   "a": 1,
+   "explain": "«go» ist unregelmässig: go → went. Ein «goed» gibt es nicht, und «goes» ist die Gegenwart für he, she, it."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-go",
+    "en-see",
+    "en-buy",
+    "en-take",
+    "en-eat"
+   ],
+   "q": "Ordne die Vergangenheitsform zu.",
+   "pairs": [
+    [
+     "went",
+     "ging, fuhr"
+    ],
+    [
+     "saw",
+     "sah"
+    ],
+    [
+     "bought",
+     "kaufte"
+    ],
+    [
+     "took",
+     "nahm"
+    ],
+    [
+     "ate",
+     "ass"
+    ]
+   ],
+   "explain": "went (go), saw (see), bought (buy), took (take), ate (eat). Alle sind unregelmässig."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-go"
+   ],
+   "q": "Ergänze:",
+   "before": "Pietro",
+   "after": "to Seattle on Friday.",
+   "de": "Pietro ist am Freitag nach Seattle gefahren.",
+   "answers": [
+    "went"
+   ],
+   "wrongs": {
+    "goed": "«go» ist unregelmässig. Die Vergangenheit heisst «went».",
+    "go": "Mit «on Friday» (vorbei) brauchst du das past simple: «went».",
+    "goes": "«goes» ist die Gegenwart (he, she, it). Für die Vergangenheit: «went».",
+    "gone": "«gone» ist eine andere Form (Partizip), die du später lernst. Das past simple heisst «went».",
+    "wented": "«went» ist schon die Vergangenheit, ohne -ed."
+   },
+   "explain": "go → went. Das past simple von go ist für alle Personen «went»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-did-questions",
+   "words": [
+    "en-see"
+   ],
+   "q": "Ergänze:",
+   "before": "Did you",
+   "after": "the Space Needle?",
+   "de": "Hast du die Space Needle gesehen?",
+   "answers": [
+    "see"
+   ],
+   "wrongs": {
+    "saw": "Nach «Did you» steht die Grundform: «see». Das «did» zeigt schon die Vergangenheit.",
+    "seen": "Nach «Did you» steht die Grundform: «see».",
+    "sees": "Nach «Did you» steht die Grundform ohne -s: «see».",
+    "seeing": "Nach «Did you» steht die Grundform: «see»."
+   },
+   "explain": "Bei einer Frage mit «did» steht die Grundform: Did you see …? Nicht «Did you saw …?». Die Vergangenheit steckt nur im «did»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-didnt",
+   "words": [
+    "en-buy",
+    "en-ticket"
+   ],
+   "q": "Ergänze:",
+   "before": "I didn't",
+   "after": "a ticket for the museum.",
+   "de": "Ich habe keine Karte für das Museum gekauft.",
+   "answers": [
+    "buy"
+   ],
+   "wrongs": {
+    "bought": "Nach «didn't» steht die Grundform: «buy». Die Vergangenheit steckt schon in «didn't».",
+    "buys": "Nach «didn't» steht die Grundform ohne -s: «buy».",
+    "buying": "Nach «didn't» steht die Grundform: «buy».",
+    "buyed": "Nach «didn't» steht die Grundform: «buy»."
+   },
+   "explain": "didn't + Grundform: I didn't buy a ticket. «bought» wäre doppelt gemeint (didn't und bought)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-did-questions",
+   "words": [
+    "en-hotel"
+   ],
+   "q": "Bilde den Satz: «Wo hast du in Seattle übernachtet?»",
+   "tokens": [
+    "Where",
+    "did",
+    "you",
+    "stay",
+    "in",
+    "Seattle?",
+    "stayed"
+   ],
+   "answers": [
+    "Where did you stay in Seattle?"
+   ],
+   "de": "Wo hast du in Seattle übernachtet?",
+   "explain": "Wh-Frage: Fragewort + did + Person + Grundform. «stayed» wäre doppelt gemeint und passt hier nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-take",
+    "en-flight"
+   ],
+   "q": "Bilde den Satz: «Der Flug hat vier Stunden gedauert.»",
+   "tokens": [
+    "The",
+    "flight",
+    "took",
+    "four",
+    "hours.",
+    "take"
+   ],
+   "answers": [
+    "The flight took four hours."
+   ],
+   "de": "Der Flug hat vier Stunden gedauert.",
+   "explain": "«took» ist das past simple von «take». «take» heisst hier dauern: It took four hours."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-luggage",
+    "en-take"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir haben unser Gepäck ins Hotel gebracht.",
+   "answers": [
+    "We took our luggage to the hotel.",
+    "We took our bags to the hotel.",
+    "We took our baggage to the hotel.",
+    "We took our luggage to our hotel.",
+    "We took our bags to our hotel.",
+    "We took our baggage to our hotel."
+   ],
+   "wrongs": {
+    "we taked our luggage to the hotel": "«take» ist unregelmässig: take → took.",
+    "we take our luggage to the hotel": "«take» ist die Gegenwart. Für etwas Vergangenes: «took».",
+    "we took our luggages to the hotel": "«luggage» hat keine Mehrzahl: our luggage."
+   },
+   "explain": "«luggage» ist nicht zählbar: our luggage, nicht «luggages». «take» heisst hier bringen, past: took."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-did-questions",
+   "words": [
+    "en-go",
+    "en-vacation"
+   ],
+   "q": "Übersetze:",
+   "de": "Bist du letzte Woche nach Seattle gefahren?",
+   "answers": [
+    "Did you go to Seattle last week?",
+    "Did you go to Seattle a week ago?",
+    "Did you travel to Seattle last week?",
+    "Did you travel to Seattle a week ago?",
+    "Did you fly to Seattle last week?",
+    "Did you fly to Seattle a week ago?"
+   ],
+   "wrongs": {
+    "did you went to seattle last week": "Nach «Did you» steht die Grundform: «go», nicht «went».",
+    "you went to seattle last week": "Für eine Frage brauchst du «Did you go …?»",
+    "went you to seattle last week": "Fragen im past simple bildest du mit «did»: Did you go …?"
+   },
+   "explain": "Frage im past simple: Did + you + Grundform. «go» heisst hier fahren oder reisen."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-take",
+    "en-trip"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "We took a lot of photos in Seattle.",
+   "answers": [
+    "Wir haben in Seattle viele Fotos gemacht.",
+    "Wir haben in Seattle viele Fotos geschossen.",
+    "Wir haben in Seattle viele Bilder gemacht.",
+    "Wir haben in Seattle viele Bilder geschossen.",
+    "In Seattle haben wir viele Fotos gemacht.",
+    "In Seattle haben wir viele Fotos geschossen.",
+    "In Seattle haben wir viele Bilder gemacht.",
+    "In Seattle haben wir viele Bilder geschossen.",
+    "Wir machten in Seattle viele Fotos.",
+    "Wir machten in Seattle viele Bilder.",
+    "In Seattle machten wir viele Fotos.",
+    "In Seattle machten wir viele Bilder."
+   ],
+   "toDe": true,
+   "explain": "«take photos» heisst Fotos machen. «took» ist das past simple von «take»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-irregular-past",
+   "words": [
+    "en-eat"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We ate fish at the market.",
+   "opts": [
+    "We ate fish at the market.",
+    "We eat fish at the market.",
+    "We ate fish at the airport."
+   ],
+   "optsDe": [
+    "Wir haben auf dem Markt Fisch gegessen.",
+    "Wir essen auf dem Markt Fisch.",
+    "Wir haben am Flughafen Fisch gegessen."
+   ],
+   "a": 0,
+   "explain": "Du hast «ate» ‹ejt› gehört, die Vergangenheit von «eat». «market» ‹MAR-ket› ist der Markt, «airport» der Flughafen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-vacation",
+    "en-go"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We went on vacation last year.",
+   "opts": [
+    "We went on vacation last year.",
+    "We go on vacation every year.",
+    "We went on vacation two years ago."
+   ],
+   "optsDe": [
+    "Wir sind letztes Jahr in den Urlaub gefahren.",
+    "Wir fahren jedes Jahr in den Urlaub.",
+    "Wir sind vor zwei Jahren in den Urlaub gefahren."
+   ],
+   "a": 0,
+   "explain": "«went» ist die Vergangenheit von «go», «last year» heisst letztes Jahr. «vacation» ‹vej-KEJ-schen› ist das amerikanische Wort für Urlaub."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-didnt",
+   "words": [
+    "en-see"
+   ],
+   "q": "Emma fragt dich nach Seattle. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Did you see the mountains?",
+     "de": "Hast du die Berge gesehen?"
+    }
+   ],
+   "opts": [
+    "No, I didn't. It rained all weekend.",
+    "Yes, I see.",
+    "No, I don't."
+   ],
+   "optsDe": [
+    "Nein. Es hat das ganze Wochenende geregnet.",
+    "Ja, ich sehe sie.",
+    "Nein, ich tue es nicht."
+   ],
+   "a": 0,
+   "explain": "Auf eine Frage mit «Did you …?» antwortest du mit «Yes, I did.» oder «No, I didn't.» «I don't» wäre die Gegenwart."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-did-questions",
+   "words": [
+    "en-go",
+    "en-airport"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Did",
+    "you",
+    "went",
+    "to",
+    "the",
+    "airport",
+    "yesterday?"
+   ],
+   "a": 2,
+   "fix": "go",
+   "de": "Bist du gestern zum Flughafen gefahren?",
+   "explain": "Nach «Did you» steht die Grundform: «Did you go …?», nicht «went»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-did-questions",
+   "words": [
+    "en-enjoy",
+    "en-trip"
+   ],
+   "q": "Wie fragst du Emma, ob ihr die Reise gefallen hat?",
+   "opts": [
+    "Did you enjoyed the trip?",
+    "Did you enjoy the trip?",
+    "Do you enjoyed the trip?"
+   ],
+   "a": 1,
+   "optsDe": [
+    "Hat dir die Reise gefallen?",
+    "Hat dir die Reise gefallen?",
+    "Gefällt dir die Reise?"
+   ],
+   "explain": "«Did you enjoy the trip?» Nach «did» steht die Grundform «enjoy», nicht «enjoyed»."
+  }
+ ]
+}

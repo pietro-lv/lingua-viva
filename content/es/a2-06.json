@@ -1,0 +1,616 @@
+{
+ "id": "es-a2-06",
+ "lang": "es",
+ "level": "A2",
+ "nr": 6,
+ "title": "La salud",
+ "de": "Gesundheit",
+ "minutes": 14,
+ "can": [
+  "Kann beim Arzt oder in der Apotheke einfach sagen, was wehtut.",
+  "Kann Körperteile benennen und Beschwerden wie Fieber oder Grippe nennen.",
+  "Kann einfache Ratschläge verstehen und geben («Debe descansar»).",
+  "Kann nach dem Befinden fragen («¿Qué le pasa?») und darauf antworten."
+ ],
+ "goal": "Du kannst beim Arzt sagen, was dir fehlt, und einfache Ratschläge verstehen.",
+ "intro": "Pietro ist in Lima und fühlt sich krank. Lucía hat ihm die Ärztin Dr. Vargas empfohlen. Er geht in die Praxis.",
+ "dialog": [
+  {
+   "who": "Doctora",
+   "text": "Buenos días, Pietro. ¿Qué le pasa?",
+   "de": "Guten Tag, Pietro. Was fehlt Ihnen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenos días, doctora. Me duele la cabeza y me duele la garganta.",
+   "de": "Guten Tag, Frau Doktor. Ich habe Kopfschmerzen und Halsschmerzen."
+  },
+  {
+   "who": "Doctora",
+   "text": "¿Tiene fiebre?",
+   "de": "Haben Sie Fieber?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, tengo un poco de fiebre. Y también me duele el estómago.",
+   "de": "Ja, ich habe ein bisschen Fieber. Und ich habe auch Magenschmerzen."
+  },
+  {
+   "who": "Doctora",
+   "text": "Tiene gripe. Debe descansar dos días y tomar mucho té.",
+   "de": "Sie haben die Grippe. Sie sollten sich zwei Tage ausruhen und viel Tee trinken."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Tengo que quedarme en casa?",
+   "de": "Muss ich zu Hause bleiben?"
+  },
+  {
+   "who": "Doctora",
+   "text": "Sí, tiene que quedarse en casa. Aquí tiene la receta. Tome estas pastillas dos veces al día.",
+   "de": "Ja, Sie müssen zu Hause bleiben. Hier ist das Rezept. Nehmen Sie diese Tabletten zweimal am Tag."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y qué debo comer?",
+   "de": "Und was sollte ich essen?"
+  },
+  {
+   "who": "Doctora",
+   "text": "Coma fruta, por ejemplo una manzana, y no tome café.",
+   "de": "Essen Sie Obst, zum Beispiel einen Apfel, und trinken Sie keinen Kaffee."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias, doctora. Voy a la farmacia ahora.",
+   "de": "Danke, Frau Doktor. Ich gehe jetzt in die Apotheke."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-cabeza",
+   "text": "la cabeza",
+   "de": "der Kopf",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cabezas",
+   "note": "«Me duele la cabeza» = Ich habe Kopfschmerzen (wörtlich: Mir tut der Kopf weh). Immer mit Artikel, nie «mi cabeza».",
+   "ex": "¿Te duele la cabeza?",
+   "exde": "Hast du Kopfschmerzen?",
+   "emoji": "🤕"
+  },
+  {
+   "id": "es-el-estomago",
+   "text": "el estómago",
+   "de": "der Magen, der Bauch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los estómagos",
+   "note": "Betonung auf «to»: es-TÓ-ma-go, darum der Akzent. Der Bauch von aussen heisst auch «la barriga».",
+   "ex": "Me duele el estómago.",
+   "exde": "Ich habe Magenschmerzen.",
+   "emoji": "🫃"
+  },
+  {
+   "id": "es-la-garganta",
+   "text": "la garganta",
+   "de": "der Hals, die Kehle",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las gargantas",
+   "note": "Der Hals innen. Der Hals von aussen (Nacken) heisst «el cuello». «dolor de garganta» = Halsschmerzen.",
+   "ex": "Me duele la garganta.",
+   "exde": "Ich habe Halsschmerzen.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-la-fiebre",
+   "text": "la fiebre",
+   "de": "das Fieber",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "«tener fiebre» = Fieber haben, ohne Artikel: «Tengo fiebre.»",
+   "ex": "Tengo un poco de fiebre.",
+   "exde": "Ich habe ein bisschen Fieber.",
+   "emoji": "🌡️"
+  },
+  {
+   "id": "es-la-gripe",
+   "text": "la gripe",
+   "de": "die Grippe, die Erkältung",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "In Lateinamerika sagt man oft «gripe» auch für eine starke Erkältung. «tener gripe» = erkältet sein.",
+   "ex": "Mi hermana tiene gripe.",
+   "exde": "Meine Schwester hat die Grippe.",
+   "emoji": "🤧"
+  },
+  {
+   "id": "es-la-farmacia",
+   "text": "la farmacia",
+   "de": "die Apotheke",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las farmacias",
+   "note": "Schreibe «farm», nicht «pharm». Vor «a»: «Voy a la farmacia.»",
+   "ex": "Voy a la farmacia ahora.",
+   "exde": "Ich gehe jetzt in die Apotheke.",
+   "emoji": "💊",
+   "photoHint": "pharmacy storefront with green cross"
+  },
+  {
+   "id": "es-la-receta",
+   "text": "la receta",
+   "de": "das Rezept",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las recetas",
+   "note": "Beides heisst «la receta»: das ärztliche Rezept und das Kochrezept.",
+   "ex": "Aquí tiene la receta.",
+   "exde": "Hier ist das Rezept.",
+   "emoji": "📝"
+  },
+  {
+   "id": "es-el-medico",
+   "text": "el médico / la médica",
+   "de": "der Arzt / die Ärztin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los médicos",
+   "note": "Betonung auf «mé»: MÉ-di-co (Akzent). Als Anrede: «doctor / doctora» (zum Beispiel «doctora Vargas»).",
+   "ex": "Mañana voy al médico.",
+   "exde": "Morgen gehe ich zum Arzt.",
+   "emoji": "🧑‍⚕️"
+  },
+  {
+   "id": "es-descansar",
+   "text": "descansar",
+   "de": "sich ausruhen",
+   "type": "Verb",
+   "note": "Regelmässig: descanso, descansas, descansa. «Tengo que descansar» = Ich muss mich ausruhen.",
+   "ex": "Debe descansar dos días.",
+   "exde": "Sie sollten sich zwei Tage ausruhen.",
+   "emoji": "😴"
+  },
+  {
+   "id": "es-doler",
+   "text": "doler",
+   "de": "wehtun",
+   "type": "Verb",
+   "note": "Wie «gustar»: me duele + Singular, me duelen + Plural. Das o wird zu ue: duele, duelen.",
+   "ex": "A Ana le duele el estómago.",
+   "exde": "Ana hat Magenschmerzen.",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "es-enfermo",
+   "text": "enfermo",
+   "de": "krank",
+   "type": "Adjektiv",
+   "note": "Passt sich an: enfermo, enferma, enfermos, enfermas. Mit «estar»: estoy enfermo (ich bin krank).",
+   "ex": "Mi madre está enferma.",
+   "exde": "Meine Mutter ist krank.",
+   "emoji": "🤒"
+  },
+  {
+   "id": "es-el-te",
+   "text": "el té",
+   "de": "der Tee",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los tés",
+   "note": "Mit Akzent! «te» ohne Akzent heisst «dich» oder «dir». «té de manzanilla» = Kamillentee.",
+   "ex": "Quiero un té, por favor.",
+   "exde": "Ich möchte einen Tee, bitte.",
+   "emoji": "🍵"
+  },
+  {
+   "id": "es-la-fruta",
+   "text": "la fruta",
+   "de": "das Obst, die Frucht",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las frutas",
+   "note": "Als Sammelbegriff meist Einzahl: «Como fruta todos los días.» Einzelne Früchte: «las frutas».",
+   "ex": "Como fruta todos los días.",
+   "exde": "Ich esse jeden Tag Obst.",
+   "emoji": "🍓",
+   "photoHint": "fresh tropical fruit at a market"
+  },
+  {
+   "id": "es-la-manzana",
+   "text": "la manzana",
+   "de": "der Apfel",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las manzanas",
+   "note": "In Spanien heisst «la manzana» auch Häuserblock, in Lateinamerika sagt man dafür «la cuadra». Der Baum: «el manzano».",
+   "ex": "Como una manzana por la mañana.",
+   "exde": "Ich esse am Morgen einen Apfel.",
+   "emoji": "🍎",
+   "photoHint": "red apples in a basket"
+  }
+ ],
+ "grammar": "<h2>Es tut weh: doler</h2><p>Für Schmerzen sagst du auf Spanisch nicht «ich habe Kopf», sondern «mir tut der Kopf weh». <b>doler</b> funktioniert genau wie <b>gustar</b>: Das, was wehtut, bestimmt, ob <b>duele</b> (Einzahl) oder <b>duelen</b> (Mehrzahl) steht. Das o wird dabei zu <b>ue</b>.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Me duele</b> la cabeza.</td><td>Mir tut der Kopf weh. (Ich habe Kopfschmerzen.)</td></tr><tr><td><b>Me duelen</b> el estómago y la garganta.</td><td>Mir tun der Magen und der Hals weh.</td></tr><tr><td>¿<b>Te duele</b> el estómago?</td><td>Tut dir der Magen weh?</td></tr><tr><td>¿Qué <b>le duele</b>, señora?</td><td>Was tut Ihnen weh, gnädige Frau?</td></tr><tr><td>A Ana <b>le duele</b> la garganta.</td><td>Ana hat Halsschmerzen.</td></tr></table><p>Vor dem Körperteil steht der <b>Artikel</b> (la, el), nie «mi»: «Me duele <b>la</b> cabeza.» Typischer Fehler: «Me duele mi cabeza». Die Personen: <b>me</b> (mir), <b>te</b> (dir), <b>le</b> (ihm, ihr, Ihnen), <b>nos</b> (uns), <b>les</b> (ihnen, euch, Ihnen).</p><h2>Krank sein: tener, estar und ¿Qué le pasa?</h2><p>Eine Krankheit hast du auf Spanisch: <b>tener</b> + Krankheit, <b>ohne Artikel</b>. Krank sein ist ein Zustand: <b>estar enfermo</b>.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Tengo</b> fiebre.</td><td>Ich habe Fieber.</td></tr><tr><td><b>Tengo</b> gripe.</td><td>Ich bin erkältet / habe die Grippe.</td></tr><tr><td><b>Tengo</b> dolor de cabeza.</td><td>Ich habe Kopfschmerzen.</td></tr><tr><td><b>Estoy</b> enfermo.</td><td>Ich bin krank.</td></tr><tr><td>¿Qué <b>le pasa</b>?</td><td>Was fehlt Ihnen? (zu einem Fremden)</td></tr><tr><td>¿Qué <b>te pasa</b>?</td><td>Was ist los mit dir?</td></tr></table><p>«dolor de» + Körperteil ist eine zweite Möglichkeit für Schmerzen: «dolor de cabeza» (Kopfschmerzen), «dolor de garganta» (Halsschmerzen), «dolor de estómago» (Bauchschmerzen).</p><h2>Ratschläge: deber, tener que und die Befehlsform</h2><p>Ärztinnen und Freunde geben dir Ratschläge. Mit <b>deber</b> + Infinitiv sagst du «sollte», mit <b>tener que</b> + Infinitiv «muss». Nach beiden steht immer der <b>Infinitiv</b>.</p><table><tr><th>Person</th><th>deber (sollen)</th><th>tener que (müssen)</th></tr><tr><td>yo</td><td><b>debo</b> descansar</td><td><b>tengo que</b> descansar</td></tr><tr><td>tú</td><td><b>debes</b> descansar</td><td><b>tienes que</b> descansar</td></tr><tr><td>él, ella, usted</td><td><b>debe</b> descansar</td><td><b>tiene que</b> descansar</td></tr><tr><td>nosotros</td><td><b>debemos</b> descansar</td><td><b>tenemos que</b> descansar</td></tr><tr><td>ustedes, ellos</td><td><b>deben</b> descansar</td><td><b>tienen que</b> descansar</td></tr></table><p>Direkte Ratschläge gibst du mit der Befehlsform, die du schon kennst: <b>Descanse</b> y <b>tome</b> té. (usted: Ruhen Sie sich aus und trinken Sie Tee.) <b>Descansa</b> y <b>toma</b> té. (tú.) Verneint: <b>No tome</b> café. (Trinken Sie keinen Kaffee.) / <b>No tomes</b> café. (tú.)</p>",
+ "tags": {
+  "doler": [
+   "doler wie gustar",
+   "me duele + Einzahl, me duelen + Mehrzahl. Mit Artikel: me duele la cabeza (nicht «mi cabeza»). o wird zu ue."
+  ],
+  "deber-tener-que": [
+   "deber / tener que + Infinitiv",
+   "debe descansar (sollte), tiene que descansar (muss). Danach immer der Infinitiv."
+  ],
+  "krankheit": [
+   "tener + Krankheit",
+   "Ich habe Fieber: tengo fiebre (ohne Artikel). Ich bin krank: estoy enfermo (estar)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-garganta"
+   ],
+   "q": "Was heisst «la garganta»?",
+   "opts": [
+    "der Kopf",
+    "der Hals, die Kehle",
+    "das Fieber",
+    "der Magen"
+   ],
+   "a": 1,
+   "explain": "«la garganta» ist der Hals (innen). «dolor de garganta» heisst Halsschmerzen. Der Magen ist «el estómago»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-estomago",
+    "es-la-fiebre",
+    "es-la-farmacia",
+    "es-la-receta",
+    "es-el-medico"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el estómago",
+     "der Magen"
+    ],
+    [
+     "la fiebre",
+     "das Fieber"
+    ],
+    [
+     "la farmacia",
+     "die Apotheke"
+    ],
+    [
+     "la receta",
+     "das Rezept"
+    ],
+    [
+     "el médico",
+     "der Arzt"
+    ]
+   ],
+   "explain": "el estómago (Magen, Akzent auf dem o), la fiebre (Fieber), la farmacia (Apotheke), la receta (Rezept), el médico (Arzt, Akzent auf dem é)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-manzana",
+    "es-el-te"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la manzana",
+   "opts": [
+    "es-la-farmacia",
+    "es-la-manzana",
+    "es-la-cabeza",
+    "es-el-te"
+   ],
+   "a": 1,
+   "explain": "«la manzana» ist der Apfel. «el té» ist der Tee."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "doler",
+   "words": [
+    "es-doler",
+    "es-la-cabeza"
+   ],
+   "q": "Ergänze die Form von «wehtun»:",
+   "before": "Me",
+   "after": "la cabeza.",
+   "de": "Mir tut der Kopf weh.",
+   "answers": [
+    "duele"
+   ],
+   "wrongs": {
+    "duelen": "«duelen» ist die Mehrzahl. «la cabeza» ist eine Sache: «duele».",
+    "dolor": "«dolor» ist das Substantiv (Schmerz). Das Verb heisst «duele».",
+    "duelo": "«duelo» gibt es nicht in dieser Bedeutung. «doler» funktioniert wie «gustar»: «me duele»."
+   },
+   "explain": "Was wehtut, ist «la cabeza» (Einzahl): duele. Das o wird zu ue."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "doler",
+   "words": [
+    "es-doler",
+    "es-el-estomago",
+    "es-la-garganta"
+   ],
+   "q": "Ergänze die Form von «wehtun»:",
+   "before": "Me",
+   "after": "el estómago y la garganta.",
+   "de": "Mir tun der Magen und der Hals weh.",
+   "answers": [
+    "duelen"
+   ],
+   "wrongs": {
+    "duele": "Es tun zwei Dinge weh (el estómago y la garganta): «duelen»."
+   },
+   "explain": "Zwei Dinge tun weh: Mehrzahl, «duelen»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "deber-tener-que",
+   "words": [
+    "es-descansar",
+    "es-el-medico"
+   ],
+   "q": "Ergänze «sollte» (usted):",
+   "before": "Usted",
+   "after": "descansar dos días.",
+   "de": "Sie sollten sich zwei Tage ausruhen.",
+   "answers": [
+    "debe"
+   ],
+   "wrongs": {
+    "debo": "«debo» gehört zu «yo». Mit «usted» brauchst du «debe».",
+    "debes": "«debes» gehört zu «tú». Mit «usted» brauchst du «debe».",
+    "deber": "Das Verb muss konjugiert sein: «usted debe».",
+    "deben": "«deben» ist Mehrzahl (ustedes). Mit «usted» brauchst du «debe»."
+   },
+   "explain": "Mit «usted» (er/sie): debe + Infinitiv."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "deber-tener-que",
+   "words": [
+    "es-enfermo"
+   ],
+   "q": "Ergänze «hat» (er):",
+   "before": "Él",
+   "after": "que quedarse en casa.",
+   "de": "Er muss zu Hause bleiben.",
+   "answers": [
+    "tiene"
+   ],
+   "wrongs": {
+    "tienes": "«tienes» gehört zu «tú». Mit «él» brauchst du «tiene».",
+    "tengo": "«tengo» gehört zu «yo». Mit «él» brauchst du «tiene».",
+    "tener": "Das Verb muss konjugiert sein: «él tiene que»."
+   },
+   "explain": "«tener que» + Infinitiv heisst «müssen». Mit «él»: tiene que."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "doler",
+   "words": [
+    "es-doler",
+    "es-el-estomago",
+    "es-la-fiebre"
+   ],
+   "q": "Bilde den Satz: «Mir tut der Magen weh und ich habe Fieber.»",
+   "tokens": [
+    "Me",
+    "duele",
+    "el",
+    "estómago",
+    "y",
+    "tengo",
+    "fiebre.",
+    "duelen"
+   ],
+   "answers": [
+    "Me duele el estómago y tengo fiebre.",
+    "Tengo fiebre y me duele el estómago."
+   ],
+   "de": "Mir tut der Magen weh und ich habe Fieber.",
+   "explain": "«me duele el estómago» (Einzahl) und «tengo fiebre» (ohne Artikel)."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "deber-tener-que",
+   "words": [
+    "es-descansar",
+    "es-el-te"
+   ],
+   "q": "Bilde den Satz: «Sie müssen sich ausruhen und Tee trinken.»",
+   "tokens": [
+    "Tiene",
+    "que",
+    "descansar",
+    "y",
+    "tomar",
+    "té.",
+    "tengo"
+   ],
+   "answers": [
+    "Tiene que descansar y tomar té."
+   ],
+   "de": "Sie müssen sich ausruhen und Tee trinken.",
+   "explain": "«tiene que» + Infinitiv: descansar y tomar. «té» mit Akzent."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "krankheit",
+   "words": [
+    "es-la-fiebre",
+    "es-la-garganta",
+    "es-doler"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe Fieber und Halsschmerzen.",
+   "answers": [
+    "Tengo fiebre y me duele la garganta.",
+    "Tengo fiebre y dolor de garganta.",
+    "Tengo fiebre y tengo dolor de garganta.",
+    "Tengo fiebre y me duele el cuello."
+   ],
+   "wrongs": {
+    "tengo la fiebre y me duele la garganta": "Bei «tener» + Krankheit steht kein Artikel: «tengo fiebre»."
+   },
+   "explain": "Fieber: «tengo fiebre» (ohne Artikel). Halsschmerzen: «me duele la garganta» oder «dolor de garganta»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-la-fruta",
+    "es-la-manzana",
+    "es-el-medico"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Coma fruta, por ejemplo una manzana, y no tome café.",
+   "answers": [
+    "Essen Sie Obst, zum Beispiel einen Apfel, und trinken Sie keinen Kaffee.",
+    "Essen Sie Obst, zum Beispiel einen Apfel, und trinken Sie keinen Kaffee.",
+    "Essen Sie Obst, z. B. einen Apfel, und trinken Sie keinen Kaffee.",
+    "Essen Sie Obst, zum Beispiel einen Apfel, und trinken Sie nicht Kaffee.",
+    "Essen Sie Früchte, zum Beispiel einen Apfel, und trinken Sie keinen Kaffee."
+   ],
+   "toDe": true,
+   "explain": "«coma» und «tome» sind Befehlsformen für usted. «no tome» heisst «trinken Sie nicht»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "deber-tener-que",
+   "words": [
+    "es-la-farmacia"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich muss in die Apotheke gehen.",
+   "answers": [
+    "Tengo que ir a la farmacia.",
+    "Debo ir a la farmacia.",
+    "Yo tengo que ir a la farmacia.",
+    "Tengo que ir a una farmacia."
+   ],
+   "wrongs": {
+    "tengo ir a la farmacia": "Bei «müssen» fehlt das «que»: «tengo que ir»."
+   },
+   "explain": "«tener que» + Infinitiv = müssen. «ir a» + Ort: ir a la farmacia."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-el-estomago",
+    "es-la-fiebre"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Me duele el estómago y tengo fiebre.",
+   "opts": [
+    "Le duele el estómago y tiene fiebre.",
+    "Me duele el estómago y tengo gripe.",
+    "Me duele la garganta y tengo fiebre.",
+    "Me duele el estómago y tengo fiebre."
+   ],
+   "optsDe": [
+    "Er/Sie hat Magenschmerzen und Fieber.",
+    "Ich habe Magenschmerzen und die Grippe.",
+    "Ich habe Halsschmerzen und Fieber.",
+    "Ich habe Magenschmerzen und Fieber."
+   ],
+   "a": 3,
+   "explain": "Du hast «el estómago» und «fiebre» gehört. «le duele / tiene» wäre er/sie, «me duele / tengo» ich."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "krankheit",
+   "words": [
+    "es-la-gripe",
+    "es-la-cabeza",
+    "es-la-fiebre"
+   ],
+   "q": "Die Ärztin fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Doctora",
+     "text": "Buenos días. ¿Qué le pasa?",
+     "de": "Guten Tag. Was fehlt Ihnen?"
+    }
+   ],
+   "opts": [
+    "Me duele la cabeza y tengo gripe.",
+    "Me llamo Pietro y soy suizo.",
+    "Quiero un té, por favor."
+   ],
+   "optsDe": [
+    "Ich habe Kopfschmerzen und bin erkältet.",
+    "Ich heisse Pietro und bin Schweizer.",
+    "Ich möchte einen Tee, bitte."
+   ],
+   "a": 0,
+   "explain": "«¿Qué le pasa?» fragt nach dem Problem. Du antwortest mit Beschwerden: «me duele …», «tengo …»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "doler",
+   "words": [
+    "es-doler",
+    "es-la-cabeza"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Me",
+    "duelen",
+    "la",
+    "cabeza."
+   ],
+   "a": 1,
+   "fix": "duele",
+   "de": "Mir tut der Kopf weh.",
+   "explain": "«la cabeza» ist Einzahl, also «duele». «duelen» gehört zu mehreren Dingen."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-enfermo"
+   ],
+   "q": "Was heisst «enfermo»?",
+   "opts": [
+    "krank",
+    "müde",
+    "gesund",
+    "hungrig"
+   ],
+   "a": 0,
+   "explain": "«enfermo» heisst krank. Die Frau ist «enferma». «estar enfermo» = krank sein."
+  }
+ ]
+}

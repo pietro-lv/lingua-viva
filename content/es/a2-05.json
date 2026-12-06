@@ -1,0 +1,617 @@
+{
+ "id": "es-a2-05",
+ "lang": "es",
+ "level": "A2",
+ "nr": 5,
+ "title": "En la ciudad",
+ "de": "In der Stadt",
+ "minutes": 14,
+ "can": [
+  "Kann einfach nach dem Weg fragen («¿Cómo llego a …?») und die Antwort verstehen.",
+  "Kann einfache Wegbeschreibungen mit rechts, links und geradeaus geben.",
+  "Kann sagen, wo etwas liegt: neben, in der Nähe, weit weg.",
+  "Kann Orte wie Strasse, Ecke und U-Bahn-Station benennen."
+ ],
+ "goal": "Du kannst nach dem Weg fragen, eine einfache Wegbeschreibung verstehen und selbst jemandem den Weg erklären.",
+ "intro": "Pietro ist in Ciudad de México und sucht die nächste U-Bahn-Station. Er fragt einen älteren Herrn auf der Strasse nach dem Weg.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Disculpe, señor. ¿Cómo llego a la estación del metro?",
+   "de": "Entschuldigen Sie, mein Herr. Wie komme ich zur U-Bahn-Station?"
+  },
+  {
+   "who": "Señor",
+   "text": "Es fácil. Siga todo derecho por esta calle dos cuadras.",
+   "de": "Das ist einfach. Gehen Sie auf dieser Strasse zwei Blocks geradeaus."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Dos cuadras? ¿Y después?",
+   "de": "Zwei Blocks? Und danach?"
+  },
+  {
+   "who": "Señor",
+   "text": "En la esquina, doble a la izquierda. La estación está al lado de un parque.",
+   "de": "An der Ecke biegen Sie links ab. Die Station liegt neben einem Park."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Está lejos?",
+   "de": "Ist es weit?"
+  },
+  {
+   "who": "Señor",
+   "text": "No, está cerca. Son cinco minutos a pie.",
+   "de": "Nein, es ist nah. Es sind fünf Minuten zu Fuss."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Cruzo la calle?",
+   "de": "Soll ich die Strasse überqueren?"
+  },
+  {
+   "who": "Señor",
+   "text": "No, no cruce la calle. La estación está en este lado.",
+   "de": "Nein, überqueren Sie die Strasse nicht. Die Station liegt auf dieser Seite."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Muchas gracias, señor.",
+   "de": "Perfekt. Vielen Dank, mein Herr."
+  },
+  {
+   "who": "Señor",
+   "text": "De nada. ¡Buen viaje!",
+   "de": "Gern geschehen. Gute Fahrt!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-calle",
+   "text": "la calle",
+   "de": "die Strasse",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las calles",
+   "note": "Grosse Strassen heissen «la avenida». In Bogotá laufen die «calles» in der einen, die «carreras» in der anderen Richtung.",
+   "ex": "Vivo en una calle tranquila.",
+   "exde": "Ich wohne in einer ruhigen Strasse.",
+   "emoji": "🛣️",
+   "photoHint": "narrow street with colorful houses Latin America"
+  },
+  {
+   "id": "es-la-esquina",
+   "text": "la esquina",
+   "de": "die (Strassen-)Ecke",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las esquinas",
+   "note": "«en la esquina» = an der Ecke. Eine Ecke im Zimmer heisst «el rincón».",
+   "ex": "El café está en la esquina.",
+   "exde": "Das Café ist an der Ecke.",
+   "emoji": "📐"
+  },
+  {
+   "id": "es-la-cuadra",
+   "text": "la cuadra",
+   "de": "der Häuserblock, die Strassenlänge",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cuadras",
+   "note": "Typisch für Lateinamerika: Wege werden in «cuadras» gemessen. «dos cuadras» = zwei Blocks weiter. In Spanien sagt man «la manzana».",
+   "ex": "Mi hotel está a tres cuadras de aquí.",
+   "exde": "Mein Hotel ist drei Blocks von hier entfernt.",
+   "emoji": "🏘️"
+  },
+  {
+   "id": "es-el-metro",
+   "text": "el metro",
+   "de": "die U-Bahn",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los metros",
+   "note": "Betonung auf «me»: ME-tro. Es gibt einen «metro» zum Beispiel in Ciudad de México und Lima.",
+   "ex": "Voy al trabajo en metro.",
+   "exde": "Ich fahre mit der U-Bahn zur Arbeit.",
+   "emoji": "🚇",
+   "photoHint": "metro train at underground platform"
+  },
+  {
+   "id": "es-la-estacion",
+   "text": "la estación",
+   "de": "die Station, der Bahnhof",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las estaciones",
+   "note": "«la estación de metro» = U-Bahn-Station, «la estación de autobuses» = Busbahnhof. Auch die Jahreszeit heisst «la estación».",
+   "ex": "La estación está cerca del parque.",
+   "exde": "Die Station ist in der Nähe des Parks.",
+   "emoji": "🚉"
+  },
+  {
+   "id": "es-cruzar",
+   "text": "cruzar",
+   "de": "überqueren",
+   "type": "Verb",
+   "note": "Ohne «a»: cruzar la calle. Befehl (usted): cruce. Beim yo im indefinido wird z zu c: crucé.",
+   "ex": "Cruce la calle y doble a la derecha.",
+   "exde": "Überqueren Sie die Strasse und biegen Sie rechts ab.",
+   "emoji": "🚸"
+  },
+  {
+   "id": "es-doblar",
+   "text": "doblar",
+   "de": "abbiegen",
+   "type": "Verb",
+   "note": "Befehl: doble (usted), dobla (tú). In Mexiko sagt man oft auch «dar vuelta»: «dé vuelta a la izquierda».",
+   "ex": "Doble a la izquierda en la esquina.",
+   "exde": "Biegen Sie an der Ecke links ab.",
+   "emoji": "↪️"
+  },
+  {
+   "id": "es-seguir",
+   "text": "seguir",
+   "de": "weitergehen, weiterfahren, folgen",
+   "type": "Verb",
+   "note": "Unregelmässig: sigo, sigues, sigue (e wird i). Befehl: siga (usted), sigue (tú). «seguir derecho» = geradeaus weitergehen.",
+   "ex": "Siga todo derecho dos cuadras.",
+   "exde": "Gehen Sie zwei Blocks geradeaus.",
+   "emoji": "➡️"
+  },
+  {
+   "id": "es-a-la-derecha",
+   "text": "a la derecha",
+   "de": "rechts, nach rechts",
+   "type": "Wendung",
+   "note": "Mit «de» + Ort: «a la derecha del banco» (rechts von der Bank). Die Hand: «la mano derecha».",
+   "ex": "El baño está a la derecha.",
+   "exde": "Die Toilette ist rechts.",
+   "emoji": "👉"
+  },
+  {
+   "id": "es-a-la-izquierda",
+   "text": "a la izquierda",
+   "de": "links, nach links",
+   "type": "Wendung",
+   "note": "Aussprache: iz-KIER-da (z wie scharfes s). Gegenteil: «a la derecha».",
+   "ex": "Doble a la izquierda en la esquina.",
+   "exde": "Biegen Sie an der Ecke links ab.",
+   "emoji": "👈"
+  },
+  {
+   "id": "es-al-lado-de",
+   "text": "al lado de",
+   "de": "neben",
+   "type": "Präposition",
+   "note": "«de + el» wird zu «del»: al lado del parque. Vor «la» bleibt es «de la»: al lado de la estación.",
+   "ex": "La estación está al lado del parque.",
+   "exde": "Die Station liegt neben dem Park.",
+   "emoji": "↔️"
+  },
+  {
+   "id": "es-cerca-de",
+   "text": "cerca de",
+   "de": "in der Nähe von",
+   "type": "Präposition",
+   "note": "Gegenteil: «lejos de» (weit weg von). Auch «de + el» = del: cerca del centro.",
+   "ex": "Mi hotel está cerca del centro.",
+   "exde": "Mein Hotel ist in der Nähe des Zentrums.",
+   "emoji": "📍"
+  },
+  {
+   "id": "es-como-llego-a",
+   "text": "¿Cómo llego a …?",
+   "de": "Wie komme ich zu …?",
+   "type": "Frage",
+   "note": "Fange höflich an: «Disculpe, ¿cómo llego a la estación?». «llegar» heisst ankommen.",
+   "ex": "¿Cómo llego a la estación del metro?",
+   "exde": "Wie komme ich zur U-Bahn-Station?",
+   "emoji": "🧭"
+  },
+  {
+   "id": "es-todo-derecho",
+   "text": "todo derecho",
+   "de": "geradeaus",
+   "type": "Adverb",
+   "note": "Auch einfach «derecho»: «siga derecho». In Spanien sagt man häufiger «todo recto».",
+   "ex": "Siga todo derecho hasta la esquina.",
+   "exde": "Gehen Sie geradeaus bis zur Ecke.",
+   "emoji": "⬆️"
+  }
+ ],
+ "grammar": "<h2>Den Weg erfragen und beschreiben: die Befehlsform (imperativo)</h2><p>Wenn jemand dir den Weg erklärt, hörst du die <b>Befehlsform</b>: «Siga …», «Doble …», «Cruce …». Mit Fremden und älteren Menschen sagst du <b>usted</b>. Die Form ist leicht zu bilden: Du nimmst die <b>yo-Form</b> der Gegenwart, streichst das <b>-o</b> und tauschst den Vokal: <b>-ar → -e</b>, <b>-er/-ir → -a</b>.</p><table><tr><th>Infinitiv</th><th>yo-Form</th><th>usted</th><th>ustedes</th><th>Deutsch</th></tr><tr><td>doblar</td><td>dobl<s>o</s></td><td><b>doble</b></td><td><b>doblen</b></td><td>biegen Sie ab</td></tr><tr><td>cruzar</td><td>cruz<s>o</s></td><td><b>cruce</b></td><td><b>crucen</b></td><td>überqueren Sie</td></tr><tr><td>caminar</td><td>camin<s>o</s></td><td><b>camine</b></td><td><b>caminen</b></td><td>gehen Sie</td></tr><tr><td>seguir</td><td>sig<s>o</s></td><td><b>siga</b></td><td><b>sigan</b></td><td>gehen Sie weiter</td></tr><tr><td>tomar</td><td>tom<s>o</s></td><td><b>tome</b></td><td><b>tomen</b></td><td>nehmen Sie</td></tr></table><p>Bei «cruzar» wird vor dem e aus z ein <b>c</b>: «cruce». Verneinen ist einfach: <b>no</b> davor, die Form bleibt gleich: <b>No cruce</b> la calle. (Überqueren Sie die Strasse nicht.) Das Pronomen «usted» darfst du weglassen. Mit «por favor» klingt es noch freundlicher: «Siga todo derecho, por favor.»</p><h2>Mit Freunden: die Befehlsform mit tú</h2><p>Bei Freunden und Familie (<b>tú</b>) ist es noch einfacher: Die Befehlsform ist die Form von <b>él/ella</b> der Gegenwart.</p><table><tr><th>Infinitiv</th><th>tú (bejahend)</th><th>tú (verneint)</th><th>usted</th><th>Deutsch (tú)</th></tr><tr><td>doblar</td><td><b>dobla</b></td><td>no dobl<b>es</b></td><td>doble</td><td>biege ab</td></tr><tr><td>cruzar</td><td><b>cruza</b></td><td>no cruc<b>es</b></td><td>cruce</td><td>überquere</td></tr><tr><td>seguir</td><td><b>sigue</b></td><td>no sig<b>as</b></td><td>siga</td><td>geh weiter</td></tr></table><p>Beispiel: Ana sagt am Telefon: «Pietro, <b>cruza</b> la calle y <b>dobla</b> a la derecha. Mi casa está al lado del parque.» (Pietro, überquere die Strasse und biege rechts ab. Mein Haus ist neben dem Park.) Achtung: «cruzas» ohne Befehl heisst «du überquerst». Die Befehlsform für tú und die Gegenwart für él/ella sehen gleich aus: «dobla».</p><h2>Wo ist es? estar und Ortsangaben</h2><p>Wo etwas ist, sagst du mit <b>estar</b> und einer Ortsangabe. Die wichtigsten Wörter:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>cerca de</b> la estación</td><td>in der Nähe der Station</td></tr><tr><td><b>lejos de</b> aquí</td><td>weit weg von hier</td></tr><tr><td><b>al lado de</b> un parque</td><td>neben einem Park</td></tr><tr><td><b>enfrente de</b> la tienda</td><td>gegenüber dem Laden</td></tr><tr><td><b>a la derecha</b> / <b>a la izquierda</b></td><td>rechts / links</td></tr><tr><td><b>todo derecho</b></td><td>geradeaus</td></tr></table><p>Vorsicht bei «de + el»: Aus <b>de + el</b> wird <b>del</b> (al lado <b>del</b> parque), aus <b>a + el</b> wird <b>al</b> (voy <b>al</b> metro). Vor «la» bleibt es «de la» (cerca <b>de la</b> estación). Fragen: <b>¿Dónde está …?</b> (Wo ist …?), <b>¿Está lejos?</b> (Ist es weit?), <b>¿Cómo llego a …?</b> (Wie komme ich zu …?). Typische Fehler: «al lado de el parque» (richtig: <b>del</b>) und «sigue» zu einem Fremden (richtig: <b>siga</b>).</p>",
+ "tags": {
+  "imperativo-usted": [
+   "Befehlsform mit usted",
+   "Von der yo-Form ohne -o: -ar → -e (doble, cruce), -er/-ir → -a (siga). Mehrzahl mit n: doblen, sigan. Verneint: no cruce."
+  ],
+  "imperativo-tu": [
+   "Befehlsform mit tú",
+   "Bejahend = Form von él/ella: dobla, cruza, sigue. Verneint: no cruces, no sigas."
+  ],
+  "lugar": [
+   "Orte beschreiben",
+   "estar + cerca de, lejos de, al lado de, enfrente de. de + el = del, a + el = al: al lado del parque."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-doblar"
+   ],
+   "q": "Was heisst «doblar»?",
+   "opts": [
+    "abbiegen",
+    "geradeaus gehen",
+    "ankommen",
+    "überqueren"
+   ],
+   "a": 0,
+   "explain": "«doblar» heisst abbiegen: «doble a la izquierda». Überqueren heisst «cruzar», weitergehen «seguir», ankommen «llegar»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-calle",
+    "es-la-esquina",
+    "es-la-cuadra",
+    "es-la-estacion",
+    "es-el-metro"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la calle",
+     "die Strasse"
+    ],
+    [
+     "la esquina",
+     "die Ecke"
+    ],
+    [
+     "la cuadra",
+     "der Häuserblock"
+    ],
+    [
+     "la estación",
+     "die Station"
+    ],
+    [
+     "el metro",
+     "die U-Bahn"
+    ]
+   ],
+   "explain": "la calle (Strasse), la esquina (Strassenecke), la cuadra (Häuserblock, typisch Lateinamerika), la estación (Station, weiblich), el metro (U-Bahn, männlich)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-metro"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el metro",
+   "opts": [
+    "es-el-hotel",
+    "es-la-calle",
+    "es-el-metro",
+    "es-la-playa"
+   ],
+   "a": 2,
+   "explain": "«el metro» ist die U-Bahn. «la calle» ist die Strasse."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-seguir",
+    "es-todo-derecho",
+    "es-la-cuadra"
+   ],
+   "q": "Ergänze die höfliche Befehlsform von «weitergehen» (usted):",
+   "before": "Por favor,",
+   "after": "todo derecho dos cuadras.",
+   "de": "Bitte gehen Sie zwei Blocks geradeaus.",
+   "answers": [
+    "siga"
+   ],
+   "wrongs": {
+    "sigue": "«sigue» ist die Befehlsform für «tú» (Freunde). Mit einem Fremden brauchst du «siga».",
+    "seguir": "Der Infinitiv ist keine Aufforderung. Die höfliche Form ist «siga».",
+    "sigo": "«sigo» heisst «ich gehe weiter». Die Aufforderung an «usted» ist «siga».",
+    "sigan": "«sigan» ist die Form für mehrere Personen (ustedes). Für einen Herrn: «siga»."
+   },
+   "explain": "Bei einem Fremden sagst du usted. «seguir» hat die yo-Form «sigo»; ohne -o und mit -a: siga."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-doblar",
+    "es-a-la-izquierda",
+    "es-la-esquina"
+   ],
+   "q": "Ergänze die höfliche Befehlsform von «abbiegen» (usted):",
+   "before": "En la esquina,",
+   "after": "a la izquierda.",
+   "de": "Biegen Sie an der Ecke links ab.",
+   "answers": [
+    "doble"
+   ],
+   "wrongs": {
+    "dobla": "«dobla» ist die Form für «tú». Mit usted brauchst du «doble».",
+    "doblo": "«doblo» heisst «ich biege ab». Die Aufforderung an «usted» ist «doble».",
+    "doblar": "Der Infinitiv ist keine Aufforderung. Die höfliche Form ist «doble»."
+   },
+   "explain": "-ar-Verben: yo doblo, ohne -o und mit -e: doble."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "imperativo-tu",
+   "words": [
+    "es-cruzar",
+    "es-la-calle"
+   ],
+   "q": "Ergänze die Befehlsform für Freunde (tú):",
+   "before": "Pietro,",
+   "after": "la calle y sigue derecho.",
+   "de": "Pietro, überquere die Strasse und geh geradeaus.",
+   "answers": [
+    "cruza"
+   ],
+   "wrongs": {
+    "cruce": "«cruce» ist die Befehlsform für «usted». Mit einem Freund brauchst du «cruza».",
+    "cruzas": "«cruzas» heisst «du überquerst» (Gegenwart). Die Aufforderung ist «cruza», ohne s.",
+    "cruzo": "«cruzo» heisst «ich überquere». Die Aufforderung an einen Freund ist «cruza»."
+   },
+   "explain": "Mit Freunden sagst du tú: die Befehlsform ist die Form von él/ella, also «cruza»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "lugar",
+   "words": [
+    "es-al-lado-de",
+    "es-la-estacion"
+   ],
+   "q": "Ergänze «neben» (mit «el parque»):",
+   "before": "La estación está",
+   "after": "parque.",
+   "de": "Die Station liegt neben dem Park.",
+   "answers": [
+    "al lado del"
+   ],
+   "wrongs": {
+    "al lado de el": "«de + el» wird zusammengezogen zu «del»: «al lado del parque».",
+    "al lado de": "Vor «el parque» wird «de el» zu «del»: «al lado del parque».",
+    "cerca del": "«cerca del» heisst «in der Nähe des». Die Aufgabe will «neben»: «al lado del»."
+   },
+   "explain": "«de + el» wird zu «del»: al lado del parque."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-como-llego-a",
+    "es-la-estacion",
+    "es-el-metro"
+   ],
+   "q": "Bilde die Frage: «Wie komme ich zur U-Bahn-Station?»",
+   "tokens": [
+    "¿Cómo",
+    "llego",
+    "a",
+    "la",
+    "estación",
+    "del",
+    "metro?",
+    "llegar"
+   ],
+   "answers": [
+    "¿Cómo llego a la estación del metro?"
+   ],
+   "de": "Wie komme ich zur U-Bahn-Station?",
+   "explain": "«¿Cómo llego a …?» ist die feste Frage nach dem Weg. «llego» ist die yo-Form von «llegar»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-doblar",
+    "es-a-la-izquierda",
+    "es-la-esquina"
+   ],
+   "q": "Bilde den Satz: «Biegen Sie an der Ecke links ab.»",
+   "tokens": [
+    "Doble",
+    "a",
+    "la",
+    "izquierda",
+    "en",
+    "la",
+    "esquina.",
+    "dobla"
+   ],
+   "answers": [
+    "Doble a la izquierda en la esquina.",
+    "En la esquina, doble a la izquierda."
+   ],
+   "de": "Biegen Sie an der Ecke links ab.",
+   "explain": "Die höfliche Befehlsform ist «doble». Die Ortsangabe «en la esquina» darf vorne oder hinten stehen."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-como-llego-a",
+    "es-la-estacion"
+   ],
+   "q": "Übersetze:",
+   "de": "Entschuldigen Sie, wie komme ich zur Station?",
+   "answers": [
+    "Disculpe, ¿cómo llego a la estación?",
+    "Perdone, ¿cómo llego a la estación?",
+    "Disculpe, ¿cómo llego a la estación del metro?"
+   ],
+   "explain": "«Disculpe» ist die höfliche Befehlsform von «disculpar». Danach die feste Frage «¿Cómo llego a …?»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-seguir",
+    "es-todo-derecho",
+    "es-doblar",
+    "es-a-la-derecha",
+    "es-la-esquina"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Siga todo derecho y doble a la derecha en la esquina.",
+   "answers": [
+    "Gehen Sie geradeaus und biegen Sie an der Ecke rechts ab.",
+    "Gehen Sie geradeaus und biegen Sie an der Ecke nach rechts ab.",
+    "Gehen Sie immer geradeaus und biegen Sie an der Ecke rechts ab.",
+    "Gehen Sie weiter geradeaus und biegen Sie an der Ecke rechts ab.",
+    "Gehen Sie geradeaus weiter und biegen Sie an der Ecke rechts ab.",
+    "Gehen Sie geradeaus und biegen Sie an der Strassenecke rechts ab."
+   ],
+   "toDe": true,
+   "explain": "«siga» (weitergehen) und «doble» (abbiegen) sind Befehlsformen mit usted."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "lugar",
+   "words": [
+    "es-cerca-de",
+    "es-la-estacion",
+    "es-el-hotel"
+   ],
+   "q": "Übersetze:",
+   "de": "Das Hotel ist in der Nähe der Station.",
+   "answers": [
+    "El hotel está cerca de la estación.",
+    "El hotel está cerca de la estación de metro."
+   ],
+   "wrongs": {
+    "el hotel es cerca de la estacion": "Wo etwas ist, sagst du mit «estar»: «está cerca de»."
+   },
+   "explain": "Wo etwas ist: «estar». «cerca de» + «la estación»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-cruzar",
+    "es-doblar",
+    "es-a-la-derecha"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Cruce la calle y doble a la derecha.",
+   "opts": [
+    "Crucé la calle y doblé a la derecha.",
+    "Cruce la calle y doble a la izquierda.",
+    "Cruza la calle y dobla a la derecha.",
+    "Cruce la calle y doble a la derecha."
+   ],
+   "optsDe": [
+    "Ich habe die Strasse überquert und bin rechts abgebogen.",
+    "Überqueren Sie die Strasse und biegen Sie links ab.",
+    "Überquere die Strasse und biege rechts ab.",
+    "Überqueren Sie die Strasse und biegen Sie rechts ab."
+   ],
+   "a": 3,
+   "explain": "«cruce» und «doble» sind höfliche Befehle (usted), «derecha» ist rechts. «cruza/dobla» wäre für Freunde, «crucé/doblé» die Vergangenheit."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "lugar",
+   "words": [
+    "es-la-estacion",
+    "es-al-lado-de",
+    "es-a-la-derecha"
+   ],
+   "q": "Ein Tourist fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Turista",
+     "text": "Disculpe, ¿dónde está la estación?",
+     "de": "Entschuldigen Sie, wo ist die Station?"
+    }
+   ],
+   "opts": [
+    "Está al lado del parque, a la derecha.",
+    "Sí, vivo en la ciudad.",
+    "Cuesta trescientos pesos."
+   ],
+   "optsDe": [
+    "Sie ist neben dem Park, rechts.",
+    "Ja, ich wohne in der Stadt.",
+    "Es kostet dreihundert Pesos."
+   ],
+   "a": 0,
+   "explain": "Der Tourist fragt «¿Dónde está …?» (Wo ist …?). Du antwortest mit einer Ortsangabe: «al lado del parque, a la derecha»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-cruzar",
+    "es-la-calle"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Señora,",
+    "cruza",
+    "la",
+    "calle,",
+    "por",
+    "favor."
+   ],
+   "a": 1,
+   "fix": "cruce",
+   "de": "Gnädige Frau, überqueren Sie bitte die Strasse.",
+   "explain": "Zu einer Dame sagst du «usted», also «cruce». «cruza» ist für Freunde (tú)."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "imperativo-usted",
+   "words": [
+    "es-doblar"
+   ],
+   "q": "Welche Form sagst du zu einem Fremden (usted)?",
+   "opts": [
+    "doblo",
+    "dobla",
+    "doblar",
+    "doble"
+   ],
+   "a": 3,
+   "optsDe": [
+    "ich biege ab",
+    "biege ab (tú)",
+    "abbiegen (Infinitiv)",
+    "biegen Sie ab (usted)"
+   ],
+   "explain": "«doble» ist die höfliche Befehlsform. «dobla» ist für Freunde (tú), «doblo» heisst «ich biege ab», «doblar» ist der Infinitiv."
+  }
+ ]
+}

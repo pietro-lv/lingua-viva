@@ -1,0 +1,600 @@
+{
+ "id": "es-a2-01",
+ "lang": "es",
+ "level": "A2",
+ "nr": 1,
+ "title": "El fin de semana pasado",
+ "de": "Das letzte Wochenende",
+ "minutes": 14,
+ "can": [
+  "Kann einfach erzählen, was am letzten Wochenende geschehen ist.",
+  "Kann mit «ayer», «anoche» und «hace» sagen, wann etwas war.",
+  "Kann einfache Fragen zu vergangenen Ereignissen verstehen und beantworten.",
+  "Kann in kurzen Sätzen Einkäufe, Besuche und Ausflüge in der Vergangenheit beschreiben."
+ ],
+ "goal": "Du kannst in einfachen Sätzen sagen, was du am Wochenende oder gestern gemacht hast.",
+ "intro": "Pietro ist in Bogotá. Am Montag trifft er Carlos und erzählt vom Wochenende. Auch Carlos hat etwas erlebt.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "¡Hola, Pietro! ¿Qué tal tu fin de semana?",
+   "de": "Hallo, Pietro! Wie war dein Wochenende?"
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Muy bien! El sábado visité el centro y compré un libro.",
+   "de": "Sehr gut! Am Samstag habe ich das Zentrum besucht und ein Buch gekauft."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Qué libro compraste?",
+   "de": "Welches Buch hast du gekauft?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Un libro sobre Colombia. Y tú, ¿saliste?",
+   "de": "Ein Buch über Kolumbien. Und du, bist du ausgegangen?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Sí, anoche salí con mi esposa. Cenamos en un restaurante.",
+   "de": "Ja, gestern Abend bin ich mit meiner Frau ausgegangen. Wir haben in einem Restaurant zu Abend gegessen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué bien! Yo anoche escribí un correo a mi hermana.",
+   "de": "Wie schön! Ich habe gestern Abend meiner Schwester eine E-Mail geschrieben."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Hablaste con ella?",
+   "de": "Hast du mit ihr gesprochen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, hablamos una hora. Ella viajó a Italia la semana pasada con sus hijos.",
+   "de": "Ja, wir haben eine Stunde gesprochen. Sie ist letzte Woche mit ihren Kindern nach Italien gereist."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿De verdad? Hace dos años yo también viajé a Italia.",
+   "de": "Wirklich? Vor zwei Jahren bin ich auch nach Italien gereist."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-ayer",
+   "text": "ayer",
+   "de": "gestern",
+   "type": "Adverb",
+   "note": "Das y klingt wie ein weiches «j» (wie in «Jungfrau»). Für die Vergangenheit: «ayer» + indefinido.",
+   "ex": "Ayer compré pan en el mercado.",
+   "exde": "Gestern habe ich auf dem Markt Brot gekauft.",
+   "emoji": "⏪"
+  },
+  {
+   "id": "es-anoche",
+   "text": "anoche",
+   "de": "gestern Abend, letzte Nacht",
+   "type": "Adverb",
+   "note": "Ein Wort, kein «ayer noche». Auch möglich: «ayer en la noche».",
+   "ex": "Anoche cené con Ana.",
+   "exde": "Gestern Abend habe ich mit Ana zu Abend gegessen.",
+   "emoji": "🌙"
+  },
+  {
+   "id": "es-la-semana-pasada",
+   "text": "la semana pasada",
+   "de": "letzte Woche",
+   "type": "Wendung",
+   "note": "«pasado» passt sich an: la semana pasada, el año pasado, el mes pasado, el sábado pasado.",
+   "ex": "La semana pasada trabajé mucho.",
+   "exde": "Letzte Woche habe ich viel gearbeitet.",
+   "emoji": "📆"
+  },
+  {
+   "id": "es-el-ano-pasado",
+   "text": "el año pasado",
+   "de": "letztes Jahr",
+   "type": "Wendung",
+   "note": "Das ñ klingt wie «nj». Männlich: el año pasado.",
+   "ex": "El año pasado estudié español en Zúrich.",
+   "exde": "Letztes Jahr habe ich in Zürich Spanisch gelernt.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "es-hace",
+   "text": "hace",
+   "de": "vor (bei Zeitangaben)",
+   "type": "Wendung",
+   "note": "«hace» + Zeit heisst «vor …»: hace dos días, hace una semana. Steht mit der Vergangenheit.",
+   "ex": "Visité Italia hace dos años.",
+   "exde": "Vor zwei Jahren habe ich Italien besucht.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "es-visitar",
+   "text": "visitar",
+   "de": "besuchen",
+   "type": "Verb",
+   "note": "Regelmässig: visité, visitaste, visitó. Vor Personen steht «a»: visité a mi hermana.",
+   "ex": "Visité el centro de Bogotá.",
+   "exde": "Ich habe das Zentrum von Bogotá besucht.",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "es-comprar",
+   "text": "comprar",
+   "de": "kaufen",
+   "type": "Verb",
+   "note": "Regelmässig: compré, compraste, compró, compramos, compraron.",
+   "ex": "Compré un libro sobre México.",
+   "exde": "Ich habe ein Buch über Mexiko gekauft.",
+   "emoji": "🛍️"
+  },
+  {
+   "id": "es-salir",
+   "text": "salir",
+   "de": "ausgehen, hinausgehen, abfahren",
+   "type": "Verb",
+   "note": "In der Gegenwart unregelmässig (yo salgo), in der Vergangenheit regelmässig: salí, saliste, salió. «salir con» = ausgehen mit.",
+   "ex": "Anoche salí con unos amigos.",
+   "exde": "Gestern Abend bin ich mit ein paar Freunden ausgegangen.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "es-viajar",
+   "text": "viajar",
+   "de": "reisen",
+   "type": "Verb",
+   "note": "Mit «a» zum Ziel: viajar a Lima. Regelmässig: viajé, viajaste, viajó.",
+   "ex": "Mi hermana viajó a Italia.",
+   "exde": "Meine Schwester ist nach Italien gereist.",
+   "emoji": "✈️"
+  },
+  {
+   "id": "es-el-amigo",
+   "text": "el amigo / la amiga",
+   "de": "der Freund / die Freundin (Bekannter)",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los amigos",
+   "note": "«amigo» ist ein guter Freund, kein Liebespartner. Der Partner heisst «el novio / la novia».",
+   "ex": "Salí con una amiga de Bogotá.",
+   "exde": "Ich bin mit einer Freundin aus Bogotá ausgegangen.",
+   "emoji": "🧑‍🤝‍🧑"
+  },
+  {
+   "id": "es-el-libro",
+   "text": "el libro",
+   "de": "das Buch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los libros",
+   "note": "«libro» ist männlich. Nicht verwechseln mit «la librería» (Buchhandlung).",
+   "ex": "Compré un libro sobre Colombia.",
+   "exde": "Ich habe ein Buch über Kolumbien gekauft.",
+   "emoji": "📘",
+   "photoHint": "open book on wooden table"
+  },
+  {
+   "id": "es-el-centro",
+   "text": "el centro",
+   "de": "das Zentrum, die Innenstadt",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los centros",
+   "note": "In lateinamerikanischen Städten ist «el centro» oft die Altstadt mit Plätzen und Kirchen.",
+   "ex": "Visité el centro de la ciudad.",
+   "exde": "Ich habe das Stadtzentrum besucht.",
+   "emoji": "🏙️",
+   "photoHint": "historic city center plaza Bogotá"
+  },
+  {
+   "id": "es-temprano",
+   "text": "temprano",
+   "de": "früh",
+   "type": "Adverb",
+   "note": "Gegenteil: «tarde». Nicht mit «la tarde» (Nachmittag) verwechseln.",
+   "ex": "Ayer me levanté temprano.",
+   "exde": "Gestern bin ich früh aufgestanden.",
+   "emoji": "🌅"
+  }
+ ],
+ "grammar": "<h2>Vom Vergangenen erzählen: pretérito indefinido</h2><p>Wenn du sagst, was gestern, letzte Woche oder letztes Jahr geschehen ist, brauchst du das <b>pretérito indefinido</b>. Es beschreibt eine Handlung, die <b>abgeschlossen</b> ist. Im Deutschen sagst du dafür meist das Perfekt («ich habe gekauft»). In Lateinamerika ist das indefinido die normale Form dafür.</p><p>Zuerst die Verben auf <b>-ar</b>. Du nimmst den Stamm (habl-) und hängst diese Endungen an:</p><table><tr><th>Person</th><th>hablar (sprechen)</th><th>Deutsch</th></tr><tr><td>yo</td><td>habl<b>é</b></td><td>ich habe gesprochen</td></tr><tr><td>tú</td><td>habl<b>aste</b></td><td>du hast gesprochen</td></tr><tr><td>él, ella, usted</td><td>habl<b>ó</b></td><td>er, sie, Sie hat/haben gesprochen</td></tr><tr><td>nosotros</td><td>habl<b>amos</b></td><td>wir haben gesprochen</td></tr><tr><td>ustedes, ellos</td><td>habl<b>aron</b></td><td>ihr/Sie, sie haben gesprochen</td></tr></table><p>Achte auf die <b>Akzente</b>: «hablé» (ich sprach) und «habló» (er sprach) haben einen Akzent. «hablo» ohne Akzent ist die Gegenwart (ich spreche). Ein Akzent entscheidet also über die Zeit!</p><h2>-er und -ir: eine gemeinsame Endung</h2><p>Verben auf <b>-er</b> und <b>-ir</b> haben im indefinido dieselben Endungen:</p><table><tr><th>Person</th><th>comer (essen)</th><th>vivir (wohnen)</th><th>Deutsch (comer)</th></tr><tr><td>yo</td><td>com<b>í</b></td><td>viv<b>í</b></td><td>ich habe gegessen</td></tr><tr><td>tú</td><td>com<b>iste</b></td><td>viv<b>iste</b></td><td>du hast gegessen</td></tr><tr><td>él, ella, usted</td><td>com<b>ió</b></td><td>viv<b>ió</b></td><td>er, sie, Sie hat/haben gegessen</td></tr><tr><td>nosotros</td><td>com<b>imos</b></td><td>viv<b>imos</b></td><td>wir haben gegessen</td></tr><tr><td>ustedes, ellos</td><td>com<b>ieron</b></td><td>viv<b>ieron</b></td><td>ihr/Sie, sie haben gegessen</td></tr></table><p>Beispiele: <b>Salí</b> con mi esposa. (Ich bin mit meiner Frau ausgegangen.) <b>Escribí</b> un correo. (Ich habe eine E-Mail geschrieben.) «salir» ist in der Gegenwart unregelmässig (salgo), im indefinido aber ganz regelmässig.</p><p>Bei <b>nosotros</b> sieht die Form bei -ar-Verben wie die Gegenwart aus: «hablamos» kann «wir sprechen» oder «wir haben gesprochen» heissen. Das Wort ums Verb herum zeigt dir die Zeit: «Ayer hablamos» (gestern haben wir gesprochen).</p><h2>Wann war es? ayer, anoche, hace …</h2><p>Diese Zeitwörter gehören fast immer zum indefinido:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>ayer</b> compré pan</td><td>gestern habe ich Brot gekauft</td></tr><tr><td><b>anoche</b> salí</td><td>gestern Abend bin ich ausgegangen</td></tr><tr><td><b>la semana pasada</b> viajé</td><td>letzte Woche bin ich gereist</td></tr><tr><td><b>el año pasado</b> estudié</td><td>letztes Jahr habe ich gelernt</td></tr><tr><td><b>el sábado pasado</b> visité</td><td>letzten Samstag habe ich besucht</td></tr><tr><td><b>hace</b> dos días llamé</td><td>vor zwei Tagen habe ich angerufen</td></tr></table><p><b>hace</b> + Zeit heisst «vor …»: «hace una semana» (vor einer Woche), «hace tres años» (vor drei Jahren). Es steht vorne oder hinten im Satz: «Hace dos años viajé a Italia» oder «Viajé a Italia hace dos años».</p><p><b>Typische Fehler:</b> «Ayer visito el centro» (Gegenwart statt Vergangenheit) und der fehlende Akzent: «visite» statt <b>visité</b>. Und das Wort «Perfekt» täuscht: «ich habe gegessen» heisst nicht «he comido» (das lernst du später), sondern <b>comí</b>.</p>",
+ "tags": {
+  "indefinido": [
+   "pretérito indefinido",
+   "-ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Akzent bei yo (hablé) und él/ella/usted (habló)."
+  ],
+  "zeitwoerter": [
+   "ayer, anoche, hace …",
+   "ayer (gestern), anoche (gestern Abend), la semana pasada, el año pasado, hace + Zeit (vor …): alle mit dem indefinido."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-anoche"
+   ],
+   "q": "Was heisst «anoche»?",
+   "opts": [
+    "heute Abend",
+    "gestern Abend",
+    "vorgestern",
+    "letztes Jahr"
+   ],
+   "a": 1,
+   "explain": "«anoche» heisst gestern Abend (oder letzte Nacht). «hoy en la noche» wäre heute Abend."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-ayer",
+    "es-la-semana-pasada",
+    "es-el-ano-pasado",
+    "es-hace",
+    "es-temprano"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "ayer",
+     "gestern"
+    ],
+    [
+     "la semana pasada",
+     "letzte Woche"
+    ],
+    [
+     "el año pasado",
+     "letztes Jahr"
+    ],
+    [
+     "hace dos días",
+     "vor zwei Tagen"
+    ],
+    [
+     "temprano",
+     "früh"
+    ]
+   ],
+   "explain": "ayer (gestern), la semana pasada (letzte Woche), el año pasado (letztes Jahr), hace + Zeit (vor …), temprano (früh, Gegenteil: tarde)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-libro"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el libro",
+   "opts": [
+    "es-el-cine",
+    "es-el-libro",
+    "es-la-camisa",
+    "es-la-playa"
+   ],
+   "a": 1,
+   "explain": "«el libro» ist das Buch. «la librería» ist die Buchhandlung."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "indefinido",
+   "words": [
+    "es-visitar",
+    "es-el-centro",
+    "es-ayer"
+   ],
+   "q": "Ergänze die Form von «besuchen»:",
+   "before": "Ayer yo",
+   "after": "el centro.",
+   "de": "Gestern habe ich das Zentrum besucht.",
+   "answers": [
+    "visité"
+   ],
+   "wrongs": {
+    "visito": "«visito» ist die Gegenwart. Mit «ayer» brauchst du die Vergangenheit: «visité».",
+    "visitó": "«visitó» ist die Form für él/ella/usted. Bei «yo» heisst es «visité».",
+    "visitaste": "«visitaste» gehört zu «tú». Bei «yo» heisst es «visité»."
+   },
+   "explain": "«ayer» verlangt die Vergangenheit. Bei «yo» endet -ar-Verb im indefinido auf -é: visité (mit Akzent)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "indefinido",
+   "words": [
+    "es-viajar",
+    "es-el-ano-pasado",
+    "es-el-amigo"
+   ],
+   "q": "Ergänze die Form von «reisen»:",
+   "before": "Mis amigos",
+   "after": "a Italia el año pasado.",
+   "de": "Meine Freunde sind letztes Jahr nach Italien gereist.",
+   "answers": [
+    "viajaron"
+   ],
+   "wrongs": {
+    "viajan": "«viajan» ist die Gegenwart. Mit «el año pasado» brauchst du die Vergangenheit: «viajaron».",
+    "viajó": "«viajó» ist Einzahl (er/sie). «mis amigos» sind mehrere: «viajaron».",
+    "viajamos": "«viajamos» heisst «wir sind gereist». Hier reisen «meine Freunde»: «viajaron»."
+   },
+   "explain": "«mis amigos» sind mehrere Personen: ellos/ustedes. Die Endung im indefinido ist -aron: viajaron."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "indefinido",
+   "words": [
+    "es-salir",
+    "es-anoche"
+   ],
+   "q": "Ergänze die Form von «ausgehen» (du):",
+   "before": "¿A qué hora",
+   "after": "anoche?",
+   "de": "Um wie viel Uhr bist du gestern Abend ausgegangen?",
+   "answers": [
+    "saliste"
+   ],
+   "wrongs": {
+    "sales": "«sales» ist die Gegenwart. Mit «anoche» brauchst du die Vergangenheit: «saliste».",
+    "salí": "«salí» ist die Form für «yo». Bei «tú» heisst es «saliste».",
+    "salió": "«salió» ist die Form für él/ella/usted. Bei «tú» heisst es «saliste»."
+   },
+   "explain": "Bei «tú» endet das indefinido auf -aste (-ar) oder -iste (-er/-ir): saliste."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-ayer",
+    "es-comprar",
+    "es-el-libro",
+    "es-el-centro"
+   ],
+   "q": "Bilde den Satz: «Gestern habe ich im Zentrum ein Buch gekauft.»",
+   "tokens": [
+    "Ayer",
+    "compré",
+    "un",
+    "libro",
+    "en",
+    "el",
+    "centro.",
+    "compro"
+   ],
+   "answers": [
+    "Ayer compré un libro en el centro.",
+    "Compré un libro en el centro ayer.",
+    "Ayer compré en el centro un libro."
+   ],
+   "de": "Gestern habe ich im Zentrum ein Buch gekauft.",
+   "explain": "Mit «yo» im indefinido: «compré» (mit Akzent). «compro» wäre Gegenwart."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "zeitwoerter",
+   "words": [
+    "es-hace",
+    "es-viajar",
+    "es-la-semana-pasada"
+   ],
+   "q": "Bilde den Satz: «Meine Schwester ist vor einer Woche nach Italien gereist.»",
+   "tokens": [
+    "Mi",
+    "hermana",
+    "viajó",
+    "a",
+    "Italia",
+    "hace",
+    "una",
+    "semana.",
+    "viaja"
+   ],
+   "answers": [
+    "Mi hermana viajó a Italia hace una semana.",
+    "Hace una semana mi hermana viajó a Italia."
+   ],
+   "de": "Meine Schwester ist vor einer Woche nach Italien gereist.",
+   "explain": "«hace una semana» heisst «vor einer Woche». Es steht vorne oder hinten im Satz. Das Verb steht im indefinido: «viajó»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "indefinido",
+   "words": [
+    "es-ayer",
+    "es-comprar",
+    "es-el-libro"
+   ],
+   "q": "Übersetze:",
+   "de": "Gestern habe ich ein Buch gekauft.",
+   "answers": [
+    "Ayer compré un libro.",
+    "Compré un libro ayer.",
+    "Ayer yo compré un libro."
+   ],
+   "wrongs": {
+    "ayer compro un libro": "«compro» ist Gegenwart. Mit «ayer» brauchst du «compré»."
+   },
+   "explain": "Vergangenheit mit «ayer»: «compré». Das «yo» darfst du weglassen."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "zeitwoerter",
+   "words": [
+    "es-hace",
+    "es-visitar"
+   ],
+   "q": "Übersetze:",
+   "de": "Vor zwei Jahren habe ich Italien besucht.",
+   "answers": [
+    "Hace dos años visité Italia.",
+    "Visité Italia hace dos años.",
+    "Hace dos años yo visité Italia."
+   ],
+   "explain": "«hace dos años» heisst «vor zwei Jahren». Dazu das indefinido: «visité»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "indefinido",
+   "words": [
+    "es-salir",
+    "es-anoche",
+    "es-el-amigo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Anoche salimos con unos amigos.",
+   "answers": [
+    "Gestern Abend sind wir mit ein paar Freunden ausgegangen.",
+    "Gestern Abend sind wir mit Freunden ausgegangen.",
+    "Gestern Abend gingen wir mit ein paar Freunden aus.",
+    "Gestern Abend gingen wir mit Freunden aus.",
+    "Gestern Abend waren wir mit Freunden aus.",
+    "Letzte Nacht sind wir mit ein paar Freunden ausgegangen."
+   ],
+   "toDe": true,
+   "explain": "«salimos» ist hier Vergangenheit, weil «anoche» dabeisteht. «unos amigos» heisst «ein paar Freunde»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-comer",
+    "es-el-amigo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Ayer comí con mis amigos.",
+   "opts": [
+    "Ayer comió con sus amigos.",
+    "Ayer como con mis amigos.",
+    "Ayer comí con mis amigos.",
+    "Anoche comí con mis amigos."
+   ],
+   "optsDe": [
+    "Gestern hat er/sie mit seinen/ihren Freunden gegessen.",
+    "Gestern esse ich mit meinen Freunden.",
+    "Gestern habe ich mit meinen Freunden gegessen.",
+    "Gestern Abend habe ich mit meinen Freunden gegessen."
+   ],
+   "a": 2,
+   "explain": "«comí» (mit Akzent am Ende) ist «ich habe gegessen». «como» ist Gegenwart, «comió» die Form für er/sie."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-hace",
+    "es-visitar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Hace tres días visité a mi amiga.",
+   "opts": [
+    "Hace tres días visitó a su amiga.",
+    "Hace dos días visité a mi amiga.",
+    "Hace tres días visité a mi amiga.",
+    "Hace tres años visité a mi amiga."
+   ],
+   "optsDe": [
+    "Vor drei Tagen hat er/sie seine/ihre Freundin besucht.",
+    "Vor zwei Tagen habe ich meine Freundin besucht.",
+    "Vor drei Tagen habe ich meine Freundin besucht.",
+    "Vor drei Jahren habe ich meine Freundin besucht."
+   ],
+   "a": 2,
+   "explain": "«días» sind Tage, «años» sind Jahre. «visité» (ich) und «visitó» (er/sie) unterscheiden sich nur im Auslaut."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "indefinido",
+   "words": [
+    "es-salir",
+    "es-el-amigo"
+   ],
+   "q": "Carlos fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Con quién saliste anoche?",
+     "de": "Mit wem bist du gestern Abend ausgegangen?"
+    }
+   ],
+   "opts": [
+    "Salí con unos amigos del trabajo.",
+    "Sí, anoche salí.",
+    "Salgo con mi hermana mañana."
+   ],
+   "optsDe": [
+    "Ich bin mit ein paar Arbeitskollegen ausgegangen.",
+    "Ja, gestern Abend bin ich ausgegangen.",
+    "Ich gehe morgen mit meiner Schwester aus."
+   ],
+   "a": 0,
+   "explain": "Carlos fragt «con quién» (mit wem). Du antwortest mit Personen: «con unos amigos del trabajo». Die zweite Antwort spricht über morgen, die dritte beantwortet kein «mit wem»."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "indefinido",
+   "words": [
+    "es-visitar",
+    "es-el-centro"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Ayer",
+    "yo",
+    "visito",
+    "el",
+    "centro",
+    "de",
+    "la",
+    "ciudad."
+   ],
+   "a": 2,
+   "fix": "visité",
+   "de": "Gestern habe ich das Stadtzentrum besucht.",
+   "explain": "«ayer» heisst gestern, also Vergangenheit: «visité». «visito» ist die Gegenwart."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "akzent",
+   "words": [
+    "es-visitar",
+    "es-comprar"
+   ],
+   "q": "Welche Form heisst «er/sie hat gekauft»?",
+   "opts": [
+    "compro",
+    "compra",
+    "compré",
+    "compró"
+   ],
+   "a": 3,
+   "optsDe": [
+    "ich kaufe",
+    "er/sie kauft",
+    "ich habe gekauft",
+    "er/sie hat gekauft"
+   ],
+   "explain": "«compró» (Akzent auf dem ó) ist die Vergangenheit für él/ella/usted. «compré» gehört zu «yo», «compro» und «compra» sind Gegenwart. Der Akzent ändert also die Bedeutung."
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "id": "en-a2-05",
+ "lang": "en",
+ "level": "A2",
+ "nr": 5,
+ "title": "Around town",
+ "de": "Wegbeschreibung, Orte, Verkehr",
+ "minutes": 14,
+ "can": [
+  "Kann nach dem Weg fragen und einfache Wegbeschreibungen verstehen.",
+  "Kann mit dem Imperativ einfache Wegbeschreibungen geben, zum Beispiel «Go straight» und «Turn left».",
+  "Kann mit Wörtern wie «next to», «across from» und «on the corner» sagen, wo etwas ist."
+ ],
+ "goal": "Du kannst nach dem Weg fragen, eine einfache Wegbeschreibung verstehen und selbst jemandem den Weg erklären.",
+ "intro": "Pietro ist an einem Samstag in der Innenstadt von Chicago. Er sucht die Post und fragt einen Mann auf der Strasse nach dem Weg.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Excuse me, how do I get to the post office?",
+   "de": "Entschuldigung, wie komme ich zur Post?"
+  },
+  {
+   "who": "Man",
+   "text": "Sure! Go straight for two blocks. Then turn left at the traffic light.",
+   "de": "Gern! Gehen Sie zwei Häuserblocks geradeaus. Dann biegen Sie an der Ampel links ab."
+  },
+  {
+   "who": "Pietro",
+   "text": "Two blocks, then left. And then?",
+   "de": "Zwei Häuserblocks, dann links. Und dann?"
+  },
+  {
+   "who": "Man",
+   "text": "Cross the street. The post office is across from the bank, on the corner.",
+   "de": "Überqueren Sie die Strasse. Die Post ist gegenüber der Bank, an der Ecke."
+  },
+  {
+   "who": "Pietro",
+   "text": "Is it far?",
+   "de": "Ist es weit?"
+  },
+  {
+   "who": "Man",
+   "text": "No, it's about five minutes on foot. Don't take the subway!",
+   "de": "Nein, es sind etwa fünf Minuten zu Fuss. Nehmen Sie nicht die U-Bahn!"
+  },
+  {
+   "who": "Pietro",
+   "text": "OK! And where is the subway station? I need it later.",
+   "de": "OK! Und wo ist die U-Bahn-Station? Die brauche ich später."
+  },
+  {
+   "who": "Man",
+   "text": "Turn right at the corner. It's on your left, next to the café.",
+   "de": "Biegen Sie an der Ecke rechts ab. Sie ist auf Ihrer linken Seite, neben dem Café."
+  },
+  {
+   "who": "Pietro",
+   "text": "Great, thank you very much!",
+   "de": "Prima, vielen Dank!"
+  },
+  {
+   "who": "Man",
+   "text": "You're welcome. Have a nice day!",
+   "de": "Gern geschehen. Einen schönen Tag noch!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-corner",
+   "text": "corner",
+   "de": "die Ecke",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KOR-ner›. Strassenecke: on the corner (auf der Ecke) oder at the corner. Zimmerecke ist auch «corner».",
+   "ex": "The bank is on the corner.",
+   "exde": "Die Bank ist an der Ecke.",
+   "emoji": "📐",
+   "photoHint": "street corner with traffic light"
+  },
+  {
+   "id": "en-block",
+   "text": "block",
+   "de": "der Häuserblock, die Strassenlänge",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹blok›. In US-Städten misst man Wege oft in «blocks»: two blocks = zwei Strassen weiter. Ein «block» ist etwa so lang wie ein Häuserblock.",
+   "ex": "Go straight for two blocks.",
+   "exde": "Gehen Sie zwei Häuserblocks geradeaus.",
+   "emoji": "🏙️",
+   "photoHint": "city block street view"
+  },
+  {
+   "id": "en-subway",
+   "text": "subway",
+   "de": "die U-Bahn",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SAB-wej›. Amerikanisch. In Chicago heisst die Hochbahn «the L». Britisch ist «subway» eine Unterführung; die U-Bahn heisst dort «underground» oder «tube».",
+   "ex": "Take the subway to the airport.",
+   "exde": "Nimm die U-Bahn zum Flughafen.",
+   "emoji": "🚇",
+   "photoHint": "subway train platform"
+  },
+  {
+   "id": "en-station",
+   "text": "station",
+   "de": "der Bahnhof, die Haltestelle",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹STEJ-schen›. Gilt für Zug, U-Bahn und Bus: subway station, train station, bus station.",
+   "ex": "Is there a subway station near here?",
+   "exde": "Gibt es hier in der Nähe eine U-Bahn-Station?",
+   "emoji": "🚉",
+   "photoHint": "train station platform"
+  },
+  {
+   "id": "en-cross",
+   "text": "cross",
+   "de": "überqueren",
+   "type": "Verb",
+   "note": "Aussprache: ‹kross›. Man überquert etwas direkt: cross the street (ohne «over»). Past: crossed ‹krosst›.",
+   "ex": "Cross the street at the traffic light.",
+   "exde": "Überqueren Sie die Strasse an der Ampel.",
+   "emoji": "↔️"
+  },
+  {
+   "id": "en-turn",
+   "text": "turn",
+   "de": "abbiegen, drehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹törn›. «turn left» oder «turn right» (links, rechts abbiegen). Past: turned ‹törnd›.",
+   "ex": "Turn right at the corner.",
+   "exde": "Biegen Sie an der Ecke rechts ab.",
+   "emoji": "↪️"
+  },
+  {
+   "id": "en-straight",
+   "text": "straight",
+   "de": "geradeaus, gerade",
+   "type": "Adverb",
+   "note": "Aussprache: ‹strejt›, das «gh» spricht man nicht. «go straight» oder «go straight ahead» heisst geradeaus gehen.",
+   "ex": "Go straight for two blocks.",
+   "exde": "Gehen Sie zwei Häuserblocks geradeaus.",
+   "emoji": "⬆️"
+  },
+  {
+   "id": "en-across-from",
+   "text": "across from",
+   "de": "gegenüber von",
+   "type": "Präposition",
+   "note": "Aussprache: ‹e-KROS from›. Amerikanisch. Britisch: «opposite». «The bank is across from the park» heisst: Die Bank liegt gegenüber dem Park.",
+   "ex": "The restaurant is across from the park.",
+   "exde": "Das Restaurant liegt gegenüber dem Park.",
+   "emoji": "🔄"
+  },
+  {
+   "id": "en-left",
+   "text": "left",
+   "de": "links",
+   "type": "Adverb",
+   "note": "Aussprache: ‹left›. «turn left» (nach links abbiegen), «on your left» (auf deiner linken Seite). Past von «leave» ist auch «left», das ist aber ein anderes Wort.",
+   "ex": "The pharmacy is on your left.",
+   "exde": "Die Apotheke ist auf Ihrer linken Seite.",
+   "emoji": "⬅️"
+  },
+  {
+   "id": "en-right",
+   "text": "right",
+   "de": "rechts; richtig",
+   "type": "Adverb",
+   "note": "Aussprache: ‹rait›, das «gh» spricht man nicht. Zwei Bedeutungen: rechts (turn right) und richtig (That's right!). Am Ort erkennst du es.",
+   "ex": "Turn right at the corner.",
+   "exde": "Biegen Sie an der Ecke rechts ab.",
+   "emoji": "➡️"
+  },
+  {
+   "id": "en-street",
+   "text": "street",
+   "de": "die Strasse",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹striit›. Eine Strasse in der Stadt mit einem Namen: Main Street. Im Land heisst die Strasse «road». «on Main Street», nicht «in».",
+   "ex": "I live on Oak Street.",
+   "exde": "Ich wohne an der Oak Street.",
+   "emoji": "🛣️",
+   "photoHint": "city street with shops"
+  },
+  {
+   "id": "en-traffic-light",
+   "text": "traffic light",
+   "de": "die Ampel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TRÄ-fik lait›. Amerikanisch auch «stoplight». Bei der Ampel: at the traffic light.",
+   "ex": "Turn left at the traffic light.",
+   "exde": "Biegen Sie an der Ampel links ab.",
+   "emoji": "🚦",
+   "photoHint": "traffic light at intersection"
+  },
+  {
+   "id": "en-post-office",
+   "text": "post office",
+   "de": "die Post",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹POUST o-fis›. Die amerikanische Post heisst «U.S. Postal Service». Ein Brief heisst «letter», ein Paket «package».",
+   "ex": "The post office is across from the bank.",
+   "exde": "Die Post liegt gegenüber der Bank.",
+   "emoji": "📮",
+   "photoHint": "post office building USA"
+  }
+ ],
+ "grammar": "<h2>Der Imperativ: Anweisungen und Wegbeschreibungen</h2>\n<p>Für Anweisungen nimmst du einfach die <b>Grundform</b> des Verbs. Es gibt nur eine Form für «du», «Sie» und «ihr». Mit <b>please</b> klingt es höflicher. Verbieten kannst du mit <b>Don't</b> + Grundform.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>Go</b> straight.</td><td>Geh / Gehen Sie geradeaus.</td></tr>\n<tr><td><b>Turn</b> left at the traffic light.</td><td>Biege an der Ampel links ab.</td></tr>\n<tr><td><b>Cross</b> the street, please.</td><td>Überquere die Strasse, bitte.</td></tr>\n<tr><td><b>Don't</b> take the subway.</td><td>Nimm nicht die U-Bahn.</td></tr>\n<tr><td><b>Don't</b> cross here!</td><td>Überquere die Strasse hier nicht!</td></tr></table>\n<p>Falsch ist «You turn left» (das ist eine Aussage) oder «Turns left». Beim Imperativ steht <b>kein «you»</b> und <b>kein -s</b>.</p>\n<h2>Orte und Bewegung: Präpositionen</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>Beispiel</th></tr>\n<tr><td><b>next to</b></td><td>neben</td><td>The station is next to the café.</td></tr>\n<tr><td><b>across from</b></td><td>gegenüber von</td><td>The post office is across from the bank.</td></tr>\n<tr><td><b>in front of</b> / <b>behind</b></td><td>vor / hinter</td><td>The bank is in front of the park.</td></tr>\n<tr><td><b>between</b></td><td>zwischen</td><td>The bank is between the café and the station.</td></tr>\n<tr><td><b>on the corner (of)</b></td><td>an der Ecke (von)</td><td>It's on the corner of Main Street and Oak Street.</td></tr>\n<tr><td><b>on</b> Main Street, <b>at</b> the traffic light</td><td>in der / an der …</td><td>I live on Oak Street.</td></tr></table>\n<p>Für Bewegung brauchst du oft diese Wörter: <b>along</b> (entlang): walk along the lake. <b>across</b> (über): walk across the street. <b>past</b> (vorbei an): go past the bank. <b>to</b> (nach, zu): go to the station.</p>\n<h2>How do I get to …?</h2>\n<p>So fragst du nach dem Weg und so kann die Antwort lauten:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Excuse me, <b>how do I get to</b> the post office?</td><td>Entschuldigung, wie komme ich zur Post?</td></tr>\n<tr><td><b>Where is</b> the subway station?</td><td>Wo ist die U-Bahn-Station?</td></tr>\n<tr><td><b>Is there</b> a pharmacy near here?</td><td>Gibt es hier in der Nähe eine Apotheke?</td></tr>\n<tr><td>Go straight for two blocks.</td><td>Gehen Sie zwei Häuserblocks geradeaus.</td></tr>\n<tr><td>It's <b>on your left</b> / <b>on your right</b>.</td><td>Es ist auf Ihrer linken / rechten Seite.</td></tr>\n<tr><td>It's about five minutes <b>on foot</b>.</td><td>Es sind etwa fünf Minuten zu Fuss.</td></tr></table>\n<p>«wie komme ich» heisst <b>how do I get</b>, nicht «how do I come»: <b>get to</b> heisst hinkommen, gelangen. In den USA misst man Wege oft in <b>blocks</b>.</p>",
+ "tags": {
+  "en-a2-imperative": [
+   "Imperativ",
+   "Grundform, ohne «you» und ohne -s: Turn left. Verbot: Don't + Grundform. Mit please klingt es höflich."
+  ],
+  "en-a2-place-prep": [
+   "Präpositionen des Ortes",
+   "next to = neben, across from = gegenüber von, on the corner = an der Ecke, on Main Street = an der Main Street, at the traffic light = an der Ampel."
+  ],
+  "en-a2-directions": [
+   "Nach dem Weg fragen",
+   "How do I get to …? (nicht «come»). Go straight for … blocks. Turn left/right at … It's on your left."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-subway"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "subway",
+   "opts": [
+    "en-subway",
+    "en-bike",
+    "en-airport",
+    "en-school"
+   ],
+   "a": 0,
+   "explain": "«subway» ist die amerikanische U-Bahn, gesprochen ‹SAB-wej›. «bike» ist das Fahrrad, «airport» der Flughafen, «school» die Schule."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-imperative",
+   "words": [
+    "en-turn",
+    "en-left"
+   ],
+   "q": "Du sagst jemandem, er soll links abbiegen. Was sagst du?",
+   "opts": [
+    "Turn left.",
+    "You turn left.",
+    "Turning left."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Biege links ab.",
+    "Du biegst links ab.",
+    "Links abbiegen (gerade jetzt)."
+   ],
+   "explain": "Der Imperativ ist die Grundform: Turn left. Ohne «you» und ohne -s."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-corner",
+    "en-block",
+    "en-cross",
+    "en-straight",
+    "en-across-from"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "corner",
+     "die Ecke"
+    ],
+    [
+     "block",
+     "der Häuserblock"
+    ],
+    [
+     "cross",
+     "überqueren"
+    ],
+    [
+     "straight",
+     "geradeaus"
+    ],
+    [
+     "across from",
+     "gegenüber von"
+    ]
+   ],
+   "explain": "corner = Ecke, block = Häuserblock, cross = überqueren, straight = geradeaus, across from = gegenüber von."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-imperative",
+   "words": [
+    "en-turn",
+    "en-traffic-light"
+   ],
+   "q": "Ergänze:",
+   "before": "Please",
+   "after": "left at the traffic light.",
+   "de": "Bitte biege an der Ampel links ab.",
+   "answers": [
+    "turn"
+   ],
+   "wrongs": {
+    "turns": "Beim Imperativ steht die Grundform ohne -s: «turn».",
+    "turning": "«turning» ist die -ing-Form. Für eine Aufforderung: Grundform «turn».",
+    "to turn": "Beim Imperativ steht die Grundform ohne «to»: Please turn left.",
+    "you turn": "Beim Imperativ steht kein «you»: Please turn left."
+   },
+   "explain": "Anweisungen bildest du mit der Grundform: Please turn left. Es gibt kein «you» und kein -s."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-place-prep",
+   "words": [
+    "en-across-from"
+   ],
+   "q": "Ergänze:",
+   "before": "The post office is",
+   "after": "from the bank.",
+   "de": "Die Post ist gegenüber der Bank.",
+   "answers": [
+    "across"
+   ],
+   "wrongs": {
+    "next": "«next to» heisst neben. Gegenüber heisst «across from».",
+    "front": "«in front of» heisst vor. Gegenüber heisst «across from».",
+    "on": "«on» heisst auf oder an. Gegenüber heisst «across from».",
+    "opposite": "«opposite» ist britisch und steht ohne «from»: opposite the bank. Hier fehlt «across»."
+   },
+   "explain": "«across from» ist amerikanisch und heisst gegenüber von. Britisch sagt man «opposite» (ohne from)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-imperative",
+   "words": [
+    "en-cross",
+    "en-street"
+   ],
+   "q": "Ergänze:",
+   "before": "Please",
+   "after": "cross the street here.",
+   "de": "Bitte überquere die Strasse hier nicht.",
+   "answers": [
+    "don't",
+    "do not"
+   ],
+   "wrongs": {
+    "not": "Beim Verbot brauchst du «Don't» (oder «Do not») vor der Grundform. «Not» allein reicht nicht.",
+    "no": "«no» heisst nein oder kein. Für ein Verbot: «don't» + Grundform.",
+    "doesnt": "«doesn't» gilt nur für he, she, it. Beim Imperativ: «don't»."
+   },
+   "explain": "Mit «Don't» + Grundform verbietest du etwas: Don't cross here. Für höfliche Wünsche setzt du «please» davor."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-block",
+    "en-straight"
+   ],
+   "q": "Bilde den Satz: «Gehe zwei Häuserblocks geradeaus.»",
+   "tokens": [
+    "Go",
+    "straight",
+    "for",
+    "two",
+    "blocks.",
+    "goes"
+   ],
+   "answers": [
+    "Go straight for two blocks.",
+    "Go two blocks straight."
+   ],
+   "de": "Gehe zwei Häuserblocks geradeaus.",
+   "explain": "Beim Imperativ steht die Grundform: Go. «goes» wäre die Form für he, she, it."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-station",
+    "en-subway"
+   ],
+   "q": "Bilde den Satz: «Wie komme ich zur U-Bahn-Station?»",
+   "tokens": [
+    "How",
+    "do",
+    "I",
+    "get",
+    "to",
+    "the",
+    "subway",
+    "station?",
+    "does"
+   ],
+   "answers": [
+    "How do I get to the subway station?"
+   ],
+   "de": "Wie komme ich zur U-Bahn-Station?",
+   "explain": "«How do I get to …?» fragt nach dem Weg. «does» gehört zu he, she, it."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-turn",
+    "en-right",
+    "en-corner"
+   ],
+   "q": "Übersetze:",
+   "de": "Biege an der Ecke rechts ab.",
+   "answers": [
+    "Turn right at the corner.",
+    "Turn right on the corner.",
+    "Please turn right at the corner.",
+    "Take a right at the corner."
+   ],
+   "wrongs": {
+    "turn at the corner right": "«right» gehört direkt hinter «turn»: Turn right at the corner.",
+    "you turn right at the corner": "Beim Imperativ steht kein «you».",
+    "turns right at the corner": "Beim Imperativ steht die Grundform: Turn."
+   },
+   "explain": "«rechts abbiegen» heisst «turn right» (right direkt nach turn). Die Ecke: «at the corner»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-station"
+   ],
+   "q": "Übersetze:",
+   "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+   "answers": [
+    "Excuse me, how do I get to the train station?",
+    "Excuse me, how do I get to the station?",
+    "How do I get to the train station?",
+    "How do I get to the station?",
+    "Excuse me, where is the train station?",
+    "Excuse me, where is the station?",
+    "Where is the train station?",
+    "Where is the station?",
+    "Excuse me, can you tell me the way to the train station?",
+    "Excuse me, can you tell me the way to the station?",
+    "Can you tell me the way to the train station?",
+    "Can you tell me the way to the station?",
+    "Excuse me, how can I get to the train station?",
+    "Excuse me, how can I get to the station?",
+    "How can I get to the train station?",
+    "How can I get to the station?"
+   ],
+   "wrongs": {
+    "how do i come to the station": "«kommen» heisst hier «get to», nicht «come to»: How do I get to the station?",
+    "how do i get to station": "Vor «station» fehlt «the».",
+    "excuse me how do i go to the station": "Besser: «How do I get to …?» («get to» heisst hinkommen)."
+   },
+   "explain": "«How do I get to …?» ist die Standardfrage nach dem Weg. «get to» heisst hinkommen."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-place-prep",
+   "words": [
+    "en-post-office",
+    "en-across-from"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "The post office is across from the bank.",
+   "answers": [
+    "Die Post ist gegenüber der Bank.",
+    "Die Post ist gegenüber von der Bank.",
+    "Die Poststelle ist gegenüber der Bank.",
+    "Die Poststelle ist gegenüber von der Bank.",
+    "Das Postamt ist gegenüber der Bank.",
+    "Das Postamt ist gegenüber von der Bank.",
+    "Die Post liegt gegenüber der Bank.",
+    "Die Post liegt gegenüber von der Bank.",
+    "Die Poststelle liegt gegenüber der Bank.",
+    "Die Poststelle liegt gegenüber von der Bank.",
+    "Die Post befindet sich gegenüber der Bank.",
+    "Die Post befindet sich gegenüber von der Bank.",
+    "Die Poststelle befindet sich gegenüber der Bank.",
+    "Die Poststelle befindet sich gegenüber von der Bank.",
+    "Die Post ist der Bank gegenüber.",
+    "Die Poststelle ist der Bank gegenüber.",
+    "Die Post liegt der Bank gegenüber.",
+    "Die Poststelle liegt der Bank gegenüber."
+   ],
+   "toDe": true,
+   "explain": "«across from» heisst gegenüber (von). Die Post heisst «post office»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-turn",
+    "en-traffic-light"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Turn left at the traffic light.",
+   "opts": [
+    "Turn left at the traffic light.",
+    "Turn right at the traffic light.",
+    "Turn left at the corner."
+   ],
+   "optsDe": [
+    "Biegen Sie an der Ampel links ab.",
+    "Biegen Sie an der Ampel rechts ab.",
+    "Biegen Sie an der Ecke links ab."
+   ],
+   "a": 0,
+   "explain": "Du hast «left» und «traffic light» gehört. Achte auf «left» (links) und «right» (rechts)."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-cross",
+    "en-street"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Cross the street and go straight.",
+   "opts": [
+    "Cross the street and go straight.",
+    "Cross the street and turn left.",
+    "Don't cross the street. Go straight."
+   ],
+   "optsDe": [
+    "Überqueren Sie die Strasse und gehen Sie geradeaus.",
+    "Überqueren Sie die Strasse und biegen Sie links ab.",
+    "Überqueren Sie die Strasse nicht. Gehen Sie geradeaus."
+   ],
+   "a": 0,
+   "explain": "«cross» ‹kross› heisst überqueren, «straight» ‹strejt› heisst geradeaus. Bei «Don't cross» hörst du das Verbot."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-directions",
+   "words": [
+    "en-post-office",
+    "en-across-from"
+   ],
+   "q": "Ein Tourist fragt dich nach dem Weg. Was antwortest du?",
+   "context": [
+    {
+     "who": "Tourist",
+     "text": "Excuse me, where is the post office?",
+     "de": "Entschuldigung, wo ist die Post?"
+    }
+   ],
+   "opts": [
+    "Go straight for two blocks. It's across from the bank.",
+    "I'm fine, thank you.",
+    "It's at five o'clock."
+   ],
+   "optsDe": [
+    "Gehen Sie zwei Häuserblocks geradeaus. Sie ist gegenüber der Bank.",
+    "Mir geht es gut, danke.",
+    "Es ist um fünf Uhr."
+   ],
+   "a": 0,
+   "explain": "Der Tourist fragt nach dem Weg. Du erklärst mit dem Imperativ (Go straight) und «across from». «Where is …?» ist keine Frage nach dem Befinden oder der Zeit."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-imperative",
+   "words": [
+    "en-turn"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Please",
+    "turns",
+    "left",
+    "at",
+    "the",
+    "traffic",
+    "light."
+   ],
+   "a": 1,
+   "fix": "turn",
+   "de": "Bitte biegen Sie an der Ampel links ab.",
+   "explain": "Beim Imperativ steht die Grundform ohne -s: «turn». Das -s gibt es nur bei he, she, it im present simple."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-place-prep",
+   "words": [
+    "en-subway"
+   ],
+   "q": "Was bedeutet «subway» in den USA?",
+   "opts": [
+    "U-Bahn",
+    "Unterführung",
+    "Bushaltestelle"
+   ],
+   "a": 0,
+   "explain": "In den USA ist «subway» die U-Bahn. In Grossbritannien heisst «subway» eine Unterführung, die U-Bahn heisst dort «underground» oder «tube»."
+  }
+ ]
+}

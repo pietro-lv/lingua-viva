@@ -70,5 +70,645 @@
   "fx": 1.0,
   "fy": 0.5,
   "motiv": "Abschied von einem auslaufenden Segelschiff"
+ },
+ {
+  "id": "countries-map",
+  "file": "Central America and the Caribbean Political Map CIA World Factbook.png",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Landkarte von Mittelamerika und der Karibik mit Ländergrenzen"
+ },
+ {
+  "id": "city",
+  "file": "Skyline downtown Bogota.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Skyline von Bogotá, Kolumbien"
+ },
+ {
+  "id": "birthday-cake",
+  "file": "Tim Tams and Nuts on a Birthday Cake With Candles.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.4,
+  "motiv": "Geburtstagstorte mit Zahlenkerzen"
+ },
+ {
+  "id": "phone-keypad",
+  "file": "Telephone keypad.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Tastenfeld eines Telefons"
+ },
+ {
+  "id": "smartphone",
+  "file": "Smartphone Use.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hand hält ein Smartphone"
+ },
+ {
+  "id": "at-sign",
+  "file": "At-dynamic-color.png",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "At-Zeichen @ (E-Mail)"
+ },
+ {
+  "id": "family",
+  "file": "Sunset, Family 2016 01.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Familie als Silhouette am Strand bei Sonnenuntergang"
+ },
+ {
+  "id": "father-son",
+  "file": "D.C. Booth Historic NFH father son 15 November 2021.png",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Vater und Sohn auf einer Brücke, von hinten"
+ },
+ {
+  "id": "grandfather",
+  "file": "Elderly man walking with a stick and one hand on his back.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.45,
+  "motiv": "Älterer Mann mit Gehstock, von hinten"
+ },
+ {
+  "id": "clock",
+  "file": "Wall clock quartz.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wanduhr"
+ },
+ {
+  "id": "morning",
+  "file": "Sunrise in Xochimilco (Amanecer en Xochimilco) 2.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Morgennebel bei Sonnenaufgang in Xochimilco, Mexiko"
+ },
+ {
+  "id": "night",
+  "file": "Monterrey Rascacielos.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hochhäuser von Monterrey, Mexiko, bei Nacht"
+ },
+ {
+  "id": "shower",
+  "file": "High speed shower filtered.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Duschkopf mit Wasserstrahl"
+ },
+ {
+  "id": "breakfast",
+  "file": "Riad Ariha breakfast.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Frühstückstisch mit Kaffee, Orangensaft und Brot"
+ },
+ {
+  "id": "bed",
+  "file": "Hotel beds.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gemachtes Bett mit Kissen"
+ },
+ {
+  "id": "study-desk",
+  "file": "New Desk in use (15550685686).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schreibtisch mit Büchern und Notizen"
+ },
+ {
+  "id": "bus",
+  "file": "Bogotá bus SITP en localidad de Los Mártires.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Stadtbus in Bogotá, Kolumbien"
+ },
+ {
+  "id": "office",
+  "file": "Open Plan Office of Editors in Seznam cz.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Grossraumbüro mit Schreibtischen und Computern"
+ },
+ {
+  "id": "soccer-ball",
+  "file": "Soccer Ball (27181880724).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Fussball auf dem Spielfeld"
+ },
+ {
+  "id": "swimming-pool",
+  "file": "Public Swimming Pool in Melbourne VIC Australia.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schwimmbecken mit Schwimmern in den Bahnen"
+ },
+ {
+  "id": "open-book",
+  "file": "Open book with apples placed on a wooden table in a bright indoor setting.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Aufgeschlagenes Buch auf einem Holztisch"
+ },
+ {
+  "id": "headphones",
+  "file": "AudioQuest NightHawk Carbon headphones (33582571334).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.45,
+  "motiv": "Kopfhörer"
+ },
+ {
+  "id": "cinema",
+  "file": "RZ Metro Movie Theater interior 2023-03 (2).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Kinosaal mit roten Sitzen und Leinwand"
+ },
+ {
+  "id": "beach",
+  "file": "Tropical Ocean Waves Crashing On Sandy Beach Coastline Indonesia Travel Background.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Sandstrand mit Wellen"
+ },
+ {
+  "id": "cooking",
+  "file": "A pot of rape cooking on stove.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.55,
+  "motiv": "Kochtopf mit Gemüse auf dem Herd"
+ },
+ {
+  "id": "walking",
+  "file": "Woman walking down path (Unsplash).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Spaziergang auf einem Weg unter Bäumen, von hinten"
+ },
+ {
+  "id": "park",
+  "file": "City Park New Orleans Sept 2017 - 10.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Park mit Bäumen und Bank"
+ },
+ {
+  "id": "water",
+  "file": "Glass-of-water.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Glas Wasser"
+ },
+ {
+  "id": "coffee",
+  "file": "A small cup of coffee.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Tasse Kaffee"
+ },
+ {
+  "id": "orange-juice",
+  "file": "Orange juice 1 edit1.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.6,
+  "motiv": "Orangensaft wird in ein Glas gegossen"
+ },
+ {
+  "id": "bread",
+  "file": "Loaves of Bread (Unsplash).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Brotlaibe im Regal einer Bäckerei"
+ },
+ {
+  "id": "rice",
+  "file": "Steamed rice in bowl 01.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schale mit gekochtem weissem Reis"
+ },
+ {
+  "id": "black-beans",
+  "file": "Guiso de frijoles negros.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gekochte schwarze Bohnen"
+ },
+ {
+  "id": "roast-chicken",
+  "file": "Max's Roasted Chicken - Evan Swigart.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gebratenes Huhn auf einem Teller"
+ },
+ {
+  "id": "tortillas",
+  "file": "Tortillas de maiz blanco (México) 01.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Stapel Maistortillas"
+ },
+ {
+  "id": "clothing-shop",
+  "file": "StoreZipolite.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Kleiderladen mit Kleidern vor dem Eingang"
+ },
+ {
+  "id": "market",
+  "file": "Tlacolula Market 230122 24.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Marktstand mit Obst und Gemüse"
+ },
+ {
+  "id": "shirts",
+  "file": "Button down dress shirts for men.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hemden auf Kleiderbügeln"
+ },
+ {
+  "id": "shoes",
+  "file": "Mens' ballroom shoes, Eurodance CZ.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Paar schwarze Lederschuhe"
+ },
+ {
+  "id": "restaurant",
+  "file": "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Speisesaal eines Restaurants mit gedeckten Tischen"
+ },
+ {
+  "id": "menu",
+  "file": "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Speisekarte auf einem Restauranttisch"
+ },
+ {
+  "id": "waiter-tray",
+  "file": "Waiter carries a tray with drinks and desserts in a cafe.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Kellner trägt ein Tablett mit Kaffee und Wasser"
+ },
+ {
+  "id": "soup",
+  "file": "Sopa de tortilla estilo Querétaro.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.6,
+  "motiv": "Suppe in einer Schale"
+ },
+ {
+  "id": "steak",
+  "file": "Entrecôte at restaurant Grill it! Tapiola Garden.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gegrilltes Rindfleisch auf einem Teller"
+ },
+ {
+  "id": "grilled-fish",
+  "file": "Grilled Fish with Wild Greens.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gebratener Fisch mit Zitrone"
+ },
+ {
+  "id": "salad",
+  "file": "Salad on the house.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gemischter Salat in einer Schale"
+ },
+ {
+  "id": "flan",
+  "file": "Postre dulce, flan con caramelo.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Flan mit Karamell"
+ },
+ {
+  "id": "bill",
+  "file": "Bill Vishwanand 2026-01-28.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.4,
+  "motiv": "Restaurantrechnung"
+ },
+ {
+  "id": "toilet-sign",
+  "file": "Toilet sign typeface curving wooden wall Aarhus City Hall.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wegweiser zur Toilette"
+ },
+ {
+  "id": "alarm-clock",
+  "file": "Classic alarm clock 20180513.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wecker auf einem Holzbrett am Fenster"
+ },
+ {
+  "id": "dinner",
+  "file": "05464 Die moderne Küche in Polen, 2011.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.6,
+  "motiv": "Gedeckter Esstisch mit Kerzen am Abend"
+ },
+ {
+  "id": "house",
+  "file": "Facade and main entrance of house at San Ángel.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Altes Haus im Kolonialstil mit Holztür"
+ },
+ {
+  "id": "lunch",
+  "file": "Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Teller mit Reis, schwarzen Bohnen, Salat und Kochbananen"
+ },
+ {
+  "id": "milk",
+  "file": "Vaso de Leche.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Glas Milch"
+ },
+ {
+  "id": "trousers",
+  "file": "Chino pants.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hose, flach ausgelegt"
+ },
+ {
+  "id": "table",
+  "file": "Zemplín Museum in Michalovce - History permanent exhibition - Dining room - Late Art Nouveau furniture set, dining table, chairs, early 20th century 02.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Runder Holztisch mit Stühlen"
+ },
+ {
+  "id": "parents",
+  "file": "Senior-3336451 1920.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Älteres Paar spaziert, von hinten"
+ },
+ {
+  "id": "groom",
+  "file": "Groom's Boutonniere (Unsplash).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Anstecker am Anzug des Bräutigams"
+ },
+ {
+  "id": "tip",
+  "file": "Tip jar at Sherwood Gourmet Deli.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.6,
+  "motiv": "Trinkgeldglas mit Münzen und Scheinen"
+ },
+ {
+  "id": "afternoon",
+  "file": "Oaxaca 2020 07.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Sonnige Strasse mit Kolonialhäusern in Mexiko"
+ },
+ {
+  "id": "bride",
+  "file": "PSX 20180429 075750.jpg",
+  "ar": 1.3333,
+  "fx": 1.0,
+  "fy": 0.5,
+  "motiv": "Hände eines Brautpaars, Brautstrauss und weisses Kleid"
+ },
+ {
+  "id": "mother-baby-hand",
+  "file": "Holding finger.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.6,
+  "motiv": "Hand der Mutter hält die Hand eines Babys"
+ },
+ {
+  "id": "grandmother",
+  "file": "Elderly woman wearing a black coat walking through Praça de Londres, Lisbon, Portugal julesvernex2.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Ältere Frau spaziert auf dem Trottoir, von hinten"
+ },
+ {
+  "id": "intro-en",
+  "file": "Skyline de Chicago desde el centro, Illinois, Estados Unidos, 2012-10-20, DD 06.jpg",
+  "ar": 2.0,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Skyline von Chicago im Herbst"
+ },
+ {
+  "id": "en-good-night",
+  "file": "Waxing Crescent Moon in Kurseong September 2026 by Paramanu Sarkar.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Mondsichel am Nachthimmel"
+ },
+ {
+  "id": "en-name",
+  "file": "Hello My Name Is (15283079263).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Namensschilder «Hello, my name is»"
+ },
+ {
+  "id": "en-the-united-states",
+  "file": "LibertyStatue.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.3,
+  "motiv": "Freiheitsstatue in New York"
+ },
+ {
+  "id": "en-switzerland",
+  "file": "Matterhorn, March 2019 (01).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Matterhorn, Schweiz"
+ },
+ {
+  "id": "en-go-to-work",
+  "file": "Morning Routines (105362915).jpeg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Strasse in Chicago unter der Hochbahn"
+ },
+ {
+  "id": "en-come-home",
+  "file": "Closeup of a man's hand inserting a key into the door lock of a gate.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hand schliesst die Haustür mit dem Schlüssel auf"
+ },
+ {
+  "id": "en-tea",
+  "file": "City of London Cemetery café tea bag mug of tea.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Tasse Tee mit Teebeutel"
+ },
+ {
+  "id": "en-fruit",
+  "file": "Fruit Platter- Seasonal Fruits.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Platte mit frischem Obst"
+ },
+ {
+  "id": "en-apple",
+  "file": "Red Apple.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Roter Apfel"
+ },
+ {
+  "id": "en-egg",
+  "file": "Eierkarton 10 (fcm).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Eier in einer Eierschachtel"
+ },
+ {
+  "id": "en-jacket",
+  "file": "Windbreaker Jacket, Hood Outside.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Graue Jacke mit Kapuze"
+ },
+ {
+  "id": "en-red",
+  "file": "Red Umbrella 1.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Roter Regenschirm"
+ },
+ {
+  "id": "en-blue",
+  "file": "Dorfkirche Sanitz (main door), 2025-04-20.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Blaue Tür in einer Steinmauer"
+ },
+ {
+  "id": "en-black",
+  "file": "Black umbrella splashing in the garden.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schwarzer Regenschirm mit Regentropfen"
+ },
+ {
+  "id": "en-white",
+  "file": "InterContinental Grand Yokohoma 17 (47853039322).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Weisse Handtücher"
+ },
+ {
+  "id": "en-cheap",
+  "file": "Clothes... (58987235).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Preisschild «$10.00 each» an einem Kleiderständer"
  }
 ]

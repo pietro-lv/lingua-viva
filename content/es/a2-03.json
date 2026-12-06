@@ -1,0 +1,615 @@
+{
+ "id": "es-a2-03",
+ "lang": "es",
+ "level": "A2",
+ "nr": 3,
+ "title": "Cuando era niño",
+ "de": "Als ich ein Kind war",
+ "minutes": 14,
+ "can": [
+  "Kann einfach beschreiben, wie die eigene Kindheit war.",
+  "Kann sagen, was er als Kind immer oder oft getan hat.",
+  "Kann Fragen zu früheren Gewohnheiten verstehen und beantworten.",
+  "Kann mit «siempre», «todos los días» und «de niño» zeigen, dass etwas früher üblich war."
+ ],
+ "goal": "Du kannst erzählen, wie deine Kindheit war und was du früher gewohnt warst zu tun.",
+ "intro": "Pietro und Lucía sitzen nach dem Unterricht in Lima beisammen. Lucía fragt ihn nach seiner Kindheit in der Schweiz und erzählt von ihrer eigenen.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, ¿cómo era tu infancia en Suiza?",
+   "de": "Pietro, wie war deine Kindheit in der Schweiz?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Muy tranquila. Cuando era niño, vivía en un pueblo pequeño cerca de Zúrich.",
+   "de": "Sehr ruhig. Als ich ein Kind war, wohnte ich in einem kleinen Dorf in der Nähe von Zürich."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Y cómo ibas al colegio?",
+   "de": "Und wie bist du zur Schule gekommen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Iba en bicicleta todos los días, con mi hermana mayor.",
+   "de": "Ich bin jeden Tag mit dem Fahrrad gefahren, mit meiner älteren Schwester."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Y qué hacían después del colegio?",
+   "de": "Und was habt ihr nach der Schule gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Jugábamos en el parque y a veces visitábamos a mi abuela. Ella siempre cocinaba algo rico.",
+   "de": "Wir haben im Park gespielt und manchmal unsere Grossmutter besucht. Sie hat immer etwas Feines gekocht."
+  },
+  {
+   "who": "Lucía",
+   "text": "¡Qué bonito! Yo vivía en Lima, pero los domingos íbamos al pueblo de mi abuela Elena.",
+   "de": "Wie schön! Ich wohnte in Lima, aber sonntags sind wir ins Dorf meiner Grossmutter Elena gefahren."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y qué hacías allí?",
+   "de": "Und was hast du dort gemacht?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Jugaba con mi hermano Diego y comía el pan de mi abuela. ¡Era maravilloso!",
+   "de": "Ich habe mit meinem Bruder Diego gespielt und das Brot meiner Grossmutter gegessen. Es war wunderbar!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-infancia",
+   "text": "la infancia",
+   "de": "die Kindheit",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Das Adjektiv dazu: «infantil». «de niño» heisst «als Kind».",
+   "ex": "Mi infancia era muy tranquila.",
+   "exde": "Meine Kindheit war sehr ruhig.",
+   "emoji": "🧒"
+  },
+  {
+   "id": "es-el-nino",
+   "text": "el niño / la niña",
+   "de": "das Kind, der Junge / das Mädchen",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los niños",
+   "note": "Das ñ klingt wie «nj». «los niños» sind die Kinder (oder die Jungen).",
+   "ex": "De niño, jugaba mucho en el parque.",
+   "exde": "Als Kind habe ich oft im Park gespielt.",
+   "emoji": "🧒"
+  },
+  {
+   "id": "es-el-colegio",
+   "text": "el colegio",
+   "de": "die Schule",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los colegios",
+   "note": "In Lateinamerika ist «el colegio» die Schule für Kinder und Jugendliche. «la universidad» ist die Uni.",
+   "ex": "Iba al colegio en bicicleta.",
+   "exde": "Ich bin mit dem Fahrrad zur Schule gefahren.",
+   "emoji": "🏫",
+   "photoHint": "school building facade Latin America"
+  },
+  {
+   "id": "es-el-pueblo",
+   "text": "el pueblo",
+   "de": "das Dorf, die Kleinstadt",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pueblos",
+   "note": "Auch «das Volk». Kleiner als «la ciudad». «un pueblo pequeño» ist ein kleines Dorf.",
+   "ex": "Mi abuela vivía en un pueblo pequeño.",
+   "exde": "Meine Grossmutter wohnte in einem kleinen Dorf.",
+   "emoji": "🏘️",
+   "photoHint": "small colorful village Colombia"
+  },
+  {
+   "id": "es-jugar",
+   "text": "jugar",
+   "de": "spielen",
+   "type": "Verb",
+   "note": "Gegenwart mit ue: juego, juegas, juega. Im imperfecto regelmässig: jugaba. Sport: «jugar al fútbol».",
+   "ex": "Jugábamos al fútbol en el parque.",
+   "exde": "Wir haben im Park Fussball gespielt.",
+   "emoji": "⚽"
+  },
+  {
+   "id": "es-vivir",
+   "text": "vivir",
+   "de": "wohnen, leben",
+   "type": "Verb",
+   "note": "Imperfecto: vivía, vivías, vivía, vivíamos, vivían. «vivo en» kennst du schon.",
+   "ex": "Antes vivía en un pueblo.",
+   "exde": "Früher wohnte ich in einem Dorf.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "es-mayor",
+   "text": "mayor",
+   "de": "älter, gross, erwachsen",
+   "type": "Adjektiv",
+   "note": "Gleich für männlich und weiblich: mi hermana mayor. Gegenteil: «menor» (jünger). «una persona mayor» ist ein älterer Mensch.",
+   "ex": "Mi hermana mayor siempre cocinaba.",
+   "exde": "Meine ältere Schwester hat immer gekocht.",
+   "emoji": "👵"
+  },
+  {
+   "id": "es-la-bicicleta",
+   "text": "la bicicleta",
+   "de": "das Fahrrad",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las bicicletas",
+   "note": "Kurzform: «la bici». Man fährt «en bicicleta» (ohne Artikel).",
+   "ex": "Iba al colegio en bicicleta.",
+   "exde": "Ich bin mit dem Fahrrad zur Schule gefahren.",
+   "emoji": "🚲",
+   "photoHint": "bicycle leaning against wall"
+  },
+  {
+   "id": "es-el-juguete",
+   "text": "el juguete",
+   "de": "das Spielzeug",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los juguetes",
+   "note": "Kommt von «jugar» (spielen). «el gu» wird wie «ge» gesprochen: ju-GE-te.",
+   "ex": "Tenía muchos juguetes.",
+   "exde": "Ich hatte viele Spielzeuge.",
+   "emoji": "🧸",
+   "photoHint": "wooden toys on shelf"
+  },
+  {
+   "id": "es-el-recuerdo",
+   "text": "el recuerdo",
+   "de": "die Erinnerung, das Andenken",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los recuerdos",
+   "note": "«recordar» heisst «sich erinnern». «recuerdos» in Briefen heisst «Grüsse».",
+   "ex": "Tengo muchos recuerdos de mi infancia.",
+   "exde": "Ich habe viele Erinnerungen an meine Kindheit.",
+   "emoji": "💭"
+  },
+  {
+   "id": "es-siempre",
+   "text": "siempre",
+   "de": "immer",
+   "type": "Adverb",
+   "note": "Steht oft vor dem Verb: «siempre cocinaba». Passt gut zum imperfecto.",
+   "ex": "Mi abuela siempre cocinaba los domingos.",
+   "exde": "Meine Grossmutter hat sonntags immer gekocht.",
+   "emoji": "♾️"
+  },
+  {
+   "id": "es-todos-los-dias",
+   "text": "todos los días",
+   "de": "jeden Tag",
+   "type": "Wendung",
+   "note": "«día» ist männlich: todos los días (nicht «todas»). Passt gut zum imperfecto.",
+   "ex": "Iba al colegio todos los días.",
+   "exde": "Ich bin jeden Tag zur Schule gegangen.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-cuando",
+   "text": "cuando",
+   "de": "als, wenn",
+   "type": "Konjunktion",
+   "note": "Ohne Akzent! «cuándo» mit Akzent ist die Frage «wann?». «cuando era niño» = als ich ein Kind war.",
+   "ex": "Cuando era niño, vivía cerca de Zúrich.",
+   "exde": "Als ich ein Kind war, wohnte ich in der Nähe von Zürich.",
+   "emoji": "🕰️"
+  }
+ ],
+ "grammar": "<h2>Wie es früher war: pretérito imperfecto</h2><p>Das <b>pretérito imperfecto</b> erzählt, wie etwas <b>früher</b> war oder was man <b>immer wieder</b> getan hat. Es sagt nichts darüber, wann es zu Ende war. Im Deutschen übersetzt du es oft mit «ich spielte», «ich habe immer gespielt» oder «ich pflegte zu spielen».</p><table><tr><th>Person</th><th>-ar: jugar</th><th>-er / -ir: vivir</th><th>Deutsch (vivir)</th></tr><tr><td>yo</td><td>jug<b>aba</b></td><td>viv<b>ía</b></td><td>ich wohnte</td></tr><tr><td>tú</td><td>jug<b>abas</b></td><td>viv<b>ías</b></td><td>du wohntest</td></tr><tr><td>él, ella, usted</td><td>jug<b>aba</b></td><td>viv<b>ía</b></td><td>er, sie, Sie wohnte(n)</td></tr><tr><td>nosotros</td><td>jug<b>ábamos</b></td><td>viv<b>íamos</b></td><td>wir wohnten</td></tr><tr><td>ustedes, ellos</td><td>jug<b>aban</b></td><td>viv<b>ían</b></td><td>ihr/Sie, sie wohnten</td></tr></table><p>Das ist einfacher als das indefinido: Alle Verben auf -er und -ir haben dieselben Endungen, und der Stamm bleibt immer gleich. Merke: «yo» und «él/ella» sind gleich (jugaba, vivía), das Pronomen oder der Zusammenhang zeigt, wer gemeint ist. Bei <b>nosotros</b> (-ar) trägt das erste a einen Akzent: <b>jugábamos</b>. Bei den Endungen -ía steht immer ein Akzent auf dem í.</p><h2>Nur drei sind unregelmässig: ser, ir, ver</h2><table><tr><th>Person</th><th>ser (sein)</th><th>ir (gehen)</th><th>ver (sehen)</th></tr><tr><td>yo</td><td><b>era</b></td><td><b>iba</b></td><td><b>veía</b></td></tr><tr><td>tú</td><td><b>eras</b></td><td><b>ibas</b></td><td><b>veías</b></td></tr><tr><td>él, ella, usted</td><td><b>era</b></td><td><b>iba</b></td><td><b>veía</b></td></tr><tr><td>nosotros</td><td><b>éramos</b></td><td><b>íbamos</b></td><td><b>veíamos</b></td></tr><tr><td>ustedes, ellos</td><td><b>eran</b></td><td><b>iban</b></td><td><b>veían</b></td></tr></table><p>Beispiele: Cuando <b>era</b> niño, <b>iba</b> al colegio en bicicleta. (Als ich ein Kind war, fuhr ich mit dem Fahrrad zur Schule.) Nosotros <b>veíamos</b> la tele los domingos. (Wir haben sonntags fern gesehen.) Das Verb «hay» heisst im imperfecto <b>había</b> (es gab): «Había un parque cerca.» (Es gab einen Park in der Nähe.)</p><h2>Wann nehme ich das imperfecto?</h2><p>Bestimmte Wörter zeigen dir: Hier kommt das imperfecto. Sie bedeuten alle «immer wieder» oder «damals»:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>de niño</b> jugaba</td><td>als Kind spielte ich</td></tr><tr><td><b>cuando era niño</b>, vivía</td><td>als ich ein Kind war, wohnte ich</td></tr><tr><td><b>siempre</b> cocinaba</td><td>sie kochte immer</td></tr><tr><td><b>todos los días</b> iba</td><td>ich ging jeden Tag</td></tr><tr><td><b>a veces</b> visitábamos</td><td>manchmal besuchten wir</td></tr><tr><td><b>los domingos</b> íbamos</td><td>sonntags fuhren wir</td></tr></table><p>Das imperfecto beschreibt auch Personen und Orte von früher: «Mi abuela <b>era</b> simpática.» (Meine Grossmutter war sympathisch.) <b>Typische Fehler:</b> «Cuando soy niño …» (nach «cuando» in der Vergangenheit steht «era», nicht «soy») und «éramos» ohne Akzent auf dem e. Und: Für eine einmalige Handlung («ayer visité») brauchst du weiter das indefinido, nicht das imperfecto.</p>",
+ "tags": {
+  "imperfecto": [
+   "pretérito imperfecto",
+   "-ar: -aba, -abas, -aba, -ábamos, -aban. -er/-ir: -ía, -ías, -ía, -íamos, -ían. Für Gewohnheiten und Beschreibungen früher."
+  ],
+  "imperfecto-irreg": [
+   "ser, ir, ver",
+   "Nur drei unregelmässig: era, eras, era, éramos, eran. iba, ibas, iba, íbamos, iban. veía, veías, veía, veíamos, veían."
+  ],
+  "signalwoerter": [
+   "siempre, todos los días …",
+   "Diese Wörter zeigen eine Gewohnheit: siempre, todos los días, a veces, los domingos, de niño, cuando era niño. Dazu passt das imperfecto."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-pueblo"
+   ],
+   "q": "Was heisst «el pueblo»?",
+   "opts": [
+    "die Schule",
+    "das Dorf",
+    "das Land (Staat)",
+    "die Stadt"
+   ],
+   "a": 1,
+   "explain": "«el pueblo» ist ein Dorf oder eine kleine Stadt. «la ciudad» ist die grössere Stadt, «el colegio» die Schule."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-infancia",
+    "es-el-colegio",
+    "es-el-juguete",
+    "es-el-recuerdo",
+    "es-la-bicicleta"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la infancia",
+     "die Kindheit"
+    ],
+    [
+     "el colegio",
+     "die Schule"
+    ],
+    [
+     "el juguete",
+     "das Spielzeug"
+    ],
+    [
+     "el recuerdo",
+     "die Erinnerung"
+    ],
+    [
+     "la bicicleta",
+     "das Fahrrad"
+    ]
+   ],
+   "explain": "la infancia (Kindheit), el colegio (Schule), el juguete (Spielzeug, von jugar), el recuerdo (Erinnerung), la bicicleta (Fahrrad, kurz «la bici»)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-bicicleta"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la bicicleta",
+   "opts": [
+    "es-el-juguete",
+    "es-la-bicicleta",
+    "es-el-pueblo",
+    "es-el-colegio"
+   ],
+   "a": 1,
+   "explain": "«la bicicleta» ist das Fahrrad. «el juguete» ist das Spielzeug."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "imperfecto",
+   "words": [
+    "es-vivir",
+    "es-cuando",
+    "es-el-nino"
+   ],
+   "q": "Ergänze die Form von «wohnen» (ich):",
+   "before": "Cuando era niño, yo",
+   "after": "en un pueblo.",
+   "de": "Als ich ein Kind war, wohnte ich in einem Dorf.",
+   "answers": [
+    "vivía"
+   ],
+   "wrongs": {
+    "vivo": "«vivo» ist die Gegenwart. Der Satz erzählt von früher: «vivía».",
+    "viví": "«viví» ist das indefinido (abgeschlossen, einmalig). Für eine Beschreibung der Kindheit brauchst du das imperfecto: «vivía».",
+    "vive": "«vive» ist Gegenwart (er/sie). Hier erzählt «yo» von früher: «vivía»."
+   },
+   "explain": "Eine Gewohnheit von früher: imperfecto. -ir-Verben: vivía, vivías, vivía, vivíamos, vivían."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "imperfecto-irreg",
+   "words": [
+    "es-ir",
+    "es-el-colegio",
+    "es-la-bicicleta",
+    "es-todos-los-dias"
+   ],
+   "q": "Ergänze die Form von «gehen» (wir):",
+   "before": "Mi hermana y yo",
+   "after": "al colegio todos los días.",
+   "de": "Meine Schwester und ich sind jeden Tag zur Schule gegangen.",
+   "answers": [
+    "íbamos"
+   ],
+   "wrongs": {
+    "vamos": "«vamos» ist die Gegenwart. Der Satz erzählt von früher: «íbamos».",
+    "fuimos": "«fuimos» ist das indefinido (einmal). «todos los días» ist eine Gewohnheit: «íbamos».",
+    "iban": "«iban» ist die Form für ellos/ustedes. «Mi hermana y yo» ist «nosotros»: «íbamos»."
+   },
+   "explain": "«todos los días» zeigt eine Gewohnheit: imperfecto. Von «ir»: iba, ibas, iba, íbamos, iban."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "imperfecto",
+   "words": [
+    "es-cocinar",
+    "es-siempre",
+    "es-mayor"
+   ],
+   "q": "Ergänze die Form von «kochen»:",
+   "before": "Mi abuela siempre",
+   "after": "algo rico.",
+   "de": "Meine Grossmutter hat immer etwas Feines gekocht.",
+   "answers": [
+    "cocinaba"
+   ],
+   "wrongs": {
+    "cocina": "«cocina» ist die Gegenwart. Der Satz erzählt von früher: «cocinaba».",
+    "cocinó": "«cocinó» ist das indefinido (einmal). Mit «siempre» (immer) brauchst du das imperfecto: «cocinaba».",
+    "cocinaban": "«cocinaban» ist Mehrzahl. «Mi abuela» ist eine Person: «cocinaba»."
+   },
+   "explain": "«siempre» passt zum imperfecto. -ar-Verben: cocinaba, cocinabas, cocinaba, cocinábamos, cocinaban."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "imperfecto-irreg",
+   "words": [
+    "es-cuando",
+    "es-el-nino",
+    "es-la-infancia"
+   ],
+   "q": "Ergänze «war»:",
+   "before": "Cuando",
+   "after": "niño, jugaba en el parque.",
+   "de": "Als ich ein Kind war, habe ich im Park gespielt.",
+   "answers": [
+    "era"
+   ],
+   "wrongs": {
+    "soy": "«soy» ist die Gegenwart. Nach «cuando» in einer Erinnerung brauchst du «era».",
+    "fui": "«fui» ist das indefinido. Für das Kindsein (ein Zustand über längere Zeit) nimmst du «era».",
+    "eras": "«eras» ist die Form für «tú». Hier erzählt «yo»: «era»."
+   },
+   "explain": "Zustand in der Vergangenheit: «ser» im imperfecto. Bei «yo»: era."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "imperfecto",
+   "words": [
+    "es-jugar",
+    "es-el-parque",
+    "es-todos-los-dias"
+   ],
+   "q": "Bilde den Satz: «Wir haben jeden Tag im Park gespielt.»",
+   "tokens": [
+    "Jugábamos",
+    "en",
+    "el",
+    "parque",
+    "todos",
+    "los",
+    "días.",
+    "jugamos"
+   ],
+   "answers": [
+    "Jugábamos en el parque todos los días.",
+    "Todos los días jugábamos en el parque."
+   ],
+   "de": "Wir haben jeden Tag im Park gespielt.",
+   "explain": "«jugábamos» ist die nosotros-Form im imperfecto, mit Akzent auf dem ersten a. «todos los días» zeigt die Gewohnheit."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "imperfecto",
+   "words": [
+    "es-vivir",
+    "es-el-pueblo",
+    "es-el-nino"
+   ],
+   "q": "Bilde den Satz: «Als Kind wohnte ich in einem kleinen Dorf.»",
+   "tokens": [
+    "De",
+    "niño,",
+    "yo",
+    "vivía",
+    "en",
+    "un",
+    "pueblo",
+    "pequeño.",
+    "viví"
+   ],
+   "answers": [
+    "De niño, yo vivía en un pueblo pequeño."
+   ],
+   "de": "Als Kind wohnte ich in einem kleinen Dorf.",
+   "explain": "«de niño» heisst «als Kind» und passt zum imperfecto: «vivía». Das Adjektiv «pequeño» steht nach dem Nomen."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "imperfecto",
+   "words": [
+    "es-siempre",
+    "es-jugar",
+    "es-el-parque",
+    "es-el-nino"
+   ],
+   "q": "Übersetze:",
+   "de": "Als Kind habe ich immer im Park gespielt.",
+   "answers": [
+    "De niño siempre jugaba en el parque.",
+    "Cuando era niño, siempre jugaba en el parque.",
+    "Siempre jugaba en el parque cuando era niño.",
+    "De niño jugaba siempre en el parque.",
+    "Cuando era niño jugaba siempre en el parque."
+   ],
+   "wrongs": {
+    "de nino siempre jugue en el parque": "«jugué» ist das indefinido (einmal). Für «immer» in der Kindheit brauchst du das imperfecto: «jugaba»."
+   },
+   "explain": "«siempre» und «de niño» zeigen eine Gewohnheit: imperfecto (jugaba)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "imperfecto-irreg",
+   "words": [
+    "es-el-colegio",
+    "es-todos-los-dias",
+    "es-ir"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Cuando era niño, iba al colegio todos los días.",
+   "answers": [
+    "Als ich ein Kind war, bin ich jeden Tag zur Schule gegangen.",
+    "Als ich ein Kind war, ging ich jeden Tag zur Schule.",
+    "Als Kind ging ich jeden Tag zur Schule.",
+    "Als Kind bin ich jeden Tag zur Schule gegangen.",
+    "Als ich Kind war, ging ich jeden Tag zur Schule.",
+    "Als ich Kind war, bin ich jeden Tag zur Schule gegangen.",
+    "Als ich ein Kind war, bin ich jeden Tag in die Schule gegangen.",
+    "Als ich ein Kind war, ging ich jeden Tag in die Schule."
+   ],
+   "toDe": true,
+   "explain": "«era» heisst «war», «iba» heisst «ging» oder «fuhr». «todos los días» ist «jeden Tag»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "imperfecto",
+   "words": [
+    "es-mayor",
+    "es-la-bicicleta",
+    "es-el-colegio"
+   ],
+   "q": "Übersetze:",
+   "de": "Meine ältere Schwester ist mit dem Fahrrad zur Schule gefahren.",
+   "answers": [
+    "Mi hermana mayor iba al colegio en bicicleta.",
+    "Mi hermana mayor iba en bicicleta al colegio."
+   ],
+   "explain": "Gewohnheit von früher: «iba». «mayor» heisst hier «älter» und steht nach dem Nomen."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-siempre",
+    "es-cocinar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Mi abuela siempre cocinaba los domingos.",
+   "opts": [
+    "Mi abuela siempre cocinaba los domingos.",
+    "Mi abuela nunca cocinaba los domingos.",
+    "Mi abuela siempre comía los domingos.",
+    "Mi abuela siempre cocinaba los lunes."
+   ],
+   "optsDe": [
+    "Meine Grossmutter hat sonntags immer gekocht.",
+    "Meine Grossmutter hat sonntags nie gekocht.",
+    "Meine Grossmutter hat sonntags immer gegessen.",
+    "Meine Grossmutter hat montags immer gekocht."
+   ],
+   "a": 0,
+   "explain": "Du hast «cocinaba los domingos» gehört. Achte auch auf «siempre» (immer) und «nunca» (nie)."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "imperfecto",
+   "words": [
+    "es-ir",
+    "es-la-bicicleta",
+    "es-el-colegio"
+   ],
+   "q": "Lucía fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "¿Cómo ibas al colegio cuando eras niño?",
+     "de": "Wie bist du zur Schule gekommen, als du ein Kind warst?"
+    }
+   ],
+   "opts": [
+    "Fui en bicicleta ayer.",
+    "Iba en bicicleta.",
+    "Voy en autobús."
+   ],
+   "optsDe": [
+    "Ich bin gestern mit dem Fahrrad gefahren.",
+    "Ich bin mit dem Fahrrad gefahren.",
+    "Ich fahre mit dem Bus."
+   ],
+   "a": 1,
+   "explain": "Lucía fragt nach der Kindheit («cuando eras niño»). Du antwortest mit dem imperfecto: «Iba en bicicleta». «Voy» ist Gegenwart, «fui … ayer» ein einmaliges Ereignis."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "imperfecto-irreg",
+   "words": [
+    "es-cuando",
+    "es-el-nino"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Cuando",
+    "soy",
+    "niño,",
+    "jugaba",
+    "en",
+    "el",
+    "parque."
+   ],
+   "a": 1,
+   "fix": "era",
+   "de": "Als ich ein Kind war, habe ich im Park gespielt.",
+   "explain": "Das Kindsein ist Vergangenheit: «era» (imperfecto von ser). «soy» ist die Gegenwart."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "signalwoerter",
+   "words": [
+    "es-siempre",
+    "es-todos-los-dias"
+   ],
+   "q": "Welche Zeitangabe passt zum imperfecto?",
+   "opts": [
+    "hace dos días",
+    "todos los días",
+    "anoche",
+    "ayer"
+   ],
+   "a": 1,
+   "optsDe": [
+    "vor zwei Tagen",
+    "jeden Tag",
+    "gestern Abend",
+    "gestern"
+   ],
+   "explain": "«todos los días» zeigt eine Gewohnheit: imperfecto. «ayer», «anoche» und «hace dos días» zeigen einen einmaligen Zeitpunkt: indefinido."
+  }
+ ]
+}

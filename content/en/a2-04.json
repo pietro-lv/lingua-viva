@@ -1,0 +1,593 @@
+{
+ "id": "en-a2-04",
+ "lang": "en",
+ "level": "A2",
+ "nr": 4,
+ "title": "What were you doing?",
+ "de": "Erzählen, Hintergrund",
+ "minutes": 15,
+ "can": [
+  "Kann in einfachen Sätzen erzählen, was zu einem bestimmten Zeitpunkt in der Vergangenheit gerade lief.",
+  "Kann mit «while», «when», «suddenly» und «meanwhile» eine kurze Geschichte in der richtigen Reihenfolge erzählen.",
+  "Kann einfache Fragen zu einem Ereignis stellen und beantworten, zum Beispiel «What happened?»."
+ ],
+ "goal": "Du kannst eine kurze Geschichte erzählen: was gerade lief, was plötzlich passierte und was zur gleichen Zeit geschah.",
+ "intro": "Pietro erzählt Emma im Büro von einem Gewitter in der letzten Nacht. Ein Stromausfall im Haus brachte einen unerwarteten Besuch.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, you look tired. What happened last night?",
+   "de": "Pietro, du siehst müde aus. Was ist gestern Nacht passiert?"
+  },
+  {
+   "who": "Pietro",
+   "text": "There was a storm in Chicago! I was cooking dinner when suddenly the lights went out.",
+   "de": "In Chicago gab es ein Gewitter! Ich habe gerade das Abendessen gekocht, als plötzlich das Licht ausging."
+  },
+  {
+   "who": "Emma",
+   "text": "Oh no! What did you do?",
+   "de": "Oh nein! Was hast du gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I was standing in the dark kitchen when I noticed a light under the door. Someone was knocking.",
+   "de": "Ich stand in der dunklen Küche, als ich ein Licht unter der Tür bemerkte. Jemand klopfte."
+  },
+  {
+   "who": "Emma",
+   "text": "Who was it?",
+   "de": "Wer war es?"
+  },
+  {
+   "who": "Pietro",
+   "text": "It was Mrs. Miller! She was holding two candles.",
+   "de": "Es war Mrs. Miller! Sie hielt zwei Kerzen in der Hand."
+  },
+  {
+   "who": "Emma",
+   "text": "How nice! And what was Frank doing?",
+   "de": "Wie nett! Und was hat Frank gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Meanwhile, Frank was sleeping on the sofa!",
+   "de": "Währenddessen hat Frank auf dem Sofa geschlafen!"
+  },
+  {
+   "who": "Emma",
+   "text": "And the storm?",
+   "de": "Und das Gewitter?"
+  },
+  {
+   "who": "Pietro",
+   "text": "While we were drinking tea, the storm stopped. It was a funny evening!",
+   "de": "Während wir Tee tranken, hörte das Gewitter auf. Es war ein lustiger Abend!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-meanwhile",
+   "text": "meanwhile",
+   "de": "inzwischen, währenddessen",
+   "type": "Adverb",
+   "note": "Aussprache: ‹MIIN-wail›, Betonung vorne. Steht meist am Satzanfang und zeigt: Zur gleichen Zeit passierte etwas anderes.",
+   "ex": "Meanwhile, Frank was sleeping.",
+   "exde": "Währenddessen hat Frank geschlafen.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "en-suddenly",
+   "text": "suddenly",
+   "de": "plötzlich",
+   "type": "Adverb",
+   "note": "Aussprache: ‹SAD-en-li›, mit kurzem a-Laut wie in «but». Steht am Satzanfang mit Komma oder vor dem Verb: Suddenly, it rained.",
+   "ex": "Suddenly, the lights went out.",
+   "exde": "Plötzlich ging das Licht aus.",
+   "emoji": "⚡"
+  },
+  {
+   "id": "en-story",
+   "text": "story",
+   "de": "die Geschichte, die Erzählung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹STOH-ri›. Mehrzahl: stories. «story» ist eine Erzählung. Die Geschichte als Schulfach heisst «history».",
+   "ex": "It was a funny story.",
+   "exde": "Das war eine lustige Geschichte.",
+   "emoji": "📖"
+  },
+  {
+   "id": "en-happen",
+   "text": "happen",
+   "de": "passieren, geschehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹HÄP-en›. Past: happened ‹HÄP-end›. Frage: «What happened?» (ohne did, weil «what» die Sache selbst ist).",
+   "ex": "What happened last night?",
+   "exde": "Was ist gestern Nacht passiert?",
+   "emoji": "❓"
+  },
+  {
+   "id": "en-notice",
+   "text": "notice",
+   "de": "bemerken",
+   "type": "Verb",
+   "note": "Aussprache: ‹NOU-tis›. Achtung, falscher Freund: «notice» heisst bemerken, nicht «Notiz». Past: noticed ‹NOU-tist›.",
+   "ex": "I noticed a light under the door.",
+   "exde": "Ich habe ein Licht unter der Tür bemerkt.",
+   "emoji": "👁️"
+  },
+  {
+   "id": "en-while",
+   "text": "while",
+   "de": "während",
+   "type": "Konjunktion",
+   "note": "Aussprache: ‹wail›. Nach «while» steht meist eine Handlung, die länger dauert: while I was cooking (während ich kochte).",
+   "ex": "While I was cooking, Emma called.",
+   "exde": "Während ich kochte, hat Emma angerufen.",
+   "emoji": "⏱️"
+  },
+  {
+   "id": "en-storm",
+   "text": "storm",
+   "de": "der Sturm, das Gewitter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹stohrm›. Auch für Gewitter und Schneesturm: a snowstorm. In Chicago kommen im Sommer oft starke Gewitter.",
+   "ex": "There was a storm in Chicago last night.",
+   "exde": "In Chicago gab es letzte Nacht ein Gewitter.",
+   "emoji": "⛈️",
+   "photoHint": "thunderstorm clouds over city"
+  },
+  {
+   "id": "en-light",
+   "text": "light",
+   "de": "das Licht, die Lampe",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹lait›, das «gh» spricht man nicht. «the lights went out» heisst: das Licht ging aus (alle Lampen). Als Adjektiv heisst «light» auch hell oder leicht.",
+   "ex": "The light in the kitchen was on.",
+   "exde": "Das Licht in der Küche war an.",
+   "emoji": "💡",
+   "photoHint": "ceiling light lamp"
+  },
+  {
+   "id": "en-candle",
+   "text": "candle",
+   "de": "die Kerze",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KÄN-del›. Auf einem Geburtstagskuchen stehen «candles».",
+   "ex": "Mrs. Miller was holding two candles.",
+   "exde": "Mrs. Miller hat zwei Kerzen gehalten.",
+   "emoji": "🕯️",
+   "photoHint": "burning candle"
+  },
+  {
+   "id": "en-knock",
+   "text": "knock",
+   "de": "klopfen",
+   "type": "Verb",
+   "note": "Aussprache: ‹nok›, das k am Anfang spricht man nicht. Man klopft «on the door»: knock on the door. Past: knocked ‹nokt›.",
+   "ex": "Someone was knocking on the door.",
+   "exde": "Jemand hat an die Tür geklopft.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "en-wait",
+   "text": "wait",
+   "de": "warten",
+   "type": "Verb",
+   "note": "Aussprache: ‹wejt›. Man wartet «for» jemanden: wait for Emma (nicht «wait on»). Past: waited ‹WEJ-ted›.",
+   "ex": "We were waiting in the dark.",
+   "exde": "Wir haben im Dunkeln gewartet.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "en-rain",
+   "text": "rain",
+   "de": "der Regen; regnen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹rejn›. Auch Verb: It rained all night. Im Verlauf: It was raining.",
+   "ex": "It was raining when I came home.",
+   "exde": "Es hat geregnet, als ich nach Hause kam.",
+   "emoji": "🌧️",
+   "photoHint": "rain falling on street"
+  },
+  {
+   "id": "en-dark",
+   "text": "dark",
+   "de": "dunkel",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹dark›. «in the dark» heisst im Dunkeln. Das Gegenteil ist «light» (hell).",
+   "ex": "The kitchen was dark.",
+   "exde": "Die Küche war dunkel.",
+   "emoji": "🌑"
+  }
+ ],
+ "grammar": "<h2>Past continuous: was/were + -ing</h2>\n<p>Mit dem <b>past continuous</b> erzählst du, was zu einem bestimmten Zeitpunkt in der Vergangenheit <b>gerade lief</b>. Du bildest es mit <b>was</b> oder <b>were</b> und der <b>-ing</b>-Form.</p>\n<table><tr><th>Satzart</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Aussage</td><td>I <b>was cooking</b>. / We <b>were waiting</b>.</td><td>Ich war am Kochen. / Wir haben gewartet.</td></tr>\n<tr><td>Verneinung</td><td>He <b>wasn't sleeping</b>. / They <b>weren't working</b>.</td><td>Er hat nicht geschlafen. / Sie haben nicht gearbeitet.</td></tr>\n<tr><td>Frage</td><td><b>Was</b> she <b>holding</b> a candle?</td><td>Hat sie eine Kerze gehalten?</td></tr>\n<tr><td>Frage mit Fragewort</td><td>What <b>were</b> you <b>doing</b> at nine o'clock?</td><td>Was hast du um neun Uhr gemacht?</td></tr></table>\n<p>Die -ing-Form schreibst du so: meist einfach <b>-ing</b> (cook → cooking), bei Endung -e fällt das e weg (write → writing), nach kurzem Vokal + 1 Konsonant wird verdoppelt (sit → sitting). Das Deutsche hat keine eigene Form dafür: «ich kochte gerade», «ich war am Kochen», oder einfach «ich kochte».</p>\n<h2>while, when und past simple oder continuous?</h2>\n<p>Im Englischen ist der Hintergrund oft im <b>past continuous</b> (was gerade lief) und das, was dazwischenkommt, im <b>past simple</b>.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I <b>was cooking</b> when the lights <b>went</b> out.</td><td>Ich war am Kochen, als das Licht ausging.</td></tr>\n<tr><td><b>While</b> I <b>was cooking</b>, Mrs. Miller <b>knocked</b>.</td><td>Während ich kochte, klopfte Mrs. Miller.</td></tr>\n<tr><td><b>While</b> I <b>was cooking</b>, Frank <b>was sleeping</b>.</td><td>Während ich kochte, schlief Frank.</td></tr></table>\n<p><b>while</b> steht vor der längeren Handlung (past continuous). <b>when</b> steht oft vor dem kurzen Ereignis (past simple): <b>when the lights went out</b>. Zwei Handlungen, die gleichzeitig laufen, stehen beide im past continuous.</p>\n<p>Wichtig: Eine kurze Handlung, die abgeschlossen ist, steht im past simple: <b>She knocked</b> (einmal geklopft). Eine Handlung, die lief, steht im past continuous: <b>She was knocking</b> (sie klopfte, während etwas anderes geschah).</p>\n<h2>Wörter zum Erzählen</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>Beispiel</th></tr>\n<tr><td><b>suddenly</b></td><td>plötzlich</td><td>Suddenly, the lights went out.</td></tr>\n<tr><td><b>meanwhile</b></td><td>inzwischen, währenddessen</td><td>Meanwhile, Frank was sleeping.</td></tr>\n<tr><td><b>then</b></td><td>dann</td><td>Then the storm stopped.</td></tr></table>\n<p>«What happened?» fragst du <b>ohne did</b>: <b>What happened?</b> (Was ist passiert?), nicht «What did happen?». Das Fragewort <b>what</b> ist hier selbst der Teil, der etwas tut.</p>",
+ "tags": {
+  "en-a2-past-continuous": [
+   "Past continuous",
+   "was/were + -ing für das, was gerade lief: I was cooking. What were you doing? Verneinung wasn't / weren't."
+  ],
+  "en-a2-while-when": [
+   "while, when: simple oder continuous",
+   "Hintergrund im past continuous, Ereignis im past simple: I was cooking when the lights went out. «while» steht vor der längeren Handlung."
+  ],
+  "en-a2-story-words": [
+   "Erzählwörter",
+   "suddenly = plötzlich, meanwhile = inzwischen, happen = passieren (What happened? ohne did)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-candle"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "candle",
+   "opts": [
+    "en-candle",
+    "en-storm",
+    "en-village",
+    "en-bike"
+   ],
+   "a": 0,
+   "explain": "«candle» ist die Kerze, gesprochen ‹KÄN-del›. «storm» ist das Gewitter, «village» das Dorf, «bike» das Fahrrad."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-wait"
+   ],
+   "q": "Um neun Uhr hat Pietro gekocht. Welcher Satz ist richtig?",
+   "opts": [
+    "At nine o'clock, Pietro was cooking.",
+    "At nine o'clock, Pietro cooking.",
+    "At nine o'clock, Pietro is cooking."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Um neun Uhr hat Pietro gerade gekocht.",
+    "Um neun Uhr hat Pietro gekocht.",
+    "Um neun Uhr kocht Pietro."
+   ],
+   "explain": "Für etwas, das zu einem Zeitpunkt in der Vergangenheit lief, brauchst du was/were + -ing: was cooking. Ohne «was» ist der Satz unvollständig, «is» ist die Gegenwart."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-suddenly",
+    "en-meanwhile",
+    "en-story",
+    "en-storm",
+    "en-knock"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "suddenly",
+     "plötzlich"
+    ],
+    [
+     "meanwhile",
+     "inzwischen"
+    ],
+    [
+     "story",
+     "die Geschichte"
+    ],
+    [
+     "storm",
+     "das Gewitter"
+    ],
+    [
+     "knock",
+     "klopfen"
+    ]
+   ],
+   "explain": "suddenly = plötzlich, meanwhile = inzwischen, story = Geschichte, storm = Sturm oder Gewitter, knock = klopfen (das k spricht man nicht)."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-light"
+   ],
+   "q": "Ergänze:",
+   "before": "I",
+   "after": "cooking dinner when the lights went out.",
+   "de": "Ich habe gerade das Abendessen gekocht, als das Licht ausging.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "were": "Nach «I» steht «was». «were» gilt für you, we, they.",
+    "am": "«am» ist die Gegenwart. Für früher: «was».",
+    "is": "«is» ist die Gegenwart und passt nicht zu «I». Für früher: «was».",
+    "be": "Im past continuous brauchst du «was» oder «were» vor der -ing-Form."
+   },
+   "explain": "I was cooking: Past continuous mit «was» und der -ing-Form. «went out» ist das kurze Ereignis im past simple."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-wait",
+    "en-dark"
+   ],
+   "q": "Ergänze:",
+   "before": "We",
+   "after": "waiting in the dark.",
+   "de": "Wir haben im Dunkeln gewartet.",
+   "answers": [
+    "were"
+   ],
+   "wrongs": {
+    "was": "Nach «we» steht «were»: we were waiting.",
+    "are": "«are» ist die Gegenwart. Für früher: «were».",
+    "be": "Im past continuous brauchst du «was» oder «were»: we were waiting."
+   },
+   "explain": "we, you, they → were: We were waiting. Man wartet «for» jemanden, hier wartet man einfach «in the dark» (im Dunkeln)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-while-when",
+   "words": [
+    "en-light"
+   ],
+   "q": "Ergänze:",
+   "before": "I was cooking",
+   "after": "the lights went out.",
+   "de": "Ich habe gekocht, als das Licht ausging.",
+   "answers": [
+    "when"
+   ],
+   "wrongs": {
+    "while": "«while» steht vor der länger dauernden Handlung (while I was cooking). Vor dem kurzen Ereignis «the lights went out» passt «when».",
+    "meanwhile": "«meanwhile» heisst «inzwischen» und steht am Satzanfang, nicht in der Satzmitte.",
+    "suddenly": "«suddenly» heisst «plötzlich». Hier fehlt ein Bindewort: «when»."
+   },
+   "explain": "«when» leitet das kurze Ereignis ein: I was cooking when the lights went out. Die längere Handlung steht im past continuous."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-knock"
+   ],
+   "q": "Bilde den Satz: «Jemand hat an die Tür geklopft.»",
+   "tokens": [
+    "Someone",
+    "was",
+    "knocking",
+    "on",
+    "the",
+    "door.",
+    "knocked"
+   ],
+   "answers": [
+    "Someone was knocking on the door."
+   ],
+   "de": "Jemand hat an die Tür geklopft.",
+   "explain": "«was knocking» ist das past continuous: Jemand klopfte (gerade). «knock on the door» heisst an die Tür klopfen."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-while-when",
+   "words": [
+    "en-while"
+   ],
+   "q": "Bilde den Satz: «Während wir Tee tranken, hörte das Gewitter auf.»",
+   "tokens": [
+    "While",
+    "we",
+    "were",
+    "drinking",
+    "tea,",
+    "the",
+    "storm",
+    "stopped.",
+    "drank"
+   ],
+   "answers": [
+    "While we were drinking tea, the storm stopped.",
+    "The storm stopped while we were drinking tea."
+   ],
+   "de": "Während wir Tee tranken, hörte das Gewitter auf.",
+   "explain": "Nach «while» steht die längere Handlung im past continuous (were drinking). Das kurze Ereignis «stopped» steht im past simple."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-a2-story-words",
+   "words": [
+    "en-happen"
+   ],
+   "q": "Übersetze:",
+   "de": "Was ist gestern Abend passiert?",
+   "answers": [
+    "What happened last night?",
+    "What happened yesterday evening?",
+    "What happened yesterday?",
+    "What happened last night, Pietro?",
+    "What happened yesterday evening, Pietro?",
+    "What happened yesterday, Pietro?"
+   ],
+   "wrongs": {
+    "what did happen last night": "«What happened?» ohne «did»: «what» ist hier selbst das Subjekt.",
+    "what did happened last night": "Nach «did» steht die Grundform, und bei «What happened?» braucht man gar kein «did».",
+    "what happens last night": "«happens» ist die Gegenwart. Für gestern: «happened»."
+   },
+   "explain": "«What happened?» fragst du ohne «did». «passieren» heisst «happen», past: happened."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-light"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich war am Kochen, als das Licht ausging.",
+   "answers": [
+    "I was cooking when the lights went out.",
+    "I was cooking when the light went out.",
+    "When the lights went out, I was cooking.",
+    "When the light went out, I was cooking."
+   ],
+   "wrongs": {
+    "i was cooking while the lights went out": "Vor dem kurzen Ereignis «the lights went out» passt «when», nicht «while».",
+    "i cooking when the lights went out": "Dir fehlt «was»: I was cooking.",
+    "i were cooking when the lights went out": "Nach «I» steht «was»."
+   },
+   "explain": "Past continuous für das, was lief: I was cooking. Das Ereignis im past simple: the lights went out."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-story-words",
+   "words": [
+    "en-meanwhile"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Meanwhile, Frank was sleeping on the sofa.",
+   "answers": [
+    "Inzwischen schlief Frank auf dem Sofa.",
+    "Währenddessen schlief Frank auf dem Sofa.",
+    "In der Zwischenzeit schlief Frank auf dem Sofa.",
+    "Inzwischen hat Frank auf dem Sofa geschlafen.",
+    "Währenddessen hat Frank auf dem Sofa geschlafen.",
+    "In der Zwischenzeit hat Frank auf dem Sofa geschlafen.",
+    "Frank schlief inzwischen auf dem Sofa.",
+    "Frank schlief währenddessen auf dem Sofa.",
+    "Frank schlief in der Zwischenzeit auf dem Sofa.",
+    "Frank hat inzwischen auf dem Sofa geschlafen.",
+    "Frank hat währenddessen auf dem Sofa geschlafen.",
+    "Frank hat in der Zwischenzeit auf dem Sofa geschlafen."
+   ],
+   "toDe": true,
+   "explain": "«meanwhile» heisst inzwischen oder währenddessen. «was sleeping» ist das past continuous: Frank hat gerade geschlafen."
+  },
+  {
+   "id": "l1",
+   "type": "listen",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-light"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I was cooking when the lights went out.",
+   "opts": [
+    "I was cooking when the lights went out.",
+    "I was sleeping when the lights went out.",
+    "I was cooking when Emma called."
+   ],
+   "optsDe": [
+    "Ich habe gekocht, als das Licht ausging.",
+    "Ich habe geschlafen, als das Licht ausging.",
+    "Ich habe gekocht, als Emma angerufen hat."
+   ],
+   "a": 0,
+   "explain": "Du hast «was cooking» und «the lights went out» gehört. Achte auf «cooking» (kochen) und «sleeping» (schlafen)."
+  },
+  {
+   "id": "l2",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-rain"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "It was raining when I came home.",
+   "opts": [
+    "It was raining when I came home.",
+    "It rained when I came home.",
+    "It was raining when I went home."
+   ],
+   "optsDe": [
+    "Es hat geregnet, als ich nach Hause kam.",
+    "Es hat geregnet, als ich nach Hause kam.",
+    "Es hat geregnet, als ich nach Hause ging."
+   ],
+   "a": 0,
+   "explain": "Du hast «was raining» ‹wos REJ-ning› gehört: es regnete gerade. Und «came home» (nach Hause kommen), nicht «went home» (nach Hause gehen)."
+  },
+  {
+   "id": "t11",
+   "type": "reply",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-rain"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "What were you doing when the storm started?",
+     "de": "Was hast du gemacht, als das Gewitter anfing?"
+    }
+   ],
+   "opts": [
+    "I was cooking dinner.",
+    "I cooked dinner yesterday.",
+    "Yes, I was."
+   ],
+   "optsDe": [
+    "Ich habe gerade das Abendessen gekocht.",
+    "Ich habe gestern das Abendessen gekocht.",
+    "Ja, war ich."
+   ],
+   "a": 0,
+   "explain": "Emma fragt, was du gerade gemacht hast: I was cooking dinner. «Yes, I was» passt nicht zu einer Frage mit «What»."
+  },
+  {
+   "id": "t12",
+   "type": "error",
+   "tag": "en-a2-past-continuous",
+   "words": [
+    "en-dark"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "was",
+    "cook",
+    "dinner",
+    "in",
+    "the",
+    "dark",
+    "kitchen."
+   ],
+   "a": 2,
+   "fix": "cooking",
+   "de": "Ich habe in der dunklen Küche das Abendessen gekocht.",
+   "explain": "Nach «was» braucht das Verb die -ing-Form: was cooking, nicht «was cook»."
+  },
+  {
+   "id": "t13",
+   "type": "mc",
+   "tag": "en-a2-story-words",
+   "words": [
+    "en-notice"
+   ],
+   "q": "«I noticed a light under the door.» Was heisst «notice»?",
+   "opts": [
+    "bemerken",
+    "aufschreiben (eine Notiz machen)",
+    "klopfen"
+   ],
+   "a": 0,
+   "explain": "«notice» heisst bemerken. Ein falscher Freund: «Notiz» heisst auf Englisch «note». Klopfen heisst «knock»."
+  }
+ ]
+}

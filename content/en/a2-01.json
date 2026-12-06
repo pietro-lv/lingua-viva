@@ -1,0 +1,631 @@
+{
+ "id": "en-a2-01",
+ "lang": "en",
+ "level": "A2",
+ "nr": 1,
+ "title": "Last weekend",
+ "de": "Vom Wochenende erzählen",
+ "minutes": 14,
+ "can": [
+  "Kann in einfachen Sätzen erzählen, was er am Wochenende oder gestern gemacht hat.",
+  "Kann mit «yesterday», «last week» und «two days ago» sagen, wann etwas passiert ist.",
+  "Kann kurze Berichte über vergangene Tätigkeiten und einfache Fragen dazu verstehen."
+ ],
+ "goal": "Du kannst erzählen, was du am Wochenende oder gestern gemacht hast, und sagen, wann es war.",
+ "intro": "Es ist Montagmorgen in Chicago. Pietro und Emma sind im Büro, und Emma will wissen, was Pietro am Wochenende gemacht hat. Beide erzählen von ihren zwei freien Tagen.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Good morning, Pietro! Tell me about your weekend.",
+   "de": "Guten Morgen, Pietro! Erzähl mir von deinem Wochenende."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good morning! I stayed in Chicago. On Saturday I visited the Art Institute.",
+   "de": "Guten Morgen! Ich bin in Chicago geblieben. Am Samstag habe ich das Art Institute besucht."
+  },
+  {
+   "who": "Emma",
+   "text": "Nice! I stayed at home and cleaned my apartment. How boring!",
+   "de": "Schön! Ich bin zu Hause geblieben und habe meine Wohnung geputzt. Wie langweilig!"
+  },
+  {
+   "who": "Pietro",
+   "text": "On Sunday I cooked pasta for Mrs. Miller and Frank. They loved it.",
+   "de": "Am Sonntag habe ich für Mrs. Miller und Frank Pasta gekocht. Es hat ihnen sehr geschmeckt."
+  },
+  {
+   "who": "Emma",
+   "text": "Really? I called Mrs. Miller last week, and we talked for an hour!",
+   "de": "Wirklich? Ich habe letzte Woche Mrs. Miller angerufen, und wir haben eine Stunde geredet!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Ha! She always talks about her cats. And you? What about yesterday evening?",
+   "de": "Ha! Sie redet immer über ihre Katzen. Und du? Und was ist mit gestern Abend?"
+  },
+  {
+   "who": "Emma",
+   "text": "I watched a movie and relaxed. And you?",
+   "de": "Ich habe einen Film angeschaut und mich entspannt. Und du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I studied English for two hours. My class started two weeks ago.",
+   "de": "Ich habe zwei Stunden Englisch gelernt. Mein Kurs hat vor zwei Wochen angefangen."
+  },
+  {
+   "who": "Emma",
+   "text": "Two weeks ago? Your English is already very good!",
+   "de": "Vor zwei Wochen? Dein Englisch ist schon sehr gut!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-yesterday",
+   "text": "yesterday",
+   "de": "gestern",
+   "type": "Adverb",
+   "note": "Aussprache: ‹JES-ter-dej›, Betonung vorne. «yesterday morning» (gestern Morgen), «yesterday afternoon», «yesterday evening». Gestern Nacht heisst aber «last night».",
+   "ex": "Yesterday I cleaned my apartment.",
+   "exde": "Gestern habe ich meine Wohnung geputzt.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-last-week",
+   "text": "last week",
+   "de": "letzte Woche",
+   "type": "Wendung",
+   "note": "«last» steht ohne «the»: last week, last month, last year, last Monday. Aussprache: ‹läst wiik›.",
+   "ex": "I called my mother last week.",
+   "exde": "Ich habe letzte Woche meine Mutter angerufen.",
+   "emoji": "⏪"
+  },
+  {
+   "id": "en-ago",
+   "text": "ago",
+   "de": "vor (zeitlich)",
+   "type": "Adverb",
+   "note": "Aussprache: ‹e-GOU›. «ago» steht nach der Zeitangabe: two days ago, a week ago. Nicht «ago two days».",
+   "ex": "Mike visited us two weeks ago.",
+   "exde": "Mike hat uns vor zwei Wochen besucht.",
+   "emoji": "⌛"
+  },
+  {
+   "id": "en-visit",
+   "text": "visit",
+   "de": "besuchen",
+   "type": "Verb",
+   "note": "Aussprache: ‹VIS-it›. Past: visited ‹VIS-i-ted›. Nach «visit» steht kein «to» und kein «at»: visit a museum, visit Mrs. Miller.",
+   "ex": "We visited the Art Institute on Saturday.",
+   "exde": "Wir haben am Samstag das Art Institute besucht.",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "en-watch",
+   "text": "watch",
+   "de": "anschauen, zuschauen",
+   "type": "Verb",
+   "note": "Aussprache: ‹wotsch›. Past: watched ‹wotscht›. Man «watches» einen Film, Fernsehen oder ein Spiel: watch a movie, watch TV.",
+   "ex": "Pietro watched a movie yesterday evening.",
+   "exde": "Pietro hat gestern Abend einen Film angeschaut.",
+   "emoji": "📺"
+  },
+  {
+   "id": "en-stay",
+   "text": "stay",
+   "de": "bleiben, übernachten",
+   "type": "Verb",
+   "note": "Aussprache: ‹stej›. Past: stayed ‹stejd›. Auch «wohnen für kurze Zeit»: I stayed in a hotel (Ich habe in einem Hotel übernachtet).",
+   "ex": "We stayed at home on Sunday.",
+   "exde": "Wir sind am Sonntag zu Hause geblieben.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "en-clean",
+   "text": "clean",
+   "de": "putzen, sauber machen",
+   "type": "Verb",
+   "note": "Aussprache: ‹kliin›. Past: cleaned ‹kliind›. «clean» ist auch ein Adjektiv: a clean kitchen (eine saubere Küche).",
+   "ex": "Emma cleaned her apartment on Saturday.",
+   "exde": "Emma hat am Samstag ihre Wohnung geputzt.",
+   "emoji": "🧹"
+  },
+  {
+   "id": "en-call",
+   "text": "call",
+   "de": "anrufen",
+   "type": "Verb",
+   "note": "Aussprache: ‹kool›, mit langem o. Past: called ‹koold›. Man «calls» jemanden direkt, ohne «to»: call Emma. Auch «phone» ist möglich.",
+   "ex": "Emma called her brother last week.",
+   "exde": "Emma hat letzte Woche ihren Bruder angerufen.",
+   "emoji": "📞"
+  },
+  {
+   "id": "en-study",
+   "text": "study",
+   "de": "lernen, studieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹STAD-i›. Past: studied ‹STAD-iid›: y wird zu ied. «study» heisst lernen für einen Kurs oder eine Prüfung.",
+   "ex": "Pietro studied English for two hours.",
+   "exde": "Pietro hat zwei Stunden Englisch gelernt.",
+   "emoji": "📚"
+  },
+  {
+   "id": "en-relax",
+   "text": "relax",
+   "de": "sich entspannen, ausruhen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-LÄKS›, Betonung hinten. Past: relaxed ‹ri-LÄKST›. Kein «sich» im Englischen: I relax (ich entspanne mich).",
+   "ex": "On Sunday we relaxed in the park.",
+   "exde": "Am Sonntag haben wir uns im Park entspannt.",
+   "emoji": "🧘"
+  },
+  {
+   "id": "en-wash",
+   "text": "wash",
+   "de": "waschen",
+   "type": "Verb",
+   "note": "Aussprache: ‹wosch›. Past: washed ‹wuscht›. Man «washes» (mit -es) bei he, she, it: Emma washes.",
+   "ex": "I washed my jacket yesterday.",
+   "exde": "Ich habe gestern meine Jacke gewaschen.",
+   "emoji": "🧺"
+  },
+  {
+   "id": "en-museum",
+   "text": "museum",
+   "de": "das Museum",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹mju-SII-em›, Betonung auf dem zweiten Teil. Chicago hat viele grosse Museen, zum Beispiel das Art Institute.",
+   "ex": "We visited a museum on Saturday.",
+   "exde": "Wir haben am Samstag ein Museum besucht.",
+   "emoji": "🏛️",
+   "photoHint": "art museum building exterior"
+  },
+  {
+   "id": "en-lake",
+   "text": "lake",
+   "de": "der See",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹lejk›. Chicago liegt am Lake Michigan, einem der fünf grossen Seen. Die Chicagoer sagen oft einfach «the lake».",
+   "ex": "We walked along the lake yesterday.",
+   "exde": "Wir sind gestern am See entlanggegangen.",
+   "emoji": "🏞️",
+   "photoHint": "Lake Michigan shore in Chicago"
+  }
+ ],
+ "grammar": "<h2>Past simple: was früher passiert ist</h2>\n<p>Für etwas, das vorbei ist, brauchst du das <b>past simple</b> (einfache Vergangenheit). Bei regelmässigen Verben hängst du <b>-ed</b> an die Grundform. Das gilt für <b>alle</b> Personen gleich, es gibt kein -s mehr.</p>\n<table><tr><th>Grundform</th><th>Past simple</th><th>Deutsch</th></tr>\n<tr><td>visit</td><td>I <b>visited</b> a museum.</td><td>Ich habe ein Museum besucht.</td></tr>\n<tr><td>watch</td><td>She <b>watched</b> a movie.</td><td>Sie hat einen Film angeschaut.</td></tr>\n<tr><td>stay</td><td>We <b>stayed</b> at home.</td><td>Wir sind zu Hause geblieben.</td></tr>\n<tr><td>clean</td><td>They <b>cleaned</b> the kitchen.</td><td>Sie haben die Küche geputzt.</td></tr>\n<tr><td>call</td><td>Emma <b>called</b> me.</td><td>Emma hat mich angerufen.</td></tr></table>\n<p>Ein wichtiger Unterschied zum Deutschen: Du sagst «ich <i>habe</i> besucht» (Perfekt). Im Englischen nimmst du für eine abgeschlossene Zeit wie <b>yesterday</b> oder <b>last week</b> das past simple: <b>I visited a museum yesterday.</b> Nicht «I have visited a museum yesterday».</p>\n<h2>Schreibung vor -ed</h2>\n<table><tr><th>Regel</th><th>Grundform</th><th>Past simple</th><th>Deutsch</th></tr>\n<tr><td>meist einfach -ed</td><td>walk, cook, clean</td><td>walked, cooked, cleaned</td><td>ging, kochte, putzte</td></tr>\n<tr><td>Endung -e: nur -d</td><td>dance, like</td><td>danced, liked</td><td>tanzte, mochte</td></tr>\n<tr><td>Konsonant + y: -ied</td><td>study</td><td><b>studied</b></td><td>lernte</td></tr>\n<tr><td>Vokal + y: y bleibt</td><td>stay, play</td><td>stayed, played</td><td>blieb, spielte</td></tr>\n<tr><td>kurzer Vokal + 1 Konsonant: doppelt</td><td>stop, plan</td><td>stopped, planned</td><td>hielt an, plante</td></tr></table>\n<h2>Zeitangaben und die Aussprache von -ed</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>yesterday</b>, yesterday evening</td><td>gestern, gestern Abend</td></tr>\n<tr><td><b>last</b> night, last week, last year, last Monday</td><td>letzte Nacht, letzte Woche, letztes Jahr, letzten Montag</td></tr>\n<tr><td>two days <b>ago</b>, a week ago</td><td>vor zwei Tagen, vor einer Woche</td></tr></table>\n<p><b>ago</b> steht <b>nach</b> der Zeitangabe: <b>two days ago</b>, nicht «ago two days». Bei <b>last</b> gibt es kein «the»: <b>last week</b>.</p>\n<p>Das <b>-ed</b> spricht man auf drei Arten:</p>\n<table><tr><th>Klang</th><th>Wann?</th><th>Beispiele</th></tr>\n<tr><td>‹t›</td><td>nach harten Lauten (k, ch, sch, s)</td><td>walked ‹wookt›, watched ‹wotscht›, washed ‹wuscht›</td></tr>\n<tr><td>‹d›</td><td>nach weichen Lauten und Vokalen</td><td>cleaned ‹kliind›, called ‹koold›, stayed ‹stejd›</td></tr>\n<tr><td>‹id›</td><td>nach t und d: eine Silbe mehr</td><td>visited ‹VIS-i-ted›, wanted ‹WON-ted›</td></tr></table>\n<p>Das -e vor dem d spricht man also meistens <b>nicht</b>: «cleaned» ist eine Silbe, «visited» sind drei.</p>",
+ "tags": {
+  "en-a2-past-regular": [
+   "Past simple: -ed",
+   "Für Vergangenes mit gestern, letzte Woche, vor zwei Tagen: Grundform + -ed, für alle Personen gleich, ohne -s. Nicht «have» + -ed."
+  ],
+  "en-a2-spelling-ed": [
+   "Schreibung vor -ed",
+   "dance → danced, study → studied, stop → stopped. Nach Vokal + y bleibt das y: stay → stayed."
+  ],
+  "en-a2-time-words": [
+   "yesterday, last, ago",
+   "«ago» steht nach der Zeitangabe: two days ago. «last week» ohne «the». Mit diesen Wörtern immer past simple."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-lake"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "lake",
+   "opts": [
+    "en-museum",
+    "en-lake",
+    "en-park",
+    "en-beach"
+   ],
+   "a": 1,
+   "explain": "«lake» ist der See, gesprochen ‹lejk›. Das «museum» ist das Museum, «park» der Park, «beach» der Strand."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-spelling-ed",
+   "words": [
+    "en-study"
+   ],
+   "q": "Pietro hat gestern Englisch gelernt. Welche Form von «study» ist richtig?",
+   "opts": [
+    "studyed",
+    "studied",
+    "studys"
+   ],
+   "a": 1,
+   "explain": "Bei Konsonant + y wird das y zu «ied»: study → studied. Nach einem Vokal bliebe das y (stay → stayed)."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-yesterday",
+    "en-ago",
+    "en-last-week",
+    "en-museum",
+    "en-lake"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "yesterday",
+     "gestern"
+    ],
+    [
+     "ago",
+     "vor (zeitlich)"
+    ],
+    [
+     "last week",
+     "letzte Woche"
+    ],
+    [
+     "museum",
+     "das Museum"
+    ],
+    [
+     "lake",
+     "der See"
+    ]
+   ],
+   "explain": "yesterday = gestern, ago = vor (nach der Zeitangabe: two days ago), last week = letzte Woche, museum = Museum, lake = See."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-clean"
+   ],
+   "q": "Ergänze:",
+   "before": "Emma",
+   "after": "her apartment yesterday.",
+   "de": "Emma hat gestern ihre Wohnung geputzt.",
+   "answers": [
+    "cleaned"
+   ],
+   "wrongs": {
+    "clean": "Mit «yesterday» brauchst du das past simple: Grundform + -ed, also «cleaned».",
+    "cleans": "«cleans» ist die Gegenwart (present simple). Für gestern: «cleaned».",
+    "cleaning": "«cleaning» ist die -ing-Form. Für etwas Vergangenes brauchst du «cleaned».",
+    "cleand": "Das Verb «clean» endet nicht auf -e. Darum -ed: «cleaned».",
+    "cleanned": "Nur ein n: clean + ed = «cleaned». Verdoppelt wird nur nach kurzem Vokal (stop → stopped).",
+    "has cleaned": "«has cleaned» ist eine andere Zeit (present perfect). Mit «yesterday» sagst du einfach «cleaned»."
+   },
+   "explain": "«yesterday» zeigt: Es ist vorbei. Darum past simple: clean + ed = cleaned. Für Emma gibt es kein -s mehr."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-watch"
+   ],
+   "q": "Ergänze:",
+   "before": "Pietro",
+   "after": "a movie last night.",
+   "de": "Pietro hat letzte Nacht einen Film angeschaut.",
+   "answers": [
+    "watched"
+   ],
+   "wrongs": {
+    "watch": "Mit «last night» brauchst du das past simple: «watched» ‹wotscht›.",
+    "watches": "«watches» ist die Gegenwart (he, she, it). Für letzte Nacht: «watched».",
+    "watching": "«watching» ist die -ing-Form. Für etwas Vergangenes: «watched».",
+    "watchd": "Nach «ch» hört man das e nicht, aber man schreibt es: watch + ed = «watched».",
+    "watcht": "Man schreibt «watched», auch wenn man ‹wotscht› spricht."
+   },
+   "explain": "last night = letzte Nacht, also vorbei: watch + ed = watched. Man spricht ‹wotscht›, aber man schreibt -ed."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-spelling-ed",
+   "words": [
+    "en-study"
+   ],
+   "q": "Ergänze das Verb im past simple:",
+   "before": "Last night, Pietro",
+   "after": "English for two hours. (study)",
+   "de": "Letzte Nacht hat Pietro zwei Stunden Englisch gelernt.",
+   "answers": [
+    "studied"
+   ],
+   "wrongs": {
+    "studyed": "Bei Konsonant + y wird das y zu i: study → «studied».",
+    "studys": "«studys» gibt es nicht. Für die Vergangenheit: «studied». (Gegenwart bei he/she: studies.)",
+    "studies": "«studies» ist die Gegenwart (he, she, it). Für letzte Nacht: «studied».",
+    "study": "Mit «last night» brauchst du das past simple: «studied».",
+    "studyd": "Das y wird zu «ied»: study → «studied»."
+   },
+   "explain": "study endet auf Konsonant + y. Darum wird das y zu «ied»: studied ‹STAD-iid›. Bei stay (Vokal + y) bleibt das y: stayed."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-visit",
+    "en-museum"
+   ],
+   "q": "Bilde den Satz: «Ich habe am Samstag ein Museum besucht.»",
+   "tokens": [
+    "I",
+    "visited",
+    "a",
+    "museum",
+    "on",
+    "Saturday.",
+    "visit"
+   ],
+   "answers": [
+    "I visited a museum on Saturday.",
+    "On Saturday I visited a museum."
+   ],
+   "de": "Ich habe am Samstag ein Museum besucht.",
+   "explain": "Die Zeit steht am Ende oder am Anfang. «visited» ist das past simple. «visit» (Grundform) passt hier nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-call"
+   ],
+   "q": "Bilde den Satz: «Sie hat mich vor zwei Tagen angerufen.»",
+   "tokens": [
+    "She",
+    "called",
+    "me",
+    "two",
+    "days",
+    "ago.",
+    "call"
+   ],
+   "answers": [
+    "She called me two days ago.",
+    "Two days ago she called me."
+   ],
+   "de": "Sie hat mich vor zwei Tagen angerufen.",
+   "explain": "«ago» steht nach «two days». «called» ist das past simple von «call», für alle Personen gleich."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-wash",
+    "en-yesterday"
+   ],
+   "q": "Übersetze:",
+   "de": "Gestern habe ich meine Jacke gewaschen.",
+   "answers": [
+    "Yesterday I washed my jacket.",
+    "I washed my jacket yesterday.",
+    "Yesterday I washed the jacket.",
+    "I washed the jacket yesterday."
+   ],
+   "wrongs": {
+    "i have washed my jacket yesterday": "Mit «yesterday» sagt man im Englischen nicht «have washed», sondern «washed».",
+    "yesterday i have washed my jacket": "Mit «yesterday» sagt man im Englischen nicht «have washed», sondern «washed».",
+    "yesterday i wash my jacket": "«wash» ist die Gegenwart. Für gestern: «washed».",
+    "i wash my jacket yesterday": "«wash» ist die Gegenwart. Für gestern: «washed»."
+   },
+   "explain": "Mit «yesterday» nimmst du das past simple: «washed». Nicht «I have washed» wie im deutschen Perfekt."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-time-words",
+   "words": [
+    "en-call",
+    "en-last-week"
+   ],
+   "q": "Übersetze:",
+   "de": "Vor einer Woche habe ich meine Mutter angerufen.",
+   "answers": [
+    "I called my mother a week ago.",
+    "I called my mother one week ago.",
+    "I called my mom a week ago.",
+    "I called my mom one week ago.",
+    "I called my mum a week ago.",
+    "I called my mum one week ago.",
+    "A week ago I called my mother.",
+    "A week ago I called my mom.",
+    "A week ago I called my mum.",
+    "One week ago I called my mother.",
+    "One week ago I called my mom.",
+    "One week ago I called my mum."
+   ],
+   "wrongs": {
+    "i called my mother ago a week": "«ago» steht nach der Zeitangabe: a week ago.",
+    "i called my mother before a week": "«vor einer Woche» heisst «a week ago», nicht «before a week».",
+    "i have called my mother a week ago": "Mit «ago» nimmst du das past simple: «called»."
+   },
+   "explain": "«vor einer Woche» heisst «a week ago» (ago nach der Zeit). Amerikanisch sagt man oft «mom» für «Mama». Beides ist richtig."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-watch"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "We watched a movie last night.",
+   "answers": [
+    "Wir haben gestern Abend einen Film angeschaut.",
+    "Wir haben gestern Abend einen Film angesehen.",
+    "Wir haben gestern Abend einen Film geschaut.",
+    "Wir haben gestern Abend einen Film gesehen.",
+    "Wir haben letzte Nacht einen Film angeschaut.",
+    "Wir haben letzte Nacht einen Film angesehen.",
+    "Wir haben letzte Nacht einen Film geschaut.",
+    "Wir haben letzte Nacht einen Film gesehen.",
+    "Wir haben gestern Nacht einen Film angeschaut.",
+    "Wir haben gestern Nacht einen Film angesehen.",
+    "Wir haben gestern Nacht einen Film geschaut.",
+    "Wir haben gestern Nacht einen Film gesehen.",
+    "Gestern Abend haben wir einen Film angeschaut.",
+    "Gestern Abend haben wir einen Film angesehen.",
+    "Gestern Abend haben wir einen Film geschaut.",
+    "Gestern Abend haben wir einen Film gesehen.",
+    "Letzte Nacht haben wir einen Film angeschaut.",
+    "Letzte Nacht haben wir einen Film angesehen.",
+    "Letzte Nacht haben wir einen Film geschaut.",
+    "Letzte Nacht haben wir einen Film gesehen.",
+    "Gestern Nacht haben wir einen Film angeschaut.",
+    "Gestern Nacht haben wir einen Film angesehen.",
+    "Gestern Nacht haben wir einen Film geschaut.",
+    "Gestern Nacht haben wir einen Film gesehen.",
+    "Wir schauten gestern Abend einen Film an.",
+    "Wir schauten letzte Nacht einen Film an.",
+    "Wir schauten gestern Nacht einen Film an.",
+    "Wir sahen gestern Abend einen Film an.",
+    "Wir sahen letzte Nacht einen Film an.",
+    "Wir sahen gestern Nacht einen Film an.",
+    "Wir sahen gestern Abend einen Film.",
+    "Wir sahen letzte Nacht einen Film.",
+    "Wir sahen gestern Nacht einen Film.",
+    "Gestern Abend schauten wir einen Film an.",
+    "Gestern Abend sahen wir einen Film an.",
+    "Letzte Nacht schauten wir einen Film an.",
+    "Letzte Nacht sahen wir einen Film an.",
+    "Gestern Nacht schauten wir einen Film an.",
+    "Gestern Nacht sahen wir einen Film an.",
+    "Gestern Abend sahen wir einen Film.",
+    "Letzte Nacht sahen wir einen Film.",
+    "Gestern Nacht sahen wir einen Film."
+   ],
+   "toDe": true,
+   "explain": "«last night» heisst «letzte Nacht» oder «gestern Abend». Das past simple «watched» übersetzt du im Deutschen meist mit dem Perfekt: «haben angeschaut»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-stay"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I stayed at home yesterday.",
+   "opts": [
+    "I stayed at home yesterday.",
+    "I stay at home on Sundays.",
+    "I stayed at home last week."
+   ],
+   "optsDe": [
+    "Ich bin gestern zu Hause geblieben.",
+    "Ich bleibe sonntags zu Hause.",
+    "Ich bin letzte Woche zu Hause geblieben."
+   ],
+   "a": 0,
+   "explain": "Du hast «stayed» und «yesterday» gehört: ich bin gestern zu Hause geblieben. «stayed» klingt wie ‹stejd›, ein langer Vokal und am Ende ein weiches d."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-call"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "She cooked dinner two hours ago.",
+   "opts": [
+    "She cooks dinner every evening.",
+    "She cooked dinner two hours ago.",
+    "She cooked dinner two days ago."
+   ],
+   "optsDe": [
+    "Sie kocht jeden Abend das Abendessen.",
+    "Sie hat vor zwei Stunden das Abendessen gekocht.",
+    "Sie hat vor zwei Tagen das Abendessen gekocht."
+   ],
+   "a": 1,
+   "explain": "«cooked» ‹kukt› ist die Vergangenheit, «hours ago» heisst «vor Stunden». Achte auf «hours» (Stunden) und «days» (Tage)."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-relax",
+    "en-visit"
+   ],
+   "q": "Emma fragt dich nach deinem Wochenende. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Tell me about your weekend, Pietro!",
+     "de": "Erzähl mir von deinem Wochenende, Pietro!"
+    }
+   ],
+   "opts": [
+    "I visited a museum on Saturday and relaxed on Sunday.",
+    "I visit a museum every Saturday.",
+    "Yes, I do."
+   ],
+   "optsDe": [
+    "Ich habe am Samstag ein Museum besucht und mich am Sonntag entspannt.",
+    "Ich besuche jeden Samstag ein Museum.",
+    "Ja, mache ich."
+   ],
+   "a": 0,
+   "explain": "Emma fragt nach dem vergangenen Wochenende. Du antwortest im past simple: visited, relaxed. «I visit … every Saturday» wäre die Gewohnheit, «Yes, I do» passt nicht zu einer Aufforderung."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-past-regular",
+   "words": [
+    "en-watch"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Yesterday",
+    "I",
+    "watch",
+    "a",
+    "movie",
+    "with",
+    "Emma."
+   ],
+   "a": 2,
+   "fix": "watched",
+   "de": "Gestern habe ich mit Emma einen Film angeschaut.",
+   "explain": "Mit «yesterday» brauchst du das past simple: «watched», nicht die Grundform «watch»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-time-words",
+   "words": [
+    "en-yesterday",
+    "en-last-week"
+   ],
+   "q": "Du erzählst, was du letzte Woche gemacht hast. Welcher Satz ist richtig?",
+   "opts": [
+    "I have visited Chicago last week.",
+    "I visited Chicago last week.",
+    "I visit Chicago last week."
+   ],
+   "a": 1,
+   "optsDe": [
+    "Ich habe letzte Woche Chicago besucht.",
+    "Ich habe letzte Woche Chicago besucht.",
+    "Ich besuche letzte Woche Chicago."
+   ],
+   "explain": "Mit «last week» steht das past simple: «visited». «have visited» ist im Englischen mit einer genauen Zeit in der Vergangenheit nicht möglich, auch wenn das Deutsche das Perfekt nutzt."
+  }
+ ]
+}

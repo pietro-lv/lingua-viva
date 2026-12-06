@@ -1,0 +1,598 @@
+{
+ "id": "es-a2-04",
+ "lang": "es",
+ "level": "A2",
+ "nr": 4,
+ "title": "Ayer y siempre",
+ "de": "Gestern und immer",
+ "minutes": 14,
+ "can": [
+  "Kann eine kurze Geschichte aus der Vergangenheit einfach erzählen.",
+  "Kann mit «mientras», «cuando» und «de repente» zwei Handlungen verbinden.",
+  "Kann zwischen einem Ereignis und der Situation dazu unterscheiden.",
+  "Kann einfache Fragen wie «¿Qué te pasó?» verstehen und beantworten."
+ ],
+ "goal": "Du kannst eine kleine Geschichte erzählen: Wie war die Situation, und was ist dann passiert?",
+ "intro": "Pietro kommt zu spät in ein Café in Bogotá, wo Carlos wartet. Er erzählt ihm, was gestern passiert ist.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, llegaste tarde. ¿Qué te pasó?",
+   "de": "Pietro, du bist zu spät gekommen. Was ist dir passiert?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Es una historia larga. Ayer, mientras caminaba por el centro, llovía mucho.",
+   "de": "Das ist eine lange Geschichte. Gestern, als ich durch das Zentrum ging, regnete es stark."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Y qué ocurrió?",
+   "de": "Und was ist geschehen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "De repente perdí mis llaves. Busqué, pero no encontré nada.",
+   "de": "Plötzlich habe ich meine Schlüssel verloren. Ich habe gesucht, aber nichts gefunden."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Qué problema! ¿Y qué hiciste?",
+   "de": "Was für ein Problem! Und was hast du gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Mientras buscaba, llegó la señora López. ¡Tenía mis llaves en la mano!",
+   "de": "Während ich suchte, kam Frau López. Sie hatte meine Schlüssel in der Hand!"
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Qué sorpresa! ¿Dónde encontró las llaves?",
+   "de": "Was für eine Überraschung! Wo hat sie die Schlüssel gefunden?"
+  },
+  {
+   "who": "Pietro",
+   "text": "En la calle. Escuchó un ruido y las llaves estaban en el suelo.",
+   "de": "Auf der Strasse. Sie hörte ein Geräusch, und die Schlüssel lagen auf dem Boden."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Qué suerte!",
+   "de": "Was für ein Glück!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí. Después tomamos un café y ella me contó su historia.",
+   "de": "Ja. Danach haben wir einen Kaffee getrunken, und sie hat mir ihre Geschichte erzählt."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-historia",
+   "text": "la historia",
+   "de": "die Geschichte",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las historias",
+   "note": "Auch das Schulfach Geschichte. Eine kurze Erzählung heisst oft «el cuento».",
+   "ex": "Es una historia muy larga.",
+   "exde": "Das ist eine sehr lange Geschichte.",
+   "emoji": "📖"
+  },
+  {
+   "id": "es-de-repente",
+   "text": "de repente",
+   "de": "plötzlich",
+   "type": "Wendung",
+   "note": "Steht fast immer mit dem indefinido: «de repente llegó …».",
+   "ex": "De repente llegó Carlos.",
+   "exde": "Plötzlich kam Carlos.",
+   "emoji": "⚡"
+  },
+  {
+   "id": "es-mientras",
+   "text": "mientras",
+   "de": "während",
+   "type": "Konjunktion",
+   "note": "Steht meist mit dem imperfecto, weil die Handlung gerade läuft.",
+   "ex": "Mientras comía, llegó Ana.",
+   "exde": "Während ich ass, kam Ana.",
+   "emoji": "⏱️"
+  },
+  {
+   "id": "es-pasar",
+   "text": "pasar",
+   "de": "passieren, vorbeigehen, verbringen",
+   "type": "Verb",
+   "note": "«¿Qué pasó?» = Was ist passiert? «¿Qué te pasó?» = Was ist dir passiert? «pasar» kann auch «verbringen» heissen.",
+   "ex": "¿Qué pasó anoche?",
+   "exde": "Was ist gestern Abend passiert?",
+   "emoji": "🔁"
+  },
+  {
+   "id": "es-ocurrir",
+   "text": "ocurrir",
+   "de": "geschehen, sich ereignen",
+   "type": "Verb",
+   "note": "Etwas formeller als «pasar». Man nutzt es meist nur in der 3. Person: ocurrió, ocurría.",
+   "ex": "Eso ocurrió hace dos años.",
+   "exde": "Das ist vor zwei Jahren geschehen.",
+   "emoji": "❗"
+  },
+  {
+   "id": "es-contar",
+   "text": "contar",
+   "de": "erzählen, zählen",
+   "type": "Verb",
+   "note": "Gegenwart mit ue: cuento, cuentas, cuenta. Indefinido regelmässig: conté, contaste, contó.",
+   "ex": "Ana me contó una historia bonita.",
+   "exde": "Ana hat mir eine schöne Geschichte erzählt.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-la-lluvia",
+   "text": "la lluvia",
+   "de": "der Regen",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Das Verb ist «llover»: «llovía» (es regnete), «llovió». «ll» klingt wie ein weiches «j».",
+   "ex": "Hoy hay mucha lluvia en Bogotá.",
+   "exde": "Heute gibt es viel Regen in Bogotá.",
+   "emoji": "🌧️",
+   "photoHint": "rain on a street in Bogotá"
+  },
+  {
+   "id": "es-el-ruido",
+   "text": "el ruido",
+   "de": "der Lärm, das Geräusch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los ruidos",
+   "note": "Ein einzelnes Geräusch oder Lärm: «un ruido». Das Gegenteil ist «el silencio».",
+   "ex": "Escuché un ruido en la calle.",
+   "exde": "Ich habe ein Geräusch auf der Strasse gehört.",
+   "emoji": "🔊"
+  },
+  {
+   "id": "es-la-sorpresa",
+   "text": "la sorpresa",
+   "de": "die Überraschung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las sorpresas",
+   "note": "«¡Qué sorpresa!» = Was für eine Überraschung! Nicht mit «surprise» verwechseln.",
+   "ex": "¡Qué sorpresa! Ana llegó ayer.",
+   "exde": "Was für eine Überraschung! Ana ist gestern angekommen.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "es-encontrar",
+   "text": "encontrar",
+   "de": "finden, treffen",
+   "type": "Verb",
+   "note": "Gegenwart mit ue: encuentro, encuentras. Indefinido regelmässig: encontré, encontraste, encontró.",
+   "ex": "Encontré las llaves en el centro.",
+   "exde": "Ich habe die Schlüssel im Zentrum gefunden.",
+   "emoji": "🔍"
+  },
+  {
+   "id": "es-la-llave",
+   "text": "la llave",
+   "de": "der Schlüssel",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las llaves",
+   "note": "Meist in der Mehrzahl, wenn man mehrere meint: «las llaves». Das «ll» klingt wie ein weiches «j».",
+   "ex": "Perdí las llaves del hotel.",
+   "exde": "Ich habe die Hotelschlüssel verloren.",
+   "emoji": "🔑",
+   "photoHint": "set of keys on a table"
+  },
+  {
+   "id": "es-perder",
+   "text": "perder",
+   "de": "verlieren, verpassen",
+   "type": "Verb",
+   "note": "Gegenwart mit ie: pierdo. Indefinido regelmässig: perdí, perdiste, perdió. Auch «perder el autobús» (den Bus verpassen).",
+   "ex": "Anoche perdí el autobús.",
+   "exde": "Gestern Abend habe ich den Bus verpasst.",
+   "emoji": "😟"
+  },
+  {
+   "id": "es-llegar",
+   "text": "llegar",
+   "de": "ankommen",
+   "type": "Verb",
+   "note": "Mit «a» zum Ziel: llegar a Lima. Indefinido: llegué (mit gu!), llegaste, llegó. Das gu bewahrt den g-Laut.",
+   "ex": "Ana llegó a las cinco.",
+   "exde": "Ana ist um fünf Uhr angekommen.",
+   "emoji": "🛬"
+  }
+ ],
+ "grammar": "<h2>Zwei Vergangenheiten, zwei Aufgaben</h2><p>Du kennst jetzt zwei Zeiten der Vergangenheit. Stell dir eine Geschichte wie ein Theaterstück vor: Das <b>imperfecto</b> baut die <b>Bühne</b>, das <b>indefinido</b> zeigt die <b>Handlung</b>.</p><table><tr><th></th><th>pretérito imperfecto (Bühne)</th><th>pretérito indefinido (Handlung)</th></tr><tr><td>Frage</td><td>Wie war die Situation?</td><td>Was ist passiert?</td></tr><tr><td>Beispiel</td><td><b>Llovía</b> mucho. Eran las cinco.</td><td><b>Perdí</b> mis llaves. <b>Llegó</b> la señora López.</td></tr><tr><td>Deutsch</td><td>Es regnete stark. Es war fünf Uhr.</td><td>Ich verlor meine Schlüssel. Frau López kam.</td></tr><tr><td>Passt zu</td><td>siempre, todos los días, mientras</td><td>ayer, anoche, de repente, hace dos días</td></tr></table><p>Zum «Bühnenbild» gehören Wetter, Uhrzeit, Alter, Gefühle und Orte: <b>llovía</b>, <b>eran las cinco</b>, <b>tenía diez años</b>, <b>estaba cansado</b>, <b>había</b> mucha gente.</p><h2>mientras, cuando, de repente: beide Zeiten in einem Satz</h2><p>In einer Geschichte läuft oft etwas im Hintergrund, und plötzlich passiert etwas anderes. Das, was <b>läuft</b>, steht im imperfecto, das, was <b>dazwischenkommt</b>, im indefinido:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Mientras caminaba</b>, <b>perdí</b> las llaves.</td><td>Während ich ging, verlor ich die Schlüssel.</td></tr><tr><td><b>Mientras buscaba</b>, <b>llegó</b> la señora López.</td><td>Während ich suchte, kam Frau López.</td></tr><tr><td><b>De repente</b> <b>escuché</b> un ruido.</td><td>Plötzlich hörte ich ein Geräusch.</td></tr><tr><td><b>Cuando llegó</b> Carlos, yo <b>comía</b>.</td><td>Als Carlos kam, ass ich gerade.</td></tr></table><p><b>mientras</b> (während) steht fast immer mit dem imperfecto. <b>de repente</b> (plötzlich) steht fast immer mit dem indefinido. Bei <b>cuando</b> (als) kommt es darauf an: «Cuando llegó Carlos» ist ein Ereignis (indefinido), «yo comía» läuft im Hintergrund (imperfecto).</p><h2>Eine Geschichte erzählen</h2><p>So baust du eine kleine Geschichte: Zuerst die Bühne, dann die Handlung, dann das Ende.</p><p><i>Ayer <b>llovía</b> mucho y yo <b>caminaba</b> por el centro. De repente <b>perdí</b> mis llaves. <b>Busqué</b> mucho, pero no las <b>encontré</b>. Entonces <b>llegó</b> la señora López. ¡<b>Tenía</b> mis llaves en la mano!</i></p><p>(Gestern regnete es stark, und ich ging durch das Zentrum. Plötzlich verlor ich meine Schlüssel. Ich suchte lange, fand sie aber nicht. Da kam Frau López. Sie hatte meine Schlüssel in der Hand!)</p><p>Nützliche Wörter für den Ablauf: <b>entonces</b> (da, dann), <b>después</b> (danach), <b>luego</b> (dann), <b>por fin</b> (endlich). Achtung bei der Schreibung: <b>buscar</b> → «busqué» (c wird qu), <b>llegar</b> → «llegué» (g wird gu), sonst bleibt der Klang nicht gleich. <b>Typische Fehler:</b> «De repente perdía …» (ein plötzliches Ereignis braucht das indefinido) und «Mientras caminé …» (die laufende Handlung braucht das imperfecto).</p>",
+ "tags": {
+  "indef-imperf": [
+   "indefinido oder imperfecto",
+   "Ereignis (was geschah) = indefinido. Hintergrund, Gewohnheit, Beschreibung (wie es war) = imperfecto."
+  ],
+  "mientras-cuando": [
+   "mientras, cuando, de repente",
+   "mientras + imperfecto (läuft gerade). de repente + indefinido (plötzliches Ereignis). Bei cuando entscheidet der Sinn."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-de-repente"
+   ],
+   "q": "Was heisst «de repente»?",
+   "opts": [
+    "plötzlich",
+    "jedes Mal",
+    "endlich",
+    "manchmal"
+   ],
+   "a": 0,
+   "explain": "«de repente» heisst plötzlich. Es steht fast immer mit dem indefinido: «de repente llegó Carlos»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-historia",
+    "es-contar",
+    "es-ocurrir",
+    "es-la-sorpresa",
+    "es-la-llave"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la historia",
+     "die Geschichte"
+    ],
+    [
+     "contar",
+     "erzählen"
+    ],
+    [
+     "ocurrir",
+     "geschehen"
+    ],
+    [
+     "la sorpresa",
+     "die Überraschung"
+    ],
+    [
+     "la llave",
+     "der Schlüssel"
+    ]
+   ],
+   "explain": "la historia (Geschichte), contar (erzählen, auch zählen), ocurrir (geschehen), la sorpresa (Überraschung), la llave (Schlüssel)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-llave"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la llave",
+   "opts": [
+    "es-la-llave",
+    "es-la-maleta",
+    "es-el-libro",
+    "es-la-lluvia"
+   ],
+   "a": 0,
+   "explain": "«la llave» ist der Schlüssel. «la lluvia» ist der Regen: beide haben «ll» am Anfang, aber verschiedene Bedeutungen."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "indef-imperf",
+   "words": [
+    "es-caminar",
+    "es-mientras",
+    "es-la-lluvia"
+   ],
+   "q": "Ergänze die Form von «gehen, spazieren» (ich):",
+   "before": "Ayer, mientras yo",
+   "after": "por el centro, llovía mucho.",
+   "de": "Gestern, als ich durch das Zentrum ging, regnete es stark.",
+   "answers": [
+    "caminaba"
+   ],
+   "wrongs": {
+    "camino": "«camino» ist die Gegenwart. Der Satz erzählt von gestern: «caminaba».",
+    "caminé": "«caminé» ist das indefinido: eine abgeschlossene Handlung. Nach «mientras» läuft die Handlung gerade: «caminaba».",
+    "caminó": "«caminó» ist das indefinido und gehört zu él/ella. Hier erzählt «yo»: «caminaba»."
+   },
+   "explain": "«mientras» (während) zeigt eine laufende Handlung: imperfecto. -ar-Verben: caminaba, caminabas, caminaba …"
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "indef-imperf",
+   "words": [
+    "es-perder",
+    "es-de-repente"
+   ],
+   "q": "Ergänze die Form von «verlieren» (ich):",
+   "before": "De repente",
+   "after": "mis llaves.",
+   "de": "Plötzlich habe ich meine Schlüssel verloren.",
+   "answers": [
+    "perdí"
+   ],
+   "wrongs": {
+    "perdía": "«perdía» ist das imperfecto. Ein plötzliches Ereignis braucht das indefinido: «perdí».",
+    "pierdo": "«pierdo» ist die Gegenwart. Der Satz erzählt von früher: «perdí».",
+    "perdió": "«perdió» ist die Form für él/ella. Hier spricht «yo»: «perdí»."
+   },
+   "explain": "«de repente» nennt ein plötzliches Ereignis: indefinido. Bei «yo»: perdí (mit Akzent)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "indef-imperf",
+   "words": [
+    "es-llegar",
+    "es-mientras"
+   ],
+   "q": "Ergänze die Form von «ankommen»:",
+   "before": "Mientras yo buscaba,",
+   "after": "la señora López.",
+   "de": "Während ich suchte, kam Frau López.",
+   "answers": [
+    "llegó"
+   ],
+   "wrongs": {
+    "llegaba": "«llegaba» ist das imperfecto. Die Ankunft von Frau López ist ein einzelnes Ereignis: «llegó».",
+    "llega": "«llega» ist die Gegenwart. Der Satz erzählt von früher: «llegó».",
+    "llegué": "«llegué» ist die Form für «yo». Es kam Frau López: «llegó»."
+   },
+   "explain": "Während etwas läuft (buscaba), kommt ein Ereignis dazwischen: indefinido. «llegó» für ella."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "indef-imperf",
+   "words": [
+    "es-escuchar-musica",
+    "es-llegar"
+   ],
+   "q": "Ergänze die Form von «hören» (sie):",
+   "before": "Cuando llegué, Ana",
+   "after": "música.",
+   "de": "Als ich ankam, hörte Ana (gerade) Musik.",
+   "answers": [
+    "escuchaba"
+   ],
+   "wrongs": {
+    "escuchó": "«escuchó» (indefinido) hiesse, dass Ana erst anfing, als du kamst. Sie war schon dabei: «escuchaba».",
+    "escucha": "«escucha» ist die Gegenwart. Der Satz erzählt von früher: «escuchaba».",
+    "escuchaban": "«escuchaban» ist Mehrzahl. Hier hört nur Ana: «escuchaba»."
+   },
+   "explain": "Ana war schon dabei, als du kamst: Hintergrund, also imperfecto «escuchaba»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "mientras-cuando",
+   "words": [
+    "es-mientras",
+    "es-caminar",
+    "es-perder",
+    "es-la-llave"
+   ],
+   "q": "Bilde den Satz: «Während ich ging, verlor ich die Schlüssel.»",
+   "tokens": [
+    "Mientras",
+    "caminaba,",
+    "perdí",
+    "las",
+    "llaves.",
+    "caminé"
+   ],
+   "answers": [
+    "Mientras caminaba, perdí las llaves.",
+    "Perdí las llaves mientras caminaba."
+   ],
+   "de": "Während ich ging, verlor ich die Schlüssel.",
+   "explain": "Die laufende Handlung (caminaba) steht im imperfecto, das Ereignis (perdí) im indefinido."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "mientras-cuando",
+   "words": [
+    "es-de-repente",
+    "es-llegar"
+   ],
+   "q": "Bilde den Satz: «Plötzlich kam Frau López.»",
+   "tokens": [
+    "De",
+    "repente",
+    "llegó",
+    "la",
+    "señora",
+    "López.",
+    "llegaba"
+   ],
+   "answers": [
+    "De repente llegó la señora López.",
+    "De repente la señora López llegó."
+   ],
+   "de": "Plötzlich kam Frau López.",
+   "explain": "«de repente» braucht das indefinido: «llegó»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "indef-imperf",
+   "words": [
+    "es-llegar",
+    "es-la-lluvia"
+   ],
+   "q": "Übersetze:",
+   "de": "Als ich ankam, regnete es stark.",
+   "answers": [
+    "Cuando llegué, llovía mucho.",
+    "Cuando llegué, llovía fuerte.",
+    "Cuando llegué, estaba lloviendo mucho.",
+    "Cuando llegué, llovía mucho.",
+    "Cuando llegué, había mucha lluvia."
+   ],
+   "wrongs": {
+    "cuando llegue llovio mucho": "«llovió» (indefinido) wäre ein einzelnes Ereignis. Hier ist der Regen der Hintergrund: «llovía»."
+   },
+   "explain": "«llegué» ist das Ereignis (indefinido), «llovía» der Hintergrund (imperfecto)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "indef-imperf",
+   "words": [
+    "es-mientras",
+    "es-encontrar",
+    "es-la-llave"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Mientras yo buscaba las llaves, llegó la señora López.",
+   "answers": [
+    "Während ich die Schlüssel suchte, kam Frau López.",
+    "Während ich nach den Schlüsseln suchte, kam Frau López.",
+    "Während ich die Schlüssel suchte, kam Frau López an.",
+    "Während ich nach den Schlüsseln suchte, kam Frau López an.",
+    "Als ich die Schlüssel suchte, kam Frau López.",
+    "Als ich nach den Schlüsseln suchte, kam Frau López.",
+    "Während ich die Schlüssel suchte, ist Frau López gekommen.",
+    "Während ich nach den Schlüsseln suchte, ist Frau López gekommen.",
+    "Während ich nach den Schlüsseln suchte, ist Frau López angekommen.",
+    "Während ich die Schlüssel suchte, ist Frau López angekommen."
+   ],
+   "toDe": true,
+   "explain": "«buscaba» (imperfecto) ist die laufende Handlung, «llegó» (indefinido) das Ereignis."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "indefinido",
+   "words": [
+    "es-encontrar",
+    "es-la-llave"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe meine Schlüssel im Zentrum gefunden.",
+   "answers": [
+    "Encontré mis llaves en el centro.",
+    "Yo encontré mis llaves en el centro."
+   ],
+   "explain": "Ein einmaliges Ereignis: indefinido, «encontré». «llaves» steht meist in der Mehrzahl."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-el-ruido"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "De repente escuché un ruido.",
+   "opts": [
+    "De repente escuché música.",
+    "De repente escuché un ruido.",
+    "Siempre escuchaba un ruido.",
+    "De repente escuchó un ruido."
+   ],
+   "optsDe": [
+    "Plötzlich hörte ich Musik.",
+    "Plötzlich hörte ich ein Geräusch.",
+    "Ich hörte immer ein Geräusch.",
+    "Plötzlich hörte er/sie ein Geräusch."
+   ],
+   "a": 1,
+   "explain": "«de repente escuché un ruido» heisst: Plötzlich hörte ich ein Geräusch. «escuché» (ich) und «escuchó» (er/sie) unterscheiden sich im Auslaut."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "indef-imperf",
+   "words": [
+    "es-pasar",
+    "es-perder",
+    "es-encontrar"
+   ],
+   "q": "Carlos fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Qué te pasó ayer?",
+     "de": "Was ist dir gestern passiert?"
+    }
+   ],
+   "opts": [
+    "Perdí mis llaves en el centro.",
+    "¡Qué sorpresa!",
+    "Todos los días voy al centro."
+   ],
+   "optsDe": [
+    "Ich habe meine Schlüssel im Zentrum verloren.",
+    "Was für eine Überraschung!",
+    "Jeden Tag gehe ich ins Zentrum."
+   ],
+   "a": 0,
+   "explain": "Carlos fragt «¿Qué te pasó ayer?» (Was ist dir gestern passiert?). Du erzählst ein Ereignis im indefinido: «Perdí mis llaves»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "mientras-cuando",
+   "words": [
+    "es-de-repente",
+    "es-perder"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "De",
+    "repente",
+    "perdía",
+    "mis",
+    "llaves."
+   ],
+   "a": 2,
+   "fix": "perdí",
+   "de": "Plötzlich habe ich meine Schlüssel verloren.",
+   "explain": "«de repente» nennt ein plötzliches Ereignis. Das braucht das indefinido: «perdí», nicht «perdía»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "indef-imperf",
+   "words": [
+    "es-la-lluvia"
+   ],
+   "q": "Welcher Satz beschreibt den Hintergrund und nicht das Ereignis?",
+   "opts": [
+    "Compré un libro.",
+    "Perdí las llaves.",
+    "Llovía mucho.",
+    "De repente llegó Ana."
+   ],
+   "a": 2,
+   "optsDe": [
+    "Ich kaufte ein Buch.",
+    "Ich verlor die Schlüssel.",
+    "Es regnete stark.",
+    "Plötzlich kam Ana."
+   ],
+   "explain": "«Llovía mucho» beschreibt, wie es war (imperfecto). Die anderen Sätze erzählen, was geschah (indefinido)."
+  }
+ ]
+}

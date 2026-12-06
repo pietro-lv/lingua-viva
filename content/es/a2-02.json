@@ -1,0 +1,598 @@
+{
+ "id": "es-a2-02",
+ "lang": "es",
+ "level": "A2",
+ "nr": 2,
+ "title": "De viaje",
+ "de": "Auf Reisen",
+ "minutes": 14,
+ "can": [
+  "Kann einfach erzählen, wohin er gereist ist und wo er übernachtet hat.",
+  "Kann sagen, was er auf einer Reise gemacht hat.",
+  "Kann Fragen zu einer Reise verstehen («¿Cómo fue?», «¿Qué hiciste?») und beantworten.",
+  "Kann in einfachen Sätzen sagen, wie das Wetter und die Reise waren."
+ ],
+ "goal": "Du kannst von einer Reise erzählen: wohin du gegangen bist, wo du warst und was du gemacht hast.",
+ "intro": "Pietro ist wieder in Ciudad de México und besucht Ana. Sie möchte alles über seine Reise nach Cartagena an der Karibikküste wissen.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "¡Pietro! ¿Cómo fue tu viaje a Cartagena?",
+   "de": "Pietro! Wie war deine Reise nach Cartagena?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Fue fantástico. El vuelo fue corto, solo una hora y media.",
+   "de": "Es war fantastisch. Der Flug war kurz, nur anderthalb Stunden."
+  },
+  {
+   "who": "Ana",
+   "text": "¿Dónde te quedaste?",
+   "de": "Wo bist du geblieben (untergekommen)?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Me quedé en un hotel pequeño en el centro. Estuve allí cuatro días.",
+   "de": "Ich habe in einem kleinen Hotel im Zentrum übernachtet. Ich war vier Tage dort."
+  },
+  {
+   "who": "Ana",
+   "text": "¿Y qué hiciste?",
+   "de": "Und was hast du gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Visité la ciudad vieja, hice muchas fotos y fui a la playa. Hizo mucho calor.",
+   "de": "Ich habe die Altstadt besucht, viele Fotos gemacht und bin an den Strand gegangen. Es war sehr heiss."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Qué suerte! ¿Fuiste solo?",
+   "de": "Was für ein Glück! Bist du allein gefahren?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, fui solo, pero tuve suerte. La gente fue muy simpática.",
+   "de": "Ja, ich bin allein gefahren, aber ich hatte Glück. Die Leute waren sehr sympathisch."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Qué bien! Quiero ver las fotos.",
+   "de": "Wie schön! Ich möchte die Fotos sehen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-viaje",
+   "text": "el viaje",
+   "de": "die Reise",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los viajes",
+   "note": "Nicht mit dem Verb «viajar» (reisen) verwechseln. «¡Buen viaje!» heisst «Gute Reise!».",
+   "ex": "El viaje a Cartagena fue fantástico.",
+   "exde": "Die Reise nach Cartagena war fantastisch.",
+   "emoji": "🧳"
+  },
+  {
+   "id": "es-el-hotel",
+   "text": "el hotel",
+   "de": "das Hotel",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los hoteles",
+   "note": "Das h ist stumm: «o-TEL».",
+   "ex": "Me quedé en un hotel pequeño.",
+   "exde": "Ich bin in einem kleinen Hotel geblieben.",
+   "emoji": "🏨",
+   "photoHint": "small hotel building colonial street Cartagena"
+  },
+  {
+   "id": "es-el-vuelo",
+   "text": "el vuelo",
+   "de": "der Flug",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los vuelos",
+   "note": "Von «volar» (fliegen). «el avión» ist das Flugzeug.",
+   "ex": "El vuelo fue muy corto.",
+   "exde": "Der Flug war sehr kurz.",
+   "emoji": "🛫",
+   "photoHint": "airplane taking off at airport"
+  },
+  {
+   "id": "es-el-boleto",
+   "text": "el boleto",
+   "de": "die Fahrkarte, das Ticket",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los boletos",
+   "note": "In Mexiko «el boleto», in Kolumbien und Peru eher «el pasaje» oder «el tiquete».",
+   "ex": "Compré el boleto en internet.",
+   "exde": "Ich habe das Ticket im Internet gekauft.",
+   "emoji": "🎫"
+  },
+  {
+   "id": "es-la-maleta",
+   "text": "la maleta",
+   "de": "der Koffer",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las maletas",
+   "note": "Nicht «el kofer». «hacer la maleta» heisst «den Koffer packen».",
+   "ex": "Mi maleta es azul.",
+   "exde": "Mein Koffer ist blau.",
+   "emoji": "🧳",
+   "photoHint": "blue suitcase at airport"
+  },
+  {
+   "id": "es-la-foto",
+   "text": "la foto",
+   "de": "das Foto",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las fotos",
+   "note": "Kurzform von «la fotografía», aber trotzdem weiblich. «hacer fotos» oder «tomar fotos» = Fotos machen.",
+   "ex": "Hice muchas fotos en la playa.",
+   "exde": "Ich habe am Strand viele Fotos gemacht.",
+   "emoji": "📷"
+  },
+  {
+   "id": "es-el-mar",
+   "text": "el mar",
+   "de": "das Meer",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los mares",
+   "note": "Meist männlich: el mar. Dichterisch auch «la mar».",
+   "ex": "El mar de Cartagena es muy azul.",
+   "exde": "Das Meer bei Cartagena ist sehr blau.",
+   "emoji": "🌊",
+   "photoHint": "Caribbean sea beach coast"
+  },
+  {
+   "id": "es-el-calor",
+   "text": "el calor",
+   "de": "die Hitze, die Wärme",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "«hace calor» heisst «es ist heiss» (Wetter). Aber: «tengo calor» heisst «mir ist heiss».",
+   "ex": "Hizo mucho calor en la playa.",
+   "exde": "Am Strand war es sehr heiss.",
+   "emoji": "🥵"
+  },
+  {
+   "id": "es-quedarse",
+   "text": "quedarse",
+   "de": "bleiben, übernachten",
+   "type": "Verb",
+   "note": "Reflexiv: me quedé, te quedaste, se quedó. «Me quedé en un hotel» heisst, dass du dort übernachtet hast.",
+   "ex": "Nos quedamos tres días en Cartagena.",
+   "exde": "Wir sind drei Tage in Cartagena geblieben.",
+   "emoji": "🛏️"
+  },
+  {
+   "id": "es-ir",
+   "text": "ir",
+   "de": "gehen, fahren",
+   "type": "Verb",
+   "note": "Ganz unregelmässig. Im indefinido: fui, fuiste, fue, fuimos, fueron (gleich wie «ser»). Immer mit «a»: ir a la playa.",
+   "ex": "Fui a la playa con unos amigos.",
+   "exde": "Ich bin mit ein paar Freunden an den Strand gegangen.",
+   "emoji": "🚶"
+  },
+  {
+   "id": "es-hacer",
+   "text": "hacer",
+   "de": "machen, tun",
+   "type": "Verb",
+   "note": "Im indefinido: hice, hiciste, hizo, hicimos, hicieron. Vor e/i wird aus c ein z: hizo (nicht «hico»). Auch fürs Wetter: «hizo calor».",
+   "ex": "¿Qué hiciste anoche?",
+   "exde": "Was hast du gestern Abend gemacht?",
+   "emoji": "🛠️"
+  },
+  {
+   "id": "es-estar",
+   "text": "estar",
+   "de": "sein (Ort, Zustand), sich befinden",
+   "type": "Verb",
+   "note": "Im indefinido: estuve, estuviste, estuvo, estuvimos, estuvieron. «Estuve en Lima» heisst «Ich war in Lima».",
+   "ex": "Estuvimos allí cuatro días.",
+   "exde": "Wir waren vier Tage dort.",
+   "emoji": "📍"
+  },
+  {
+   "id": "es-la-suerte",
+   "text": "la suerte",
+   "de": "das Glück",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "«tener suerte» = Glück haben. «¡Qué suerte!» = Was für ein Glück!",
+   "ex": "Tuvimos mucha suerte con el tiempo.",
+   "exde": "Wir hatten viel Glück mit dem Wetter.",
+   "emoji": "🍀"
+  }
+ ],
+ "grammar": "<h2>ir und ser: dieselben Formen</h2><p>Einige wichtige Verben sind im indefinido unregelmässig. Das Besondere bei <b>ir</b> (gehen, fahren) und <b>ser</b> (sein): Sie haben im indefinido <b>genau dieselben Formen</b>.</p><table><tr><th>Person</th><th>ir / ser</th><th>Deutsch (ir)</th><th>Deutsch (ser)</th></tr><tr><td>yo</td><td><b>fui</b></td><td>ich bin gegangen</td><td>ich war</td></tr><tr><td>tú</td><td><b>fuiste</b></td><td>du bist gegangen</td><td>du warst</td></tr><tr><td>él, ella, usted</td><td><b>fue</b></td><td>er, sie, Sie ist/sind gegangen</td><td>er, sie, Sie war(en)</td></tr><tr><td>nosotros</td><td><b>fuimos</b></td><td>wir sind gegangen</td><td>wir waren</td></tr><tr><td>ustedes, ellos</td><td><b>fueron</b></td><td>ihr/Sie, sie sind gegangen</td><td>ihr/Sie, sie waren</td></tr></table><p>Welches Verb gemeint ist, zeigt der Satz: <b>Fui a la playa.</b> (Ich bin an den Strand gegangen: mit «a» ist es ir.) <b>El viaje fue fantástico.</b> (Die Reise war fantastisch: mit einem Adjektiv ist es ser.) Diese Formen haben <b>keinen Akzent</b>: «fui», nicht «fuí».</p><h2>hacer, estar, tener</h2><p>Diese drei Verben haben im indefinido einen anderen Stamm. Dafür sind ihre Endungen einfach: <b>-e, -iste, -o, -imos, -ieron</b>, alle <b>ohne Akzent</b>.</p><table><tr><th>Person</th><th>hacer (machen)</th><th>estar (sein, sich befinden)</th><th>tener (haben)</th></tr><tr><td>yo</td><td><b>hice</b></td><td><b>estuve</b></td><td><b>tuve</b></td></tr><tr><td>tú</td><td><b>hiciste</b></td><td><b>estuviste</b></td><td><b>tuviste</b></td></tr><tr><td>él, ella, usted</td><td><b>hizo</b></td><td><b>estuvo</b></td><td><b>tuvo</b></td></tr><tr><td>nosotros</td><td><b>hicimos</b></td><td><b>estuvimos</b></td><td><b>tuvimos</b></td></tr><tr><td>ustedes, ellos</td><td><b>hicieron</b></td><td><b>estuvieron</b></td><td><b>tuvieron</b></td></tr></table><p>Beispiele: <b>Hice</b> muchas fotos. (Ich habe viele Fotos gemacht.) <b>Estuvimos</b> cuatro días en Cartagena. (Wir waren vier Tage in Cartagena.) <b>Tuve</b> suerte. (Ich hatte Glück.) Bei «hacer» wird in der er/sie-Form aus c ein z: <b>hizo</b>, nicht «hico». Auch das Wetter: <b>Hizo mucho calor.</b> (Es war sehr heiss.)</p><h2>Über eine Reise sprechen</h2><p>Mit diesen Fragen erzählst du von einer Reise oder lässt andere erzählen:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>¿<b>Cómo fue</b> el viaje?</td><td>Wie war die Reise?</td></tr><tr><td>¿<b>Adónde fuiste</b>?</td><td>Wohin bist du gefahren?</td></tr><tr><td>¿<b>Dónde te quedaste</b>?</td><td>Wo hast du übernachtet?</td></tr><tr><td>¿<b>Cuánto tiempo estuviste</b> allí?</td><td>Wie lange warst du dort?</td></tr><tr><td>¿<b>Qué hiciste</b>?</td><td>Was hast du gemacht?</td></tr></table><p>Die Antwort steht im selben Tempus: «<b>Fui</b> a Cartagena. <b>Me quedé</b> en un hotel. <b>Hice</b> fotos.» In Lateinamerika hörst du auch «¿Cómo <b>estuvo</b> el viaje?», das ist genauso richtig wie «¿Cómo <b>fue</b>?». <b>Typische Fehler:</b> «yo estuvé» (richtig: <b>estuve</b>) und «yo hací» (richtig: <b>hice</b>).</p>",
+ "tags": {
+  "ir-ser": [
+   "fui, fue … (ir und ser)",
+   "ir und ser haben im indefinido dieselben Formen: fui, fuiste, fue, fuimos, fueron. Der Satz zeigt, was gemeint ist. Kein Akzent."
+  ],
+  "irregulaer": [
+   "hacer, estar, tener",
+   "hice/hizo, estuve, tuve: eigener Stamm, Endungen -e, -iste, -o, -imos, -ieron ohne Akzent. Vor e: hizo, nicht «hico»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-vuelo"
+   ],
+   "q": "Was heisst «el vuelo»?",
+   "opts": [
+    "der Koffer",
+    "die Reise",
+    "der Flug",
+    "das Hotel"
+   ],
+   "a": 2,
+   "explain": "«el vuelo» ist der Flug. Die Reise heisst «el viaje», der Koffer «la maleta»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-viaje",
+    "es-el-hotel",
+    "es-el-boleto",
+    "es-la-maleta",
+    "es-el-mar"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el viaje",
+     "die Reise"
+    ],
+    [
+     "el hotel",
+     "das Hotel"
+    ],
+    [
+     "el boleto",
+     "das Ticket"
+    ],
+    [
+     "la maleta",
+     "der Koffer"
+    ],
+    [
+     "el mar",
+     "das Meer"
+    ]
+   ],
+   "explain": "el viaje (Reise), el hotel (Hotel, h stumm), el boleto (Fahrkarte, Ticket), la maleta (Koffer, weiblich), el mar (Meer, männlich)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-maleta"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la maleta",
+   "opts": [
+    "es-el-hotel",
+    "es-la-maleta",
+    "es-el-libro",
+    "es-el-mar"
+   ],
+   "a": 1,
+   "explain": "«la maleta» ist der Koffer. Nicht verwechseln mit «el libro» (das Buch)."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "ir-ser",
+   "words": [
+    "es-ir",
+    "es-la-playa"
+   ],
+   "q": "Ergänze die Form von «gehen» (ich):",
+   "before": "Ayer yo",
+   "after": "a la playa.",
+   "de": "Gestern bin ich an den Strand gegangen.",
+   "answers": [
+    "fui"
+   ],
+   "wrongs": {
+    "voy": "«voy» ist die Gegenwart. Mit «ayer» brauchst du die Vergangenheit: «fui».",
+    "fue": "«fue» ist die Form für él/ella/usted. Bei «yo» heisst es «fui».",
+    "fuimos": "«fuimos» heisst «wir sind gegangen». Hier spricht «yo»: «fui»."
+   },
+   "explain": "Mit «a» (Ziel) ist es das Verb «ir». Bei «yo»: fui, ohne Akzent."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "ir-ser",
+   "words": [
+    "es-el-vuelo",
+    "es-el-viaje"
+   ],
+   "q": "Ergänze «war»:",
+   "before": "El vuelo",
+   "after": "muy corto.",
+   "de": "Der Flug war sehr kurz.",
+   "answers": [
+    "fue"
+   ],
+   "wrongs": {
+    "es": "«es» ist die Gegenwart. Für die Reise in der Vergangenheit brauchst du «fue».",
+    "fui": "«fui» ist die Form für «yo». Der Flug ist «él»: «fue».",
+    "fueron": "«fueron» ist Mehrzahl. «El vuelo» ist Einzahl: «fue».",
+    "era": "«era» kommt erst in der nächsten Lektion. Für abgeschlossene Ereignisse brauchst du hier «fue»."
+   },
+   "explain": "«El vuelo» ist Einzahl (er/sie/es). Im indefinido: fue (von «ser», mit Adjektiv)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "irregulaer",
+   "words": [
+    "es-hacer",
+    "es-la-foto"
+   ],
+   "q": "Ergänze die Form von «machen» (du):",
+   "before": "¿Qué",
+   "after": "tú en Cartagena?",
+   "de": "Was hast du in Cartagena gemacht?",
+   "answers": [
+    "hiciste"
+   ],
+   "wrongs": {
+    "haces": "«haces» ist die Gegenwart. Du fragst nach der Vergangenheit: «hiciste».",
+    "hice": "«hice» ist die Form für «yo». Bei «tú» heisst es «hiciste».",
+    "hizo": "«hizo» ist die Form für él/ella/usted. Bei «tú» heisst es «hiciste».",
+    "haciste": "Bei «hacer» ändert sich der Stamm: hic-. Richtig: «hiciste»."
+   },
+   "explain": "hacer hat im indefinido den Stamm hic-: hice, hiciste, hizo, hicimos, hicieron."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "irregulaer",
+   "words": [
+    "es-estar",
+    "es-el-hotel"
+   ],
+   "q": "Ergänze die Form von «sein» (wir):",
+   "before": "Nosotros",
+   "after": "cuatro días en el hotel.",
+   "de": "Wir waren vier Tage im Hotel.",
+   "answers": [
+    "estuvimos"
+   ],
+   "wrongs": {
+    "estamos": "«estamos» ist die Gegenwart. Mit der Zeit in der Vergangenheit brauchst du «estuvimos».",
+    "estuvieron": "«estuvieron» ist die Form für ellos/ustedes. Bei «nosotros» heisst es «estuvimos».",
+    "estábamos": "«estábamos» lernst du in der nächsten Lektion. Hier brauchst du «estuvimos»."
+   },
+   "explain": "estar hat im indefinido den Stamm estuv-: estuve, estuviste, estuvo, estuvimos, estuvieron."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-hacer",
+    "es-la-foto",
+    "es-la-playa"
+   ],
+   "q": "Bilde den Satz: «Wir haben am Strand viele Fotos gemacht.»",
+   "tokens": [
+    "Hicimos",
+    "muchas",
+    "fotos",
+    "en",
+    "la",
+    "playa.",
+    "hacemos"
+   ],
+   "answers": [
+    "Hicimos muchas fotos en la playa.",
+    "En la playa hicimos muchas fotos."
+   ],
+   "de": "Wir haben am Strand viele Fotos gemacht.",
+   "explain": "«hicimos» ist die nosotros-Form von «hacer» im indefinido. «fotos» ist weiblich, darum «muchas»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "irregulaer",
+   "words": [
+    "es-quedarse",
+    "es-el-hotel"
+   ],
+   "q": "Bilde den Satz: «Ich bin in einem kleinen Hotel geblieben.»",
+   "tokens": [
+    "Me",
+    "quedé",
+    "en",
+    "un",
+    "hotel",
+    "pequeño.",
+    "quedó"
+   ],
+   "answers": [
+    "Me quedé en un hotel pequeño."
+   ],
+   "de": "Ich bin in einem kleinen Hotel geblieben.",
+   "explain": "«quedarse» ist reflexiv: me quedé. Das Adjektiv steht nach dem Nomen: «hotel pequeño»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "ir-ser",
+   "words": [
+    "es-el-viaje"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie war die Reise?",
+   "answers": [
+    "¿Cómo fue el viaje?",
+    "¿Cómo estuvo el viaje?",
+    "¿Qué tal fue el viaje?",
+    "¿Qué tal estuvo el viaje?"
+   ],
+   "wrongs": {
+    "como es el viaje": "«es» ist die Gegenwart. Die Reise ist vorbei: «fue»."
+   },
+   "explain": "Über etwas Vergangenes sagst du «fue» (oder «estuvo»). «¿Cómo es el viaje?» wäre Gegenwart."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "irregulaer",
+   "words": [
+    "es-ir",
+    "es-hacer",
+    "es-la-foto",
+    "es-la-playa"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Fuimos a la playa y hicimos muchas fotos.",
+   "answers": [
+    "Wir sind an den Strand gegangen und haben viele Fotos gemacht.",
+    "Wir sind an den Strand gefahren und haben viele Fotos gemacht.",
+    "Wir gingen an den Strand und machten viele Fotos.",
+    "Wir fuhren an den Strand und machten viele Fotos.",
+    "Wir waren am Strand und haben viele Fotos gemacht."
+   ],
+   "toDe": true,
+   "explain": "«fuimos» (von «ir») und «hicimos» (von «hacer») sind beide im indefinido, nosotros-Form."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "irregulaer",
+   "words": [
+    "es-la-suerte",
+    "es-el-calor"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir hatten Glück: Es war sehr heiss in Cartagena.",
+   "answers": [
+    "Tuvimos suerte: hizo mucho calor en Cartagena.",
+    "Tuvimos suerte, hizo mucho calor en Cartagena.",
+    "Tuvimos suerte. Hizo mucho calor en Cartagena.",
+    "Tuvimos suerte: en Cartagena hizo mucho calor.",
+    "Tuvimos mucha suerte: hizo mucho calor en Cartagena."
+   ],
+   "wrongs": {
+    "tuvimos suerte hace mucho calor en cartagena": "«hace» ist die Gegenwart. Der Satz erzählt von früher: «hizo»."
+   },
+   "explain": "«tener suerte» im indefinido: tuvimos. Das Wetter im Spanischen mit «hacer»: «hizo calor»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-la-maleta",
+    "es-el-hotel"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Fui al hotel con mi maleta.",
+   "opts": [
+    "Voy al hotel con mi maleta.",
+    "Fui al hotel con mi maleta.",
+    "Fui al mar con mi maleta.",
+    "Fue al hotel con su maleta."
+   ],
+   "optsDe": [
+    "Ich gehe mit meinem Koffer zum Hotel.",
+    "Ich bin mit meinem Koffer zum Hotel gegangen.",
+    "Ich bin mit meinem Koffer ans Meer gegangen.",
+    "Er/Sie ist mit seinem/ihrem Koffer zum Hotel gegangen."
+   ],
+   "a": 1,
+   "explain": "«fui» (ich) und «fue» (er/sie) klingen ähnlich. «voy» wäre Gegenwart. Und «hotel» ist nicht «mar»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "irregulaer",
+   "words": [
+    "es-hacer",
+    "es-visitar"
+   ],
+   "q": "Ana fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "¿Qué hiciste en Cartagena?",
+     "de": "Was hast du in Cartagena gemacht?"
+    }
+   ],
+   "opts": [
+    "Fue muy caro.",
+    "Visité la ciudad vieja y fui a la playa.",
+    "Hace dos años."
+   ],
+   "optsDe": [
+    "Es war sehr teuer.",
+    "Ich habe die Altstadt besucht und bin an den Strand gegangen.",
+    "Vor zwei Jahren."
+   ],
+   "a": 1,
+   "explain": "Ana fragt «¿Qué hiciste?» (Was hast du gemacht?). Du antwortest mit Tätigkeiten im indefinido: visité, fui."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "ir-ser",
+   "words": [
+    "es-ir",
+    "es-la-playa"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Ayer",
+    "nosotros",
+    "fui",
+    "a",
+    "la",
+    "playa."
+   ],
+   "a": 2,
+   "fix": "fuimos",
+   "de": "Gestern sind wir an den Strand gegangen.",
+   "explain": "«nosotros» braucht die nosotros-Form: «fuimos». «fui» gehört zu «yo»."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-mar"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "el mar",
+   "opts": [
+    "es-la-playa",
+    "es-el-mar",
+    "es-el-hotel"
+   ],
+   "a": 1,
+   "audio": true,
+   "explain": "«el mar» ist das Meer, «la playa» der Strand."
+  }
+ ]
+}

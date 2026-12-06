@@ -1,0 +1,634 @@
+{
+ "id": "en-a2-03",
+ "lang": "en",
+ "level": "A2",
+ "nr": 3,
+ "title": "When I was a child",
+ "de": "Kindheit",
+ "minutes": 14,
+ "can": [
+  "Kann in einfachen Sätzen über die eigene Kindheit und frühere Gewohnheiten erzählen.",
+  "Kann mit «was» und «were» Personen und Orte in der Vergangenheit beschreiben.",
+  "Kann einfache Fragen zur Kindheit anderer stellen und beantworten."
+ ],
+ "goal": "Du kannst von deiner Kindheit erzählen: wo du aufgewachsen bist, wie du warst und was du früher gemacht hast.",
+ "intro": "Pietro ist bei Mrs. Miller zum Kaffee. Sie zeigt ihm Fotos aus der Kindheit ihres Sohnes Mike, und die beiden erzählen sich von früher.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Look, Pietro. This is Mike. He was six years old in this photo.",
+   "de": "Schauen Sie, Pietro. Das ist Mike. Auf diesem Foto war er sechs Jahre alt."
+  },
+  {
+   "who": "Pietro",
+   "text": "He was a happy boy! Was he shy?",
+   "de": "Er war ein fröhlicher Junge! War er schüchtern?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "No, he wasn't. He was very loud! And you, Pietro? Where did you grow up?",
+   "de": "Nein, war er nicht. Er war sehr laut! Und Sie, Pietro? Wo sind Sie aufgewachsen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I grew up in a small village in Ticino. My grandparents were my neighbors.",
+   "de": "Ich bin in einem kleinen Dorf im Tessin aufgewachsen. Meine Grosseltern waren meine Nachbarn."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "That sounds nice! What did you use to do there?",
+   "de": "Das klingt schön! Was haben Sie dort früher gemacht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "In summer, we used to play games in the street, and I used to ride my bike to school.",
+   "de": "Im Sommer haben wir früher auf der Strasse Spiele gespielt, und ich bin mit dem Fahrrad zur Schule gefahren."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "I used to walk to school in the snow. My teacher was very strict!",
+   "de": "Ich bin früher im Schnee zur Schule gelaufen. Mein Lehrer war sehr streng!"
+  },
+  {
+   "who": "Pietro",
+   "text": "My grandfather was never strict. He used to buy me a new toy every summer.",
+   "de": "Mein Grossvater war nie streng. Er hat mir früher jeden Sommer ein neues Spielzeug gekauft."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Frank and I were neighbors when we were children, you know!",
+   "de": "Frank und ich waren Nachbarn, als wir Kinder waren, wissen Sie!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Really? That's a lovely story, Mrs. Miller!",
+   "de": "Wirklich? Das ist eine schöne Geschichte, Mrs. Miller!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-childhood",
+   "text": "childhood",
+   "de": "die Kindheit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TSCHAILD-hud›. Das «ild» spricht man wie in «child», das «hood» kurz wie ‹hud›.",
+   "ex": "I had a happy childhood.",
+   "exde": "Ich hatte eine glückliche Kindheit.",
+   "emoji": "🧒"
+  },
+  {
+   "id": "en-school",
+   "text": "school",
+   "de": "die Schule",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹skuul›, mit langem u. Man sagt «at school», «go to school», «in school»: ohne «the», wie in Lektion 6 (A1) bei «go to work».",
+   "ex": "I walked to school every day.",
+   "exde": "Ich bin jeden Tag zur Schule gelaufen.",
+   "emoji": "🏫",
+   "photoHint": "school building exterior"
+  },
+  {
+   "id": "en-grandparents",
+   "text": "grandparents",
+   "de": "die Grosseltern",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹GRÄN-pä-rents›. Einzeln: grandmother (Grossmutter, Lektion 4 A1) und grandfather. Im Alltag: grandma und grandpa.",
+   "ex": "My grandparents lived in the village.",
+   "exde": "Meine Grosseltern lebten im Dorf.",
+   "emoji": "👵👴"
+  },
+  {
+   "id": "en-grandfather",
+   "text": "grandfather",
+   "de": "der Grossvater",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹GRÄN-fa-ther›. Das «th» in «father» ist weich: Zunge leicht zwischen die Zähne. Umgangssprache: «grandpa».",
+   "ex": "My grandfather told stories every evening.",
+   "exde": "Mein Grossvater hat jeden Abend Geschichten erzählt.",
+   "emoji": "👴"
+  },
+  {
+   "id": "en-toy",
+   "text": "toy",
+   "de": "das Spielzeug",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹toi›. Mehrzahl: toys. «toy» ist zählbar: a toy, two toys. Auf Deutsch ist Spielzeug eine Sammelbezeichnung.",
+   "ex": "He bought me a new toy.",
+   "exde": "Er hat mir ein neues Spielzeug gekauft.",
+   "emoji": "🧸",
+   "photoHint": "child toys wooden toy"
+  },
+  {
+   "id": "en-village",
+   "text": "village",
+   "de": "das Dorf",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹VIL-idsch›, zwei Silben, die Endung -age klingt hier wie ‹idsch›.",
+   "ex": "I grew up in a small village.",
+   "exde": "Ich bin in einem kleinen Dorf aufgewachsen.",
+   "emoji": "🏘️",
+   "photoHint": "small village in the mountains"
+  },
+  {
+   "id": "en-grow-up",
+   "text": "grow up",
+   "de": "aufwachsen, erwachsen werden",
+   "type": "Verb",
+   "note": "Aussprache: ‹grou ap›. Past: grew up ‹gruu ap› (unregelmässig). Bleibt zusammen: Where did you grow up?",
+   "ex": "Where did you grow up?",
+   "exde": "Wo bist du aufgewachsen?",
+   "emoji": "🌱"
+  },
+  {
+   "id": "en-bike",
+   "text": "bike",
+   "de": "das Fahrrad",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹baik›. Kurzform von «bicycle». Mit «ride» (fahren): ride a bike. Mit «by bike» sagst du, wie du irgendwohin kommst.",
+   "ex": "I used to ride my bike to school.",
+   "exde": "Früher bin ich mit dem Fahrrad zur Schule gefahren.",
+   "emoji": "🚲",
+   "photoHint": "bicycle leaning on wall"
+  },
+  {
+   "id": "en-neighbor",
+   "text": "neighbor",
+   "de": "der Nachbar, die Nachbarin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹NEJ-ber›. Das «gh» spricht man nicht. Amerikanisch «neighbor», britisch «neighbour»; beides ist richtig.",
+   "ex": "Mrs. Miller is my neighbor.",
+   "exde": "Mrs. Miller ist meine Nachbarin.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "en-strict",
+   "text": "strict",
+   "de": "streng",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹strikt›. Gilt für Menschen und Regeln: a strict teacher (ein strenger Lehrer). Nicht mit «hart» oder «stark» verwechseln.",
+   "ex": "Our teacher was very strict.",
+   "exde": "Unser Lehrer war sehr streng.",
+   "emoji": "👨‍🏫"
+  },
+  {
+   "id": "en-shy",
+   "text": "shy",
+   "de": "schüchtern",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹schai›. Das «y» klingt hier wie ein langes «ai». «shy» beschreibt den Charakter: He was a shy boy.",
+   "ex": "I was very shy as a child.",
+   "exde": "Als Kind war ich sehr schüchtern.",
+   "emoji": "🙈"
+  },
+  {
+   "id": "en-game",
+   "text": "game",
+   "de": "das Spiel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹gejm›. Für Spiele mit Regeln und Wettkampf: a card game, a soccer game. Das Spielen heisst «play»: play games.",
+   "ex": "We used to play games in the street.",
+   "exde": "Wir haben früher auf der Strasse Spiele gespielt.",
+   "emoji": "🎲"
+  },
+  {
+   "id": "en-summer",
+   "text": "summer",
+   "de": "der Sommer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SAM-er›, mit kurzem a-Laut wie in «but». «in summer» oder «in the summer» sind beide richtig.",
+   "ex": "We swam in the lake every summer.",
+   "exde": "Wir sind jeden Sommer im See geschwommen.",
+   "emoji": "☀️"
+  }
+ ],
+ "grammar": "<h2>was und were: sein in der Vergangenheit</h2>\n<p>Das past simple von <b>be</b> hat zwei Formen: <b>was</b> und <b>were</b>. Es ist das einzige Verb mit zwei Formen im past simple.</p>\n<table><tr><th>Person</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I, he, she, it</td><td>I <b>was</b> shy. / She <b>was</b> six.</td><td>Ich war schüchtern. / Sie war sechs.</td></tr>\n<tr><td>you, we, they</td><td>You <b>were</b> late. / We <b>were</b> neighbors.</td><td>Du warst spät. / Wir waren Nachbarn.</td></tr></table>\n<p>Verneinung: <b>wasn't</b> und <b>weren't</b>. Frage: das Verb nach vorn. Hier brauchst du <b>kein did</b>:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>He <b>wasn't</b> shy.</td><td>Er war nicht schüchtern.</td></tr>\n<tr><td><b>Was</b> he shy? – Yes, he <b>was</b>. / No, he <b>wasn't</b>.</td><td>War er schüchtern? – Ja. / Nein.</td></tr>\n<tr><td><b>Were</b> you a happy child?</td><td>Warst du ein glückliches Kind?</td></tr>\n<tr><td>Where <b>were</b> you born? – I <b>was</b> born in Ticino.</td><td>Wo wurdest du geboren? – Ich wurde im Tessin geboren.</td></tr></table>\n<h2>used to: was früher so war</h2>\n<p>Für Gewohnheiten und Zustände, die früher galten und heute nicht mehr, sagst du <b>used to</b> + Grundform. Es gilt für alle Personen, ohne -s.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I <b>used to</b> ride my bike to school.</td><td>Früher bin ich mit dem Fahrrad zur Schule gefahren.</td></tr>\n<tr><td>We <b>used to</b> play games in the street.</td><td>Wir haben früher auf der Strasse Spiele gespielt.</td></tr>\n<tr><td>He <b>didn't use to</b> be shy.</td><td>Früher war er nicht schüchtern.</td></tr>\n<tr><td><b>Did</b> you <b>use to</b> live in a village?</td><td>Hast du früher in einem Dorf gewohnt?</td></tr></table>\n<p>In Fragen und Verneinungen steht <b>did / didn't</b>, darum verschwindet das -d: <b>use to</b>. Bei Aussagen schreibst du <b>used to</b>. Typischer Fehler: «I use to ride my bike» oder «Did you used to …?».</p>\n<h2>when I was …</h2>\n<p>Mit <b>when</b> verbindest du zwei Sätze. Du kannst den Satz mit <b>when</b> vorn oder hinten stellen. Vorn steht ein Komma.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>When I was a child</b>, I lived in a village.</td><td>Als ich ein Kind war, wohnte ich in einem Dorf.</td></tr>\n<tr><td>I lived in a village <b>when I was a child</b>.</td><td>Ich wohnte in einem Dorf, als ich ein Kind war.</td></tr>\n<tr><td><b>As a child</b>, I was shy.</td><td>Als Kind war ich schüchtern.</td></tr></table>\n<p>Nach <b>when</b> steht die Person direkt vor dem Verb, wie immer: <b>when I was</b>, <b>when we were</b>. Vorsicht: «when» heisst im Deutschen «als» (einmal in der Vergangenheit) oder «wenn» (immer wieder).</p>",
+ "tags": {
+  "en-a2-was-were": [
+   "was und were",
+   "I, he, she, it → was. you, we, they → were. Verneinung wasn't / weren't, Frage ohne did: Was he shy?"
+  ],
+  "en-a2-used-to": [
+   "used to",
+   "«used to» + Grundform für früher: I used to ride a bike. In Fragen und Verneinungen «use to»: Did you use to …? / I didn't use to …"
+  ],
+  "en-a2-when-clause": [
+   "when I was …",
+   "when + Person + Verb. Vorn mit Komma: When I was a child, I lived in a village. Die Wortstellung bleibt: Person vor Verb."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-village"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "village",
+   "opts": [
+    "en-village",
+    "en-toy",
+    "en-bike",
+    "en-school"
+   ],
+   "a": 0,
+   "explain": "«village» ist das Dorf, gesprochen ‹VIL-idsch›. «toy» ist das Spielzeug, «bike» das Fahrrad, «school» die Schule."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-shy"
+   ],
+   "q": "Mike war nicht schüchtern. Welcher Satz ist richtig?",
+   "opts": [
+    "Mike wasn't shy.",
+    "Mike didn't was shy.",
+    "Mike not was shy."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Mike war nicht schüchtern.",
+    "Mike war nicht schüchtern.",
+    "Mike war nicht schüchtern."
+   ],
+   "explain": "Mit «be» verneinst du ohne «did»: was + n't = wasn't. «didn't was» oder «not was» gibt es nicht."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-childhood",
+    "en-grandparents",
+    "en-neighbor",
+    "en-shy",
+    "en-strict"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "childhood",
+     "die Kindheit"
+    ],
+    [
+     "grandparents",
+     "die Grosseltern"
+    ],
+    [
+     "neighbor",
+     "der Nachbar"
+    ],
+    [
+     "shy",
+     "schüchtern"
+    ],
+    [
+     "strict",
+     "streng"
+    ]
+   ],
+   "explain": "childhood = Kindheit, grandparents = Grosseltern, neighbor = Nachbar oder Nachbarin, shy = schüchtern, strict = streng."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-childhood"
+   ],
+   "q": "Ergänze:",
+   "before": "Mike",
+   "after": "six years old in this photo.",
+   "de": "Mike war auf diesem Foto sechs Jahre alt.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "were": "Nach «he», «she», «it» und «I» steht «was». «were» gilt für you, we, they.",
+    "is": "«is» ist die Gegenwart. Auf einem alten Foto: «was».",
+    "be": "Das past simple von «be» heisst «was» oder «were». Nach «Mike» (= he): «was».",
+    "am": "«am» ist die Gegenwart und gilt nur mit «I». Hier: «was»."
+   },
+   "explain": "Mike = he, also «was»: He was six years old. Das past simple von «be» ist für I, he, she, it «was»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-grandparents"
+   ],
+   "q": "Ergänze:",
+   "before": "My grandparents",
+   "after": "my neighbors.",
+   "de": "Meine Grosseltern waren meine Nachbarn.",
+   "answers": [
+    "were"
+   ],
+   "wrongs": {
+    "was": "«grandparents» ist Mehrzahl (they). Dazu passt «were».",
+    "are": "«are» ist die Gegenwart. Für früher: «were».",
+    "be": "Das past simple von «be» heisst «was» oder «were». Mehrzahl: «were»."
+   },
+   "explain": "Grandparents sind mehrere Personen, also «they»: They were my neighbors. we, you, they → were."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-used-to",
+   "words": [
+    "en-bike",
+    "en-school"
+   ],
+   "q": "Ergänze zwei Wörter:",
+   "before": "I",
+   "after": "ride my bike to school.",
+   "de": "Früher bin ich mit dem Fahrrad zur Schule gefahren.",
+   "answers": [
+    "used to"
+   ],
+   "wrongs": {
+    "use to": "In Aussagen schreibst du «used to» mit -d. Nur in Fragen und Verneinungen heisst es «use to».",
+    "used": "Dir fehlt das «to»: «used to» + Grundform.",
+    "did used to": "In Aussagen steht kein «did»: I used to ride.",
+    "was used to": "«I was used to» bedeutet «ich war es gewohnt» und ist etwas anderes. Hier: «used to ride»."
+   },
+   "explain": "«used to» + Grundform beschreibt, was früher regelmässig so war. In Aussagen mit -d: used to."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-used-to",
+   "words": [
+    "en-grandfather",
+    "en-toy"
+   ],
+   "q": "Bilde den Satz: «Mein Grossvater hat mir früher Spielzeug gekauft.»",
+   "tokens": [
+    "My",
+    "grandfather",
+    "used",
+    "to",
+    "buy",
+    "me",
+    "toys.",
+    "use"
+   ],
+   "answers": [
+    "My grandfather used to buy me toys."
+   ],
+   "de": "Mein Grossvater hat mir früher Spielzeug gekauft.",
+   "explain": "«used to» + Grundform: used to buy. In einem Satz ohne Frage oder Verneinung heisst es «used», nicht «use»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-when-clause",
+   "words": [
+    "en-grow-up",
+    "en-village"
+   ],
+   "q": "Bilde den Satz: «Ich bin in einem kleinen Dorf aufgewachsen.»",
+   "tokens": [
+    "I",
+    "grew",
+    "up",
+    "in",
+    "a",
+    "small",
+    "village.",
+    "grow"
+   ],
+   "answers": [
+    "I grew up in a small village."
+   ],
+   "de": "Ich bin in einem kleinen Dorf aufgewachsen.",
+   "explain": "«grew up» ist das past simple von «grow up». «grow» ist die Grundform."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-when-clause",
+   "words": [
+    "en-shy"
+   ],
+   "q": "Übersetze:",
+   "de": "Als Kind war ich sehr schüchtern.",
+   "answers": [
+    "When I was a {child|As a child}, I was very shy.",
+    "When I was a {child|As a child}, I was really shy.",
+    "When I was a {child|As a kid}, I was very shy.",
+    "When I was a {child|As a kid}, I was really shy.",
+    "When I was a {child|As a boy}, I was very shy.",
+    "When I was a {child|As a boy}, I was really shy.",
+    "kid|As a child}, I was very shy.",
+    "kid|As a child}, I was really shy.",
+    "kid|As a kid}, I was very shy.",
+    "kid|As a kid}, I was really shy.",
+    "kid|As a boy}, I was very shy.",
+    "kid|As a boy}, I was really shy.",
+    "boy|As a child}, I was very shy.",
+    "boy|As a child}, I was really shy.",
+    "boy|As a kid}, I was very shy.",
+    "boy|As a kid}, I was really shy.",
+    "boy|As a boy}, I was very shy.",
+    "boy|As a boy}, I was really shy.",
+    "I was very shy when I was a {child|as a child}.",
+    "I was very shy when I was a {child|as a kid}.",
+    "I was very shy when I was a {child|as a boy}.",
+    "I was very shy kid|as a child}.",
+    "I was very shy kid|as a kid}.",
+    "I was very shy kid|as a boy}.",
+    "I was very shy boy|as a child}.",
+    "I was very shy boy|as a kid}.",
+    "I was very shy boy|as a boy}.",
+    "I was really shy when I was a {child|as a child}.",
+    "I was really shy when I was a {child|as a kid}.",
+    "I was really shy when I was a {child|as a boy}.",
+    "I was really shy kid|as a child}.",
+    "I was really shy kid|as a kid}.",
+    "I was really shy kid|as a boy}.",
+    "I was really shy boy|as a child}.",
+    "I was really shy boy|as a kid}.",
+    "I was really shy boy|as a boy}."
+   ],
+   "wrongs": {
+    "when i were a child i was very shy": "Nach «I» steht «was», nicht «were».",
+    "when i was a child i were very shy": "Nach «I» steht «was», nicht «were».",
+    "as a child i am very shy": "«am» ist die Gegenwart. Für früher: «was»."
+   },
+   "explain": "Nach «when» steht «I was». «As a child» (Als Kind) ist eine kurze Form ohne Verb. Für «war» brauchst du «was»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-used-to",
+   "words": [
+    "en-summer",
+    "en-village"
+   ],
+   "q": "Übersetze:",
+   "de": "Früher sind wir im Sommer zum See gefahren.",
+   "answers": [
+    "We used to go to the lake in summer.",
+    "We used to go to the lake in the summer.",
+    "We used to go to the lake every summer.",
+    "We used to go to the lake every the summer.",
+    "In the summer we used to go to the lake.",
+    "In summer we used to go to the lake.",
+    "We used to visit the lake in summer.",
+    "We used to visit the lake in the summer.",
+    "We used to visit the lake every summer.",
+    "We used to visit the lake every the summer."
+   ],
+   "wrongs": {
+    "we use to go to the lake in summer": "In Aussagen heisst es «used to» mit -d.",
+    "we did used to go to the lake in summer": "In Aussagen steht kein «did»: We used to go.",
+    "we went used to the lake in summer": "«used to» steht vor der Grundform: We used to go."
+   },
+   "explain": "«Früher» heisst hier «used to» + Grundform: we used to go. Der Sommer: «in summer» oder «in the summer»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-neighbor",
+    "en-strict"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Our neighbor was very strict.",
+   "answers": [
+    "Unser Nachbar war sehr streng.",
+    "Unser Nachbar war ziemlich streng.",
+    "Unsere Nachbarin war sehr streng.",
+    "Unsere Nachbarin war ziemlich streng."
+   ],
+   "toDe": true,
+   "explain": "«neighbor» ist der Nachbar oder die Nachbarin. «was» ist das past simple von «be», «strict» heisst streng."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-shy"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I was shy when I was a child.",
+   "opts": [
+    "I was shy when I was a child.",
+    "I wasn't shy when I was a child.",
+    "I was shy when I was a student."
+   ],
+   "optsDe": [
+    "Ich war schüchtern, als ich ein Kind war.",
+    "Ich war nicht schüchtern, als ich ein Kind war.",
+    "Ich war schüchtern, als ich Student war."
+   ],
+   "a": 0,
+   "explain": "Du hast «was shy» und «a child» gehört. Bei der Verneinung hörst du «wasn't» ‹WAS-ent›; hier fehlt das."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-game",
+    "en-summer"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We used to play games in the summer.",
+   "opts": [
+    "We used to play games in the summer.",
+    "We used to play games in the winter.",
+    "We play games in the summer."
+   ],
+   "optsDe": [
+    "Wir haben früher im Sommer Spiele gespielt.",
+    "Wir haben früher im Winter Spiele gespielt.",
+    "Wir spielen im Sommer Spiele."
+   ],
+   "a": 0,
+   "explain": "«used to» klingt wie ‹juust tu›. «summer» ist der Sommer, «winter» der Winter. Ohne «used to» wäre es die Gegenwart."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-shy",
+    "en-childhood"
+   ],
+   "q": "Mrs. Miller fragt nach deiner Kindheit. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "Were you shy as a child, Pietro?",
+     "de": "Waren Sie als Kind schüchtern, Pietro?"
+    }
+   ],
+   "opts": [
+    "Yes, I was. I was a shy boy.",
+    "Yes, I did.",
+    "No, I'm not."
+   ],
+   "optsDe": [
+    "Ja, war ich. Ich war ein schüchterner Junge.",
+    "Ja, habe ich.",
+    "Nein, bin ich nicht."
+   ],
+   "a": 0,
+   "explain": "Eine Frage mit «Were you …?» beantwortest du mit «Yes, I was.» oder «No, I wasn't.» «did» gehört nicht zu «be»."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-was-were",
+   "words": [
+    "en-village"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "When",
+    "I",
+    "were",
+    "a",
+    "child,",
+    "I",
+    "lived",
+    "in",
+    "a",
+    "village."
+   ],
+   "a": 2,
+   "fix": "was",
+   "de": "Als ich ein Kind war, habe ich in einem Dorf gelebt.",
+   "explain": "Nach «I» steht «was»: When I was a child. «were» gilt für you, we, they."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "en-a2-used-to",
+   "words": [
+    "en-game"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Did",
+    "you",
+    "used",
+    "to",
+    "play",
+    "games?"
+   ],
+   "a": 2,
+   "fix": "use",
+   "de": "Hast du früher Spiele gespielt?",
+   "explain": "In Fragen steht «did», darum heisst es «use to» ohne -d: Did you use to play games?"
+  }
+ ]
+}

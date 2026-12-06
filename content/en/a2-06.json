@@ -1,0 +1,587 @@
+{
+ "id": "en-a2-06",
+ "lang": "en",
+ "level": "A2",
+ "nr": 6,
+ "title": "Health",
+ "de": "Gesundheit, Arzt, Ratschläge",
+ "minutes": 14,
+ "can": [
+  "Kann dem Arzt oder der Apothekerin einfach sagen, was einem fehlt und wo es wehtut.",
+  "Kann einfache Ratschläge mit «should» und «shouldn't» geben und verstehen.",
+  "Kann einfache Anweisungen einer Ärztin verstehen, zum Beispiel zu Ruhe und Medikamenten."
+ ],
+ "goal": "Du kannst sagen, was dir fehlt, wo es wehtut, und einfache Ratschläge geben und verstehen.",
+ "intro": "Pietro fühlt sich seit zwei Tagen nicht gut. Er geht in Chicago zu Dr. Patel, einer Ärztin, und erklärt ihr, was ihm fehlt.",
+ "dialog": [
+  {
+   "who": "Dr. Patel",
+   "text": "Good morning, Pietro. What's the matter?",
+   "de": "Guten Morgen, Pietro. Was fehlt Ihnen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I have a headache and a sore throat. I have a cough, too.",
+   "de": "Ich habe Kopfschmerzen und Halsschmerzen. Ich habe auch Husten."
+  },
+  {
+   "who": "Dr. Patel",
+   "text": "Do you have a fever?",
+   "de": "Haben Sie Fieber?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I think so. I feel hot and tired. My head hurts, and my throat hurts, too.",
+   "de": "Ich glaube schon. Mir ist heiss, und ich bin müde. Mein Kopf tut weh, und mein Hals tut auch weh."
+  },
+  {
+   "who": "Dr. Patel",
+   "text": "I see. You have a cold. You should stay at home and rest.",
+   "de": "Ich verstehe. Sie haben eine Erkältung. Sie sollten zu Hause bleiben und sich ausruhen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Should I take medicine?",
+   "de": "Soll ich Medikamente nehmen?"
+  },
+  {
+   "who": "Dr. Patel",
+   "text": "Yes. Here's a prescription. Take it to the pharmacy.",
+   "de": "Ja. Hier ist ein Rezept. Bringen Sie es in die Apotheke."
+  },
+  {
+   "who": "Pietro",
+   "text": "And should I go to work tomorrow?",
+   "de": "Und soll ich morgen zur Arbeit gehen?"
+  },
+  {
+   "who": "Dr. Patel",
+   "text": "No, you shouldn't. You should drink water and tea. Get well soon, Pietro!",
+   "de": "Nein, sollten Sie nicht. Sie sollten Wasser und Tee trinken. Gute Besserung, Pietro!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Thank you, Dr. Patel!",
+   "de": "Vielen Dank, Dr. Patel!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-headache",
+   "text": "headache",
+   "de": "die Kopfschmerzen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹HED-ejk›. «-ache» spricht man ‹ejk›. Auch: stomachache (Bauchweh), toothache (Zahnweh). Man sagt «a headache»: I have a headache.",
+   "ex": "I have a headache.",
+   "exde": "Ich habe Kopfschmerzen.",
+   "emoji": "🤕"
+  },
+  {
+   "id": "en-fever",
+   "text": "fever",
+   "de": "das Fieber",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FII-ver›. Man sagt «a fever»: I have a fever. Die Temperatur in den USA wird in Fahrenheit gemessen: 100 °F sind etwa 38 °C.",
+   "ex": "Do you have a fever?",
+   "exde": "Hast du Fieber?",
+   "emoji": "🌡️"
+  },
+  {
+   "id": "en-cold",
+   "text": "cold",
+   "de": "die Erkältung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kould›. Als Substantiv: a cold (Erkältung). Als Adjektiv heisst «cold» kalt: It's cold. Man sagt «have a cold» oder «catch a cold».",
+   "ex": "You have a cold.",
+   "exde": "Du hast eine Erkältung.",
+   "emoji": "🤧"
+  },
+  {
+   "id": "en-cough",
+   "text": "cough",
+   "de": "der Husten; husten",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kof›, das «gh» klingt hier wie ein f. Auch Verb: He coughs all night.",
+   "ex": "I have a cough.",
+   "exde": "Ich habe Husten.",
+   "emoji": "😷"
+  },
+  {
+   "id": "en-sore-throat",
+   "text": "sore throat",
+   "de": "die Halsschmerzen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹sohr throut›. «sore» heisst wund oder schmerzend, «throat» der Hals. Man sagt «a sore throat».",
+   "ex": "I have a sore throat.",
+   "exde": "Ich habe Halsschmerzen.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "en-stomachache",
+   "text": "stomachache",
+   "de": "das Bauchweh, die Bauchschmerzen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹STA-mek-ejk›. Das «ch» klingt wie ein k. Auch: «stomach ache» in zwei Wörtern.",
+   "ex": "I have a stomachache.",
+   "exde": "Ich habe Bauchweh.",
+   "emoji": "🤢"
+  },
+  {
+   "id": "en-pharmacy",
+   "text": "pharmacy",
+   "de": "die Apotheke",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FAR-me-si›, das «ph» wie f. In den USA oft in grossen Läden wie Drogerien: Es gibt auch «drugstore».",
+   "ex": "The pharmacy is next to the café.",
+   "exde": "Die Apotheke ist neben dem Café.",
+   "emoji": "💊",
+   "photoHint": "pharmacy store front"
+  },
+  {
+   "id": "en-prescription",
+   "text": "prescription",
+   "de": "das Rezept (vom Arzt)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pri-SKRIP-schen›. Das Rezept vom Arzt für ein Medikament. Ein Kochrezept heisst «recipe».",
+   "ex": "Dr. Patel wrote a prescription.",
+   "exde": "Dr. Patel hat ein Rezept ausgestellt.",
+   "emoji": "📝"
+  },
+  {
+   "id": "en-rest",
+   "text": "rest",
+   "de": "sich ausruhen; die Ruhe",
+   "type": "Verb",
+   "note": "Aussprache: ‹rest›. Als Verb: rest (sich ausruhen). Als Substantiv: get some rest (sich ausruhen). Auch: the rest (der Rest).",
+   "ex": "You should rest at home.",
+   "exde": "Du solltest dich zu Hause ausruhen.",
+   "emoji": "🛌"
+  },
+  {
+   "id": "en-medicine",
+   "text": "medicine",
+   "de": "das Medikament, die Medizin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MED-i-sin› oder kurz ‹MED-sin›. «medicine» ist nicht zählbar: some medicine, not «a medicine».",
+   "ex": "Take some medicine.",
+   "exde": "Nimm ein Medikament.",
+   "emoji": "💊"
+  },
+  {
+   "id": "en-doctor",
+   "text": "doctor",
+   "de": "der Arzt, die Ärztin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹DOK-ter›. Männer und Frauen heissen gleich. Mit Namen: Dr. Patel (gesprochen: ‹DOK-ter pe-TEL›). «see a doctor» heisst zum Arzt gehen.",
+   "ex": "You should see a doctor.",
+   "exde": "Du solltest zum Arzt gehen.",
+   "emoji": "🧑‍⚕️"
+  },
+  {
+   "id": "en-hurt",
+   "text": "hurt",
+   "de": "wehtun",
+   "type": "Verb",
+   "note": "Aussprache: ‹hört›. Für Schmerzen an einem Körperteil: My head hurts. (Mein Kopf tut weh.) Bei he, she, it: hurts. Das Past ist auch «hurt».",
+   "ex": "My head hurts.",
+   "exde": "Mein Kopf tut weh.",
+   "emoji": "😣"
+  },
+  {
+   "id": "en-sick",
+   "text": "sick",
+   "de": "krank",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹sik›. Amerikanisch für krank; auch «ill» ist richtig (häufiger britisch). «I feel sick» heisst auch: Mir ist schlecht.",
+   "ex": "I feel sick today.",
+   "exde": "Ich fühle mich heute krank.",
+   "emoji": "🤒"
+  }
+ ],
+ "grammar": "<h2>Beschwerden: have a … und hurt</h2>\n<p>Für Krankheiten und Schmerzen sagst du im Englischen <b>I have a …</b> (ich habe …). Das <b>a</b> ist wichtig: <b>I have a headache.</b> Nicht «I am headache».</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I have <b>a headache</b>.</td><td>Ich habe Kopfschmerzen.</td></tr>\n<tr><td>I have <b>a fever</b> and <b>a cough</b>.</td><td>Ich habe Fieber und Husten.</td></tr>\n<tr><td>I have <b>a cold</b> and <b>a sore throat</b>.</td><td>Ich habe eine Erkältung und Halsschmerzen.</td></tr>\n<tr><td>I have <b>a stomachache</b>.</td><td>Ich habe Bauchweh.</td></tr>\n<tr><td>I feel <b>sick</b>.</td><td>Mir ist schlecht. / Ich fühle mich krank.</td></tr></table>\n<p>Mit <b>hurt</b> sagst du, was <b>wehtut</b>: <b>My head hurts.</b> (Mein Kopf tut weh.) Bei einem Körperteil im Singular steht ein <b>-s</b> (it → hurts), bei mehreren nicht: <b>My feet hurt.</b> (Meine Füsse tun weh.) Fragen: <b>What's the matter?</b> oder <b>What's wrong?</b> (Was fehlt dir? Was ist los?)</p>\n<h2>should und shouldn't: Ratschläge</h2>\n<p><b>should</b> heisst «sollte» und gibt einen Rat. Es ist ein Modalverb: danach steht die <b>Grundform</b>, ohne «to», ohne -s, und Fragen und Verneinungen brauchen kein «do».</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>You <b>should</b> rest.</td><td>Du solltest dich ausruhen.</td></tr>\n<tr><td>She <b>should</b> see a doctor.</td><td>Sie sollte zum Arzt gehen.</td></tr>\n<tr><td>You <b>shouldn't</b> go to work.</td><td>Du solltest nicht zur Arbeit gehen.</td></tr>\n<tr><td><b>Should</b> I take medicine?</td><td>Soll ich Medikamente nehmen?</td></tr>\n<tr><td>Yes, you <b>should</b>. / No, you <b>shouldn't</b>.</td><td>Ja, solltest du. / Nein, solltest du nicht.</td></tr></table>\n<p>Typische Fehler: «You should to rest», «She shoulds rest» und «Do I should take medicine?». Richtig: <b>You should rest. She should rest. Should I take medicine?</b></p>\n<h2>Beim Arzt und in der Apotheke</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>What's the matter?</td><td>Was fehlt Ihnen?</td></tr>\n<tr><td>Do you have a fever?</td><td>Haben Sie Fieber?</td></tr>\n<tr><td>Here's a prescription.</td><td>Hier ist ein Rezept.</td></tr>\n<tr><td>Take it to the pharmacy.</td><td>Bringen Sie es in die Apotheke.</td></tr>\n<tr><td>Get well soon!</td><td>Gute Besserung!</td></tr></table>\n<p>Eine «medicine» ist nicht zählbar: <b>some medicine</b>. In den USA brauchst du für viele Medikamente ein Rezept (<b>prescription</b>) vom Arzt.</p>",
+ "tags": {
+  "en-a2-have-illness": [
+   "have a … bei Beschwerden",
+   "I have a headache / a fever / a cold. Immer mit «a». Nicht «I am headache». Schmerz an einem Körperteil: My head hurts."
+  ],
+  "en-a2-should": [
+   "should / shouldn't",
+   "Rat: should + Grundform, ohne to und ohne -s. Frage: Should I …? Verneinung: shouldn't. Kein do/does/did."
+  ],
+  "en-a2-hurt": [
+   "hurt: wehtun",
+   "My head hurts (Singular, -s). My feet hurt (Plural). Beim Körperteil mit «my»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-pharmacy"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "pharmacy",
+   "opts": [
+    "en-pharmacy",
+    "en-post-office",
+    "en-hotel",
+    "en-school"
+   ],
+   "a": 0,
+   "explain": "«pharmacy» ist die Apotheke, gesprochen ‹FAR-me-si›. «post office» ist die Post, «hotel» das Hotel, «school» die Schule."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-have-illness",
+   "words": [
+    "en-headache"
+   ],
+   "q": "Du hast Kopfschmerzen. Was sagst du?",
+   "opts": [
+    "I have a headache.",
+    "I am headache.",
+    "I have a head."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Ich habe Kopfschmerzen.",
+    "Ich bin Kopfschmerzen.",
+    "Ich habe einen Kopf."
+   ],
+   "explain": "Beschwerden sagst du mit «have a …»: I have a headache. «I am headache» gibt es nicht."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-headache",
+    "en-fever",
+    "en-cough",
+    "en-prescription",
+    "en-pharmacy"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "headache",
+     "die Kopfschmerzen"
+    ],
+    [
+     "fever",
+     "das Fieber"
+    ],
+    [
+     "cough",
+     "der Husten"
+    ],
+    [
+     "prescription",
+     "das Rezept"
+    ],
+    [
+     "pharmacy",
+     "die Apotheke"
+    ]
+   ],
+   "explain": "headache = Kopfschmerzen, fever = Fieber, cough = Husten (das «gh» klingt wie f), prescription = Rezept vom Arzt, pharmacy = Apotheke."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-hurt",
+   "words": [
+    "en-hurt"
+   ],
+   "q": "Ergänze:",
+   "before": "My throat",
+   "after": "and my head hurts, too.",
+   "de": "Mein Hals tut weh, und mein Kopf auch.",
+   "answers": [
+    "hurts"
+   ],
+   "wrongs": {
+    "hurt": "«throat» ist eine Sache (it). Bei he, she, it brauchst du ein -s: «hurts».",
+    "hurting": "«hurting» ist die -ing-Form. Hier brauchst du «hurts».",
+    "is hurt": "«is hurt» bedeutet «ist verletzt». Für Schmerzen: «hurts»."
+   },
+   "explain": "My throat hurts: Ein Körperteil im Singular steht wie «it», deshalb -s. Mehrzahl: My feet hurt."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-should",
+   "words": [
+    "en-rest"
+   ],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "stay at home and rest.",
+   "de": "Du solltest zu Hause bleiben und dich ausruhen.",
+   "answers": [
+    "should"
+   ],
+   "wrongs": {
+    "shouldn't": "«shouldn't» heisst «solltest nicht». Hier gibst du den Rat, zu Hause zu bleiben: «should».",
+    "should to": "Nach «should» kommt direkt die Grundform: You should stay. Kein «to».",
+    "shoulds": "«should» bekommt nie ein -s: You should, she should.",
+    "must": "«must» heisst «musst» und ist viel stärker. Für einen Rat passt «should»."
+   },
+   "explain": "«should» + Grundform gibt einen Rat: You should stay at home and rest."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-should",
+   "words": [
+    "en-sick"
+   ],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "go to work. You're sick.",
+   "de": "Du solltest nicht zur Arbeit gehen. Du bist krank.",
+   "answers": [
+    "shouldn't",
+    "should not"
+   ],
+   "wrongs": {
+    "should": "«should» heisst «solltest». Hier ist ein Rat dagegen gemeint: «shouldn't».",
+    "not should": "Die Verneinung steht in einem Wort: «shouldn't» oder «should not».",
+    "dont should": "Bei «should» gibt es kein «don't»: You shouldn't go.",
+    "dont": "Mit «should» brauchst du kein «do»: You shouldn't go to work."
+   },
+   "explain": "shouldn't = should not: Du solltest nicht. Wer krank ist, sollte nicht arbeiten."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-should",
+   "words": [
+    "en-medicine"
+   ],
+   "q": "Bilde den Satz: «Soll ich Medikamente nehmen?»",
+   "tokens": [
+    "Should",
+    "I",
+    "take",
+    "medicine?",
+    "takes"
+   ],
+   "answers": [
+    "Should I take medicine?"
+   ],
+   "de": "Soll ich Medikamente nehmen?",
+   "explain": "Bei «should» kommt das Verb nach vorn: Should I take …? Danach steht die Grundform, ohne -s."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-have-illness",
+   "words": [
+    "en-fever",
+    "en-cough"
+   ],
+   "q": "Bilde den Satz: «Ich habe Fieber und Husten.»",
+   "tokens": [
+    "I",
+    "have",
+    "a",
+    "fever",
+    "and",
+    "a",
+    "cough.",
+    "has"
+   ],
+   "answers": [
+    "I have a fever and a cough.",
+    "I have a cough and a fever."
+   ],
+   "de": "Ich habe Fieber und Husten.",
+   "explain": "Beschwerden mit «have a»: I have a fever. Nach «I» steht «have», nicht «has»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-should",
+   "words": [
+    "en-doctor"
+   ],
+   "q": "Übersetze:",
+   "de": "Du solltest zum Arzt gehen.",
+   "answers": [
+    "You should see a doctor.",
+    "You should see the doctor.",
+    "You should go to a doctor.",
+    "You should go to the doctor."
+   ],
+   "wrongs": {
+    "you should to go to the doctor": "Nach «should» steht die Grundform ohne «to»: You should go.",
+    "you should goes to the doctor": "Nach «should» steht die Grundform ohne -s: You should go.",
+    "you should see doctor": "Vor «doctor» fehlt ein Artikel: a doctor."
+   },
+   "explain": "«zum Arzt gehen» heisst «see a doctor» oder «go to the doctor». Nach «should» steht die Grundform ohne «to»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-have-illness",
+   "words": [
+    "en-cold",
+    "en-sore-throat"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe eine Erkältung und Halsschmerzen.",
+   "answers": [
+    "I have a cold and a sore throat.",
+    "I have a sore throat and a cold.",
+    "I have a cold and sore throat.",
+    "I have a sore throat and cold."
+   ],
+   "wrongs": {
+    "i am a cold and a sore throat": "Mit Krankheiten sagst du «I have a …», nicht «I am».",
+    "i have cold and sore throat": "Vor «cold» und «sore throat» fehlt «a»: I have a cold and a sore throat."
+   },
+   "explain": "Mit «have a» sagst du, welche Beschwerden du hast: a cold (Erkältung), a sore throat (Halsschmerzen)."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-hurt",
+   "words": [
+    "en-hurt",
+    "en-sick"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "My head hurts and I feel sick.",
+   "answers": [
+    "Mein Kopf tut weh und mir ist schlecht.",
+    "Mein Kopf tut weh und ich fühle mich krank.",
+    "Mir tut der Kopf weh und mir ist schlecht.",
+    "Mir tut der Kopf weh und ich fühle mich krank.",
+    "Ich habe Kopfschmerzen und mir ist schlecht.",
+    "Ich habe Kopfschmerzen und ich fühle mich krank.",
+    "Ich habe Kopfweh und mir ist schlecht.",
+    "Ich habe Kopfweh und ich fühle mich krank."
+   ],
+   "toDe": true,
+   "explain": "«My head hurts» heisst Mein Kopf tut weh (oder: Ich habe Kopfschmerzen). «I feel sick» heisst Mir ist schlecht."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-should",
+   "words": [
+    "en-rest"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "You should rest and drink tea.",
+   "opts": [
+    "You should rest and drink tea.",
+    "You shouldn't rest and drink tea.",
+    "You should rest and drink water."
+   ],
+   "optsDe": [
+    "Du solltest dich ausruhen und Tee trinken.",
+    "Du solltest dich nicht ausruhen und Tee trinken.",
+    "Du solltest dich ausruhen und Wasser trinken."
+   ],
+   "a": 0,
+   "explain": "Du hast «should rest» ‹schud rest› gehört. Bei «shouldn't» wäre am Ende ein deutliches ‹ent› zu hören."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-stomachache"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I have a fever and a stomachache.",
+   "opts": [
+    "I have a fever and a stomachache.",
+    "I have a fever and a headache.",
+    "I had a fever and a stomachache."
+   ],
+   "optsDe": [
+    "Ich habe Fieber und Bauchweh.",
+    "Ich habe Fieber und Kopfschmerzen.",
+    "Ich hatte Fieber und Bauchweh."
+   ],
+   "a": 0,
+   "explain": "Du hast «stomachache» ‹STA-mek-ejk› gehört (Bauchweh). «headache» wäre Kopfschmerzen, und «had» wäre die Vergangenheit."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-have-illness",
+   "words": [
+    "en-headache",
+    "en-cough"
+   ],
+   "q": "Dr. Patel fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Dr. Patel",
+     "text": "What's the matter, Pietro?",
+     "de": "Was fehlt Ihnen, Pietro?"
+    }
+   ],
+   "opts": [
+    "I have a headache and a cough.",
+    "I'm from Switzerland.",
+    "Yes, I should."
+   ],
+   "optsDe": [
+    "Ich habe Kopfschmerzen und Husten.",
+    "Ich komme aus der Schweiz.",
+    "Ja, sollte ich."
+   ],
+   "a": 0,
+   "explain": "Dr. Patel fragt nach deinen Beschwerden. Du antwortest mit «I have a …». «What's the matter?» fragt nicht nach Herkunft oder Rat."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-should",
+   "words": [
+    "en-rest"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "You",
+    "should",
+    "rests",
+    "at",
+    "home."
+   ],
+   "a": 2,
+   "fix": "rest",
+   "de": "Du solltest dich zu Hause ausruhen.",
+   "explain": "Nach «should» steht die Grundform ohne -s: should rest."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-have-illness",
+   "words": [
+    "en-prescription"
+   ],
+   "q": "Dr. Patel gibt dir ein «prescription». Wohin gehst du damit?",
+   "opts": [
+    "to the pharmacy",
+    "to the post office",
+    "to the airport"
+   ],
+   "a": 0,
+   "optsDe": [
+    "in die Apotheke",
+    "zur Post",
+    "zum Flughafen"
+   ],
+   "explain": "Ein «prescription» ist das Rezept vom Arzt. Damit gehst du «to the pharmacy» (in die Apotheke)."
+  }
+ ]
+}

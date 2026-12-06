@@ -883,5 +883,170 @@
    0.0,
    0.5
   ]
+ },
+ {
+  "id": "dinner",
+  "motiv": "Gedeckter Tisch mit Kerzen am Abend",
+  "file": "File:Candle light dinner (306970309).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Candle_light_dinner_(306970309).jpg",
+  "artist": "Till Krech from Berlin, Germany",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Candle light dinner (306970309).jpg",
+   1.3333,
+   0.5,
+   0.7
+  ]
+ },
+ {
+  "id": "house",
+  "motiv": "Altes Haus im Kolonialstil mit Holztür",
+  "file": "File:Facade and main entrance of house at San Ángel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facade_and_main_entrance_of_house_at_San_%C3%81ngel.jpg",
+  "artist": "Miguelsyn",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Facade and main entrance of house at San Ángel.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "lunch",
+  "motiv": "Teller mit Reis, schwarzen Bohnen, Salat und Kochbananen",
+  "file": "File:Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_casado_at_Restaurante_La_Amistad,_Alajuela.jpg",
+  "artist": "Grendelkhan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "milk",
+  "motiv": "Glas Milch",
+  "file": "File:Vaso de Leche.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaso_de_Leche.jpg",
+  "artist": "SoyMujer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Vaso de Leche.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "trousers",
+  "motiv": "Hose, flach ausgelegt",
+  "file": "File:Chino pants.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chino_pants.jpg",
+  "artist": "Kuha455405",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "spec": [
+   "Chino pants.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "table",
+  "motiv": "Runder Holztisch mit Stühlen",
+  "file": "File:Zemplín Museum in Michalovce - History permanent exhibition - Dining room - Late Art Nouveau furniture set, dining table, chairs, early 20th century 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_Dining_room_-_Late_Art_Nouveau_furniture_set,_dining_table,_chairs,_early_20th_century_02.jpg",
+  "artist": "ZemplinTemplar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Zemplín Museum in Michalovce - History permanent exhibition - Dining room - Late Art Nouveau furniture set, dining table, chairs, early 20th century 02.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "parents",
+  "motiv": "Älteres Paar spaziert, von hinten",
+  "file": "File:Senior-3336451 1920.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg",
+  "artist": "https://pixabay.com/users/pasja1000-6355831/",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Senior-3336451 1920.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "groom",
+  "motiv": "Anstecker am Anzug des Bräutigams",
+  "file": "File:Groom's Boutonniere (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Groom%27s_Boutonniere_(Unsplash).jpg",
+  "artist": "Sweet Ice Cream Photography sweeticecreamphotography",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Groom's Boutonniere (Unsplash).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "tip",
+  "motiv": "Trinkgeldglas mit Münzen und Scheinen",
+  "file": "File:Tip jar at Sherwood Gourmet Deli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tip_jar_at_Sherwood_Gourmet_Deli.jpg",
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Tip jar at Sherwood Gourmet Deli.jpg",
+   1.3333,
+   0.5,
+   0.6
+  ]
+ },
+ {
+  "id": "afternoon",
+  "motiv": "Sonnige Strasse mit Kolonialhäusern in Mexiko",
+  "file": "File:Oaxaca 2020 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oaxaca_2020_07.jpg",
+  "artist": "Brett Spangler",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Oaxaca 2020 07.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "bride",
+  "motiv": "Hände eines Brautpaars, Brautstrauss und weisses Kleid",
+  "file": "File:PSX 20180429 075750.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PSX_20180429_075750.jpg",
+  "artist": "Kevithozo Casavi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "PSX 20180429 075750.jpg",
+   1.3333,
+   1.0,
+   0.5
+  ]
  }
 ]

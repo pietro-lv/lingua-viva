@@ -1,0 +1,592 @@
+{
+ "id": "en-b1-05",
+ "lang": "en",
+ "level": "B1",
+ "nr": 5,
+ "title": "If I were you",
+ "de": "Zweiter Konditional, Wünsche",
+ "minutes": 14,
+ "can": [
+  "Kann mit dem second conditional über unwahrscheinliche oder erfundene Situationen sprechen.",
+  "Kann mit «If I were you, I would …» Ratschläge geben.",
+  "Kann mit «I wish» ausdrücken, wie etwas jetzt anders sein sollte, und über Entscheidungen und Träume sprechen."
+ ],
+ "goal": "Du kannst über Vorstellungen und Träume sprechen, Ratschläge mit «If I were you» geben und Wünsche ausdrücken.",
+ "intro": "Beim Mittagessen im Büro fragt Megan, was die anderen mit einer Million Dollar tun würden. Dann erzählt Emma von einer schwierigen Entscheidung.",
+ "dialog": [
+  {
+   "who": "Megan",
+   "text": "Pietro, what would you do if you won a million dollars?",
+   "de": "Pietro, was würdest du tun, wenn du eine Million Dollar gewinnen würdest?"
+  },
+  {
+   "who": "Pietro",
+   "text": "If I won a million dollars, I would buy a small house near a lake in Switzerland. And you?",
+   "de": "Wenn ich eine Million Dollar gewinnen würde, würde ich ein kleines Haus an einem See in der Schweiz kaufen. Und du?"
+  },
+  {
+   "who": "Megan",
+   "text": "I would travel around the world. I wish I could quit my job tomorrow!",
+   "de": "Ich würde um die Welt reisen. Ich wünschte, ich könnte morgen meine Stelle kündigen!"
+  },
+  {
+   "who": "Emma",
+   "text": "Be careful what you wish for. If I had that much money, I would probably worry all the time.",
+   "de": "Sei vorsichtig mit dem, was du dir wünschst. Wenn ich so viel Geld hätte, würde ich mir wahrscheinlich ständig Sorgen machen."
+  },
+  {
+   "who": "Megan",
+   "text": "Really? If I were rich, I wouldn't worry. I would just enjoy life.",
+   "de": "Wirklich? Wenn ich reich wäre, würde ich mir keine Sorgen machen. Ich würde einfach das Leben geniessen."
+  },
+  {
+   "who": "Emma",
+   "text": "Speaking of dreams: my brother Jake wants me to move to Seattle. It could be a great opportunity for my career, but it's a difficult decision.",
+   "de": "Apropos Träume: Mein Bruder Jake möchte, dass ich nach Seattle ziehe. Es könnte eine tolle Gelegenheit für meine Karriere sein, aber es ist eine schwierige Entscheidung."
+  },
+  {
+   "who": "Pietro",
+   "text": "If I were you, I would think about it carefully. Would you be closer to Jake there?",
+   "de": "An deiner Stelle würde ich gut darüber nachdenken. Wärst du dort näher bei Jake?"
+  },
+  {
+   "who": "Emma",
+   "text": "Yes, I would see him more often. But Seattle is expensive. I couldn't afford a big apartment.",
+   "de": "Ja, ich würde ihn öfter sehen. Aber Seattle ist teuer. Ich könnte mir keine grosse Wohnung leisten."
+  },
+  {
+   "who": "Megan",
+   "text": "If I were in your position, I would ask for a higher salary. If they want you, they will say yes.",
+   "de": "An deiner Stelle würde ich ein höheres Gehalt verlangen. Wenn sie dich wollen, sagen sie ja."
+  },
+  {
+   "who": "Pietro",
+   "text": "I agree. I don't regret coming to Chicago. It was a great decision, and I'm glad I said yes.",
+   "de": "Ich stimme zu. Ich bereue es nicht, nach Chicago gekommen zu sein. Es war eine tolle Entscheidung, und ich bin froh, dass ich ja gesagt habe."
+  },
+  {
+   "who": "Emma",
+   "text": "Maybe I would regret it more if I said no. I'll think about it this weekend.",
+   "de": "Vielleicht würde ich es mehr bereuen, wenn ich nein sagen würde. Ich denke am Wochenende darüber nach."
+  },
+  {
+   "who": "Megan",
+   "text": "Whatever you decide, we'll support you. And imagine: we could visit you in Seattle!",
+   "de": "Was du auch entscheidest, wir unterstützen dich. Und stell dir vor: Wir könnten dich in Seattle besuchen!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-imagine",
+   "text": "imagine",
+   "de": "sich vorstellen",
+   "type": "Verb",
+   "note": "Aussprache: ‹i-MÄ-dschin›. «Imagine!» (Stell dir vor!) leitet oft eine Was-wäre-wenn-Frage ein. Nach «imagine» steht die -ing-Form oder ein Nebensatz: Imagine living by a lake.",
+   "ex": "Imagine you had a million dollars.",
+   "exde": "Stell dir vor, du hättest eine Million Dollar.",
+   "emoji": "🌈"
+  },
+  {
+   "id": "en-regret",
+   "text": "regret",
+   "de": "bereuen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-GRET›. «I regret» heisst Ich bereue. Nach «regret» steht oft die -ing-Form: I don't regret coming to Chicago. Auch als Substantiv: «I have no regrets» (Ich bereue nichts).",
+   "ex": "I don't regret coming to Chicago.",
+   "exde": "Ich bereue nicht, nach Chicago gekommen zu sein.",
+   "emoji": "😔"
+  },
+  {
+   "id": "en-wish",
+   "text": "wish",
+   "de": "wünschen",
+   "type": "Verb",
+   "note": "Aussprache: ‹wisch›. «I wish I had …» (Ich wünschte, ich hätte …) beschreibt etwas, das jetzt nicht so ist. Als Substantiv: a wish (ein Wunsch); «Best wishes» steht am Ende von Briefen.",
+   "ex": "I wish I could travel more.",
+   "exde": "Ich wünschte, ich könnte mehr reisen.",
+   "emoji": "⭐"
+  },
+  {
+   "id": "en-dream",
+   "text": "dream",
+   "de": "der Traum; träumen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹driim›. «a dream» ist der Nachtraum oder ein Lebenstraum: my dream of living by a lake. Das Verb: dream of + -ing (davon träumen, etwas zu tun). «dream job» ist der Traumberuf.",
+   "ex": "My dream is a house by a lake.",
+   "exde": "Mein Traum ist ein Haus an einem See.",
+   "emoji": "🌙"
+  },
+  {
+   "id": "en-lottery",
+   "text": "lottery",
+   "de": "die Lotterie, das Lotto",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LOT-e-ri›. «win the lottery» heisst im Lotto gewinnen. Ein Lottoschein heisst «lottery ticket». Das Gewinnen ist sehr unwahrscheinlich, deshalb passt der zweite Konditional gut.",
+   "ex": "If I won the lottery, I would travel.",
+   "exde": "Wenn ich im Lotto gewänne, würde ich reisen.",
+   "emoji": "🎰"
+  },
+  {
+   "id": "en-opportunity",
+   "text": "opportunity",
+   "de": "die Gelegenheit, die Chance",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹o-per-TJU-ne-ti›, Betonung auf «-TJU-». Eine gute Gelegenheit: a great opportunity. Ähnlich wie «chance», aber meist für etwas Positives im Beruf oder Leben.",
+   "ex": "This could be a great opportunity.",
+   "exde": "Das könnte eine tolle Gelegenheit sein.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "en-decision",
+   "text": "decision",
+   "de": "die Entscheidung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹di-SI-schen›. Man «macht» eine Entscheidung: make a decision (nicht «take»). Das Verb heisst «decide». Eine schwierige Entscheidung: a difficult decision.",
+   "ex": "It's a difficult decision.",
+   "exde": "Es ist eine schwierige Entscheidung.",
+   "emoji": "⚖️"
+  },
+  {
+   "id": "en-afford",
+   "text": "afford",
+   "de": "sich leisten (können)",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-FORD›. Fast immer mit «can» oder «can't»: I can't afford a big apartment. Danach steht oft «to» + Grundform: I can't afford to move.",
+   "ex": "I can't afford a bigger apartment.",
+   "exde": "Ich kann mir keine grössere Wohnung leisten.",
+   "emoji": "💸"
+  },
+  {
+   "id": "en-rich",
+   "text": "rich",
+   "de": "reich",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ritsch›. Das Gegenteil ist «poor» (arm). Reich sein ist auch «wealthy» (vermögend, etwas gehobener). «If I were rich» ist ein Klassiker für den zweiten Konditional.",
+   "ex": "If I were rich, I would travel the world.",
+   "exde": "Wenn ich reich wäre, würde ich um die Welt reisen.",
+   "emoji": "🤑"
+  },
+  {
+   "id": "en-quit",
+   "text": "quit",
+   "de": "aufhören, kündigen",
+   "type": "Verb",
+   "note": "Aussprache: ‹kwit›. Formen: quit, quit, quit. «quit my job» heisst meine Stelle kündigen, auch ohne Plan. Etwas aufgeben oder mit etwas aufhören: quit smoking. Amerikaner sagen es sehr oft.",
+   "ex": "I wish I could quit my job tomorrow.",
+   "exde": "Ich wünschte, ich könnte morgen meine Stelle kündigen.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "en-career",
+   "text": "career",
+   "de": "die Karriere, der Beruf",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ke-RIR›, Betonung hinten. Nicht nur «Aufstieg»: «career» ist der ganze berufliche Weg. «a career change» ist ein Berufswechsel. Nicht mit «Karriere machen» verwechseln: dort sagst du «have a successful career».",
+   "ex": "Emma loves her career.",
+   "exde": "Emma liebt ihren Beruf.",
+   "emoji": "📊"
+  },
+  {
+   "id": "en-million",
+   "text": "million",
+   "de": "die Million",
+   "type": "Zahl",
+   "note": "Aussprache: ‹MIL-jen›. «a million dollars» ist eine Million Dollar. Nach der Zahl steht kein -s: two million (nicht «two millions»). Die Milliarde heisst «billion».",
+   "ex": "If I had a million dollars, I would buy a house.",
+   "exde": "Wenn ich eine Million Dollar hätte, würde ich ein Haus kaufen.",
+   "emoji": "💰"
+  }
+ ],
+ "grammar": "<h2>Second conditional: wenn ich … wäre</h2>\n<p>Mit dem <b>second conditional</b> sprichst du über Dinge, die <b>unwahrscheinlich oder erfunden</b> sind: Du stellst dir etwas vor. Im <b>if</b>-Satz steht das <b>past simple</b>, im Hauptsatz <b>would</b> + Grundform. Obwohl es die Vergangenheit ist, geht es um jetzt oder die Zukunft.</p>\n<table><tr><th>if-Satz (Vorstellung)</th><th>Hauptsatz (Folge)</th><th>Deutsch</th></tr>\n<tr><td>If I <b>won</b> a million dollars,</td><td>I <b>would buy</b> a house.</td><td>Wenn ich eine Million gewänne, würde ich ein Haus kaufen.</td></tr>\n<tr><td>If I <b>were</b> rich,</td><td>I <b>wouldn't worry</b>.</td><td>Wenn ich reich wäre, würde ich mir keine Sorgen machen.</td></tr>\n<tr><td>What <b>would</b> you do</td><td>if you <b>had</b> more time?</td><td>Was würdest du tun, wenn du mehr Zeit hättest?</td></tr></table>\n<p>Nach <b>if</b> steht nie «would». Mit <b>be</b> sagst du <b>were</b> für alle Personen: «If I <b>were</b> you», «If she <b>were</b> here». Im Alltag hörst du auch «If I was …», das ist umgangssprachlich in Ordnung. Rat gibst du mit <b>If I were you, I would …</b> (An deiner Stelle würde ich …).</p>\n<p>Der Unterschied zum first conditional: «If I <b>have</b> time, I <b>will</b> visit you» (gut möglich) gegen «If I <b>had</b> time, I <b>would</b> visit you» (eher unwahrscheinlich oder nur ein Gedanke).</p>\n<h2>I wish: ein Wunsch für jetzt</h2>\n<p>Nach <b>I wish</b> steht das <b>past simple</b> (oder <b>could</b>), und es geht um die Gegenwart: Die Wirklichkeit ist anders, als du sie dir wünschst.</p>\n<table><tr><th>Wirklichkeit</th><th>Wunsch</th><th>Deutsch</th></tr>\n<tr><td>I don't have much time.</td><td>I wish I <b>had</b> more time.</td><td>Ich wünschte, ich hätte mehr Zeit.</td></tr>\n<tr><td>I can't quit my job.</td><td>I wish I <b>could</b> quit my job.</td><td>Ich wünschte, ich könnte kündigen.</td></tr>\n<tr><td>It's cold.</td><td>I wish it <b>were</b> warmer.</td><td>Ich wünschte, es wäre wärmer.</td></tr></table>\n<p>Falsch ist «I wish I can» oder «I wish I would be rich». Nach <b>wish</b> kommt die Vergangenheitsform: had, were, lived, could.</p>\n<h2>Muster nach imagine, regret, afford, dream</h2>\n<table><tr><th>Verb</th><th>Muster</th><th>Beispiel</th></tr>\n<tr><td><b>imagine</b></td><td>+ -ing oder Nebensatz</td><td>Imagine <b>living</b> by a lake. / Imagine you <b>had</b> a million.</td></tr>\n<tr><td><b>regret</b></td><td>+ -ing</td><td>I don't regret <b>coming</b> to Chicago.</td></tr>\n<tr><td><b>can afford</b></td><td>+ Substantiv oder to + Grundform</td><td>I can't <b>afford</b> a big apartment. / I can't afford <b>to move</b>.</td></tr>\n<tr><td><b>dream of</b></td><td>+ -ing</td><td>I dream <b>of living</b> near a lake.</td></tr>\n<tr><td><b>make</b> a decision</td><td>«make», nicht «take»</td><td>It's a difficult <b>decision</b> to make.</td></tr></table>",
+ "tags": {
+  "en-b1-second-conditional": [
+   "Second conditional",
+   "if + past simple, would + Grundform: If I won …, I would buy … Nach «if» nie «would». If I were you, I would …"
+  ],
+  "en-b1-wish-past": [
+   "I wish + Vergangenheit",
+   "I wish I had / could / were. Nicht «I wish I can» und nicht «I wish I would be». Es geht um jetzt."
+  ],
+  "en-b1-verb-patterns": [
+   "imagine, regret, afford, dream",
+   "imagine / regret / dream of + -ing; can't afford + Substantiv oder to + Grundform; make a decision."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-lottery"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "lottery",
+   "opts": [
+    "en-lottery",
+    "en-bus",
+    "en-cake",
+    "en-beach"
+   ],
+   "a": 0,
+   "explain": "«lottery» ist die Lotterie oder das Lotto, gesprochen ‹LOT-e-ri›. «bus» ist der Bus, «cake» der Kuchen, «beach» der Strand."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-lottery",
+    "en-million"
+   ],
+   "q": "Im Lotto zu gewinnen ist sehr unwahrscheinlich. Welcher Satz passt?",
+   "opts": [
+    "If I won a million dollars, I would buy a house.",
+    "If I win a million dollars, I would buy a house.",
+    "If I would win a million dollars, I would buy a house."
+   ],
+   "optsDe": [
+    "Wenn ich eine Million Dollar gewänne, würde ich ein Haus kaufen.",
+    "Wenn ich eine Million Dollar gewinne, würde ich ein Haus kaufen.",
+    "Wenn ich eine Million Dollar gewinnen würde, würde ich ein Haus kaufen."
+   ],
+   "a": 0,
+   "explain": "Für etwas Unwahrscheinliches steht im if-Satz das past simple (won) und im Hauptsatz «would». Nach «if» steht nie «would»."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-imagine",
+    "en-regret",
+    "en-opportunity",
+    "en-decision",
+    "en-afford",
+    "en-dream"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "imagine",
+     "sich vorstellen"
+    ],
+    [
+     "regret",
+     "bereuen"
+    ],
+    [
+     "opportunity",
+     "die Gelegenheit"
+    ],
+    [
+     "decision",
+     "die Entscheidung"
+    ],
+    [
+     "afford",
+     "sich leisten"
+    ],
+    [
+     "dream",
+     "der Traum"
+    ]
+   ],
+   "explain": "imagine = sich vorstellen, regret = bereuen, opportunity = Gelegenheit, decision = Entscheidung, afford = sich leisten, dream = Traum."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-rich"
+   ],
+   "q": "Ergänze:",
+   "before": "If I",
+   "after": "rich, I would travel the world.",
+   "de": "Wenn ich reich wäre, würde ich um die Welt reisen.",
+   "answers": [
+    "were",
+    "was"
+   ],
+   "wrongs": {
+    "am": "Für eine Vorstellung brauchst du die Vergangenheitsform: were (oder umgangssprachlich was), nicht «am».",
+    "would be": "Nach «if» steht nie «would». Im if-Satz: were.",
+    "will be": "Nach «if» steht kein «will», und für eine Vorstellung brauchst du «were»."
+   },
+   "explain": "Second conditional: Im if-Satz steht die Vergangenheitsform. Von «be» heisst sie «were» (für alle Personen), umgangssprachlich auch «was»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-second-conditional",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "If I won a million dollars, I",
+   "after": "buy a house near a lake.",
+   "de": "Wenn ich eine Million Dollar gewinnen würde, würde ich ein Haus an einem See kaufen.",
+   "answers": [
+    "would"
+   ],
+   "wrongs": {
+    "will": "«will» gehört zum first conditional. Nach «won» (past simple) steht im Hauptsatz «would».",
+    "did": "«did» braucht die Grundform nur in Fragen und Verneinungen. Hier: would buy.",
+    "had": "«had» wäre past perfect und braucht ein Partizip. Hier: would buy."
+   },
+   "explain": "If + past simple (won) verlangt im Hauptsatz «would» + Grundform."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-wish-past",
+   "words": [
+    "en-wish",
+    "en-quit"
+   ],
+   "q": "Ergänze:",
+   "before": "I wish I",
+   "after": "quit my job tomorrow!",
+   "de": "Ich wünschte, ich könnte morgen meine Stelle kündigen!",
+   "answers": [
+    "could"
+   ],
+   "wrongs": {
+    "can": "Nach «I wish» steht eine Vergangenheitsform: could, nicht «can».",
+    "will": "Nach «I wish I» passt «will» nicht. Für eine Möglichkeit brauchst du «could».",
+    "would": "«I wish I would» ist nicht üblich. Für «könnte» brauchst du «could»."
+   },
+   "explain": "Nach «I wish» steht die Vergangenheitsform. Für «könnte» heisst sie «could»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-second-conditional",
+   "words": [],
+   "q": "Bilde den Satz: «An deiner Stelle würde ich gut darüber nachdenken.»",
+   "tokens": [
+    "If",
+    "I",
+    "were",
+    "you,",
+    "I",
+    "would",
+    "think",
+    "about",
+    "it.",
+    "will"
+   ],
+   "answers": [
+    "If I were you, I would think about it."
+   ],
+   "de": "An deiner Stelle würde ich darüber nachdenken.",
+   "explain": "«If I were you» ist die feste Form für einen Rat. Danach folgt «I would» + Grundform."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-verb-patterns",
+   "words": [
+    "en-regret"
+   ],
+   "q": "Bilde den Satz: «Ich bereue nicht, nach Chicago gekommen zu sein.»",
+   "tokens": [
+    "I",
+    "don't",
+    "regret",
+    "coming",
+    "to",
+    "Chicago.",
+    "come"
+   ],
+   "answers": [
+    "I don't regret coming to Chicago."
+   ],
+   "de": "Ich bereue nicht, nach Chicago gekommen zu sein.",
+   "explain": "Nach «regret» steht die -ing-Form: regret coming."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-second-conditional",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Wenn ich mehr Geld hätte, würde ich ein grösseres Haus kaufen.",
+   "answers": [
+    "If I had more money, I would buy a bigger house.",
+    "If I had more money, I'd buy a bigger house.",
+    "If I had more money, I would buy a larger house.",
+    "If I had more money, I'd buy a larger house.",
+    "I would buy a bigger house if I had more money.",
+    "I'd buy a bigger house if I had more money.",
+    "I would buy a larger house if I had more money.",
+    "I'd buy a larger house if I had more money."
+   ],
+   "wrongs": {
+    "if i would have more money i would buy a bigger house": "Nach «if» steht nie «would». Im if-Satz: If I had …",
+    "if i have more money i would buy a bigger house": "Für eine Vorstellung steht im if-Satz die Vergangenheitsform: If I had …",
+    "if i had more money i will buy a bigger house": "Zu «if I had» gehört im Hauptsatz «would», nicht «will»."
+   },
+   "explain": "Second conditional: if + past simple (had), Hauptsatz mit would (would buy)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-decision"
+   ],
+   "q": "Übersetze:",
+   "de": "An deiner Stelle würde ich gut darüber nachdenken.",
+   "answers": [
+    "If I were you, I would think about it carefully.",
+    "If I were you, I'd think about it carefully.",
+    "If I were you, I would think carefully about it.",
+    "If I were you, I'd think carefully about it.",
+    "If I was you, I would think about it carefully.",
+    "If I was you, I'd think about it carefully."
+   ],
+   "wrongs": {
+    "if i am you i would think about it carefully": "Für einen Rat steht im if-Satz «were» (Vorstellung): If I were you …",
+    "if i would be you i would think about it carefully": "Nach «if» steht nie «would». Richtig: If I were you …",
+    "if i were you i will think about it carefully": "Nach «If I were you» steht «would», nicht «will»."
+   },
+   "explain": "«If I were you, I would …» ist der Standardsatz für einen Rat."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-imagine",
+    "en-million"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Imagine you had a million dollars. What would you do?",
+   "answers": [
+    "Stell dir vor, du hättest eine Million Dollar. Was würdest du tun?",
+    "Stell dir vor, du hättest eine Million Dollar. Was würdest du machen?",
+    "Stellen Sie sich vor, Sie hätten eine Million Dollar. Was würden Sie tun?",
+    "Stellen Sie sich vor, Sie hätten eine Million Dollar. Was würden Sie machen?"
+   ],
+   "toDe": true,
+   "explain": "«imagine» heisst sich vorstellen. Der zweite Konditional (had, would) beschreibt etwas, das nur ein Gedanke ist."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-rich"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "If I were rich, I would travel.",
+   "opts": [
+    "If I were rich, I would travel.",
+    "If I'm rich, I'll travel.",
+    "If I were you, I would travel."
+   ],
+   "optsDe": [
+    "Wenn ich reich wäre, würde ich reisen.",
+    "Wenn ich reich bin, werde ich reisen.",
+    "An deiner Stelle würde ich reisen."
+   ],
+   "a": 0,
+   "explain": "Du hast «were rich» und «would travel» gehört: Vorstellung (zweiter Konditional). «I'm rich, I'll travel» wäre ein first conditional, und «If I were you» ist ein Rat."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-afford"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I can't afford a big apartment.",
+   "opts": [
+    "I can't afford a big apartment.",
+    "I can afford a big apartment.",
+    "I can't offer a big apartment."
+   ],
+   "optsDe": [
+    "Ich kann mir keine grosse Wohnung leisten.",
+    "Ich kann mir eine grosse Wohnung leisten.",
+    "Ich kann keine grosse Wohnung anbieten."
+   ],
+   "a": 0,
+   "explain": "Du hast «can't afford» gehört: sich etwas nicht leisten können. «afford» und «offer» klingen verschieden: ‹e-FORD› und ‹O-fer›."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-decision"
+   ],
+   "q": "Emma bittet dich um Rat. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Jake wants me to move to Seattle, but I'm not sure. What would you do?",
+     "de": "Jake möchte, dass ich nach Seattle ziehe, aber ich bin nicht sicher. Was würdest du tun?"
+    }
+   ],
+   "opts": [
+    "If I were you, I would think about it carefully.",
+    "If I would be you, I will think about it.",
+    "If I am you, I think about it yesterday."
+   ],
+   "optsDe": [
+    "An deiner Stelle würde ich gut darüber nachdenken.",
+    "Wenn ich du sein würde, werde ich darüber nachdenken.",
+    "Wenn ich du bin, denke ich gestern darüber nach."
+   ],
+   "a": 0,
+   "explain": "Für einen Rat sagst du «If I were you, I would …». «If I would be» und «If I am you» sind beide falsch gebaut."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-lottery"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "If",
+    "I",
+    "would",
+    "win",
+    "the",
+    "lottery,",
+    "I",
+    "would",
+    "travel."
+   ],
+   "a": 2,
+   "fix": "won",
+   "de": "Wenn ich im Lotto gewinnen würde, würde ich reisen.",
+   "explain": "Im if-Satz steht nie «would». Dort steht die Vergangenheitsform: If I won …"
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-second-conditional",
+   "words": [
+    "en-career"
+   ],
+   "q": "Emma denkt über ihre Karriere nach. Eine Stelle in Seattle ist gut möglich. Welcher Satz passt?",
+   "opts": [
+    "If I find a job in Seattle, I will move there.",
+    "If I found a job in Seattle, I would move there.",
+    "If I would find a job in Seattle, I will move there."
+   ],
+   "optsDe": [
+    "Wenn ich eine Stelle in Seattle finde, ziehe ich dorthin.",
+    "Wenn ich eine Stelle in Seattle fände, würde ich dorthin ziehen.",
+    "Wenn ich eine Stelle in Seattle finden würde, ziehe ich dorthin."
+   ],
+   "a": 0,
+   "explain": "Ist etwas gut möglich, nimmst du das first conditional: if + present, will. Das second conditional (found, would) klingt, als sei es unwahrscheinlich. «If I would find» ist falsch."
+  }
+ ]
+}

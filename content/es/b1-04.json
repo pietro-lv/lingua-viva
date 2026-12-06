@@ -615,30 +615,6 @@
    ],
    "a": 0,
    "explain": "«el soroche» ist die Höhenkrankheit, typisch in den Anden, zum Beispiel in Cusco."
-  },
-  {
-   "id": "t16",
-   "type": "mc",
-   "tag": "es-b1-rat",
-   "words": [
-    "es-sugerir",
-    "es-aconsejar"
-   ],
-   "q": "Welcher Satz ist ein freundlicher Rat («du solltest»)?",
-   "opts": [
-    "Deberías descansar.",
-    "Debes descansar.",
-    "Debo descansar.",
-    "Descansaban."
-   ],
-   "optsDe": [
-    "Du solltest dich ausruhen.",
-    "Du musst dich ausruhen.",
-    "Ich muss mich ausruhen.",
-    "Sie ruhten sich aus."
-   ],
-   "a": 0,
-   "explain": "«Deberías» ist der freundliche Rat. «Debes» ist eine Pflicht, «deber» der Infinitiv."
   }
  ]
 }

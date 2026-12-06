@@ -87,3 +87,39 @@ Figuren wie in A1: Pietro, Emma, Mrs. Miller und Frank, Mike, Anna und Lily, Jak
 | 10 | Work and study | Beruf, Lebenslauf, Telefonieren | present perfect (have worked), for/since, Wiederholung A2 | job, company, résumé, interview, boss, call |
 
 Jede A2-Lektion: wie in A1 höchstens 14 Lernwörter mit eigener Karte (IDs `es-…`/`en-…`, nie Wörter aus A1 neu anlegen, sondern vorhandene IDs wiederverwenden), deutsche Übersetzung unter jedem Satz, Kann-Beschreibungen nach GER A2.
+
+## Spanisch B1 (Lateinamerika), Plan Curricular des Instituto Cervantes
+
+Pietro ist wieder in Lateinamerika und lebt sich ein; Ana, Carlos, Lucía, Señora López kehren wieder. Fremde und Ältere mit «usted».
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | Experiencias | Von Erfahrungen berichten | pretérito perfecto vs. indefinido, ya/todavía no/nunca/alguna vez, participios irregulares | la experiencia, probar, conocer, alguna vez, todavía |
+| 2 | Recuerdos | Erinnerungen, Anekdoten | indefinido/imperfecto/pluscuamperfecto im Erzählen, Zeitangaben (al principio, entonces, de pronto) | el recuerdo, acordarse de, olvidar, la anécdota |
+| 3 | Mañana será otro día | Zukunft, Vermutungen, Vorhersagen | futuro simple regelmässig/unregelmässig, Vermutung mit Futur, si + Präsens + Futur | el futuro, probablemente, quizá, seguramente, la predicción |
+| 4 | Me gustaría | Höfliche Wünsche, Bitten, Ratschläge | condicional (regelmässig, irregular), podría/querría/debería | la invitación, ¿podría…?, aconsejar, sugerir |
+| 5 | Quiero que vengas | Wünsche, Bitten, Gefühle | subjuntivo presente (regelmässig, unregelmässig), querer que, esperar que, es importante que | desear, pedir, esperar, ojalá, la alegría |
+| 6 | Opiniones | Meinungen äussern, zustimmen, widersprechen | creo que + Indikativ / no creo que + subjuntivo, en mi opinión, estar de acuerdo | la opinión, tener razón, estar de acuerdo, discutir |
+| 7 | Mandatos y consejos | Aufforderungen, Verbote, Anweisungen | imperativo afirmativo/negativo, imperativo + Pronomen (dímelo), pronombres de objeto indirecto/directo | la instrucción, prohibir, permitir, la regla |
+| 8 | En el trabajo | Arbeitsleben, E-Mails, Besprechungen | pronombres relativos (que, quien, donde), conectores (aunque, sin embargo, por eso) | la reunión, el correo, la tarea, el plazo, el cliente |
+| 9 | Medios y noticias | Nachrichten, Medien, Technik | Passiv mit ser und se pasivo, estilo indirecto (Aussagen wiedergeben) | la noticia, el periódico, la red social, decir que, preguntar si |
+| 10 | Viajar y vivir | Reisen, Umwelt, Zusammenfassung B1 | si + imperfecto de subjuntivo + condicional (Einführung), por/para, Wiederholung B1 | el medio ambiente, el turismo, reciclar, ahorrar |
+
+## Englisch B1 (amerikanisch), English Profile
+
+Pietro lebt weiter in Chicago; Emma, Mrs. Miller, Megan, Jake kehren wieder. Fremde und Ältere werden gesiezt.
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | Experiences | Von Erfahrungen berichten | present perfect vs. past simple, ever/never/already/yet/just | experience, try, ever, already, yet |
+| 2 | Memories | Erinnerungen, Anekdoten | past perfect, used to / would, time expressions (at first, then, suddenly) | memory, remember, forget, story |
+| 3 | What will happen? | Zukunft, Vorhersagen | will/going to/present continuous, first conditional, may/might | future, probably, maybe, prediction, certain |
+| 4 | Would you mind? | Höfliche Bitten, Ratschläge | could/would/may, should/ought to/had better, wish (einfach) | request, advice, suggest, mind |
+| 5 | If I were you | Zweiter Konditional, Wünsche | second conditional, I wish + past, would | imagine, regret, wish, dream |
+| 6 | Opinions | Meinungen, zustimmen, widersprechen | I think/believe/suppose, agree/disagree, tag questions | opinion, agree, argue, point |
+| 7 | Rules and instructions | Regeln, Pflichten, Anweisungen | must/have to/don't have to/mustn't, can/be allowed to | rule, allowed, forbidden, instruction |
+| 8 | At work | Arbeitsleben, E-Mails, Besprechungen | relative clauses (who, which, that, where), linking words (although, however, so) | meeting, email, task, deadline, client |
+| 9 | News and media | Nachrichten, Medien, Technik | passive (present/past), reported speech (einfach) | news, newspaper, social media, headline |
+| 10 | Travel and the world | Reisen, Umwelt, Zusammenfassung B1 | zero/first/second conditional Wiederholung, gerund vs. infinitive, Wiederholung B1 | environment, tourism, recycle, save |
+
+Jede B1-Lektion: wie in A1/A2 höchstens 14 Lernwörter mit eigener Karte (neue IDs, keine Duplikate), deutsche Übersetzung unter jedem Satz, Kann-Beschreibungen nach GER B1, 16 Übungen mit mindestens 8 Typen.

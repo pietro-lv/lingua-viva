@@ -1,7 +1,9 @@
 /* Lingua Viva Service Worker: speichert alle Dateien für den Offline-Betrieb.
    Bei jeder neuen Version VERSION erhöhen, sonst bleibt die alte Version im Cache. */
-const VERSION = 'lv-0.2.4';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
+const VERSION = 'lv-0.2.5';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
+  /* Fotos: Liste schreibt tools/fetch_photos.py */
+  .../*PHOTOS-BEGIN*/[]/*PHOTOS-END*/];
 self.addEventListener('install', e => {
   /* cache:'reload' holt jede Datei frisch vom Server und nie aus dem Zwischenspeicher des Browsers,
      sonst kann eine neue Version die alten Dateien übernehmen (Fehler in 0.2.2, behoben in 0.2.3). */

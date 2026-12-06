@@ -143,6 +143,11 @@ h2{font-size:21px}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media (min-width:700px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tile{background:var(--card);border:1px solid var(--cb);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px var(--sh1),0 6px 18px var(--sh2)}
 .pic,.lhero,.thumb,.picopt{display:block;overflow:hidden}.pic svg,.lhero svg,.thumb svg,.picopt svg{display:block;width:100%;height:100%}
+.pic img,.lhero img,.thumb img,.picopt img{display:block;width:100%;height:100%;object-fit:cover}
+.credit{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--cb)}
+.credit:first-of-type{border-top:0}
+.credit .thumb{width:72px;height:54px}
+.credit a{color:var(--acc)}
 .pic{aspect-ratio:4/3;border-radius:14px}.tile .pic{border-radius:0}.tb{padding:10px 12px 12px}.es2{font-size:18px}.tile .say{width:38px;height:38px}.tile .note{font-size:13.5px;margin-top:4px}
 .lhero{aspect-ratio:16/8;border-radius:16px;margin:0 0 16px}
 .thumb{width:64px;height:48px;border-radius:10px;flex:none}
@@ -202,6 +207,14 @@ const PIC = (() => {
  };
  return id => S[id] ? S[id]() : frame('#eee', '');
 })();
+
+/* ================= Fotos (Wikimedia Commons, lokal gespeichert) =================
+   Die Liste zwischen PHOTOS-BEGIN und PHOTOS-END schreibt tools/fetch_photos.py. Nicht von Hand ändern.
+   Die App lädt die Fotos nur aus assets/photos/ (im Service Worker gespeichert), nie von Wikimedia. */
+const PHOTOS = /*PHOTOS-BEGIN*/[]/*PHOTOS-END*/;
+const PHOTO = Object.fromEntries(PHOTOS.map(p => [p.id, p]));
+/* Foto, wenn vorhanden und eingeschaltet, sonst die eigene Zeichnung. alt bleibt leer, damit das Bild in Übungen die Lösung nicht verrät. */
+const PICTURE = id => PHOTO[id] && S.settings.photos !== false ? `<img src="assets/photos/${id}.webp" alt="" decoding="async">` : PIC(id);
 
 /* Themen-Symbole für die Einheitskarten */
 const UNIT_ICON = (() => {
@@ -561,9 +574,9 @@ const Store = {
 };
 
 /* ================= Fortschritt (progress) ================= */
-const SCHEMA = 1, APP = '0.2.4';
+const SCHEMA = 1, APP = '0.2.5';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
-const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:''}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
+const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
  if (!s || typeof s !== 'object' || typeof s.schema !== 'number') return null;
  if (s.schema > SCHEMA) throw new Error('newer');
@@ -683,13 +696,13 @@ let view = 'home', P = null, R = null, dictQ = '', dictF = 'alle', dialog = null
 const main = $('#main');
 
 function navHTML(){
- const top = {verbs:'practice', dict:'practice', review:'practice', grammar:'practice', talk:'practice', coach:'more', lesson:'courses'}[view] || view;
+ const top = {verbs:'practice', dict:'practice', review:'practice', grammar:'practice', talk:'practice', coach:'more', credits:'more', lesson:'courses'}[view] || view;
  $('#tabs').innerHTML = NAV.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${top === v ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
  $('#side').innerHTML = SIDE.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${view === v || (v === 'courses' && view === 'lesson') ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
 }
 function render(keep){
  navHTML();
- const f = {home, courses, practice, verbs, dict, review, stats, more, lesson:lessonView, grammar, talk:soon('Konversation','Der Dialogtrainer mit verzweigten Gesprächen folgt in Block 0.6.'), coach:soon('Sprachcoach','Der regelbasierte Sprachcoach folgt in Block 0.6. Eine KI wird nur nach deiner ausdrücklichen Zustimmung angebunden.')}[view] || home;
+ const f = {home, courses, practice, verbs, dict, review, stats, more, credits, lesson:lessonView, grammar, talk:soon('Konversation','Der Dialogtrainer mit verzweigten Gesprächen folgt in Block 0.6.'), coach:soon('Sprachcoach','Der regelbasierte Sprachcoach folgt in Block 0.6. Eine KI wird nur nach deiner ausdrücklichen Zustimmung angebunden.')}[view] || home;
  main.innerHTML = f() + (dialog ? dialog : '');
  afterLesson();
  if (!keep) window.scrollTo({top:0});
@@ -719,7 +732,7 @@ function home(){
  <div class="carousel">${UNITS.filter(u => u.lv === 'A1').map(unitCard).join('')}</div>
  <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>
  <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
- <p class="note">Prototyp 0.2.4 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
+ <p class="note">Prototyp 0.2.5 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
 }
 
 /* ---------- Kurse ---------- */
@@ -750,7 +763,7 @@ function grammar(){ return `<h1>Grammatik</h1><div class="card gram">${L1.gramma
 function dictList(){
  const lg = LG(), q = strip(norm(dictQ));
  const list = Object.values(WORDS).filter(w => (!q || strip(norm(w.es)).includes(q) || strip(norm(w.de)).includes(q)) && (dictF === 'alle' || (dictF === 'fav' ? lg.fav[w.id] : SRS.status(lg.cards[w.id]) === 'unsicher')));
- return list.length ? list.map(w => { const s = SRS.status(lg.cards[w.id]); return `<div class="word"><div class="thumb">${PIC(w.id)}</div><div class="sp"><b>${esc(w.es)}</b> <span class="st ${s}">${{neu:'Neu',bearbeitung:'In Bearbeitung',unsicher:'Unsicher',gelernt:'Gelernt',gefestigt:'Gefestigt'}[s]}</span><div class="mute">${esc(w.de)}</div><div class="note">${esc(w.ex)} · ${esc(w.exde)}</div></div>${sayBtn(w.es)}<button class="star" data-act="fav" data-id="${w.id}" aria-pressed="${!!lg.fav[w.id]}" aria-label="Favorit">${svg(lg.fav[w.id] ? 'starOn' : 'star')}</button></div>`; }).join('') : '<p class="mute">Keine Wörter gefunden.</p>';
+ return list.length ? list.map(w => { const s = SRS.status(lg.cards[w.id]); return `<div class="word"><div class="thumb">${PICTURE(w.id)}</div><div class="sp"><b>${esc(w.es)}</b> <span class="st ${s}">${{neu:'Neu',bearbeitung:'In Bearbeitung',unsicher:'Unsicher',gelernt:'Gelernt',gefestigt:'Gefestigt'}[s]}</span><div class="mute">${esc(w.de)}</div><div class="note">${esc(w.ex)} · ${esc(w.exde)}</div></div>${sayBtn(w.es)}<button class="star" data-act="fav" data-id="${w.id}" aria-pressed="${!!lg.fav[w.id]}" aria-label="Favorit">${svg(lg.fav[w.id] ? 'starOn' : 'star')}</button></div>`; }).join('') : '<p class="mute">Keine Wörter gefunden.</p>';
 }
 function dict(){
  return `<h1>Vokabeltrainer</h1>
@@ -770,7 +783,7 @@ function review(){
  if (R.i >= R.q.length) { const n = R.n; logDay(0, 0); R = null; return `<h1>Geschafft</h1><div class="card"><p>Du hast ${n} Karten wiederholt. Die nächsten kommen zum passenden Zeitpunkt wieder.</p><button class="btn" data-act="go" data-v="home">Zur Startseite</button></div>`; }
  const id = R.q[R.i], w = WORDS[id], c = LG().cards[id] || {};
  return `<div class="prog"><button class="x" data-act="endReview" aria-label="Beenden">×</button><div class="bar"><i style="width:${R.i / R.q.length * 100}%"></i></div><small>${R.i + 1}/${R.q.length}</small></div>
- <div class="card flash"><div class="pic" style="max-width:280px;margin:0 auto 14px">${PIC(id)}</div><small>Wie heisst das auf Spanisch?</small><div class="es" style="color:var(--ink);margin:10px 0">${esc(w.de)}</div>
+ <div class="card flash"><div class="pic" style="max-width:280px;margin:0 auto 14px">${PICTURE(id)}</div><small>Wie heisst das auf Spanisch?</small><div class="es" style="color:var(--ink);margin:10px 0">${esc(w.de)}</div>
  ${R.show ? `<div class="row" style="justify-content:center"><div class="es" style="color:var(--acc)">${esc(w.es)}</div>${sayBtn(w.es)}</div><p class="note" style="margin-top:10px">${esc(w.ex)} · ${esc(w.exde)}</p>` : ''}</div>
  ${R.show ? (R.free ? `<button class="btn wide" data-act="grade" data-g="4">Weiter</button>` : `<div class="grade">${[[0,'Nochmal'],[3,'Schwer'],[4,'Gut'],[5,'Leicht']].map(([g, t]) => `<button data-act="grade" data-g="${g}">${t}<small>${SRS.label(c, g)}</small></button>`).join('')}</div>`) : `<button class="btn wide" data-act="reveal">Antwort zeigen</button>`}`;
 }
@@ -844,6 +857,7 @@ function more(){
   <button class="btn sec" data-act="say" data-say="Hola, ¿cómo estás? Mucho gusto.">Stimme testen</button>
   <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch (in neueren iOS-Versionen: Bedienungshilfen › Lesen & Sprechen › Stimmen), eine Stimme laden, am besten in der Qualität «Erweitert» oder «Premium». Männliche Stimmen erkennst du am Namen, zum Beispiel «Juan» aus Mexiko. Danach die App neu starten und hier die Stimme wählen.</p></div>
  <div class="card"><h3>Töne</h3><p class="note">Ein kurzer Ton bei richtigen und falschen Antworten. Ist der Lautlos-Schalter am iPhone aktiv, bleibt es still.</p><div class="row"><div class="seg sp">${[[true,'Ein'],[false,'Aus']].map(([o, t]) => `<button data-act="sound" data-o="${o ? 1 : 0}" aria-pressed="${S.settings.sound === o}">${t}</button>`).join('')}</div><button class="btn sec" data-act="soundTest">Testen</button></div></div>
+ <div class="card"><h3>Bilder</h3><p class="note">Fotos von Wikimedia Commons (freie Lizenzen, in der App gespeichert) oder die eigenen Zeichnungen. Wörter ohne passendes Foto zeigen immer die Zeichnung.</p><div class="row"><div class="seg sp">${[[true,'Fotos'],[false,'Zeichnungen']].map(([o, t]) => `<button data-act="photos" data-o="${o ? 1 : 0}" aria-pressed="${(S.settings.photos !== false) === o}">${t}</button>`).join('')}</div><button class="btn sec" data-act="go" data-v="credits">Bildnachweis</button></div></div>
  <div class="card"><h3>Tagesziel</h3><div class="seg">${[10,20,30].map(g => `<button data-act="goal" data-g="${g}" aria-pressed="${S.settings.goal === g}">${g} Aufgaben</button>`).join('')}</div></div>
  <div class="card"><h3>Datensicherung</h3>
   <p>Deine Lerndaten liegen nur auf diesem Gerät. iOS kann sie in seltenen Fällen löschen, zum Beispiel bei Speichermangel oder wenn du die App entfernst. Sichere darum regelmässig.</p>
@@ -852,6 +866,14 @@ function more(){
  <div class="card"><h3>Lernstand zurücksetzen</h3><p class="note">Löscht allen Fortschritt auf diesem Gerät.</p><button class="btn sec" data-act="resetAsk">Zurücksetzen …</button></div>
  <div class="card"><h3>Sprachcoach</h3><p class="note">Folgt in Block 0.6, zunächst regelbasiert. Eine KI wird nur nach deiner Zustimmung angebunden.</p></div>
  <p class="note">Lingua Viva ${APP} · Prototyp · keine Werbung, kein Konto, keine Datenübertragung.</p>`;
+}
+function credits(){
+ const esc2 = t => esc(t || '');
+ return `<h1>Bildnachweis</h1>
+ <p class="mute">Die Fotos stammen von Wikimedia Commons und stehen unter freien Lizenzen. Sie wurden für die App zugeschnitten, verkleinert und als WebP gespeichert. Die App lädt sie nicht aus dem Internet, sie sind in der App enthalten.</p>
+ <div class="card">${PHOTOS.length ? PHOTOS.map(p => `<div class="credit"><div class="thumb"><img src="assets/photos/${p.id}.webp" alt="" decoding="async" style="width:100%;height:100%;object-fit:cover"></div><div class="sp"><b>${esc2(p.motiv)}</b>${WORDS[p.id] ? ` <span class="mute">· ${esc2(WORDS[p.id].es)}</span>` : ''}<div class="note">Foto: ${esc2(p.artist)} · Lizenz: ${p.licenseUrl ? `<a href="${esc2(p.licenseUrl)}" target="_blank" rel="noopener">${esc2(p.license)}</a>` : esc2(p.license)} · <a href="${esc2(p.page)}" target="_blank" rel="noopener">Quelle</a></div></div></div>`).join('') : '<p class="mute">Noch keine Fotos.</p>'}</div>
+ <p class="note">Die Zeichnungen sind eigene Arbeiten für Lingua Viva. Die Links öffnen Wikimedia Commons im Browser; die App selbst sendet keine Daten.</p>
+ <button class="btn sec" data-act="go" data-v="more">Zurück zu den Einstellungen</button>`;
 }
 function backupJSON(){ return JSON.stringify({format:'linguaviva-backup', version:SCHEMA, created:new Date().toISOString(), data:S}); }
 function validate(txt){
@@ -874,9 +896,9 @@ function lessonView(){
  const l = P.l, s = P.steps[P.i], pr = P.i / (P.steps.length - 1) * 100;
  const head = `<div class="prog"><button class="x" data-act="quit" aria-label="Lektion verlassen">×</button><div class="bar"><i style="width:${pr}%"></i></div></div>`;
  const next = (t = 'Weiter') => `<button class="btn wide" data-act="next" style="margin-top:10px">${t}</button>`;
- if (s === 'intro') return head + `<div class="card"><div class="lhero">${PIC('intro')}</div><span class="tag">Lektion ${l.nr} · ${l.minutes} Min.</span><h1 style="margin-top:10px">${esc(l.title)}</h1><p class="mute">${esc(l.de)}</p><p>${esc(l.intro)}</p><p><b>Dein Ziel:</b> ${esc(l.goal)}</p></div>` + next('Los geht’s');
+ if (s === 'intro') return head + `<div class="card"><div class="lhero">${PICTURE('intro')}</div><span class="tag">Lektion ${l.nr} · ${l.minutes} Min.</span><h1 style="margin-top:10px">${esc(l.title)}</h1><p class="mute">${esc(l.de)}</p><p>${esc(l.intro)}</p><p><b>Dein Ziel:</b> ${esc(l.goal)}</p></div>` + next('Los geht’s');
  if (s === 'dialog') return head + `<div class="card"><div class="row"><h2 class="sp">Dialog</h2><button class="btn sec" data-act="playDialog">Alles anhören</button></div>${l.dialog.map(d => `<div class="line">${sayBtn(d.es)}<div><div class="who">${esc(d.who)}</div><div class="es">${esc(d.es)}</div><div class="de">${esc(d.de)}</div></div></div>`).join('')}</div>` + next();
- if (s === 'words') return head + `<h2>Neue Wörter</h2><div class="tiles">${l.words.map(w => `<div class="tile"><div class="pic">${PIC(w.id)}</div><div class="tb"><div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div class="sp"><b class="es2">${esc(w.es)}</b><div class="de">${esc(w.de)}</div></div>${sayBtn(w.es)}</div><div class="note">${esc(w.note)}</div><div style="margin-top:8px;font-size:15px"><b>${esc(w.ex)}</b><span class="tr">${esc(w.exde)}</span></div></div></div>`).join('')}</div>` + next();
+ if (s === 'words') return head + `<h2>Neue Wörter</h2><div class="tiles">${l.words.map(w => `<div class="tile"><div class="pic">${PICTURE(w.id)}</div><div class="tb"><div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div class="sp"><b class="es2">${esc(w.es)}</b><div class="de">${esc(w.de)}</div></div>${sayBtn(w.es)}</div><div class="note">${esc(w.note)}</div><div style="margin-top:8px;font-size:15px"><b>${esc(w.ex)}</b><span class="tr">${esc(w.exde)}</span></div></div></div>`).join('')}</div>` + next();
  if (s === 'grammar') return head + `<div class="card gram">${l.grammar}</div>` + next('Zu den Übungen');
  if (s === 'summary') return head + summary();
  return head + taskView(l.tasks[+s.slice(4)]);
@@ -886,7 +908,7 @@ function taskView(t){
  let body = '';
  if (t.type === 'pic') {
   const hide = t.audio && !P.showText && !done;
-  body = `<div class="row" style="margin-bottom:14px">${sayBtn(t.say, 'Anhören')}${hide ? '<button class="btn sec" data-act="showText">Text zeigen</button>' : `<div class="es">${esc(t.say)}${done ? `<span class="tr">${esc(deOf(t.say))}</span>` : ''}</div>`}</div><div class="picopts">${t.opts.map((id, i) => `<button class="picopt ${done ? (i === t.a ? 'good' : i === P.sel ? 'bad' : '') : P.sel === i ? 'sel' : ''}" data-act="pick" data-i="${i}" ${done ? 'disabled' : ''} aria-label="Bild ${i + 1}">${PIC(id)}${done ? `<span>${esc(WORDS[id].es)}<br><small>${esc(WORDS[id].de)}</small></span>` : ''}</button>`).join('')}</div>`;
+  body = `<div class="row" style="margin-bottom:14px">${sayBtn(t.say, 'Anhören')}${hide ? '<button class="btn sec" data-act="showText">Text zeigen</button>' : `<div class="es">${esc(t.say)}${done ? `<span class="tr">${esc(deOf(t.say))}</span>` : ''}</div>`}</div><div class="picopts">${t.opts.map((id, i) => `<button class="picopt ${done ? (i === t.a ? 'good' : i === P.sel ? 'bad' : '') : P.sel === i ? 'sel' : ''}" data-act="pick" data-i="${i}" ${done ? 'disabled' : ''} aria-label="Bild ${i + 1}">${PICTURE(id)}${done ? `<span>${esc(WORDS[id].es)}<br><small>${esc(WORDS[id].de)}</small></span>` : ''}</button>`).join('')}</div>`;
  } else if (t.type === 'mc' || t.type === 'listen') {
   body = (t.type === 'listen' ? `<div class="row" style="margin-bottom:14px">${sayBtn(t.say, 'Satz anhören')}<button class="btn sec" data-act="showText" ${P.showText ? 'disabled' : ''}>${P.showText ? esc(t.say) : 'Kein Ton? Text zeigen'}</button></div>` : '') +
    `<div class="opts">${t.opts.map((o, i) => `<button class="opt ${done ? (i === t.a ? 'good' : i === P.sel ? 'bad' : '') : P.sel === i ? 'sel' : ''}" data-act="pick" data-i="${i}" ${done ? 'disabled' : ''}>${esc(o)}${done && deOf(o) && t.type !== 'mc' || (done && t.type === 'mc' && deOf(o) && deOf(o) !== o) ? `<span class="tr">${esc(deOf(o))}</span>` : ''}</button>`).join('')}</div>`;
@@ -1029,6 +1051,7 @@ const act = {
  async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
  swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
  sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
+ photos(b){ S.settings.photos = b.dataset.o === '1'; save(); render(true); },
  soundTest(){ const on = S.settings.sound; S.settings.sound = true; Sound.play('ok'); setTimeout(() => { Sound.play('bad'); S.settings.sound = on; }, 650); },
  resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },
  async resetYes(){ await Store.set('pre-reset', S); S = fresh(); dialog = null; R = null; save(); view = 'home'; render(); }

@@ -4,7 +4,7 @@ function practice(){
  return `<h1>Üben</h1>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="review"><div class="sp"><b>Wiederholungen</b><div class="mute">${due ? due + ' Karten fällig' : 'Gerade nichts fällig'}</div></div>${svg('cards')}</button>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="dict"><div class="sp"><b>Vokabeltrainer</b><div class="mute">Wörterbuch, Suche, Favoriten</div></div>${svg('book')}</button>
- ${LANG() !== 'es' ? '' : `<button class="card row" style="width:100%;text-align:left" data-act="go" data-v="verbs"><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben, alle Zeitformen, mit Übungen</div></div>${svg('conj')}</button>`}
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="verbs"><div class="sp"><b>Konjugation</b><div class="mute">${VL().VERBS.length} Verben, alle Zeitformen, mit Übungen</div></div>${svg('conj')}</button>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="grammar"><div class="sp"><b>Grammatik</b><div class="mute">Alle Grammatikthemen deiner Lektionen</div></div>${svg('book')}</button>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="talk"><div class="sp"><b>Konversation</b><div class="mute">folgt in Block 0.6</div></div>${svg('more')}</button>`;
 }

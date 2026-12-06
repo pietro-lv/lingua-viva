@@ -1,7 +1,8 @@
 /* ================= Oberfläche (ui) ================= */
 const NAV = [['home','Start','home'],['courses','Kurse','book'],['practice','Üben','cards'],['stats','Statistik','chart'],['more','Mehr','more']];
 const SIDE = [['home','Startseite','home'],['courses','Sprachkurse','book'],['dict','Vokabeltrainer','cards'],['verbs','Konjugation','conj'],['grammar','Grammatik','book'],['talk','Konversation','chat'],['review','Wiederholungen','cards'],['stats','Lernstatistik','chart'],['coach','Sprachcoach','coach'],['more','Einstellungen','gear']];
-let vb = {v:'tener', t:'pres', sel:['pres'], only:false}, D = null, lvSel = 'A1';
+const VBS = {es:{v:'tener', t:'pres', sel:['pres'], only:false}, en:{v:'go', t:'pres', sel:['pres'], only:false}};
+let vb = VBS.es, D = null, lvSel = 'A1';
 let view = 'home', P = null, R = null, dictQ = '', dictF = 'alle', dialog = null, persisted = 'unbekannt';
 const main = $('#main');
 
@@ -13,6 +14,7 @@ function navHTML(){
 }
 function render(keep){
  navHTML();
+ vb = VBS[LANG()] || VBS.es;
  const f = {home, courses, practice, verbs, dict, review, stats, more, credits, lesson:lessonView, grammar, talk:soon('Konversation','Der Dialogtrainer mit verzweigten Gesprächen folgt in Block 0.6.'), coach:soon('Sprachcoach','Der regelbasierte Sprachcoach folgt in Block 0.6. Eine KI wird nur nach deiner ausdrücklichen Zustimmung angebunden.')}[view] || home;
  main.innerHTML = f() + (dialog ? dialog : '');
  afterLesson();

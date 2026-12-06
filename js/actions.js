@@ -4,8 +4,8 @@ const act = {
  tense(b){ vb.t = b.dataset.t; render(true); },
  selT(b){ const t = b.dataset.t, i = vb.sel.indexOf(t); if (i < 0) vb.sel.push(t); else vb.sel.splice(i, 1); render(true); },
  only(b){ vb.only = b.dataset.o === '1'; render(true); },
- drillStart(){ const pool = vb.only ? [VB[vb.v]] : VERBS, items = []; for (let k = 0; k < 10; k++) { const v = pool[Math.floor(Math.random() * pool.length)], t = vb.sel[Math.floor(Math.random() * vb.sel.length)]; items.push({v:v.i, t, p:t === 'impv' ? 1 + Math.floor(Math.random() * 4) : Math.floor(Math.random() * 5)}); } D = {items, i:0, res:[], inp:'', t:Date.now()}; view = 'verbs'; render(); },
- dcheck(){ if (!D || D.res[D.i]) return; const it = D.items[D.i], form = CONJ(VB[it.v])[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, [form]); if (r.kind === 'empty') return; D.res[D.i] = r; Sound.forResult(r); D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
+ drillStart(){ const L = VL(), pool = vb.only && L.VB[vb.v] ? [L.VB[vb.v]] : L.VERBS, items = drillItems(L, pool, vb.sel); if (!items.length) return toast('Für diese Auswahl gibt es keine Formen. Wähle eine andere Zeitform oder «Alle Verben».'); D = {items, i:0, res:[], inp:'', t:Date.now()}; view = 'verbs'; render(); },
+ dcheck(){ if (!D || D.res[D.i]) return; const L = VL(), it = D.items[D.i], v = L.VB[it.v], form = L.CONJ(v)[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, L.alts(v, it.t, it.p, form)); if (r.kind === 'empty') return; D.res[D.i] = r; Sound.forResult(r); D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
  dnext(){ D.i++; D.inp = ''; render(); },
  dquit(){ D = null; render(); },
  lv(b){ lvSel = b.dataset.l; render(true); },
@@ -117,12 +117,13 @@ function speakables(){
     for (const c of t.context || []) set.add(c.text);
    }
   }
-  if (lang === 'es') {
-   for (const t of TENSES) set.add(t[5]);
-   for (const v of VERBS) { set.add(v.i); const r = CONJ(v); for (const t of TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && set.add(x)); } }
+  const L = VL_ALL[lang];
+  if (L) {
+   for (const t of L.TENSES) set.add(t[5]);
+   for (const v of L.VERBS) { set.add(v.i); const r = L.CONJ(v); for (const t of L.TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && set.add(x)); } }
   }
   out[lang] = [...set].filter(Boolean);
  }
  return out;
 }
-window.LV_TEST = {ready:false, cur:() => P && /^task/.test(P.steps[P.i]) ? P.l.tasks[+P.steps[P.i].slice(4)] : null, step:() => P ? P.steps[P.i] : view, ids:lang => ((COURSE[lang] || {}).lessons || []).map(l => l.id), canon, CONJ, VB, check, DE_CONJ, speakables, COURSE, WORDS, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};
+window.LV_TEST = {ready:false, cur:() => P && /^task/.test(P.steps[P.i]) ? P.l.tasks[+P.steps[P.i].slice(4)] : null, step:() => P ? P.steps[P.i] : view, ids:lang => ((COURSE[lang] || {}).lessons || []).map(l => l.id), canon, CONJ, VB, check, DE_CONJ, VL_ALL, drillForm:() => { if (!D || !D.items[D.i]) return null; const L = VL(), it = D.items[D.i]; return L.CONJ(L.VB[it.v])[it.t][it.p]; }, speakables, COURSE, WORDS, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};

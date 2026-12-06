@@ -19,7 +19,7 @@ function home(){
  </div>
  <div class="row" style="margin:6px 0 2px"><h2 class="sp" style="margin:0">${L.name} ${lv}</h2><button class="chip" data-act="go" data-v="courses">Alle Einheiten</button></div>
  <div class="carousel">${c.units.filter(u => u.level === lv).map(unitCard).join('')}</div>
- ${LANG() !== 'es' ? '' : `<button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>`}
+ <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VL().VERBS.length} Verben in allen Zeitformen</div></div></button>
  <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
  <p class="note">Version ${APP} · Die Lernhilfen sind regelbasiert, keine KI.</p>`;
 }

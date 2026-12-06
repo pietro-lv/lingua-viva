@@ -97,7 +97,7 @@ const CONJ = (() => {
 const VB = Object.fromEntries(VERBS.map(v => [v.i, v]));
 
 /* ================= Deutsche Übersetzung der Verbformen ================= */
-/* pr: ich, du, er/sie, wir · pt: ich, du, wir (Präteritum) · pp: Partizip II · aux: haben/sein · im: Imperativ du · sep: abtrennbare Vorsilbe · kii: Konjunktiv II ich, du, er, wir */
+/* imS: Imperativ Sie/wir, falls nicht gleich wie wir-Form (seien) · pr: ich, du, er/sie, wir · pt: ich, du, wir (Präteritum) · pp: Partizip II · aux: haben/sein · im: Imperativ du · sep: abtrennbare Vorsilbe · kii: Konjunktiv II ich, du, er, wir */
 const DEV = {
  hablar:{inf:'sprechen',pr:['spreche','sprichst','spricht','sprechen'],pt:['sprach','sprachst','sprachen'],pp:'gesprochen',im:'sprich'},
  trabajar:{inf:'arbeiten',pr:['arbeite','arbeitest','arbeitet','arbeiten'],pt:['arbeitete','arbeitetest','arbeiteten'],pp:'gearbeitet',im:'arbeite'},
@@ -121,8 +121,8 @@ const DEV = {
  volver:{inf:'kommen',sep:'zurück',pr:['komme','kommst','kommt','kommen'],pt:['kam','kamst','kamen'],pp:'zurückgekommen',aux:'sein',im:'komm'},
  dormir:{inf:'schlafen',pr:['schlafe','schläfst','schläft','schlafen'],pt:['schlief','schliefst','schliefen'],pp:'geschlafen',im:'schlaf'},
  pedir:{inf:'bestellen',pr:['bestelle','bestellst','bestellt','bestellen'],pt:['bestellte','bestelltest','bestellten'],pp:'bestellt',im:'bestell'},
- ser:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',kii:['wäre','wärst','wäre','wären']},
- estar:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',kii:['wäre','wärst','wäre','wären']},
+ ser:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',imS:'seien',kii:['wäre','wärst','wäre','wären']},
+ estar:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',imS:'seien',kii:['wäre','wärst','wäre','wären']},
  ir:{inf:'gehen',pr:['gehe','gehst','geht','gehen'],pt:['ging','gingst','gingen'],pp:'gegangen',aux:'sein',im:'geh'},
  tener:{inf:'haben',pr:['habe','hast','hat','haben'],pt:['hatte','hattest','hatten'],pp:'gehabt',im:'hab',kii:['hätte','hättest','hätte','hätten']},
  hacer:{inf:'machen',pr:['mache','machst','macht','machen'],pt:['machte','machtest','machten'],pp:'gemacht',im:'mach'},
@@ -144,39 +144,39 @@ const DE_AUX = {
  sein:{pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],kii:['wäre','wärst','wäre','wären']},
  werden:{pr:['werde','wirst','wird','werden']}, wuerde:{pr:['würde','würdest','würde','würden']}
 };
-const DE_CONJ = (() => {
- const SUBJ = ['ich','du','er, sie','wir','sie'];
+/* DE_ONE: eine deutsche Verbform (Zeit t, Person q 0–4, Subjekt s); auch für Englisch (verbs-en.js) */
+const DE_SUBJ = ['ich','du','er, sie','wir','sie'];
+function DE_ONE(d, t, q, s){
  const f4 = (a, p) => a[p === 4 ? 3 : p];                       /* sie (Plural) = wir-Form */
  const f3 = (a, p) => a[[0, 1, 0, 2, 2][p]];                    /* Präteritum ich, du, er=ich, wir, sie=wir */
- function row(d, t, p){
-  const sep = d.sep ? ' ' + d.sep : '', full = (d.sep || '') + d.inf, aux = DE_AUX[d.aux || 'haben'], auxInf = d.aux || 'haben';
-  const kii = (q) => d.kii ? f4(d.kii, q) : null;
-  const one = (q, s) => {
-   switch (t) {
-    case 'pres': return `${s} ${f4(d.pr, q)}${sep}`;
-    case 'ind': case 'imp': return `${s} ${f3(d.pt, q)}${sep}`;
-    case 'perf': return `${s} ${f4(aux.pr, q)} ${d.pp}`;
-    case 'plusc': return `${s} ${f3(aux.pt, q)} ${d.pp}`;
-    case 'fut': return `${s} ${f4(DE_AUX.werden.pr, q)} ${full}`;
-    case 'futp': return `${s} ${f4(DE_AUX.werden.pr, q)} ${d.pp} ${auxInf}`;
-    case 'cond': return kii(q) ? `${s} ${kii(q)}` : `${s} ${f4(DE_AUX.wuerde.pr, q)} ${full}`;
-    case 'condp': return `${s} ${f4(aux.kii, q)} ${d.pp}`;
-    case 'subj': return `dass ${s} ${d.sep ? d.sep + f4(d.pr, q) : f4(d.pr, q)}`;
-    case 'subjimp': return kii(q) ? `wenn ${s} ${kii(q)}` : `wenn ${s} ${full} ${f4(DE_AUX.wuerde.pr, q)}`;
-    case 'subjperf': return `dass ${s} ${d.pp} ${f4(aux.pr, q)}`;
-    case 'subjplusc': return `wenn ${s} ${d.pp} ${f4(aux.kii, q)}`;
-   }
-   return '';
-  };
-  if (t === 'impv') {
-   if (!d.im && p) return '–';
-   return ['', `${d.im}${sep}!`, `${d.pr[3]} Sie${sep}!`, `${d.pr[3]} wir${sep}!`, `${d.pr[3]} Sie${sep}! (mehrere)`][p];
-  }
-  const base = one(p, SUBJ[p]);
-  if (p === 2) return base + ' · ' + one(3, 'Sie');
-  if (p === 4) return base.replace(/\bsie\b/, 'sie, Sie');
-  return base;
+ const sep = d.sep ? ' ' + d.sep : '', full = (d.sep || '') + d.inf, aux = DE_AUX[d.aux || 'haben'], auxInf = d.aux || 'haben';
+ const kii = d.kii ? f4(d.kii, q) : null;
+ switch (t) {
+  case 'pres': return `${s} ${f4(d.pr, q)}${sep}`;
+  case 'ind': case 'imp': return `${s} ${f3(d.pt, q)}${sep}`;
+  case 'perf': return `${s} ${f4(aux.pr, q)} ${d.pp}`;
+  case 'plusc': return `${s} ${f3(aux.pt, q)} ${d.pp}`;
+  case 'fut': return `${s} ${f4(DE_AUX.werden.pr, q)} ${full}`;
+  case 'futp': return `${s} ${f4(DE_AUX.werden.pr, q)} ${d.pp} ${auxInf}`;
+  case 'cond': return kii ? `${s} ${kii}` : `${s} ${f4(DE_AUX.wuerde.pr, q)} ${full}`;
+  case 'condp': return `${s} ${f4(aux.kii, q)} ${d.pp}`;
+  case 'subj': return `dass ${s} ${d.sep ? d.sep + f4(d.pr, q) : f4(d.pr, q)}`;
+  case 'subjimp': return kii ? `wenn ${s} ${kii}` : `wenn ${s} ${full} ${f4(DE_AUX.wuerde.pr, q)}`;
+  case 'subjperf': return `dass ${s} ${d.pp} ${f4(aux.pr, q)}`;
+  case 'subjplusc': return `wenn ${s} ${d.pp} ${f4(aux.kii, q)}`;
  }
- return (inf, t, p) => { const d = DEV[inf]; return d ? row(d, t, p) : ''; };
-})();
+ return '';
+}
+const DE_CONJ = (inf, t, p) => {
+ const d = DEV[inf]; if (!d) return '';
+ const sep = d.sep ? ' ' + d.sep : '';
+ if (t === 'impv') {
+  if (!d.im && p) return '–';
+  return ['', `${d.im}${sep}!`, `${d.imS || d.pr[3]} Sie${sep}!`, `${d.imS || d.pr[3]} wir${sep}!`, `${d.imS || d.pr[3]} Sie${sep}! (mehrere)`][p];
+ }
+ const base = DE_ONE(d, t, p, DE_SUBJ[p]);
+ if (p === 2) return base + ' · ' + DE_ONE(d, t, 3, 'Sie');
+ if (p === 4) return base.replace(/\bsie\b/, 'sie, Sie');
+ return base;
+};
 const DE_FORM = inf => { const d = DEV[inf]; return d ? {ger:(d.sep || '') + d.inf + 'd', pp:d.pp, inf:(d.sep || '') + d.inf} : null; };

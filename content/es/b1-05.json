@@ -162,7 +162,7 @@
    "emoji": "😟"
   },
   {
-   "id": "es-es-importante-que",
+   "id": "es-importante-que",
    "text": "es importante que",
    "de": "es ist wichtig, dass",
    "type": "Wendung",
@@ -172,7 +172,7 @@
    "emoji": "❗"
   },
   {
-   "id": "es-es-necesario-que",
+   "id": "es-necesario-que",
    "text": "es necesario que",
    "de": "es ist nötig, dass",
    "type": "Wendung",
@@ -383,7 +383,7 @@
    "type": "gap",
    "tag": "es-b1-subj-form",
    "words": [
-    "es-es-importante-que"
+    "es-importante-que"
    ],
    "q": "Ergänze den subjuntivo von «llegar» (tú):",
    "before": "Es importante que",
@@ -461,7 +461,7 @@
    "type": "translate",
    "tag": "es-b1-subj-wunsch",
    "words": [
-    "es-es-necesario-que"
+    "es-necesario-que"
    ],
    "q": "Übersetze ins Deutsche:",
    "de": "Es necesario que traigas hambre.",
@@ -532,7 +532,7 @@
    "type": "error",
    "tag": "es-b1-subj-form",
    "words": [
-    "es-es-importante-que"
+    "es-importante-que"
    ],
    "q": "Ein Wort ist falsch. Tippe es an.",
    "tokens": [

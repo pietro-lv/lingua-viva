@@ -1,6 +1,6 @@
 """Block 4 in den Arbeitsstand übernehmen (englischer Konjugationstrainer)."""
 import os, shutil, re
-R = '/home/user/lingua-viva'; S = os.path.dirname(os.path.abspath(__file__))
+R = os.environ.get('LV_ROOT', '/home/user/lingua-viva'); S = os.path.dirname(os.path.abspath(__file__))
 def rw(p, pairs):
     f = os.path.join(R, p); s = open(f).read()
     for a, b in pairs:

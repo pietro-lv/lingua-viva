@@ -1,6 +1,6 @@
 """Block 5 in den Arbeitsstand übernehmen: Gespräche, Hörverständnis, Einstufungstest, Sprachcoach."""
 import os, shutil
-R = '/home/user/lingua-viva'; S = os.path.dirname(os.path.abspath(__file__))
+R = os.environ.get('LV_ROOT', '/home/user/lingua-viva'); S = os.path.dirname(os.path.abspath(__file__))
 def rw(p, pairs):
     f = os.path.join(R, p); s = open(f).read()
     for a, b in pairs:

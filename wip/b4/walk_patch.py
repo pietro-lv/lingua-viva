@@ -1,6 +1,6 @@
 """Block 4: Konjugationsübung im Durchlauf für beide Sprachen (über LV_TEST.drillForm), englischer Konjugationstest in run_all."""
-import re
-R = '/home/user/lingua-viva'
+import os, re
+R = os.environ.get('LV_ROOT', '/home/user/lingua-viva')
 p = R + '/tests/walkthrough.py'; s = open(p).read()
 a = s.index("        if LANG == 'es':\n            await pg.click('nav.tabs >> text=Üben')")
 b = s.index("            print('drill:'")

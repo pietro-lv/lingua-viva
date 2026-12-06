@@ -76,6 +76,10 @@ function record(t, res){
 function summary(){
  const l = P.l, res = Object.values(P.res), good = res.filter(r => r.kind === 'ok' || r.kind === 'typo' || (r.kind === 'match' && !r.err)).length, score = Math.round(good / l.tasks.length * 100);
  const tags = {}; l.tasks.forEach(t => { const r = P.res[t.id]; if (r && (r.kind === 'wrong' || r.kind === 'accent' || (r.kind === 'match' && r.err))) { const k = r.kind === 'accent' ? 'akzent' : t.tag; tags[k] = (tags[k] || 0) + 1; } });
+ if (!P.saved && l.coach) {
+  const lg = LG(); l.tasks.forEach(t => { const r = P.res[t.id]; if (r && r.kind !== 'ok' && r.kind !== 'typo' && !(r.kind === 'match' && !r.err)) (t.words || []).forEach(w => { if (lg.cards[w]) lg.cards[w] = SRS.next(lg.cards[w], 0); }); });
+  P.saved = true; save();
+ }
  if (!P.saved) {
   const lg = LG(), weak = new Set(); l.tasks.forEach(t => { const r = P.res[t.id]; if (r && r.kind !== 'ok' && r.kind !== 'typo' && !(r.kind === 'match' && !r.err)) (t.words || []).forEach(w => weak.add(w)); });
   for (const w of l.words) { const c = lg.cards[w.id]; if (c && c.seen) { if (weak.has(w.id)) lg.cards[w.id] = SRS.next(c, 0); continue; } lg.cards[w.id] = weak.has(w.id) ? {...SRS.next({}, 0), lapses:0} : SRS.next({}, 4); }
@@ -83,7 +87,7 @@ function summary(){
   P.saved = true; save();
  }
  const tl = Object.entries(tags);
- return `<div class="card"><span class="tag">Lernkontrolle</span><h1 style="margin-top:10px">${score >= 80 ? (LANG() === 'en' ? 'Very good!' : '¡Muy bien!') : score >= 50 ? 'Gut gemacht' : 'Ein guter Anfang'}</h1><div class="big" style="margin-bottom:8px">${score} % richtig</div><p class="mute">${good} von ${l.tasks.length} Übungen ohne Fehler. Die Wörter dieser Lektion sind jetzt im Wiederholungsplan.</p></div>
+ return `<div class="card"><span class="tag">Lernkontrolle</span><h1 style="margin-top:10px">${score >= 80 ? (LANG() === 'en' ? 'Very good!' : '¡Muy bien!') : score >= 50 ? 'Gut gemacht' : 'Ein guter Anfang'}</h1><div class="big" style="margin-bottom:8px">${score} % richtig</div><p class="mute">${good} von ${l.tasks.length} Übungen ohne Fehler. ${l.coach ? 'Wörter mit Fehlern kommen bald wieder in die Wiederholung.' : 'Die Wörter dieser Lektion sind jetzt im Wiederholungsplan.'}</p></div>
  <div class="card"><h3>Deine Fehlerauswertung</h3>${tl.length ? tl.map(([k, n]) => `<p><b>${esc((TAGS[k] || [k])[0])}</b> · ${n}×<br><span class="note">${esc((TAGS[k] || ['', ''])[1])}</span></p>`).join('') + '<p class="note">Wörter mit Fehlern kommen in 10 Minuten wieder, die übrigen morgen.</p>' : '<p>Keine Fehler. Die Wörter kommen morgen zur ersten Wiederholung.</p>'}</div>
  <button class="btn wide" data-act="finish">Fertig</button>`;
 }

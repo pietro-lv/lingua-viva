@@ -6,7 +6,10 @@ function practice(){
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="dict"><div class="sp"><b>Vokabeltrainer</b><div class="mute">Wörterbuch, Suche, Favoriten</div></div>${svg('book')}</button>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="verbs"><div class="sp"><b>Konjugation</b><div class="mute">${VL().VERBS.length} Verben, alle Zeitformen, mit Übungen</div></div>${svg('conj')}</button>
  <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="grammar"><div class="sp"><b>Grammatik</b><div class="mute">Alle Grammatikthemen deiner Lektionen</div></div>${svg('book')}</button>
- <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="talk"><div class="sp"><b>Konversation</b><div class="mute">folgt in Block 0.6</div></div>${svg('more')}</button>`;
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="talk"><div class="sp"><b>Konversation</b><div class="mute">${XT().talk.length} Alltagsgespräche mit Antworten zur Wahl</div></div>${svg('chat')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="listen"><div class="sp"><b>Hörverständnis</b><div class="mute">${XT().listen.length} Hörtexte mit Fragen</div></div>${svg('speak')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="placement"><div class="sp"><b>Einstufungstest</b><div class="mute">Wo stehst du? A1 bis B2, ohne Zertifikat</div></div>${svg('chart')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="coach"><div class="sp"><b>Sprachcoach</b><div class="mute">Empfehlungen, Fehler gezielt üben, nachschlagen</div></div>${svg('coach')}</button>`;
 }
 function grammar(){
  const lg = LG(), ls = CUR().lessons;

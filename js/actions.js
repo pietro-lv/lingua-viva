@@ -1,6 +1,6 @@
 /* ================= Aktionen ================= */
 const act = {
- go(b){ view = b.dataset.v; if (view !== 'review') R = null; if (view !== 'verbs') D = null; dialog = null; render(); },
+ go(b){ view = b.dataset.v; if (view !== 'review') R = null; if (view !== 'verbs') D = null; stopSeq(); TK = null; HV = null; PT = null; SPEED = null; dialog = null; render(); },
  tense(b){ vb.t = b.dataset.t; render(true); },
  selT(b){ const t = b.dataset.t, i = vb.sel.indexOf(t); if (i < 0) vb.sel.push(t); else vb.sel.splice(i, 1); render(true); },
  only(b){ vb.only = b.dataset.o === '1'; render(true); },
@@ -11,7 +11,7 @@ const act = {
  lv(b){ lvSel = b.dataset.l; render(true); },
  car(b){ const c = $('#car'); if (c) c.scrollBy({left:(+b.dataset.d) * c.clientWidth * 0.8, behavior:'smooth'}); },
  soonUnit(){ toast('Diese Einheit ist in Vorbereitung und folgt mit einem der nächsten Updates.'); },
- lang(b){ const l = b.dataset.l; if (!COURSE[l] || l === LANG()) return; S.settings.lang = l; R = null; D = null; P = null; save(); Speech.pick(); if (['lesson', 'verbs'].includes(view)) view = 'home'; render(); },
+ lang(b){ const l = b.dataset.l; if (!COURSE[l] || l === LANG()) return; S.settings.lang = l; R = null; D = null; P = null; TK = null; HV = null; PT = null; save(); Speech.pick(); if (['lesson', 'verbs'].includes(view)) view = 'home'; render(); },
 
  start(b){ startLesson(b.dataset.id); },
  say(b){ Speech.say(b.dataset.say); },
@@ -19,7 +19,7 @@ const act = {
  next(){ P.i = Math.min(P.i + 1, P.steps.length - 1); P.sel = null; P.inp = ''; P.tok = []; P.showText = false; P.m = {l:null, done:[], err:0, sh:null}; P.t = P.t || Date.now(); render(); },
  quit(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Lektion verlassen?</h3><p class="note">Bereits gelöste Übungen bleiben in deiner Statistik.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Weiterlernen</button><button class="btn sp" data-act="quitYes">Verlassen</button></div></div></div>`; render(); },
  quitYes(){ dialog = null; P = null; view = 'courses'; render(); },
- finish(){ P = null; view = 'home'; render(); },
+ finish(){ view = P && P.l.coach ? 'coach' : 'home'; P = null; render(); },
  pick(b){ P.sel = +b.dataset.i; render(true); },
  showText(){ P.showText = true; render(); },
  key(b){ const a = $('#ans') || $('#dans'); if (!a) return; const s = a.selectionStart ?? a.value.length, e = a.selectionEnd ?? s; a.value = a.value.slice(0, s) + b.dataset.k + a.value.slice(e); if (P) P.inp = a.value; if (D) D.inp = a.value; a.focus(); try { a.setSelectionRange(s + 1, s + 1); } catch (x) {} },
@@ -117,6 +117,10 @@ function speakables(){
     for (const c of t.context || []) set.add(c.text);
    }
   }
+  const X = EXTRA[lang] || {talk:[], listen:[], placement:[]};
+  for (const s of X.talk) for (const n of Object.values(s.nodes || {})) { set.add(n.text); for (const o of n.opts || []) set.add(o.text); }
+  for (const it of X.listen) for (const l of it.lines || []) set.add(l.text);
+  for (const it of X.placement) if (it.say) set.add(it.say);
   const L = VL_ALL[lang];
   if (L) {
    for (const t of L.TENSES) set.add(t[5]);
@@ -126,4 +130,4 @@ function speakables(){
  }
  return out;
 }
-window.LV_TEST = {ready:false, cur:() => P && /^task/.test(P.steps[P.i]) ? P.l.tasks[+P.steps[P.i].slice(4)] : null, step:() => P ? P.steps[P.i] : view, ids:lang => ((COURSE[lang] || {}).lessons || []).map(l => l.id), canon, CONJ, VB, check, DE_CONJ, VL_ALL, drillForm:() => { if (!D || !D.items[D.i]) return null; const L = VL(), it = D.items[D.i]; return L.CONJ(L.VB[it.v])[it.t][it.p]; }, speakables, COURSE, WORDS, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};
+window.LV_TEST = {ready:false, cur:() => P && /^task/.test(P.steps[P.i]) ? P.l.tasks[+P.steps[P.i].slice(4)] : null, step:() => P ? P.steps[P.i] : view, ids:lang => ((COURSE[lang] || {}).lessons || []).map(l => l.id), canon, CONJ, VB, check, DE_CONJ, VL_ALL, drillForm:() => { if (!D || !D.items[D.i]) return null; const L = VL(), it = D.items[D.i]; return L.CONJ(L.VB[it.v])[it.t][it.p]; }, speakables, COURSE, WORDS, extra:() => XT(), mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};

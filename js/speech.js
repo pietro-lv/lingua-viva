@@ -22,7 +22,7 @@ const Speech = {
    speechSynthesis.cancel();
    const u = new SpeechSynthesisUtterance(text);
    u.lang = this.voice ? this.voice.lang : LANGS[LANG()].tts; if (this.voice) u.voice = this.voice;
-   u.rate = S.settings.rate; if (onend) u.onend = onend;
+   u.rate = SPEED || S.settings.rate; if (onend) u.onend = onend;
    speechSynthesis.speak(u);
   } catch (e) { toast('Sprachausgabe nicht möglich.'); }
  }
@@ -44,7 +44,7 @@ const Rec = {
    const a = this.el; try { speechSynthesis.cancel(); } catch (e) {}
    a.pause(); a.onended = null; a.onerror = null;
    a.src = u; a.preservesPitch = true; a.webkitPreservesPitch = true;
-   a.playbackRate = {0.7:0.8, 0.85:1, 1:1.15}[S.settings.rate] || 1;
+   a.playbackRate = {0.7:0.8, 0.85:1, 1:1.15}[SPEED || S.settings.rate] || 1;
    let failed = false; const fail = () => { if (failed) return; failed = true; a.onended = null; fallback && fallback(); };
    a.onended = () => { a.onended = null; onend && onend(); };
    a.onerror = fail;

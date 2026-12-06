@@ -1,0 +1,119 @@
+/* ================= Aktionen ================= */
+const act = {
+ go(b){ view = b.dataset.v; if (view !== 'review') R = null; if (view !== 'verbs') D = null; dialog = null; render(); },
+ tense(b){ vb.t = b.dataset.t; render(true); },
+ selT(b){ const t = b.dataset.t, i = vb.sel.indexOf(t); if (i < 0) vb.sel.push(t); else vb.sel.splice(i, 1); render(true); },
+ only(b){ vb.only = b.dataset.o === '1'; render(true); },
+ drillStart(){ const pool = vb.only ? [VB[vb.v]] : VERBS, items = []; for (let k = 0; k < 10; k++) { const v = pool[Math.floor(Math.random() * pool.length)], t = vb.sel[Math.floor(Math.random() * vb.sel.length)]; items.push({v:v.i, t, p:t === 'impv' ? 1 + Math.floor(Math.random() * 4) : Math.floor(Math.random() * 5)}); } D = {items, i:0, res:[], inp:'', t:Date.now()}; view = 'verbs'; render(); },
+ dcheck(){ if (!D || D.res[D.i]) return; const it = D.items[D.i], form = CONJ(VB[it.v])[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, [form]); if (r.kind === 'empty') return; D.res[D.i] = r; Sound.forResult(r); D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
+ dnext(){ D.i++; D.inp = ''; render(); },
+ dquit(){ D = null; render(); },
+ lv(b){ lvSel = b.dataset.l; render(true); },
+ car(b){ const c = $('#car'); if (c) c.scrollBy({left:(+b.dataset.d) * c.clientWidth * 0.8, behavior:'smooth'}); },
+ soonUnit(){ toast('Diese Einheit ist in Vorbereitung. Die Lektionen für A1 entstehen in Block 0.5.'); },
+
+ start(b){ startLesson(b.dataset.id); },
+ say(b){ Speech.say(b.dataset.say); },
+ playDialog(){ const ls = P.l.dialog.map(d => d.es); let i = 0; const step = () => { if (i < ls.length) Speech.say(ls[i++], () => setTimeout(step, 350)); }; step(); },
+ next(){ P.i = Math.min(P.i + 1, P.steps.length - 1); P.sel = null; P.inp = ''; P.tok = []; P.showText = false; P.m = {l:null, done:[], err:0, sh:null}; P.t = P.t || Date.now(); render(); },
+ quit(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Lektion verlassen?</h3><p class="note">Bereits gelöste Übungen bleiben in deiner Statistik.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Weiterlernen</button><button class="btn sp" data-act="quitYes">Verlassen</button></div></div></div>`; render(); },
+ quitYes(){ dialog = null; P = null; view = 'courses'; render(); },
+ finish(){ P = null; view = 'home'; render(); },
+ pick(b){ P.sel = +b.dataset.i; render(true); },
+ showText(){ P.showText = true; render(); },
+ key(b){ const a = $('#ans') || $('#dans'); if (!a) return; const s = a.selectionStart ?? a.value.length, e = a.selectionEnd ?? s; a.value = a.value.slice(0, s) + b.dataset.k + a.value.slice(e); if (P) P.inp = a.value; if (D) D.inp = a.value; a.focus(); try { a.setSelectionRange(s + 1, s + 1); } catch (x) {} },
+ tok(b){ P.tok.push(+b.dataset.i); render(); },
+ untok(b){ P.tok.splice(+b.dataset.k, 1); render(); },
+ mL(b){ P.m.l = +b.dataset.i; render(); },
+ mR(b){
+  const t = P.l.tasks[+P.steps[P.i].slice(4)], i = +b.dataset.i, m = P.m;
+  if (m.l === null) return;
+  if (m.l === i) { m.done.push(i); m.l = null; if (m.done.length === t.pairs.length) record(t, {kind:'match', err:m.err}); else Sound.play('tick'); }
+  else { m.err++; m.l = null; Sound.play('bad'); b.classList.add('bad'); setTimeout(render, 450); return; }
+  render();
+ },
+ check(){
+  const t = P.l.tasks[+P.steps[P.i].slice(4)]; if (!t || P.res[t.id]) return;
+  let r;
+  if (t.type === 'mc' || t.type === 'listen' || t.type === 'pic') { if (P.sel === null) return; r = P.sel === t.a ? {kind:'ok'} : {kind:'wrong', a:t.type === 'pic' ? WORDS[t.opts[t.a]].es : t.opts[t.a]}; }
+  else if (t.type === 'order') r = check(P.tok.map(i => t.tokens[i]).join(' '), t.answers, t.wrongs);
+  else { const v = ($('#ans') || {}).value ?? P.inp; P.inp = v; r = t.type === 'gap' ? check(v, t.answers, t.wrongs) : check(v, t.answers, t.wrongs); if (r.kind === 'empty') return; r.input = v; }
+  if (t.type === 'order' && r.kind === 'typo') r = {kind:'wrong', a:t.answers[0]};
+  record(t, r); render();
+ },
+ reveal(){ R.show = true; render(); if (WORDS[R.q[R.i]]) Speech.say(WORDS[R.q[R.i]].es); },
+ grade(b){
+  const id = R.q[R.i], g = +b.dataset.g, lg = LG();
+  if (!R.free) { lg.cards[id] = SRS.next(lg.cards[id] || {}, g); if (g < 3) R.q.push(id); }
+  lg.answers.push({t:Date.now(), task:'review:' + id, kind:g < 3 ? 'wrong' : 'ok', tag:'wortschatz', words:[id]});
+  logDay(1, Date.now() - R.t); R.t = Date.now(); R.n++; R.i++; R.show = false; save(); render();
+ },
+ practiceAll(){ R = {q:Object.keys(LG().cards).filter(id => LG().cards[id].seen && WORDS[id]), i:0, show:false, free:true, t:Date.now(), n:0}; render(); },
+ endReview(){ R = null; view = 'practice'; render(); },
+ fav(b){ const f = LG().fav, id = b.dataset.id; if (f[id]) delete f[id]; else f[id] = true; save(); const l = $('#dlist'); if (l) l.innerHTML = dictList(); else render(); },
+ dictF(b){ dictF = b.dataset.f; render(); },
+ rate(b){ S.settings.rate = +b.dataset.r; save(); render(); },
+ goal(b){ S.settings.goal = +b.dataset.g; save(); render(); },
+ closeDlg(b, e){ if (e && e.target.closest('.card') && !e.target.closest('[data-act=closeDlg].btn')) return; dialog = null; render(); },
+ export(){
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung erstellen</h3><p class="note">Speichere die Datei in der Dateien-App oder in iCloud Drive. Im Prototyp-Fenster geht das Speichern als Datei nicht; kopiere dann den Text und lege ihn zum Beispiel in einer Notiz ab.</p><textarea id="bk" readonly>${esc(backupJSON())}</textarea><div class="row" style="margin-top:10px"><button class="btn sp" data-act="saveFile">Als Datei sichern</button><button class="btn sec sp" data-act="copy">Text kopieren</button></div><button class="btn sec wide" style="margin-top:10px" data-act="closeDlg">Schliessen</button></div></div>`;
+  render();
+ },
+ async copy(){ const t = $('#bk').value; try { await navigator.clipboard.writeText(t); S.meta.lastBackup = Date.now(); save(); toast('Sicherung kopiert. Bewahre den Text gut auf.'); } catch (e) { $('#bk').select(); toast('Kopieren wurde blockiert. Markiere den Text im Feld und kopiere ihn von Hand.'); } },
+ async saveFile(){
+  const t = $('#bk').value, name = 'linguaviva-sicherung-' + dayKey() + '.json';
+  try {
+   const file = new File([t], name, {type:'application/json'});
+   if (navigator.canShare && navigator.canShare({files:[file]})) { await navigator.share({files:[file], title:name}); }
+   else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; document.body.append(a); a.click(); a.remove(); }
+   S.meta.lastBackup = Date.now(); save(); toast('Sicherung erstellt: ' + name);
+  } catch (e) { if (e && e.name === 'AbortError') return; toast('Speichern als Datei ist hier nicht möglich. Nutze «Text kopieren».'); }
+ },
+ importShow(){
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung einlesen</h3><p class="note">Wähle eine Sicherungsdatei oder füge den kopierten Text ein. Vor dem Ersetzen zeigt die App, was die Sicherung enthält.</p><input type="file" id="bkf" accept=".json,application/json,text/plain" style="margin-bottom:10px"><textarea id="bkt" placeholder="Oder Text hier einfügen"></textarea><div class="row" style="margin-top:10px"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importCheck">Prüfen</button></div></div></div>`;
+  render();
+ },
+ async importCheck(){
+  const f = $('#bkf').files && $('#bkf').files[0], txt = f ? await f.text() : $('#bkt').value;
+  const v = validate(txt);
+  if (v.err) { toast(v.err); return; }
+  act._pending = v;
+  const es = v.data.langs.es, n = Object.values(es.cards).filter(c => c.seen).length, ls = Object.keys(es.lessons).length;
+  const older = v.created && S.meta.saved && v.created < S.meta.saved;
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung gefunden</h3><p>Erstellt: ${fmtDate(v.created)}<br>Spanisch: ${ls} Lektionen, ${n} Wörter geübt</p>${older ? '<p class="fb warn" style="margin-top:0">Diese Sicherung ist älter als dein aktueller Stand. Neuere Fortschritte gehen verloren.</p>' : ''}<p class="note">Dein aktueller Stand wird vorher intern gesichert.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importYes">Ersetzen</button></div></div></div>`;
+  render();
+ },
+ async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
+ swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
+ sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
+ voiceMode(b){ S.settings.voiceMode = b.dataset.o; save(); render(true); },
+ photos(b){ S.settings.photos = b.dataset.o === '1'; save(); render(true); },
+ soundTest(){ const on = S.settings.sound; S.settings.sound = true; Sound.play('ok'); setTimeout(() => { Sound.play('bad'); S.settings.sound = on; }, 650); },
+ resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },
+ async resetYes(){ await Store.set('pre-reset', S); S = fresh(); dialog = null; R = null; save(); view = 'home'; render(); }
+};
+document.addEventListener('click', e => {
+ const b = e.target.closest('[data-act]'); if (!b) return;
+ const a = b.dataset.act;
+ if (a === 'closeDlg') { if (b.classList.contains('dlg') && e.target !== b) return; dialog = null; render(); return; }
+ if (act[a]) { e.preventDefault(); act[a](b); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voice = e.target.value; save(); Speech.pick(); Speech.tts('Hola, ¿cómo estás? Mucho gusto.'); render(true); } });
+document.addEventListener('input', e => { if (e.target.id === 'dq') { dictQ = e.target.value; const l = $('#dlist'); if (l) l.innerHTML = dictList(); } });
+
+/* Alle Texte, die die App vorlesen kann (für die Erzeugung der Tonaufnahmen mit tools/make_audio.py). */
+function speakables(){
+ const es = new Set(['Hola, ¿cómo estás? Mucho gusto.']);
+ for (const l of COURSE.es.lessons) {
+  for (const d of l.dialog || []) es.add(d.es);
+  for (const w of l.words || []) { es.add(w.es); es.add(w.ex); }
+  for (const t of l.tasks || []) { if (t.say) es.add(t.say); if (t.type === 'translate' && t.toDe && t.de) es.add(t.de); }
+ }
+ for (const t of TENSES) es.add(t[5]);
+ for (const v of VERBS) {
+  es.add(v.i); const r = CONJ(v);
+  for (const t of TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && es.add(x)); }
+ }
+ return {es:[...es].filter(Boolean)};
+}
+window.LV_TEST = {CONJ, VB, check, DE_CONJ, speakables, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};

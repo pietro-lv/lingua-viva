@@ -1,4 +1,4 @@
-const fs=require('fs');eval(fs.readFileSync(__dirname+'/../src/verbs.js','utf8')+';globalThis.CONJ=CONJ;globalThis.VB=VB;');
+const fs=require('fs');eval(fs.readFileSync(__dirname+'/../js/verbs.js','utf8')+';globalThis.CONJ=CONJ;globalThis.VB=VB;');
 const exp={
  tener:{pres:'tengo tienes tiene tenemos tienen',ind:'tuve tuviste tuvo tuvimos tuvieron',fut:'tendré tendrás tendrá tendremos tendrán',subj:'tenga tengas tenga tengamos tengan',subjimp:'tuviera tuvieras tuviera tuviéramos tuvieran',impv:'_ ten tenga tengamos tengan'},
  pedir:{pres:'pido pides pide pedimos piden',ind:'pedí pediste pidió pedimos pidieron',subj:'pida pidas pida pidamos pidan',subjimp:'pidiera pidieras pidiera pidiéramos pidieran',ger:'pidiendo'},

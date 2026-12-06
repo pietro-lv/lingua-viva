@@ -70,27 +70,3 @@ const UNIT_ICON = (() => {
  };
  return k => `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${I[k] || ''}</svg>`;
 })();
-const UNITS = [
- {lv:'A1',n:1,es:'Saludos',de:'Begrüssen und verabschieden',ic:'hola',c:'#e2a93b',lesson:'es-a1-01'},
- {lv:'A1',n:2,es:'Presentarse',de:'Sich vorstellen',ic:'badge',c:'#9bbf5c'},
- {lv:'A1',n:3,es:'Números',de:'Zahlen und Alter',ic:'numbers',c:'#d0583a'},
- {lv:'A1',n:4,es:'La familia',de:'Familie',ic:'house',c:'#8bbfd3'},
- {lv:'A1',n:5,es:'La hora',de:'Uhrzeit und Wochentage',ic:'clock',c:'#6b98cf'},
- {lv:'A1',n:6,es:'El día',de:'Alltag',ic:'mug',c:'#58ad75'},
- {lv:'A1',n:7,es:'El tiempo libre',de:'Gewohnheiten und Freizeit',ic:'ball',c:'#b9594f'},
- {lv:'A1',n:8,es:'Comer y beber',de:'Essen und Trinken',ic:'avocado',c:'#d4b268'},
- {lv:'A1',n:9,es:'De compras',de:'Einkaufen',ic:'bag',c:'#c46aa0'},
- {lv:'A1',n:10,es:'En el restaurante',de:'Im Restaurant, Abschluss A1',ic:'plate',c:'#5e8fbd'},
- {lv:'A2',n:11,es:'De viaje',de:'Reisen und Ferien',ic:'suitcase',c:'#4a95b3'},
- {lv:'A2',n:12,es:'El hotel',de:'Hotel und Unterkunft',ic:'key',c:'#a0b86e'},
- {lv:'A2',n:13,es:'El aeropuerto',de:'Flughafen und Verkehrsmittel',ic:'plane',c:'#6c6aa0'},
- {lv:'A2',n:14,es:'El trabajo',de:'Beruf und Arbeitsplatz',ic:'brief',c:'#7fc1ad'},
- {lv:'A2',n:15,es:'La salud',de:'Gesundheit und Körper',ic:'heart',c:'#bf5a62'},
- {lv:'A2',n:16,es:'En el médico',de:'Arztbesuche',ic:'plaster',c:'#9b8bd0'},
- {lv:'B1',n:17,es:'Pasatiempos',de:'Freizeit und Interessen',ic:'ball',c:'#e0a36d'},
- {lv:'B1',n:18,es:'Emociones',de:'Gefühle und Gedanken',ic:'smile',c:'#a983c9'},
- {lv:'B1',n:19,es:'Por teléfono',de:'Telefonieren',ic:'phone',c:'#5d9d84'},
- {lv:'B1',n:20,es:'Relaciones',de:'Gespräche und Beziehungen',ic:'chat',c:'#c8735a'},
- {lv:'B2',n:21,es:'Emergencias',de:'Notfälle und Hilfe',ic:'buoy',c:'#4f7fb0'},
- {lv:'B2',n:22,es:'Cultura',de:'Kultur und Redewendungen',ic:'guitar',c:'#b49a52'}
-];

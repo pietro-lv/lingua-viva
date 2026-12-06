@@ -1,0 +1,137 @@
+[
+ {
+  "id": "intro",
+  "motiv": "Calle Madero in Ciudad de México am frühen Morgen",
+  "file": "File:Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Calle_peatonal_Francisco_I._Madero_de_la_Ciudad_de_M%C3%A9xico_al_amanecer_06.jpg",
+  "artist": "Isaacvp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
+   2.0,
+   0.5,
+   0.55
+  ]
+ },
+ {
+  "id": "es-hola",
+  "motiv": "Ein Mann winkt zur Begrüssung",
+  "file": "File:Een zwaaiende man (non-verbale groet).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Een_zwaaiende_man_(non-verbale_groet).jpg",
+  "artist": "Industrees",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Een zwaaiende man (non-verbale groet).jpg",
+   1.3333,
+   0.5,
+   0.35
+  ]
+ },
+ {
+  "id": "es-buenos-dias",
+  "motiv": "Sonnenaufgang über Ciudad de México",
+  "file": "File:Amanecer. Ciudad de México - 14044017723.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amanecer._Ciudad_de_M%C3%A9xico_-_14044017723.jpg",
+  "artist": "CliNKer *",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Amanecer. Ciudad de México - 14044017723.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "es-buenas-tardes",
+  "motiv": "Sonniger Nachmittag in Guanajuato, Mexiko",
+  "file": "File:View Of Guanajuato From The Street (16536560374).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_Of_Guanajuato_From_The_Street_(16536560374).jpg",
+  "artist": "Bud Ellison from McMinnville, Oregon, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "View Of Guanajuato From The Street (16536560374).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "es-buenas-noches",
+  "motiv": "Paseo de la Reforma in Ciudad de México bei Nacht",
+  "file": "File:Reforma noche.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reforma_noche.jpg",
+  "artist": "victor_kappa",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Reforma noche.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "es-bien-gracias",
+  "motiv": "Daumen hoch",
+  "file": "File:Hitchhiker's thumb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hitchhiker%27s_thumb.jpg",
+  "artist": "Alexis Lours",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Hitchhiker's thumb.jpg",
+   1.3333,
+   0.5,
+   0.15
+  ]
+ },
+ {
+  "id": "es-mucho-gusto",
+  "motiv": "Händedruck",
+  "file": "File:Hermandad - friendship.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
+  "artist": "Rufino",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Hermandad - friendship.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "es-hasta-luego",
+  "motiv": "Bodenpersonal winkt einem abfliegenden Flugzeug nach",
+  "file": "File:Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Airport_ground_crew_waving_goodbye_at_flight_May_2025.jpg",
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
+   1.3333,
+   0.55,
+   0.7
+  ]
+ },
+ {
+  "id": "es-adios",
+  "motiv": "Abschied von einem auslaufenden Segelschiff",
+  "file": "File:Waving sail-out parade Tall Ships Aarhus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Waving_sail-out_parade_Tall_Ships_Aarhus.jpg",
+  "artist": "Ciara Ní Riain",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Waving sail-out parade Tall Ships Aarhus.jpg",
+   1.3333,
+   1.0,
+   0.5
+  ]
+ }
+]

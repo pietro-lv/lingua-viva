@@ -209,10 +209,10 @@ const PIC = (() => {
 })();
 
 /* ================= Fotos (Wikimedia Commons, lokal gespeichert) =================
-   Die Liste zwischen PHOTOS-BEGIN und PHOTOS-END schreibt tools/fetch_photos.py. Nicht von Hand ändern.
-   Die App lädt die Fotos nur aus assets/photos/ (im Service Worker gespeichert), nie von Wikimedia. */
-const PHOTOS = /*PHOTOS-BEGIN*/[]/*PHOTOS-END*/;
-const PHOTO = Object.fromEntries(PHOTOS.map(p => [p.id, p]));
+   Liste und Bildnachweis: assets/photos/credits.json, erzeugt mit tools/fetch_photos.py (Auswahl in tools/photo_picks.json).
+   Die App lädt die Fotos nur von der eigenen Adresse (Offline-Speicher), nie von Wikimedia. */
+let PHOTOS = [], PHOTO = {};
+async function loadPhotos(){ try { const r = await fetch('assets/photos/credits.json'); if (r.ok) { PHOTOS = await r.json(); PHOTO = Object.fromEntries(PHOTOS.map(p => [p.id, p])); } } catch (e) {} }
 /* Foto, wenn vorhanden und eingeschaltet, sonst die eigene Zeichnung. alt bleibt leer, damit das Bild in Übungen die Lösung nicht verrät. */
 const PICTURE = id => PHOTO[id] && S.settings.photos !== false ? `<img src="assets/photos/${id}.webp" alt="" decoding="async">` : PIC(id);
 
@@ -576,7 +576,7 @@ const Store = {
 /* ================= Fortschritt (progress) ================= */
 const SCHEMA = 1, APP = '0.2.5';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
-const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
+const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true, voiceMode:'rec'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
  if (!s || typeof s !== 'object' || typeof s.schema !== 'number') return null;
  if (s.schema > SCHEMA) throw new Error('newer');
@@ -652,6 +652,10 @@ const Speech = {
   } catch (e) {}
  },
  say(text, onend){
+  if (S.settings.voiceMode !== 'tts' && Rec.play('es', text, onend, () => this.tts(text, onend))) return;
+  this.tts(text, onend);
+ },
+ tts(text, onend){
   if (!this.ok) { toast('Sprachausgabe ist auf diesem Gerät nicht verfügbar.'); return; }
   try {
    speechSynthesis.cancel();
@@ -663,6 +667,58 @@ const Speech = {
  }
 };
 if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => { Speech.pick(); if (view === 'more') render(true); }; } catch (e) {} }
+
+/* ================= Tonaufnahmen (vorgefertigt, männliche Stimme, offline) =================
+   Index pro Sprache: assets/audio/<lang>/index.json (Text → Datei), erzeugt mit tools/make_audio.py.
+   Ein einziges Audio-Element für alle Aufnahmen, damit iOS auch Folgen (Dialog) ohne erneutes Antippen abspielt. */
+const Rec = {
+ idx:{}, el:null,
+ async load(lang){ try { const r = await fetch(`assets/audio/${lang}/index.json`); if (r.ok) this.idx[lang] = (await r.json()).files || {}; } catch (e) {} },
+ url(lang, text){ const f = this.idx[lang] && this.idx[lang][text]; return f ? `assets/audio/${lang}/${f}` : null; },
+ has(lang, text){ return !!this.url(lang, text); },
+ play(lang, text, onend, fallback){
+  const u = this.url(lang, text); if (!u) return false;
+  try {
+   if (!this.el) this.el = new Audio();
+   const a = this.el; try { speechSynthesis.cancel(); } catch (e) {}
+   a.pause(); a.onended = null; a.onerror = null;
+   a.src = u; a.preservesPitch = true; a.webkitPreservesPitch = true;
+   a.playbackRate = {0.7:0.8, 0.85:1, 1:1.15}[S.settings.rate] || 1;
+   let failed = false; const fail = () => { if (failed) return; failed = true; a.onended = null; fallback && fallback(); };
+   a.onended = () => { a.onended = null; onend && onend(); };
+   a.onerror = fail;
+   const p = a.play(); if (p && p.catch) p.catch(fail);
+   return true;
+  } catch (e) { return false; }
+ }
+};
+
+/* ================= Offline-Medien (Fotos und Tonaufnahmen) =================
+   Eigener, dauerhafter Speicher «lv-media», der bei App-Updates erhalten bleibt (der Service Worker löscht ihn nicht).
+   Nach dem Start lädt die App fehlende Dateien im Hintergrund nach, damit alles im Flugmodus da ist. */
+const Media = {
+ CACHE:'lv-media', total:0, done:0, running:false, err:0,
+ list(){
+  const l = PHOTOS.map(p => `assets/photos/${p.id}.webp`);
+  for (const [lang, m] of Object.entries(Rec.idx)) for (const f of new Set(Object.values(m))) l.push(`assets/audio/${lang}/${f}`);
+  return l;
+ },
+ async sync(){
+  if (this.running || !('caches' in window) || !navigator.onLine) return;
+  this.running = true; this.err = 0;
+  try {
+   const c = await caches.open(this.CACHE), all = this.list(), have = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/assets\//, 'assets/')));
+   const miss = all.filter(u => !have.has(u)); this.total = all.length; this.done = all.length - miss.length; this.upd();
+   for (let i = 0; i < miss.length; i += 6) {
+    await Promise.all(miss.slice(i, i + 6).map(async u => { try { const r = await fetch(u, {cache:'no-cache'}); if (r.ok) { await c.put(u, r); this.done++; } else this.err++; } catch (e) { this.err++; } }));
+    this.upd();
+   }
+  } catch (e) {}
+  this.running = false; this.upd();
+ },
+ upd(){ const el = document.getElementById('mediastat'); if (el) el.textContent = this.status(); },
+ status(){ return !this.total ? 'Noch nicht geprüft.' : this.done >= this.total ? `Alle ${this.total} Dateien (Fotos und Tonaufnahmen) sind offline verfügbar.` : `${this.done} von ${this.total} Dateien offline verfügbar${this.running ? ', lade …' : this.err ? '. Einige konnten nicht geladen werden, bitte später mit Internet erneut öffnen.' : '.'}`; }
+};
 
 const vq = v => /premium/i.test(v.voiceURI) ? 'Premium' : /enhanced/i.test(v.voiceURI) ? 'erweitert' : /compact/i.test(v.voiceURI) ? 'einfach' : 'Standard';
 
@@ -852,6 +908,8 @@ function more(){
  const v = Speech.voice;
  return `<h1>Einstellungen</h1>
  <div class="card"><h3>Sprachausgabe</h3>
+  <div class="seg" style="margin-bottom:12px">${[['rec','Aufnahmen (männlich)'],['tts','iOS-Stimme']].map(([o, t]) => `<button data-act="voiceMode" data-o="${o}" aria-pressed="${(S.settings.voiceMode || 'rec') === o}">${t}</button>`).join('')}</div>
+  <p class="note">Aufnahmen: vorgefertigt mit einer männlichen, lateinamerikanisch sprechenden Stimme (Kokoro «Alex», freie Lizenz), in der App gespeichert. Wo keine Aufnahme vorhanden ist, liest die iOS-Stimme vor. <span id="mediastat">${esc(Media.status())}</span></p>
   ${Speech.ok ? ((Speech.list || []).length ? `<label class="note" for="vvoice">Stimme</label><select id="vvoice" class="search" aria-label="Stimme wählen"><option value="">Automatisch${v && !S.settings.voice ? ' (' + esc(v.name) + ')' : ''}</option>${Speech.list.map(x => `<option value="${esc(x.voiceURI)}" ${S.settings.voice === x.voiceURI ? 'selected' : ''}>${esc(x.name)} · ${esc(x.lang)} · ${esc(vq(x))}</option>`).join('')}</select>` : '<p class="note">Keine spanische Stimme gefunden.</p>') : '<p class="note">Dieses Gerät bietet keine Sprachausgabe.</p>'}
   <div class="seg" style="margin-bottom:12px">${[[0.7,'Langsam'],[0.85,'Normal'],[1,'Schnell']].map(([r, t]) => `<button data-act="rate" data-r="${r}" aria-pressed="${S.settings.rate === r}">${t}</button>`).join('')}</div>
   <button class="btn sec" data-act="say" data-say="Hola, ¿cómo estás? Mucho gusto.">Stimme testen</button>
@@ -1051,6 +1109,7 @@ const act = {
  async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
  swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
  sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
+ voiceMode(b){ S.settings.voiceMode = b.dataset.o; save(); render(true); },
  photos(b){ S.settings.photos = b.dataset.o === '1'; save(); render(true); },
  soundTest(){ const on = S.settings.sound; S.settings.sound = true; Sound.play('ok'); setTimeout(() => { Sound.play('bad'); S.settings.sound = on; }, 650); },
  resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },
@@ -1062,17 +1121,35 @@ document.addEventListener('click', e => {
  if (a === 'closeDlg') { if (b.classList.contains('dlg') && e.target !== b) return; dialog = null; render(); return; }
  if (act[a]) { e.preventDefault(); act[a](b); }
 });
-document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voice = e.target.value; save(); Speech.pick(); Speech.say('Hola, ¿cómo estás? Mucho gusto.'); render(true); } });
+document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voice = e.target.value; save(); Speech.pick(); Speech.tts('Hola, ¿cómo estás? Mucho gusto.'); render(true); } });
 document.addEventListener('input', e => { if (e.target.id === 'dq') { dictQ = e.target.value; const l = $('#dlist'); if (l) l.innerHTML = dictList(); } });
 
-window.LV_TEST = {CONJ, VB, check, DE_CONJ};
+/* Alle Texte, die die App vorlesen kann (für die Erzeugung der Tonaufnahmen mit tools/make_audio.py). */
+function speakables(){
+ const es = new Set(['Hola, ¿cómo estás? Mucho gusto.']);
+ for (const l of COURSE.es.lessons) {
+  for (const d of l.dialog || []) es.add(d.es);
+  for (const w of l.words || []) { es.add(w.es); es.add(w.ex); }
+  for (const t of l.tasks || []) { if (t.say) es.add(t.say); if (t.type === 'translate' && t.toDe && t.de) es.add(t.de); }
+ }
+ for (const t of TENSES) es.add(t[5]);
+ for (const v of VERBS) {
+  es.add(v.i); const r = CONJ(v);
+  for (const t of TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && es.add(x)); }
+ }
+ return {es:[...es].filter(Boolean)};
+}
+window.LV_TEST = {CONJ, VB, check, DE_CONJ, speakables, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};
 /* ================= Start ================= */
 (async () => {
  await Store.open();
  try { const s = migrate(await Store.get('state')); if (s) S = s; } catch (e) { toast('Gespeicherter Lernstand stammt aus einer neueren Version und wurde nicht geladen.'); }
  try { if (navigator.storage && navigator.storage.persist) { const p = await navigator.storage.persisted() || await navigator.storage.persist(); persisted = p ? 'gewährt' : 'nicht gewährt'; } } catch (e) {}
  try { if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) && window.top === window.self) navigator.serviceWorker.register('sw.js').then(reg => { const ask = w => { dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Neue Version bereit</h3><p class="note">Dein Lernstand bleibt erhalten.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Später</button><button class="btn sp" data-act="swUpdate">Jetzt aktualisieren</button></div></div></div>`; act._sw = w; render(true); }; if (reg.waiting && navigator.serviceWorker.controller) ask(reg.waiting); reg.addEventListener('updatefound', () => { const w = reg.installing; w && w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) ask(w); }); }); }).catch(() => {}); let reloaded = false; const hadCtl = !!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadCtl && !reloaded) { reloaded = true; location.reload(); } }); } catch (e) {}
+ await Promise.all([Rec.load('es'), loadPhotos()]);
  render();
+ setTimeout(() => Media.sync(), 2500);
+ window.addEventListener('online', () => Media.sync());
 })();
 }
 </script>

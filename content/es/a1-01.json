@@ -1,0 +1,521 @@
+{
+ "id": "es-a1-01",
+ "lang": "es",
+ "level": "A1",
+ "nr": 1,
+ "title": "Saludos",
+ "de": "Begrüssen und verabschieden",
+ "minutes": 14,
+ "can": [
+  "Kann jemanden mit einfachen Wendungen begrüssen und sich verabschieden.",
+  "Kann fragen, wie es jemandem geht, und auf diese Frage einfach antworten.",
+  "Kann zwischen vertrauter (tú) und höflicher Anrede (usted) unterscheiden."
+ ],
+ "goal": "Du kannst Leute begrüssen, fragen, wie es ihnen geht, und dich verabschieden. Du weisst, wann du «tú» und wann «usted» sagst.",
+ "intro": "Ana trifft Pietro an einem Morgen in Ciudad de México. Sie kennen sich noch nicht.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "¡Hola! Buenos días.",
+   "de": "Hallo! Guten Morgen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenos días. Soy Pietro. ¿Y tú?",
+   "de": "Guten Morgen. Ich bin Pietro. Und du?"
+  },
+  {
+   "who": "Ana",
+   "text": "Soy Ana. Mucho gusto.",
+   "de": "Ich bin Ana. Freut mich."
+  },
+  {
+   "who": "Pietro",
+   "text": "Mucho gusto. ¿Cómo estás?",
+   "de": "Freut mich. Wie geht es dir?"
+  },
+  {
+   "who": "Ana",
+   "text": "Bien, gracias. ¿Y tú?",
+   "de": "Gut, danke. Und dir?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Muy bien. ¡Hasta luego!",
+   "de": "Sehr gut. Bis später!"
+  },
+  {
+   "who": "Ana",
+   "text": "¡Adiós!",
+   "de": "Tschüss!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-hola",
+   "text": "hola",
+   "de": "hallo",
+   "type": "Gruss",
+   "note": "Das h ist stumm: gesprochen «ola».",
+   "ex": "¡Hola, Ana!",
+   "exde": "Hallo, Ana!",
+   "pic": "es-hola",
+   "emoji": "👋",
+   "photo": "es-hola"
+  },
+  {
+   "id": "es-buenos-dias",
+   "text": "buenos días",
+   "de": "guten Morgen, guten Tag",
+   "type": "Wendung",
+   "note": "Bis etwa Mittag. «días» mit Akzent auf dem i.",
+   "ex": "Buenos días, señora.",
+   "exde": "Guten Morgen, Frau …",
+   "pic": "es-buenos-dias",
+   "emoji": "🌅",
+   "photo": "es-buenos-dias"
+  },
+  {
+   "id": "es-buenas-tardes",
+   "text": "buenas tardes",
+   "de": "guten Tag (am Nachmittag)",
+   "type": "Wendung",
+   "note": "Vom Mittag bis zum Eindunkeln.",
+   "ex": "Buenas tardes, Pietro.",
+   "exde": "Guten Tag, Pietro.",
+   "pic": "es-buenas-tardes",
+   "emoji": "☀️",
+   "photo": "es-buenas-tardes"
+  },
+  {
+   "id": "es-buenas-noches",
+   "text": "buenas noches",
+   "de": "guten Abend, gute Nacht",
+   "type": "Wendung",
+   "note": "Zur Begrüssung am Abend und zum Abschied vor dem Schlafen.",
+   "ex": "Buenas noches, Ana.",
+   "exde": "Guten Abend, Ana.",
+   "pic": "es-buenas-noches",
+   "emoji": "🌙",
+   "photo": "es-buenas-noches"
+  },
+  {
+   "id": "es-como-estas",
+   "text": "¿Cómo estás?",
+   "de": "Wie geht es dir?",
+   "type": "Frage",
+   "note": "Für Freunde und Familie (tú). Fragezeichen auch am Anfang, umgedreht: ¿",
+   "ex": "Hola, Ana. ¿Cómo estás?",
+   "exde": "Hallo, Ana. Wie geht es dir?",
+   "pic": "es-como-estas",
+   "emoji": "🙂"
+  },
+  {
+   "id": "es-como-esta-usted",
+   "text": "¿Cómo está usted?",
+   "de": "Wie geht es Ihnen?",
+   "type": "Frage",
+   "note": "Höflich (usted), ohne s am Ende von «está».",
+   "ex": "Buenos días, señor. ¿Cómo está usted?",
+   "exde": "Guten Morgen, Herr … Wie geht es Ihnen?",
+   "pic": "es-como-esta-usted",
+   "emoji": "🎩"
+  },
+  {
+   "id": "es-bien-gracias",
+   "text": "bien, gracias",
+   "de": "gut, danke",
+   "type": "Wendung",
+   "note": "In Lateinamerika klingt «gracias» wie «grasias», mit einem scharfen s.",
+   "ex": "Bien, gracias. ¿Y tú?",
+   "exde": "Gut, danke. Und dir?",
+   "pic": "es-bien-gracias",
+   "emoji": "👍",
+   "photo": "es-bien-gracias"
+  },
+  {
+   "id": "es-y-tu",
+   "text": "¿Y tú?",
+   "de": "Und du? Und dir?",
+   "type": "Frage",
+   "note": "«tú» mit Akzent heisst «du». Ohne Akzent heisst «tu» «dein».",
+   "ex": "Soy Ana. ¿Y tú?",
+   "exde": "Ich bin Ana. Und du?",
+   "pic": "es-y-tu",
+   "emoji": "🫵"
+  },
+  {
+   "id": "es-mucho-gusto",
+   "text": "mucho gusto",
+   "de": "freut mich",
+   "type": "Wendung",
+   "note": "Beim Kennenlernen. Antwort: ebenfalls «mucho gusto».",
+   "ex": "Soy Pietro. Mucho gusto.",
+   "exde": "Ich bin Pietro. Freut mich.",
+   "pic": "es-mucho-gusto",
+   "emoji": "🤝",
+   "photo": "es-mucho-gusto"
+  },
+  {
+   "id": "es-hasta-luego",
+   "text": "hasta luego",
+   "de": "bis später, tschüss",
+   "type": "Wendung",
+   "note": "Sehr häufig, auch wenn man sich nicht am selben Tag wiedersieht.",
+   "ex": "¡Hasta luego, Ana!",
+   "exde": "Tschüss, Ana!",
+   "pic": "es-hasta-luego",
+   "emoji": "🙋",
+   "photo": "es-hasta-luego"
+  },
+  {
+   "id": "es-adios",
+   "text": "adiós",
+   "de": "auf Wiedersehen, tschüss",
+   "type": "Gruss",
+   "note": "Akzent auf dem o. In Lateinamerika hört man auch oft «chao».",
+   "ex": "¡Adiós, Pietro!",
+   "exde": "Tschüss, Pietro!",
+   "pic": "es-adios",
+   "emoji": "👋",
+   "photo": "es-adios"
+  }
+ ],
+ "grammar": "<h2>tú oder usted</h2>\n<p>Im Spanischen gibt es wie im Deutschen ein «du» und ein «Sie».</p>\n<table><tr><td><b>tú</b></td><td>du: Freunde, Familie, Kinder, Gleichaltrige in lockerer Runde</td></tr><tr><td><b>usted</b></td><td>Sie: Fremde, ältere Menschen, Kundschaft, Arbeit</td></tr></table>\n<p>Die Verbform ändert sich mit: <b>¿Cómo estás?</b> (du) und <b>¿Cómo está usted?</b> (Sie). Bei usted fällt das s am Ende weg. In Lateinamerika sagt man in der Mehrzahl immer <b>ustedes</b>, auch unter Freunden.</p>\n<h2>soy und eres</h2>\n<p>Mit <b>soy</b> sagst du, wer du bist: <b>Soy Pietro.</b> Mit <b>eres</b> fragst oder sagst du, wer jemand ist: <b>¿Eres Ana?</b> (Bist du Ana?) Das «ich» (yo) und «du» (tú) lässt man meist weg, weil die Verbform schon zeigt, wer gemeint ist.</p>\n<table><tr><td><b>(yo) soy</b></td><td>ich bin</td></tr><tr><td><b>(tú) eres</b></td><td>du bist</td></tr></table>\n<h2>Frage- und Ausrufezeichen</h2>\n<p>Spanisch setzt sie auch am Anfang, umgedreht: <b>¿Cómo estás?</b> und <b>¡Hola!</b> In den Übungen musst du sie nicht tippen.</p>",
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-buenas-noches"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "Buenas noches",
+   "opts": [
+    "es-buenos-dias",
+    "es-buenas-tardes",
+    "es-buenas-noches",
+    "es-mucho-gusto"
+   ],
+   "a": 2,
+   "explain": "«buenas noches» sagt man am Abend und in der Nacht."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-hola"
+   ],
+   "q": "Was heisst «hola»?",
+   "opts": [
+    "hallo",
+    "danke",
+    "tschüss",
+    "bitte"
+   ],
+   "a": 0,
+   "explain": "«hola» ist die übliche Begrüssung, zu jeder Tageszeit."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-buenos-dias",
+    "es-hasta-luego",
+    "es-mucho-gusto",
+    "es-buenas-noches",
+    "es-adios"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "buenos días",
+     "guten Morgen"
+    ],
+    [
+     "hasta luego",
+     "bis später"
+    ],
+    [
+     "mucho gusto",
+     "freut mich"
+    ],
+    [
+     "buenas noches",
+     "gute Nacht"
+    ],
+    [
+     "adiós",
+     "auf Wiedersehen"
+    ]
+   ],
+   "explain": "buenos días (Morgen), hasta luego (bis später), mucho gusto (freut mich), buenas noches (Abend, Nacht), adiós (auf Wiedersehen)."
+  },
+  {
+   "id": "p3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-mucho-gusto"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "Mucho gusto",
+   "opts": [
+    "es-hola",
+    "es-mucho-gusto",
+    "es-y-tu",
+    "es-hasta-luego"
+   ],
+   "a": 1,
+   "explain": "«mucho gusto» sagt man beim Kennenlernen, oft mit einem Händedruck."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "tu-usted",
+   "words": [
+    "es-como-esta-usted"
+   ],
+   "q": "Du triffst deine ältere Nachbarin, Señora López. Was fragst du?",
+   "opts": [
+    "¿Cómo estás?",
+    "¿Cómo está usted?"
+   ],
+   "a": 1,
+   "explain": "Bei älteren oder fremden Menschen sagst du «usted». Darum «¿Cómo está usted?», ohne s.",
+   "optsDe": [
+    "Wie geht es dir?",
+    "Wie geht es Ihnen?"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "wortschatz",
+   "words": [
+    "es-buenas-tardes"
+   ],
+   "q": "Es ist 15 Uhr. Ergänze:",
+   "before": "Buenas",
+   "after": ", señor.",
+   "de": "Guten Tag, mein Herr.",
+   "answers": [
+    "tardes"
+   ],
+   "wrongs": {
+    "dias": "«buenos días» sagt man bis etwa Mittag. Am Nachmittag: «buenas tardes».",
+    "días": "«buenos días» sagt man bis etwa Mittag. Am Nachmittag: «buenas tardes».",
+    "noches": "«buenas noches» sagt man am Abend. Am Nachmittag: «buenas tardes»."
+   },
+   "explain": "Am Nachmittag grüsst man mit «buenas tardes»."
+  },
+  {
+   "id": "t5",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-y-tu"
+   ],
+   "q": "Bilde den Satz: «Ich bin Pietro. Und du?»",
+   "tokens": [
+    "Soy",
+    "Pietro.",
+    "¿Y",
+    "tú?",
+    "eres"
+   ],
+   "answers": [
+    "Soy Pietro. ¿Y tú?"
+   ],
+   "explain": "«soy» heisst «ich bin». «eres» heisst «du bist» und passt hier nicht.",
+   "de": "Ich bin Pietro. Und du?"
+  },
+  {
+   "id": "t6",
+   "type": "translate",
+   "tag": "tu-usted",
+   "words": [
+    "es-como-estas"
+   ],
+   "q": "Übersetze (zu einem Freund):",
+   "de": "Wie geht es dir?",
+   "answers": [
+    "¿Cómo estás?",
+    "¿Qué tal?"
+   ],
+   "wrongs": {
+    "como esta usted": "Das ist die höfliche Form. Zu einem Freund sagst du «¿Cómo estás?».",
+    "como esta": "Das ist die höfliche Form. Zu einem Freund sagst du «¿Cómo estás?»."
+   },
+   "explain": "Zu Freunden sagst du «¿Cómo estás?», mit s am Ende."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "tu-usted",
+   "words": [
+    "es-como-esta-usted"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "¿Cómo está usted?",
+   "opts": [
+    "es-como-estas",
+    "es-bien-gracias",
+    "es-como-esta-usted",
+    "es-adios"
+   ],
+   "a": 2,
+   "explain": "«¿Cómo está usted?» ist die höfliche Frage, zum Beispiel an eine ältere Person."
+  },
+  {
+   "id": "t12",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-bien-gracias",
+    "es-y-tu"
+   ],
+   "q": "Ana fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "Hola, Pietro. ¿Cómo estás?",
+     "de": "Hallo, Pietro. Wie geht es dir?"
+    }
+   ],
+   "opts": [
+    "Bien, gracias. ¿Y tú?",
+    "Mucho gusto, señora.",
+    "Buenas noches. ¡Adiós!"
+   ],
+   "optsDe": [
+    "Gut, danke. Und dir?",
+    "Freut mich, Frau …",
+    "Gute Nacht. Tschüss!"
+   ],
+   "a": 0,
+   "explain": "Auf «¿Cómo estás?» antwortest du zum Beispiel «Bien, gracias» und fragst zurück: «¿Y tú?»."
+  },
+  {
+   "id": "t7",
+   "type": "listen",
+   "tag": "wortschatz",
+   "words": [
+    "es-hasta-luego"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Hasta luego",
+   "opts": [
+    "buenos días",
+    "hasta luego",
+    "mucho gusto",
+    "adiós"
+   ],
+   "a": 1,
+   "explain": "Du hast «hasta luego» gehört: bis später.",
+   "optsDe": [
+    "guten Morgen",
+    "bis später",
+    "freut mich",
+    "auf Wiedersehen"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "gap",
+   "tag": "ser",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Hola, yo",
+   "after": "Pietro.",
+   "de": "Hallo, ich bin Pietro.",
+   "answers": [
+    "soy"
+   ],
+   "wrongs": {
+    "eres": "«eres» heisst «du bist». Für dich selbst brauchst du «soy».",
+    "es": "«es» heisst «er/sie ist». Für dich selbst brauchst du «soy»."
+   },
+   "explain": "«yo soy» heisst «ich bin»."
+  },
+  {
+   "id": "t13",
+   "type": "error",
+   "tag": "tu-usted",
+   "words": [
+    "es-como-esta-usted"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Buenos",
+    "días,",
+    "señora",
+    "López.",
+    "¿Cómo",
+    "estás",
+    "usted?"
+   ],
+   "a": 5,
+   "fix": "está",
+   "de": "Guten Morgen, Frau López. Wie geht es Ihnen?",
+   "explain": "Mit «usted» heisst es «está», ohne s: «¿Cómo está usted?». «estás» gehört zu «tú»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-mucho-gusto"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Mucho gusto.",
+   "toDe": true,
+   "answers": [
+    "Freut mich.",
+    "Es freut mich.",
+    "Sehr erfreut.",
+    "Angenehm."
+   ],
+   "explain": "«mucho gusto» sagt man beim Kennenlernen: freut mich."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "tu-usted",
+   "words": [
+    "es-buenos-dias",
+    "es-como-esta-usted"
+   ],
+   "q": "Übersetze (zu einem Kunden am Morgen):",
+   "de": "Guten Morgen! Wie geht es Ihnen?",
+   "answers": [
+    "¡Buenos días! ¿Cómo está usted?",
+    "¡Buenos días! ¿Cómo está?"
+   ],
+   "wrongs": {
+    "buenos dias como estas": "Zu einem Kunden sagst du «usted»: «¿Cómo está usted?»"
+   },
+   "explain": "Morgens «buenos días», und höflich «¿Cómo está usted?»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-adios"
+   ],
+   "q": "Übersetze:",
+   "de": "Auf Wiedersehen!",
+   "answers": [
+    "¡Adiós!",
+    "¡Hasta luego!",
+    "¡Chao!"
+   ],
+   "explain": "«adiós» oder «hasta luego». Achte auf den Akzent in «adiós»."
+  }
+ ]
+}

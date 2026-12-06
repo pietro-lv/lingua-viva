@@ -1,0 +1,74 @@
+[
+ {
+  "id": "intro",
+  "file": "Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
+  "ar": 2.0,
+  "fx": 0.5,
+  "fy": 0.55,
+  "motiv": "Calle Madero in Ciudad de México am frühen Morgen"
+ },
+ {
+  "id": "es-hola",
+  "file": "Een zwaaiende man (non-verbale groet).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.35,
+  "motiv": "Ein Mann winkt zur Begrüssung"
+ },
+ {
+  "id": "es-buenos-dias",
+  "file": "Amanecer. Ciudad de México - 14044017723.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Sonnenaufgang über Ciudad de México"
+ },
+ {
+  "id": "es-buenas-tardes",
+  "file": "View Of Guanajuato From The Street (16536560374).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Sonniger Nachmittag in Guanajuato, Mexiko"
+ },
+ {
+  "id": "es-buenas-noches",
+  "file": "Reforma noche.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Paseo de la Reforma in Ciudad de México bei Nacht"
+ },
+ {
+  "id": "es-bien-gracias",
+  "file": "Hitchhiker's thumb.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.15,
+  "motiv": "Daumen hoch"
+ },
+ {
+  "id": "es-mucho-gusto",
+  "file": "Hermandad - friendship.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Händedruck"
+ },
+ {
+  "id": "es-hasta-luego",
+  "file": "Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
+  "ar": 1.3333,
+  "fx": 0.55,
+  "fy": 0.7,
+  "motiv": "Bodenpersonal winkt einem abfliegenden Flugzeug nach"
+ },
+ {
+  "id": "es-adios",
+  "file": "Waving sail-out parade Tall Ships Aarhus.jpg",
+  "ar": 1.3333,
+  "fx": 1.0,
+  "fy": 0.5,
+  "motiv": "Abschied von einem auslaufenden Segelschiff"
+ }
+]

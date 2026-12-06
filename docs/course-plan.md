@@ -51,3 +51,39 @@ Jede Lektion hat höchstens 14 Lernwörter mit eigener Karte, damit eine Lektion
 | Englisch | 10 | delicious (Karte in Lektion 8) |
 
 Zusätzliche Karten, die im Plan nur unter Grammatik stehen: Spanisch tener, hay, la familia, primero, después, me gusta, a veces, querer, ¿Cuánto cuesta?, quisiera; Englisch then, after that, free time, like, Could I have …?, Can I get …?
+
+## Spanisch A2 (Lateinamerika), Plan Curricular des Instituto Cervantes
+
+Figuren und Schauplätze wie in A1: Pietro (40, Schweizer) reist weiter durch Lateinamerika; Ana (Ciudad de México), Carlos (Bogotá), Lucía und ihre Familie (Lima) kehren wieder. Anrede: Fremde und ältere Menschen mit «usted», Freunde mit «tú», Mehrzahl «ustedes».
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | El fin de semana pasado | Vom Wochenende erzählen | Pretérito indefinido regelmässig (-ar/-er/-ir), ayer/anoche/el año pasado/hace + Zeit | ayer, anoche, la semana pasada, visitar, comprar, comer, salir, viajar |
+| 2 | De viaje | Reisen, Erlebnisse | Pretérito indefinido: ser/ir, hacer, estar, tener; ¿qué hiciste? | el viaje, el hotel, el vuelo, la playa, la ciudad, visitar, quedarse |
+| 3 | Cuando era niño | Kindheit, Gewohnheiten | Pretérito imperfecto (regelmässig, ser, ir, ver), de niño, siempre, todos los días | la infancia, el colegio, jugar, vivir, la abuela, el pueblo |
+| 4 | Ayer y siempre | Erzählen: Indefinido oder Imperfecto | Wahl indefinido/imperfecto, mientras, cuando, de repente | la historia, de repente, mientras, pasar, ocurrir |
+| 5 | En la ciudad | Wegbeschreibung, Orte, Verkehrsmittel | imperativo (usted, tú) regelmässig, estar + Ort, preposiciones de lugar, ¿cómo llego a…? | la calle, la esquina, el metro, la estación, cruzar, doblar, seguir, al lado de |
+| 6 | La salud | Gesundheit, Arzt, Ratschläge | doler, tener + Krankheit, deber/tener que + Infinitiv, imperativo de consejos | la cabeza, el estómago, la fiebre, la farmacia, la receta, descansar |
+| 7 | Planes y futuro | Pläne, Verabredungen | ir a + Infinitiv, futuro simple (regelmässig), pensar + Infinitiv, quedar | el plan, la cita, mañana, el próximo año, invitar, aceptar, rechazar |
+| 8 | La casa y el hogar | Wohnen, Wohnungssuche | comparativos (más/menos que, tan… como), superlativo, hay/estar, Möbel | el apartamento, la cocina, el dormitorio, alquilar, el alquiler, grande, pequeño |
+| 9 | Ropa, fiestas y costumbres | Feste, Kleidung, Bräuche | pronombres de objeto directo (lo/la/los/las), este/ese, ser/estar Wiederholung | la fiesta, el cumpleaños, regalar, la boda, el Día de Muertos |
+| 10 | Trabajo y estudios | Beruf, Lebenslauf, Telefonieren | pretérito perfecto (he trabajado), llevar + Zeit, desde/hace, Wiederholung A2 | la profesión, la empresa, el currículum, la entrevista, el jefe, llamar |
+
+## Englisch A2 (amerikanisch), English Profile
+
+Figuren wie in A1: Pietro, Emma, Mrs. Miller und Frank, Mike, Anna und Lily, Jake (Seattle). Pietro lebt noch einige Wochen in Chicago.
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | Last weekend | Vom Wochenende erzählen | Past simple regelmässig (-ed), yesterday/last/ago, Aussprache -ed | yesterday, last week, ago, visit, watch, stay, cook, clean |
+| 2 | Trips and travel | Reisen, Erlebnisse | Past simple unregelmässig (go, have, see, buy, eat, take), did-Fragen, didn't | trip, flight, airport, hotel, luggage, ticket, enjoy |
+| 3 | When I was a child | Kindheit | was/were, used to, when I was… | childhood, school, grandparents, toy, village |
+| 4 | What were you doing? | Erzählen, Hintergrund | Past continuous, while/when, Past simple vs. continuous | meanwhile, suddenly, story, happen, notice |
+| 5 | Around town | Wegbeschreibung, Orte, Verkehr | Imperative, prepositions of place/movement, How do I get to…? | corner, block, subway, station, cross, turn, straight, across from |
+| 6 | Health | Gesundheit, Arzt, Ratschläge | have a + Krankheit, should/shouldn't, hurt, What's the matter? | headache, fever, pharmacy, prescription, rest, medicine |
+| 7 | Plans | Pläne, Verabredungen | be going to, will (Spontanentscheid), present continuous für Termine | plan, appointment, next year, invite, accept, decline |
+| 8 | Home sweet home | Wohnen | comparatives, superlatives, there is/are, some/any | apartment, kitchen, bedroom, rent, big, small, quiet |
+| 9 | Celebrations | Feste, Bräuche | object pronouns, much/many/a lot of, Thanksgiving, birthday | party, gift, wedding, holiday, celebrate |
+| 10 | Work and study | Beruf, Lebenslauf, Telefonieren | present perfect (have worked), for/since, Wiederholung A2 | job, company, résumé, interview, boss, call |
+
+Jede A2-Lektion: wie in A1 höchstens 14 Lernwörter mit eigener Karte (IDs `es-…`/`en-…`, nie Wörter aus A1 neu anlegen, sondern vorhandene IDs wiederverwenden), deutsche Übersetzung unter jedem Satz, Kann-Beschreibungen nach GER A2.

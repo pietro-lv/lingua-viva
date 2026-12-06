@@ -391,8 +391,7 @@
    ],
    "wrongs": {
     "que": "«que» leitet eine Aussage ein. Für «ob» bei Ja/Nein-Fragen brauchst du «si».",
-    "cuando": "«cuando» heisst «wann, wenn». Für «ob» brauchst du «si».",
-    "sí": "«sí» (mit Akzent) heisst «ja». Für «ob» schreibst du «si» ohne Akzent."
+    "cuando": "«cuando» heisst «wann, wenn». Für «ob» brauchst du «si»."
    },
    "explain": "Bei Ja/Nein-Fragen in der indirekten Rede steht «si» (ob)."
   },
@@ -598,29 +597,6 @@
    ],
    "a": 0,
    "explain": "«el canal» ist der Kanal oder Sender, zum Beispiel «el canal de noticias» (Nachrichtensender)."
-  },
-  {
-   "id": "t16",
-   "type": "mc",
-   "tag": "es-b1-indirecto",
-   "words": [
-    "es-publicar"
-   ],
-   "q": "Welcher Satz gibt «Ana sagt: Ich habe die Zeitung gelesen» (in der Vergangenheit) richtig wieder?",
-   "opts": [
-    "Ana dijo que había leído el periódico.",
-    "Ana dijo que ha leído el periódico.",
-    "Ana dijo que leerá el periódico.",
-    "Ana dijo que lee el periódico."
-   ],
-   "optsDe": [
-    "Ana sagte, sie habe die Zeitung gelesen.",
-    "Ana sagte, sie hat die Zeitung gelesen. (falsche Zeit)",
-    "Ana sagte, sie wird die Zeitung lesen.",
-    "Ana sagte, sie liest die Zeitung."
-   ],
-   "a": 0,
-   "explain": "Nach «dijo que» wird das perfecto zum pluscuamperfecto: «había leído»."
   }
  ]
 }

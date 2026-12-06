@@ -1,0 +1,591 @@
+{
+ "id": "es-b1-10",
+ "lang": "es",
+ "level": "B1",
+ "nr": 10,
+ "title": "Viajar y vivir",
+ "de": "Reisen und Leben",
+ "minutes": 15,
+ "can": [
+  "Kann über Umwelt, Tourismus und nachhaltiges Reisen sprechen.",
+  "Kann ausgedachte Situationen mit «si» + subjuntivo imperfecto + condicional ausdrücken (einfache Fälle).",
+  "Kann «por» und «para» in den häufigsten Fällen unterscheiden.",
+  "Kann die wichtigsten Zeiten und Strukturen der Stufe B1 anwenden."
+ ],
+ "goal": "Du kannst über Reisen und Umwelt sprechen, ausgedachte Bedingungen formulieren und «por» und «para» richtig einsetzen.",
+ "intro": "Pietro plant in Lima mit Lucía eine Reise entlang der Küste Perus. Sie sprechen über Umwelt, nachhaltiges Reisen und darüber, was sie tun würden, wenn sie mehr Zeit hätten.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, ¿ya decidiste adónde vas a viajar?",
+   "de": "Pietro, hast du schon entschieden, wohin du reisen wirst?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Todavía no. Si tuviera más tiempo, viajaría por toda Sudamérica.",
+   "de": "Noch nicht. Wenn ich mehr Zeit hätte, würde ich durch ganz Südamerika reisen."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Y si tuvieras más dinero?",
+   "de": "Und wenn du mehr Geld hättest?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Si tuviera más dinero, viajaría en avión a todas partes. Pero no sería bueno para el medio ambiente.",
+   "de": "Wenn ich mehr Geld hätte, würde ich überallhin fliegen. Aber das wäre nicht gut für die Umwelt."
+  },
+  {
+   "who": "Lucía",
+   "text": "Tienes razón. El turismo causa mucha contaminación. Si yo fuera tú, usaría el transporte público.",
+   "de": "Du hast Recht. Der Tourismus verursacht viel Umweltbelastung. Wenn ich du wäre, würde ich den öffentlichen Verkehr benutzen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Por eso viajo en autobús por la costa. Salgo por la mañana para llegar a Arequipa por la noche.",
+   "de": "Deshalb reise ich mit dem Bus entlang der Küste. Ich fahre am Morgen los, um am Abend in Arequipa anzukommen."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Viajas por trabajo o por placer?",
+   "de": "Reist du aus beruflichen Gründen oder zum Vergnügen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Por placer. Y compré una mochila para mi hermana. Pagué cuarenta soles por ella.",
+   "de": "Zum Vergnügen. Und ich habe einen Rucksack für meine Schwester gekauft. Ich habe vierzig Soles dafür bezahlt."
+  },
+  {
+   "who": "Lucía",
+   "text": "¡Qué bonito detalle! Si todos los turistas reciclaran y ahorraran energía, ayudaríamos mucho al planeta.",
+   "de": "Was für eine schöne Geste! Wenn alle Touristen recyceln und Energie sparen würden, würden wir dem Planeten sehr helfen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Me parece muy importante. Yo siempre reciclo y prefiero el turismo sostenible.",
+   "de": "Das finde ich sehr wichtig. Ich recycle immer und bevorzuge nachhaltigen Tourismus."
+  },
+  {
+   "who": "Lucía",
+   "text": "¡Muy bien! No olvides tu pasaporte y quiero que me mandes fotos de la naturaleza.",
+   "de": "Sehr gut! Vergiss deinen Pass nicht, und ich möchte, dass du mir Fotos von der Natur schickst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Claro. Para mí, viajar con respeto es la mejor manera de conocer el mundo.",
+   "de": "Klar. Für mich ist respektvolles Reisen die beste Art, die Welt kennenzulernen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-medio-ambiente",
+   "text": "el medio ambiente",
+   "de": "die Umwelt",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Wörtlich «das Mittel Umgebung». Immer mit Artikel: «cuidar el medio ambiente» (die Umwelt schützen). Mehrzahl ungebräuchlich.",
+   "ex": "Debemos cuidar el medio ambiente.",
+   "exde": "Wir müssen die Umwelt schützen.",
+   "emoji": "🌍"
+  },
+  {
+   "id": "es-el-turismo",
+   "text": "el turismo",
+   "de": "der Tourismus",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "«hacer turismo» = Sightseeing machen, als Tourist reisen. Der Tourist: «el turista».",
+   "ex": "El turismo es importante para el país.",
+   "exde": "Der Tourismus ist wichtig für das Land.",
+   "emoji": "🧳"
+  },
+  {
+   "id": "es-el-turista",
+   "text": "el turista / la turista",
+   "de": "der Tourist / die Touristin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los turistas",
+   "note": "Wie «el periodista» ändert sich nur der Artikel. Mehrzahl: los turistas.",
+   "ex": "Muchos turistas visitan Cusco.",
+   "exde": "Viele Touristen besuchen Cusco.",
+   "emoji": "📸"
+  },
+  {
+   "id": "es-reciclar",
+   "text": "reciclar",
+   "de": "recyceln",
+   "type": "Verb",
+   "note": "Regelmässig. «el reciclaje» ist das Recycling. «Reciclo el papel y el vidrio.»",
+   "ex": "Reciclo el papel y el plástico.",
+   "exde": "Ich recycle Papier und Plastik.",
+   "emoji": "♻️"
+  },
+  {
+   "id": "es-ahorrar",
+   "text": "ahorrar",
+   "de": "sparen",
+   "type": "Verb",
+   "note": "Für Geld, Zeit und Energie: «ahorrar dinero», «ahorrar energía». Gegenteil: «gastar» (ausgeben, verbrauchen).",
+   "ex": "Quiero ahorrar agua y energía.",
+   "exde": "Ich möchte Wasser und Energie sparen.",
+   "emoji": "🐖"
+  },
+  {
+   "id": "es-la-contaminacion",
+   "text": "la contaminación",
+   "de": "die Verschmutzung, die Umweltbelastung",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Endung -ción: weiblich. Das Verb: «contaminar» (verschmutzen). «la contaminación del aire» = die Luftverschmutzung.",
+   "ex": "Hay mucha contaminación en la ciudad.",
+   "exde": "In der Stadt gibt es viel Luftverschmutzung.",
+   "emoji": "🏭"
+  },
+  {
+   "id": "es-la-naturaleza",
+   "text": "la naturaleza",
+   "de": "die Natur",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Immer mit Artikel: «amar la naturaleza». Aussprache: na-tu-ra-LE-za.",
+   "ex": "Me encanta la naturaleza.",
+   "exde": "Ich liebe die Natur.",
+   "emoji": "🌿"
+  },
+  {
+   "id": "es-sostenible",
+   "text": "sostenible",
+   "de": "nachhaltig",
+   "type": "Adjektiv",
+   "note": "Gleiche Form für männlich und weiblich. «el turismo sostenible» = nachhaltiger Tourismus. «sostener» = tragen, halten.",
+   "ex": "Quiero viajar de forma sostenible.",
+   "exde": "Ich möchte nachhaltig reisen.",
+   "emoji": "🌱"
+  },
+  {
+   "id": "es-el-transporte-publico",
+   "text": "el transporte público",
+   "de": "der öffentliche Verkehr",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "«el transporte» ist männlich. In Mexiko-Stadt gehören Metro, Bus («metrobús») und Trolebus dazu.",
+   "ex": "Uso el transporte público todos los días.",
+   "exde": "Ich benutze jeden Tag den öffentlichen Verkehr.",
+   "emoji": "🚌"
+  },
+  {
+   "id": "es-el-planeta",
+   "text": "el planeta",
+   "de": "der Planet, die Erde",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los planetas",
+   "note": "Männlich, obwohl es auf -a endet (wie «el día», «el tema»). Mehrzahl: los planetas.",
+   "ex": "Debemos proteger el planeta.",
+   "exde": "Wir müssen den Planeten schützen.",
+   "emoji": "🪐"
+  },
+  {
+   "id": "es-el-pasaporte",
+   "text": "el pasaporte",
+   "de": "der Reisepass",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pasaportes",
+   "note": "Auf Reisen gehören «el pasaporte» und «el boleto» (Ticket) in die Tasche. Mehrzahl: los pasaportes.",
+   "ex": "No olvides tu pasaporte.",
+   "exde": "Vergiss deinen Pass nicht.",
+   "emoji": "🛂",
+   "photoHint": "passport on table"
+  },
+  {
+   "id": "es-la-mochila",
+   "text": "la mochila",
+   "de": "der Rucksack",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las mochilas",
+   "note": "Typisch für Rucksackreisende: «viajar con mochila». «la maleta» ist der Koffer.",
+   "ex": "Viajo solo con una mochila.",
+   "exde": "Ich reise nur mit einem Rucksack.",
+   "emoji": "🎒",
+   "photoHint": "backpack"
+  }
+ ],
+ "grammar": "<h2>Wenn ich … hätte, würde ich …: si + subjuntivo imperfecto</h2><p>Für <b>unwahrscheinliche oder ausgedachte</b> Bedingungen steht im <b>si</b>-Teil der <b>subjuntivo imperfecto</b>, im Hauptsatz das <b>condicional</b> (Lektion 4). Vergleiche:</p><table><tr><th>Möglich (Lektion 3)</th><th>Nur ausgedacht (neu)</th></tr><tr><td><b>Si tengo</b> tiempo, <b>viajaré</b>.</td><td><b>Si tuviera</b> tiempo, <b>viajaría</b>.</td></tr><tr><td>Wenn ich Zeit habe, reise ich.</td><td>Wenn ich Zeit hätte, würde ich reisen.</td></tr></table><p>Den <b>subjuntivo imperfecto</b> bildest du aus der <b>ellos-Form des indefinido</b>: Endung <b>-ron</b> streichen, dann <b>-ra, -ras, -ra, -áramos/-iéramos, -ran</b> anhängen.</p><table><tr><th>Infinitiv</th><th>indefinido (ellos)</th><th>yo</th><th>tú</th><th>nosotros</th></tr><tr><td>tener</td><td>tuvieron</td><td>tuviera</td><td>tuvieras</td><td>tuviéramos</td></tr><tr><td>ser / ir</td><td>fueron</td><td>fuera</td><td>fueras</td><td>fuéramos</td></tr><tr><td>hacer</td><td>hicieron</td><td>hiciera</td><td>hicieras</td><td>hiciéramos</td></tr><tr><td>poder</td><td>pudieron</td><td>pudiera</td><td>pudieras</td><td>pudiéramos</td></tr><tr><td>reciclar</td><td>reciclaron</td><td>reciclara</td><td>reciclaras</td><td>recicláramos</td></tr></table><p>Du kennst die Form schon: <b>quisiera</b> (aus A1: «Quisiera un café») ist der subjuntivo imperfecto von «querer» und klingt besonders höflich. Typische Sätze: «<b>Si yo fuera tú</b>, usaría el transporte público.» (Wenn ich du wäre, …) Fehler: «Si tendría tiempo» (nach «si» nie das condicional!) und «Si fui tú» (richtig: <b>fuera</b>). Die Endungen -se (tuviese) sind gleichwertig, im Alltag aber seltener.</p><h2>por und para</h2><p>Beide heissen oft «für», haben aber verschiedene Aufgaben. Als Faustregel: <b>para</b> schaut nach vorn (Ziel, Zweck), <b>por</b> schaut zurück (Grund, Ursache) oder bezeichnet Weg und Tausch.</p><table><tr><th>para</th><th>Beispiel</th><th>por</th><th>Beispiel</th></tr><tr><td>Zweck, Ziel</td><td>Salgo temprano <b>para</b> llegar de noche.</td><td>Grund, Ursache</td><td>Viajo <b>por</b> placer. Lo hago <b>por</b> eso.</td></tr><tr><td>Empfänger</td><td>Un regalo <b>para</b> mi hermana.</td><td>Preis, Tausch</td><td>Pagué cuarenta soles <b>por</b> la mochila.</td></tr><tr><td>Frist, Richtung</td><td>El informe es <b>para</b> el viernes. Salgo <b>para</b> Lima.</td><td>Weg, Ort, Tageszeit</td><td>Viajo <b>por</b> la costa. <b>por</b> la mañana.</td></tr><tr><td>Meinung</td><td><b>Para</b> mí, es importante.</td><td>Dauer, Zeit</td><td>Viajé <b>por</b> tres semanas.</td></tr></table><h2>Wiederholung B1: was du jetzt kannst</h2><table><tr><th>Lektion</th><th>Struktur</th><th>Beispiel</th></tr><tr><td>1</td><td>perfecto und indefinido</td><td>He probado el ajiaco. / Lo probé en enero.</td></tr><tr><td>2</td><td>pluscuamperfecto</td><td>Cuando llegué, ya habían salido.</td></tr><tr><td>3</td><td>futuro, Vermutung, si + Gegenwart</td><td>Estará en casa. Si llueve, iremos al museo.</td></tr><tr><td>4</td><td>condicional</td><td>Me gustaría viajar. ¿Podrías ayudarme?</td></tr><tr><td>5</td><td>subjuntivo presente</td><td>Quiero que vengas. Ojalá llueva.</td></tr><tr><td>6</td><td>Meinungen</td><td>Creo que es fácil. No creo que sea fácil.</td></tr><tr><td>7</td><td>Befehl, Pronomen</td><td>Dímelo. No la dejes aquí.</td></tr><tr><td>8</td><td>Relativsätze, Verbinder</td><td>El cliente que llega es nuevo. Aunque …, sin embargo …</td></tr><tr><td>9</td><td>Passiv, indirekte Rede</td><td>Fue publicada ayer. Dijo que estaba cansada.</td></tr><tr><td>10</td><td>si + subjuntivo imperfecto, por/para</td><td>Si tuviera tiempo, viajaría. Un regalo para ti.</td></tr></table>",
+ "tags": {
+  "es-b1-subj-imperf": [
+   "subjuntivo imperfecto",
+   "Von der ellos-Form des indefinido: tuvieron → tuviera, fueron → fuera, hicieron → hiciera. Endungen -ra, -ras, -ra, -áramos, -ran."
+  ],
+  "es-b1-si-irreal": [
+   "si + subjuntivo imperfecto + condicional",
+   "Hypothetisch: Si tuviera tiempo, viajaría. Nach «si» nie das condicional. Möglich: Si tengo tiempo, viajaré."
+  ],
+  "es-b1-por-para": [
+   "por oder para",
+   "para = Zweck, Ziel, Empfänger, Frist. por = Grund, Preis, Weg, Tageszeit, Dauer."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-reciclar"
+   ],
+   "q": "Was heisst «reciclar»?",
+   "opts": [
+    "recyceln",
+    "sparen",
+    "verschmutzen",
+    "reisen"
+   ],
+   "a": 0,
+   "explain": "«reciclar» heisst recyceln. «el reciclaje» ist das Recycling."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-medio-ambiente",
+    "es-el-turismo",
+    "es-ahorrar",
+    "es-la-contaminacion",
+    "es-la-naturaleza"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el medio ambiente",
+     "die Umwelt"
+    ],
+    [
+     "el turismo",
+     "der Tourismus"
+    ],
+    [
+     "ahorrar",
+     "sparen"
+    ],
+    [
+     "la contaminación",
+     "die Verschmutzung"
+    ],
+    [
+     "la naturaleza",
+     "die Natur"
+    ]
+   ],
+   "explain": "el medio ambiente (die Umwelt), el turismo (der Tourismus), ahorrar (sparen), la contaminación (die Verschmutzung, weiblich), la naturaleza (die Natur)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-pasaporte"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el pasaporte",
+   "opts": [
+    "es-el-pasaporte",
+    "es-la-llave",
+    "es-la-playa",
+    "es-el-pastel"
+   ],
+   "a": 0,
+   "explain": "«el pasaporte» ist der Reisepass. «la llave» ist der Schlüssel, «el pastel» der Kuchen."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-si-irreal",
+   "words": [
+    "es-el-turismo"
+   ],
+   "q": "Ergänze das condicional von «viajar» (yo):",
+   "before": "Si tuviera más tiempo,",
+   "after": "por toda Sudamérica.",
+   "de": "Wenn ich mehr Zeit hätte, würde ich durch ganz Südamerika reisen.",
+   "answers": [
+    "viajaría"
+   ],
+   "wrongs": {
+    "viajaré": "Nach «si tuviera» (nur ausgedacht) steht das condicional: «viajaría», nicht das futuro.",
+    "viajo": "Hypothetisch braucht der Hauptsatz das condicional: «viajaría».",
+    "viajara": "«viajara» ist der subjuntivo imperfecto und gehört in den «si»-Teil. Im Hauptsatz: «viajaría»."
+   },
+   "explain": "Nach «si tuviera» (nur ausgedacht) steht im Hauptsatz das condicional: «viajaría»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-subj-imperf",
+   "words": [
+    "es-el-turismo"
+   ],
+   "q": "Ergänze den subjuntivo imperfecto von «tener» (yo):",
+   "before": "Si",
+   "after": "más dinero, viajaría en avión.",
+   "de": "Wenn ich mehr Geld hätte, würde ich fliegen.",
+   "answers": [
+    "tuviera",
+    "tuviese"
+   ],
+   "wrongs": {
+    "tengo": "Für ausgedachte Bedingungen steht nach «si» der subjuntivo imperfecto: «tuviera».",
+    "tendría": "Nach «si» steht nie das condicional: «tuviera».",
+    "tenía": "«tenía» ist das imperfecto. Hypothetisch braucht es den subjuntivo imperfecto: «tuviera»."
+   },
+   "explain": "tener → tuvieron → «tuviera». Nach «si» steht bei ausgedachten Bedingungen der subjuntivo imperfecto."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-subj-imperf",
+   "words": [
+    "es-el-transporte-publico"
+   ],
+   "q": "Ergänze den subjuntivo imperfecto von «ser» (yo):",
+   "before": "Si yo",
+   "after": "tú, usaría el transporte público.",
+   "de": "Wenn ich du wäre, würde ich den öffentlichen Verkehr benutzen.",
+   "answers": [
+    "fuera",
+    "fuese"
+   ],
+   "wrongs": {
+    "soy": "Für «wenn ich du wäre» braucht es den subjuntivo imperfecto: «fuera».",
+    "era": "«era» ist das imperfecto. Hypothetisch: «fuera».",
+    "sería": "Nach «si» steht nie das condicional: «fuera».",
+    "fui": "«fui» ist das indefinido. Der subjuntivo imperfecto heisst «fuera»."
+   },
+   "explain": "ser → fueron → «fuera». «Si yo fuera tú» = Wenn ich du wäre."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-por-para",
+   "words": [
+    "es-el-transporte-publico"
+   ],
+   "q": "Ergänze «por» oder «para»:",
+   "before": "Salgo por la mañana",
+   "after": "llegar por la noche.",
+   "de": "Ich fahre morgens los, um abends anzukommen.",
+   "answers": [
+    "para"
+   ],
+   "wrongs": {
+    "por": "Mit Infinitiv und Zweck («um zu») steht «para»: «para llegar»."
+   },
+   "explain": "«para» + Infinitiv nennt den Zweck: «para llegar». «por» wäre der Grund."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-si-irreal",
+   "words": [
+    "es-el-planeta"
+   ],
+   "q": "Bilde den Satz: «Wenn ich mehr Zeit hätte, würde ich viel reisen.»",
+   "tokens": [
+    "Si",
+    "tuviera",
+    "más",
+    "tiempo,",
+    "viajaría",
+    "mucho.",
+    "viajara"
+   ],
+   "answers": [
+    "Si tuviera más tiempo, viajaría mucho.",
+    "Viajaría mucho si tuviera más tiempo."
+   ],
+   "de": "Wenn ich mehr Zeit hätte, würde ich viel reisen.",
+   "explain": "«Si» + subjuntivo imperfecto (tuviera), Hauptsatz im condicional (viajaría)."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-por-para",
+   "words": [
+    "es-la-mochila"
+   ],
+   "q": "Bilde den Satz: «Ich habe einen Rucksack für meine Schwester gekauft.»",
+   "tokens": [
+    "Compré",
+    "una",
+    "mochila",
+    "para",
+    "mi",
+    "hermana.",
+    "por"
+   ],
+   "answers": [
+    "Compré una mochila para mi hermana."
+   ],
+   "de": "Ich habe einen Rucksack für meine Schwester gekauft.",
+   "explain": "Der Empfänger steht mit «para»: «para mi hermana»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-si-irreal",
+   "words": [
+    "es-el-transporte-publico"
+   ],
+   "q": "Übersetze:",
+   "de": "Wenn ich du wäre, würde ich den öffentlichen Verkehr benutzen.",
+   "answers": [
+    "Si yo fuera tú, usaría el transporte público.",
+    "Si fuera tú, usaría el transporte público.",
+    "Si yo fuese tú, usaría el transporte público.",
+    "Si fuese tú, usaría el transporte público.",
+    "Yo, en tu lugar, usaría el transporte público.",
+    "En tu lugar, usaría el transporte público.",
+    "Si yo fuera tú, utilizaría el transporte público.",
+    "Si yo fuera tú, tomaría el transporte público.",
+    "Si fuera tú, tomaría el transporte público."
+   ],
+   "explain": "«Si yo fuera tú» + condicional. «Yo, en tu lugar» (Lektion 4) sagt dasselbe."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-por-para",
+   "words": [
+    "es-el-turista"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich reise zum Vergnügen, nicht wegen der Arbeit.",
+   "answers": [
+    "Viajo por placer, no por trabajo.",
+    "Viajo por placer y no por trabajo.",
+    "Viajo por gusto, no por trabajo.",
+    "Viajo por placer no por trabajo."
+   ],
+   "wrongs": {
+    "viajo para placer no para trabajo": "Für den Grund «aus Vergnügen» steht «por»: «por placer»."
+   },
+   "explain": "«por placer»: Grund (aus Vergnügen). «por trabajo»: aus beruflichen Gründen."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-si-irreal",
+   "words": [
+    "es-el-planeta",
+    "es-el-turista",
+    "es-reciclar"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Si todos los turistas reciclaran, ayudaríamos al planeta.",
+   "answers": [
+    "Wenn alle Touristen recyceln würden, würden wir dem Planeten helfen.",
+    "Wenn alle Touristen recyclen würden, würden wir dem Planeten helfen.",
+    "Würden alle Touristen recyceln, würden wir dem Planeten helfen.",
+    "Wenn alle Touristen recyceln würden, würden wir dem Planeten sehr helfen.",
+    "Wenn alle Touristen recyceln würden, würden wir dem Planet helfen."
+   ],
+   "toDe": true,
+   "explain": "«reciclaran» ist der subjuntivo imperfecto, «ayudaríamos» das condicional: «würden recyceln», «würden wir helfen»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-el-turismo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Si tuviera más tiempo, viajaría mucho.",
+   "opts": [
+    "Si tuviera más tiempo, viajaría mucho.",
+    "Si tengo más tiempo, viajaré mucho.",
+    "Si tuviera más tiempo, viajaré mucho.",
+    "Si tenía más tiempo, viajaba mucho."
+   ],
+   "optsDe": [
+    "Wenn ich mehr Zeit hätte, würde ich viel reisen.",
+    "Wenn ich mehr Zeit habe, werde ich viel reisen.",
+    "Wenn ich mehr Zeit hätte, werde ich viel reisen. (falsch gemischt)",
+    "Wenn ich mehr Zeit hatte, bin ich viel gereist."
+   ],
+   "a": 0,
+   "explain": "«Si tuviera … viajaría» ist die ausgedachte Bedingung. Mit «tengo … viajaré» wäre sie möglich."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-por-para",
+   "words": [
+    "es-sostenible"
+   ],
+   "q": "Lucía fragt nach deiner Reise. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "¿Viajas por trabajo o por placer?",
+     "de": "Reist du aus beruflichen Gründen oder zum Vergnügen?"
+    }
+   ],
+   "opts": [
+    "Viajo por placer y trato de viajar de forma sostenible.",
+    "Viajo para mi hermana.",
+    "Tengo cuarenta años."
+   ],
+   "optsDe": [
+    "Ich reise zum Vergnügen und versuche, nachhaltig zu reisen.",
+    "Ich reise für meine Schwester.",
+    "Ich bin vierzig Jahre alt."
+   ],
+   "a": 0,
+   "explain": "Lucía fragt nach dem Grund der Reise: «¿por trabajo o por placer?». Du antwortest mit «por placer»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-subj-imperf",
+   "words": [
+    "es-el-transporte-publico"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Si",
+    "yo",
+    "fui",
+    "tú,",
+    "usaría",
+    "el",
+    "transporte",
+    "público."
+   ],
+   "a": 2,
+   "fix": "fuera",
+   "de": "Wenn ich du wäre, würde ich den öffentlichen Verkehr benutzen.",
+   "explain": "«Si yo fuera tú»: nach «si» steht der subjuntivo imperfecto «fuera», nicht «fui»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-sostenible"
+   ],
+   "q": "Was heisst «sostenible»?",
+   "opts": [
+    "nachhaltig",
+    "schnell",
+    "teuer",
+    "laut"
+   ],
+   "a": 0,
+   "explain": "«sostenible» heisst nachhaltig. «el turismo sostenible» ist nachhaltiger Tourismus."
+  }
+ ]
+}

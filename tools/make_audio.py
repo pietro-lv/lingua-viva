@@ -10,7 +10,7 @@ Aufruf im Projektordner:  python3 tools/make_audio.py [es|en ...] [--limit N]
 - Die Modelldateien (rund 350 MB, einmalig) liegen in ~/.cache/lingua-viva/kokoro und werden bei Bedarf von
   github.com/thewh1teagle/kokoro-onnx (Release model-files-v1.0) geladen. Benötigt: pip install kokoro-onnx playwright.
 """
-import asyncio, functools, hashlib, http.server, json, os, subprocess, sys, threading, urllib.request
+import re, asyncio, functools, hashlib, http.server, json, os, subprocess, sys, threading, urllib.request
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -60,6 +60,14 @@ def speakables():
         srv.shutdown()
 
 
+def spoken(lang, text):
+    """Vorleseform: Preise ausschreiben, damit die Stimme sie natürlich spricht ($45 → 45 dollars, $89.99 → 89 99)."""
+    if lang == "en":
+        text = re.sub(r"\$(\d+)\.(\d\d)\b", r"\1 \2", text)
+        text = re.sub(r"\$(\d+)\b", lambda m: m.group(1) + (" dollar" if m.group(1) == "1" else " dollars"), text)
+    return text
+
+
 def key(cfg, text):
     return hashlib.sha1(f"{cfg['voice']}|{cfg['lang']}|{cfg['speed']}|{text}".encode()).hexdigest()[:12]
 
@@ -97,7 +105,7 @@ def main():
         files = {}
         todo = []
         for t in items:
-            f = key(cfg, t) + ".mp3"
+            f = key(cfg, spoken(lang, t)) + ".mp3"
             files[t] = f
             if not os.path.exists(os.path.join(d, f)):
                 todo.append((t, f))
@@ -105,7 +113,7 @@ def main():
         print(f"{lang}: {len(items)} Texte, {len(todo)} neu", flush=True)
         for n, (t, f) in enumerate(todo, 1):
             if k is None: k = model()
-            a, sr = k.create(t, voice=cfg["voice"], speed=cfg["speed"], lang=cfg["lang"])
+            a, sr = k.create(spoken(lang, t), voice=cfg["voice"], speed=cfg["speed"], lang=cfg["lang"])
             encode(clean(a, sr), sr, os.path.join(d, f))
             if n % 100 == 0: print(f"  {n}/{len(todo)}", flush=True)
         keep = {t: f for t, f in files.items() if os.path.exists(os.path.join(d, f))}

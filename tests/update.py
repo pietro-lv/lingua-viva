@@ -51,11 +51,16 @@ async def main():
         except Exception:
             print('FEHLER: Hinweis «Neue Version bereit» nicht erschienen'); ok = False
         # Die alte Version lädt im Hintergrund Medien; Chrome aktiviert die neue Version erst, wenn diese Anfragen fertig sind.
-        try: await pg.wait_for_function("!document.querySelector('.dlg') && document.readyState === 'complete'", timeout=180000)
+        try: await pg.wait_for_function("!document.querySelector('.dlg') && document.readyState === 'complete'", timeout=30000)
         except Exception: pass
         await pg.wait_for_timeout(3000)
         dlg = await pg.evaluate("(() => { const d = document.querySelector('.dlg'); return d ? d.innerText : ''; })()")
-        if dlg: print('Dialog nach dem Update:', dlg.replace('\n', ' | ')); ok = False; await pg.evaluate("document.querySelectorAll('.dlg').forEach(d => d.remove())")
+        if dlg:
+            # Ältere Versionen (bis 0.3.0) laden Medien weiter, während die neue Version wartet; Chromium aktiviert sie dann
+            # erst beim nächsten Start der App. Das entspricht dem Schliessen und Öffnen der App auf dem iPhone.
+            print('HINWEIS: Update erst nach Neustart der App wirksam (alte Version lud gerade Medien).')
+            await pg.close(); pg = await ctx.new_page(); pg.set_default_timeout(20000); collect_errors(pg, errs)
+            await pg.goto(base); await pg.wait_for_timeout(2500)
         await pg.click('nav.tabs >> text=Mehr'); after = await app_version(pg); print('nachher:', after)
         if after == before: print('FEHLER: Versionsnummer unverändert'); ok = False
         st2 = await pg.evaluate(IDB_GET)

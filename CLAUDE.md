@@ -1,0 +1,45 @@
+# Lingua Viva: Projektanweisung für Claude
+
+Persönliche Sprachlern-App (PWA) für Pietro: Spanisch (Lateinamerika) und Englisch (amerikanisch), Erklärsprache Deutsch. Läuft auf iPhone 13 und iPad, nach der Einrichtung offline.
+
+Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf claude.ai: https://claude.ai/artifact/Me6USor6CizzEe5rMpop6B
+
+## Verbindliche Regeln
+
+- Kommunikation auf Deutsch in Schweizer Rechtschreibung (ss statt ß), einfach erklärt, Pietro programmiert nicht.
+- CHF 0: keine kostenpflichtigen Dienste, APIs, Server oder Abos. Kostenpflichtiges nur mit ausdrücklicher Zustimmung.
+- Keine Werbung, kein Tracking, keine Registrierung, keine Datenübertragung. Zur Laufzeit keine Anfragen an fremde Server, keine externen Schriften oder Skripte.
+- Regelbasierte Lernfunktionen nie als KI bezeichnen.
+- Keine erfundenen Testergebnisse. Prüfungen auf echtem iPhone oder iPad macht nur Pietro; Simulationen als solche bezeichnen.
+- Keine bestehenden Funktionen ohne Zustimmung entfernen. Lernfortschritt darf bei Updates nie verloren gehen.
+- Inhalte selbst schreiben, nichts von Babbel, Rosetta Stone oder anderen Anbietern übernehmen.
+- Unter jeder fremdsprachigen Form und jedem fremdsprachigen Satz steht die deutsche Übersetzung (Wunsch von Pietro, 6.12.2026): Wörter, Beispielsätze, Dialoge, Konjugationstabellen, Lösungen. Ausnahme nur, wo die Übersetzung die Lösung einer Übung verraten würde; dort erscheint sie direkt nach dem Antworten. Gilt auch für alle späteren Lektionen und Stufen und für Englisch.
+
+## Entscheidungen (Stand 6.12.2026)
+
+- Englisch amerikanisch (britische Formen gelten als richtig), Spanisch lateinamerikanisch (ustedes, kein vosotros; Formen aus Spanien als Variante).
+- Nutzer: nur Pietro, ein Profil pro Gerät. App-Name: «Lingua Viva».
+- Kursübersicht als farbige Themenkarten zum Wischen (A1 bis B2), angelehnt an die Wirkung von Rosetta Stone, aber eigenständig gestaltet.
+- Wortbilder und Bildübungen: Pietro wünscht echte Fotos, solange gratis. Weg: Pexels-API mit kostenlosem Schlüssel (siehe unten). Bis dahin eigene SVG-Zeichnungen (`src/pics.js`).
+- Stufen nach GER (Companion Volume 2020), jede Lektion mit Kann-Beschreibungen als Lernziel. Grammatik und Wortschatz je Stufe: Spanisch nach dem Plan Curricular des Instituto Cervantes, Englisch nach dem English Profile (Cambridge). Stufentests im Stil von DELE/SIELE bzw. Cambridge, ausdrücklich ohne Zertifikat. A1 bis B2 vollständig offline; C1 später mit dem Sprachcoach (optionale KI nur mit Zustimmung); C2 vorerst nicht.
+- Konjugationstrainer für alle Zeitformen ist Pflicht (Spanisch vorhanden, Englisch folgt mit dem Englischkurs).
+
+## Aufbau (Version 0.2.1)
+
+- `index.html`: die ganze App in einer Datei (Oberfläche, Inhalte Lektion 1, Speicher, Wiederholungsalgorithmus nach SM-2-Prinzip, Antwortprüfung, Sprachausgabe). Enthält eine Kopie von `src/pics.js` und `src/verbs.js` (inklusive deutscher Übersetzung aller Verbformen, `DEV` und `DE_CONJ`) (zum Testen getrennt abgelegt). Bei Änderungen an `src/` die Kopie in `index.html` nachführen oder, besser, beim nächsten Umbau die Module als eigene Dateien laden.
+- `sw.js`: Service Worker, Cache-first. Bei jeder neuen Version `VERSION` erhöhen und neue Dateien in `FILES` eintragen.
+- `manifest.webmanifest`, `icons/`: Installation auf dem Home-Bildschirm.
+- Daten: IndexedDB `linguaviva`, Schlüssel `state`, Schema-Version 1 mit `migrate()`. Sicherungsdatei-Format `linguaviva-backup`.
+
+## Tests
+
+- `node tests/conj_test.js`: 120 Verbformen gegen die Konjugation (muss 120/120 bestehen).
+- `python3 tests/walkthrough.py`: Durchlauf von Lektion 1 und einer Konjugationsübung im Browser (Playwright), Screenshots nach /tmp.
+- `python3 -m http.server 8765` im Projektordner, dann `python3 tests/offline.py`: Service Worker und Offline-Start.
+
+## Nächste Schritte
+
+1. GitHub Pages einschalten (Branch `main`, Ordner `/`), Installation auf iPhone und iPad mit Pietro testen (Prüfliste im Konzept, Abnahmeplan Nr. 11 bis 15).
+2. Fotos: Pexels-API, Schlüssel nur als Umgebungsvariable `PEXELS_API_KEY`, nie ins Repository. Pro Wort ein passendes Foto auswählen, auf etwa 800 px Breite als WebP oder JPEG (unter 80 KB) nach `assets/photos/<wort-id>.webp`, Quelle und Fotograf in `docs/photo-sources.md`. Fotos lokal ausliefern und in `sw.js` cachen; die App lädt zur Laufzeit nie von Pexels. Für Begriffe ohne gutes Foto (z. B. tú/usted) die Zeichnung behalten.
+3. Module in eigene Dateien aufteilen (ui, content, exercises, srs, progress, storage, backup, speech, coach), Kursinhalte als JSON pro Lektion.
+4. Block 0.3 bis 0.6 gemäss Fahrplan im Konzept: alle A1-Lektionen beider Sprachen, Dialogtrainer, Englisch-Konjugation, Einstufungstest.

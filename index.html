@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lingua Viva">
+<meta name="theme-color" content="#c8462a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<title>Lingua Viva</title>
+<style>
+/* VOICE: ruhig, klar, ermutigend; eine Lernbegleiterin, kein Spiel
+   IDEA: ein Taschen-Sprachführer, der mitlernt
+   PICTURE: der Tagesring auf der Startseite, die Übung selbst in der Lektion
+   COLOUR and TYPE: Weiss/Graphit, Terrakotta für Spanisch; iOS-Systemschrift (offline, keine externen Schriften)
+   LAYOUT: iPhone mit Reiterleiste unten; iPad ab 900px mit Seitenleiste */
+:root{color-scheme:light dark;--bg:#f3f2ef;--card:#ffffff;--ink:#1b1a18;--mute:#66645f;--line:#e4e2dd;--acc:#c8462a;--acc2:#fbe9e3;--ok:#1d7f46;--okb:#e3f4ea;--warn:#b5600c;--warnb:#fbefe1;--sh1:rgba(0,0,0,.05);--sh2:rgba(0,0,0,.07);--cb:transparent}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#a3a3a0;--line:#2e2f33;--acc:#ff7f61;--acc2:#3a221c;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}}
+:root[data-theme=dark]{--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#a3a3a0;--line:#2e2f33;--acc:#ff7f61;--acc2:#3a221c;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{line-height:1.15;margin:0 0 .4em;text-wrap:balance}h1{font-size:28px;letter-spacing:-.015em}h2{font-size:22px}h3{font-size:17px}
+p{margin:0 0 .8em}small,.mute{color:var(--mute)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top) + 10px) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.01em;flex:1}.brand span{color:var(--acc)}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip:disabled{opacity:.5}
+main{padding:18px max(16px,env(safe-area-inset-left)) 110px;max-width:780px;width:100%;margin:0 auto}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(5,1fr);padding:6px max(8px,env(safe-area-inset-left)) calc(env(safe-area-inset-bottom) + 6px);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+nav.tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:50px;font-size:11.5px;color:var(--mute);border-radius:12px}
+nav.tabs button[aria-current=page]{color:var(--acc);font-weight:600}
+nav.tabs svg{width:24px;height:24px}
+.side{display:none}
+@media (min-width:900px){
+ .app{grid-template-columns:250px 1fr;grid-template-rows:auto 1fr}
+ .top{grid-column:1/-1}
+ nav.tabs{display:none}
+ .side{display:flex;flex-direction:column;gap:4px;padding:18px 12px;border-right:1px solid var(--line);position:sticky;top:64px;height:calc(100dvh - 64px)}
+ .side button{display:flex;align-items:center;gap:12px;min-height:46px;padding:0 14px;border-radius:12px;font-size:16px;text-align:left}
+ .side button[aria-current=page]{background:var(--acc2);color:var(--acc);font-weight:600}
+ .side button:disabled{color:var(--mute);opacity:.6}
+ .side svg{width:22px;height:22px;flex:none}
+ main{padding-bottom:48px}
+}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}.grid .card{margin:0}
+.big{font-size:30px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;background:var(--acc);color:#fff;font-weight:600;font-size:17px}
+.btn.wide{width:100%}.btn.sec{background:var(--card);color:var(--ink);border:1px solid var(--line)}.btn:disabled{opacity:.45}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--acc2);color:var(--acc)}
+.say{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc2);color:var(--acc);flex:none}.say svg{width:22px;height:22px}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}.seg button{flex:1;min-height:44px;padding:0 10px;font-size:15px}.seg button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
+</style>
+<div class="app">
+ <header class="top">
+  <div class="brand"><span class="logo">LV</span>Lingua <span>Viva</span></div>
+  <button class="chip" id="langEs" aria-pressed="true">Spanisch · A1</button>
+  <button class="chip" id="langEn" disabled title="Englisch folgt in Block 0.5">Englisch</button>
+ </header>
+ <aside class="side" id="side" aria-label="Hauptnavigation"></aside>
+ <main id="main" aria-live="polite"><p class="mute">Lingua Viva wird geladen …</p></main>
+ <nav class="tabs" id="tabs" aria-label="Hauptnavigation"></nav>
+</div>
+
+<style>
+.hero{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.ring{width:132px;height:132px;position:relative}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:28px;line-height:1;font-variant-numeric:tabular-nums}.ring b small{font-size:13px;font-weight:500;margin-top:4px}
+.ring circle{fill:none;stroke-width:12}.ring .bgc{stroke:var(--line)}.ring .fg{stroke:var(--acc);stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+@media (max-width:420px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.lesson{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}.lesson:first-of-type{border-top:0}
+.num{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;background:var(--acc2);color:var(--acc);flex:none}
+.lesson.locked .num{background:var(--bg);color:var(--mute)}
+.bar{height:10px;border-radius:6px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:6px}
+.prog{position:sticky;top:61px;z-index:4;display:flex;align-items:center;gap:12px;padding:8px 0 12px;background:var(--bg)}
+.prog .bar{flex:1}
+.x{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;font-size:24px;color:var(--mute)}
+</style>
+
+<style>
+.es{font-size:22px;font-weight:600;line-height:1.3}.de{color:var(--mute)}
+.line{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}.line:first-child{border-top:0}
+.who{font-size:13px;font-weight:700;color:var(--acc);text-transform:none}
+.opts{display:grid;gap:10px}
+.opt{min-height:54px;padding:12px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);text-align:left;font-size:18px}
+.opt.sel{border-color:var(--acc);background:var(--acc2)}.opt.good{border-color:var(--ok);background:var(--okb)}.opt.bad{border-color:var(--warn);background:var(--warnb)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}.match .col{display:grid;gap:10px;align-content:start}
+.opt.done{opacity:.35;border-style:dashed}
+input.ans,textarea{width:100%;font:inherit;font-size:19px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{font-size:14px;font-family:ui-monospace,Menlo,monospace;min-height:120px}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.keys button{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:19px}
+.tok{display:flex;flex-wrap:wrap;gap:8px;min-height:58px;padding:8px;border-radius:14px;border:1.5px dashed var(--line);margin-bottom:12px}
+.tok button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:18px}
+.tok.pool{border-color:transparent;padding:0}
+.fb{border-radius:16px;padding:16px;margin-top:14px}.fb.ok{background:var(--okb)}.fb.warn{background:var(--warnb)}
+.fb strong{display:flex;align-items:center;gap:8px;font-size:18px;margin-bottom:4px}.fb.ok strong{color:var(--ok)}.fb.warn strong{color:var(--warn)}
+.fb svg{width:22px;height:22px}
+.flash{text-align:center;padding:28px 18px}.flash .es{font-size:30px}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.grade button{min-height:60px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:15px;line-height:1.2}.grade small{display:block;font-weight:400;font-size:12.5px}
+.stat{display:grid;grid-template-columns:8.5em 1fr 2.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.stat span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:120px}.week div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;font-size:12px;color:var(--mute)}.week i{width:100%;max-width:34px;background:var(--acc);border-radius:6px 6px 3px 3px;min-height:3px}
+.word{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.word:first-child{border-top:0}
+.star{width:44px;height:44px;display:grid;place-items:center;color:var(--mute)}.star[aria-pressed=true]{color:var(--acc)}.star svg{width:22px;height:22px}
+.st{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;background:var(--bg);color:var(--mute)}
+.st.unsicher{background:var(--warnb);color:var(--warn)}.st.gelernt,.st.gefestigt{background:var(--okb);color:var(--ok)}.st.bearbeitung{background:var(--acc2);color:var(--acc)}
+.search{width:100%;font:inherit;font-size:17px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:10px}
+.dlg{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:rgb(0 0 0/.45)}
+.dlg .card{max-width:440px;width:100%;margin:0}
+.note{font-size:14px;color:var(--mute)}
+.gram b{color:var(--acc)}.gram table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:16px}.gram td{padding:8px 6px;border-top:1px solid var(--line)}
+</style>
+
+<style>
+.brand{white-space:nowrap}@media (max-width:440px){#langEn{display:none}}
+.brand .logo{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:#fff;font-size:12.5px;font-weight:800;margin-right:9px;vertical-align:-6px;letter-spacing:0}
+.card{border:1px solid var(--cb);box-shadow:0 1px 2px var(--sh1),0 8px 24px var(--sh2);border-radius:20px}
+.btn{box-shadow:0 4px 14px color-mix(in srgb,var(--acc) 28%,transparent);letter-spacing:-.005em}.btn.sec{box-shadow:none}
+h2{font-size:21px}
+.carousel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 20px;margin:0 -4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}
+.unit{flex:0 0 min(70%,250px);scroll-snap-align:start;aspect-ratio:3/4.2;border-radius:18px;background:var(--u);color:#fff;display:flex;flex-direction:column;align-items:center;padding:22px 16px 16px;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.14);text-align:center;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.unit::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:rgba(0,0,0,.08)}
+.un{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.9}.ut{font-size:25px;font-weight:600;line-height:1.1;margin-top:8px;text-wrap:balance}.ud{font-size:14px;opacity:.92;margin-top:4px}
+.ui{flex:1;display:grid;place-items:center;width:66%}.ui svg{width:100%;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))}
+.up{align-self:flex-start;font-size:14px;font-weight:700}.ubar{position:absolute;left:0;bottom:0;height:5px;background:#fff}
+.unit.locked .up{opacity:.8}
+@media (min-width:900px){.unit{flex-basis:calc(33.333% - 10px)}}
+.dots{display:flex;justify-content:center;align-items:center;gap:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media (min-width:700px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{background:var(--card);border:1px solid var(--cb);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px var(--sh1),0 6px 18px var(--sh2)}
+.pic,.lhero,.thumb,.picopt{display:block;overflow:hidden}.pic svg,.lhero svg,.thumb svg,.picopt svg{display:block;width:100%;height:100%}
+.pic{aspect-ratio:4/3;border-radius:14px}.tile .pic{border-radius:0}.tb{padding:10px 12px 12px}.es2{font-size:18px}.tile .say{width:38px;height:38px}.tile .note{font-size:13.5px;margin-top:4px}
+.lhero{aspect-ratio:16/8;border-radius:16px;margin:0 0 16px}
+.thumb{width:64px;height:48px;border-radius:10px;flex:none}
+.picopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.picopt{position:relative;aspect-ratio:4/3;border-radius:16px;border:3px solid transparent;box-shadow:0 1px 2px var(--sh1),0 6px 16px var(--sh2);transition:transform .15s}.picopt:active{transform:scale(.98)}
+.picopt.sel{border-color:var(--acc)}.picopt.good{border-color:var(--ok)}.picopt.bad{border-color:var(--warn)}
+.picopt span{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;font-size:14px;font-weight:600;padding:5px 6px;line-height:1.25}.picopt span small{display:block;color:#fff;font-size:12.5px;font-weight:400;opacity:.92}
+.conj{width:100%;border-collapse:collapse;margin-top:10px}.conj td{padding:7px 4px;border-top:1px solid var(--line);vertical-align:middle}.conj td:first-child{color:var(--mute);font-size:15px;width:44%}.conj td:nth-child(2){font-size:19px;font-weight:600}.conj td:last-child{width:48px;text-align:right}.conj .say{width:38px;height:38px}
+.tg{margin-bottom:8px}.tg small{display:block;margin-bottom:2px}.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips .chip{flex:none}@media (min-width:700px){.chips{flex-wrap:wrap}}
+.lv{font-size:11px;opacity:.7}
+.tr{display:block;font-size:14px;line-height:1.35;color:var(--mute);font-weight:400;margin-top:2px}.opt .tr{font-size:14px}
+select.search{appearance:none;-webkit-appearance:none}
+.dl{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+</style>
+<script>
+{
+/* ================= Bilder (pictures), eigene Illustrationen ================= */
+const PIC = (() => {
+ const SK = ['#e8b48f','#b97a52','#f2cfae'], INK = '#2a1f1a';
+ const face = (x, y) => `<circle cx="${x-4}" cy="${y-1}" r="1.5" fill="${INK}"/><circle cx="${x+4}" cy="${y-1}" r="1.5" fill="${INK}"/><path d="M${x-4} ${y+4}q4 3.5 8 0" stroke="${INK}" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
+ function person(x, b, o = {}){
+  const shirt = o.shirt || '#c8462a', skin = o.skin || SK[0], hair = o.old ? '#d9d9d9' : (o.hair || '#3a2a22'), hy = b - 76, sh = b - 58, L = x - 12, R = x + 12, pants = o.pants || '#3d4660';
+  const A = {down:[[L,sh,x-19,b-34],[R,sh,x+19,b-34]], wave:[[L,sh,x-19,b-34],[R,sh,x+24,b-90]], waveL:[[L,sh,x-24,b-90],[R,sh,x+19,b-34]], shakeR:[[L,sh,x-19,b-34],[R,sh,x+25,b-46]], shakeL:[[L,sh,x-25,b-46],[R,sh,x+19,b-34]], point:[[L,sh,x-19,b-34],[R,sh,x+31,b-62]], thumb:[[L,sh,x-19,b-34],[R,sh,x+22,b-58]], cane:[[L,sh,x-19,b-34],[R,sh,x+20,b-36]]}[o.arm || 'down'];
+  let s = `<ellipse cx="${x}" cy="${b+1}" rx="18" ry="3.5" fill="#000" opacity=".12"/>`;
+  s += `<rect x="${x-11}" y="${b-30}" width="9" height="31" rx="4.5" fill="${pants}"/><rect x="${x+2}" y="${b-30}" width="9" height="31" rx="4.5" fill="${pants}"/>`;
+  s += `<rect x="${x-15}" y="${b-64}" width="30" height="38" rx="13" fill="${shirt}"/><path d="M${x-15} ${b-44}h30v6a12 12 0 0 1-12 12h-6a12 12 0 0 1-12-12z" fill="#000" opacity=".08"/>`;
+  s += A.map(([x1, y1, x2, y2]) => `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${shirt}" stroke-width="7.5" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="4.2" fill="${skin}"/>`).join('');
+  if (o.arm === 'thumb') s += `<rect x="${x+20}" y="${b-70}" width="4.4" height="9" rx="2.2" fill="${skin}"/>`;
+  if (o.arm === 'cane') s += `<path d="M${x+20} ${b-36}V${b}M${x+20} ${b-36}q0-5 5-5" stroke="#6b4a2f" stroke-width="3" fill="none" stroke-linecap="round"/>`;
+  s += `<rect x="${x-4}" y="${hy+8}" width="8" height="8" fill="${skin}"/><circle cx="${x}" cy="${hy}" r="12.5" fill="${skin}"/>`;
+  s += o.old ? `<path d="M${x-13} ${hy+2}a13 13 0 0 1 26 0q-3-9-13-9t-13 9z" fill="${hair}"/><circle cx="${x-4}" cy="${hy}" r="3.3" fill="none" stroke="${INK}" stroke-width="1.2"/><circle cx="${x+4}" cy="${hy}" r="3.3" fill="none" stroke="${INK}" stroke-width="1.2"/>`
+   : `<path d="M${x-13} ${hy}a13 13 0 0 1 26 0q-7-6-13-5t-13 5z" fill="${hair}"/>${o.long ? `<path d="M${x-13} ${hy}q-2 12 2 18h4v-14z M${x+13} ${hy}q2 12-2 18h-4v-14z" fill="${hair}"/>` : ''}`;
+  s += o.old ? `<path d="M${x-4} ${hy+5}q4 3 8 0" stroke="${INK}" stroke-width="1.5" fill="none" stroke-linecap="round"/>` : face(x, hy);
+  if (o.arm === 'wave') s += `<path d="M${x+33} ${b-99}q5 6 0 12M${x+39} ${b-103}q8 10 0 20" stroke="${INK}" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  if (o.arm === 'waveL') s += `<path d="M${x-33} ${b-99}q-5 6 0 12M${x-39} ${b-103}q-8 10 0 20" stroke="${INK}" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+  return s;
+ }
+ const bubble = (x, y, t) => `<rect x="${x-14}" y="${y-14}" width="28" height="24" rx="9" fill="#fff"/><path d="M${x-5} ${y+9}l-4 8 10-8z" fill="#fff"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="16" font-weight="700" fill="#c8462a" font-family="-apple-system,system-ui,sans-serif">${t}</text>`;
+ const clock = (x, y, h) => { const a = (h % 12) * 30 * Math.PI / 180; return `<circle cx="${x}" cy="${y}" r="12" fill="#fff" stroke="#3a3a3a" stroke-width="2"/><path d="M${x} ${y}L${(x + 6 * Math.sin(a)).toFixed(1)} ${(y - 6 * Math.cos(a)).toFixed(1)}M${x} ${y}V${y-9}" stroke="#3a3a3a" stroke-width="2" stroke-linecap="round"/>`; };
+ const sun = (x, y, r, c) => `<g stroke="${c}" stroke-width="3" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(d => { const a = d * Math.PI / 180; return `<path d="M${(x + (r+5) * Math.cos(a)).toFixed(1)} ${(y + (r+5) * Math.sin(a)).toFixed(1)}L${(x + (r+11) * Math.cos(a)).toFixed(1)} ${(y + (r+11) * Math.sin(a)).toFixed(1)}"/>`; }).join('')}</g><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+ const ground = c => `<rect x="0" y="100" width="160" height="20" fill="${c}"/>`;
+ const frame = (bg, s) => `<svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="120" fill="${bg}"/>${s}</svg>`;
+ const houses = () => [['#e9b949',8,52],['#d65a3a',40,40],['#79b4cf',72,58],['#9cc26a',104,46],['#c56aa3',134,54]].map(([c, x, y]) => `<rect x="${x}" y="${y}" width="30" height="${100-y}" fill="${c}"/><rect x="${x+8}" y="${y+12}" width="6" height="8" fill="#fff" opacity=".7"/><rect x="${x+17}" y="${y+12}" width="6" height="8" fill="#fff" opacity=".7"/>`).join('');
+ const S = {
+  'intro': () => frame('#cfe8f1', sun(140,20,9,'#f7c948') + houses() + ground('#d9cbb2') + person(62,106,{arm:'wave',shirt:'#c8462a',long:true}) + person(100,106,{arm:'waveL',shirt:'#2f7d84',skin:SK[1]})),
+  'es-hola': () => frame('#d6ebf2', sun(132,24,10,'#f7c948') + ground('#bcd7a4') + person(80,104,{arm:'wave',shirt:'#c8462a'})),
+  'es-buenos-dias': () => frame('#fde2c4', sun(46,100,22,'#f4a62a') + ground('#e3c08f') + clock(22,22,8) + person(112,104,{arm:'wave',shirt:'#2f7d84'})),
+  'es-buenas-tardes': () => frame('#f8d6a2', sun(124,30,13,'#ee8a2a') + ground('#d9b77f') + clock(22,22,3) + `<ellipse cx="96" cy="104" rx="30" ry="3" fill="#000" opacity=".1"/>` + person(66,104,{arm:'wave',shirt:'#5a6bb0',skin:SK[1],long:true})),
+  'es-buenas-noches': () => frame('#25325a', [[20,50],[46,18],[78,30],[140,60],[100,14],[60,58]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="#fff" opacity=".8"/>`).join('') + `<circle cx="122" cy="28" r="13" fill="#f3e7b3"/><circle cx="128" cy="23" r="12" fill="#25325a"/>` + ground('#1b2442') + clock(22,22,10) + person(72,104,{arm:'wave',shirt:'#8592d6',pants:'#4b5576'})),
+  'es-como-estas': () => frame('#e3eef0', ground('#c9dabb') + person(52,104,{shirt:'#c8462a'}) + person(108,104,{shirt:'#e3a33b',hair:'#8a5a3b',skin:SK[1],long:true}) + bubble(40,20,'?')),
+  'es-como-esta-usted': () => frame('#ece5f2', ground('#d6cde0') + person(48,104,{shirt:'#2f7d84'}) + person(110,104,{old:true,arm:'cane',shirt:'#8b6f5a',pants:'#5b524a'}) + bubble(36,20,'?')),
+  'es-bien-gracias': () => frame('#e1f1e4', ground('#c1ddb6') + person(76,104,{arm:'thumb',shirt:'#e3a33b',long:true}) + `<path d="M120 30c-4-6-13-3-11 4 1 4 11 10 11 10s10-6 11-10c2-7-7-10-11-4z" fill="#d65a3a"/>`),
+  'es-y-tu': () => frame('#f3ece1', ground('#ddd0bb') + person(48,104,{arm:'point',shirt:'#c8462a'}) + person(116,104,{shirt:'#5a6bb0',skin:SK[1],hair:'#1f1f1f'}) + bubble(116,18,'?')),
+  'es-mucho-gusto': () => frame('#f6e3d9', ground('#e2cbbd') + person(57,104,{arm:'shakeR',shirt:'#c8462a'}) + person(103,104,{arm:'shakeL',shirt:'#2f7d84',skin:SK[1],long:true})),
+  'es-hasta-luego': () => frame('#e0eaf5', ground('#c3d1e2') + person(66,104,{arm:'wave',shirt:'#5a6bb0'}) + clock(128,40,4) + `<path d="M112 40a16 16 0 1 0 6-12" stroke="#5a6bb0" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M114 22l4 6-7 1z" fill="#5a6bb0"/>`),
+  'es-adios': () => frame('#eee5d8', ground('#d8c9b1') + `<rect x="116" y="34" width="34" height="66" rx="3" fill="#8b5e3c"/><rect x="120" y="38" width="26" height="58" rx="2" fill="#a06d47"/><circle cx="141" cy="68" r="2.5" fill="#f0d27a"/>` + person(74,104,{arm:'waveL',shirt:'#c8462a',long:true}))
+ };
+ return id => S[id] ? S[id]() : frame('#eee', '');
+})();
+
+/* Themen-Symbole für die Einheitskarten */
+const UNIT_ICON = (() => {
+ const sh = (cx = 60, w = 34) => `<ellipse cx="${cx}" cy="104" rx="${w}" ry="6" fill="#000" opacity=".16"/>`;
+ const I = {
+  hola: sh() + `<rect x="14" y="26" width="64" height="44" rx="16" fill="#fff"/><path d="M30 68l-6 16 20-16z" fill="#fff"/><text x="46" y="55" text-anchor="middle" font-size="19" font-weight="700" fill="#2a2a2a" font-family="-apple-system,system-ui,sans-serif">¡Hola!</text><rect x="58" y="56" width="50" height="34" rx="13" fill="#2a2a2a" opacity=".85"/><path d="M96 88l6 12-16-12z" fill="#2a2a2a" opacity=".85"/><circle cx="72" cy="73" r="3" fill="#fff"/><circle cx="83" cy="73" r="3" fill="#fff"/><circle cx="94" cy="73" r="3" fill="#fff"/>`,
+  badge: sh() + `<rect x="22" y="28" width="76" height="66" rx="10" fill="#fff"/><rect x="22" y="28" width="76" height="22" rx="10" fill="#c8462a"/><rect x="22" y="40" width="76" height="10" fill="#c8462a"/><rect x="34" y="62" width="52" height="7" rx="3.5" fill="#d9d4cc"/><rect x="34" y="76" width="34" height="7" rx="3.5" fill="#d9d4cc"/><rect x="52" y="18" width="16" height="16" rx="4" fill="#9a9a9a"/>`,
+  numbers: sh() + [[22,'#fff','1'],[48,'#2a2a2a','2'],[74,'#fff','3']].map(([x, c, t], i) => `<rect x="${x}" y="${44 - i * 6}" width="26" height="${50 + i * 6}" rx="6" fill="${c}"/><text x="${x+13}" y="${82 - i * 3}" text-anchor="middle" font-size="22" font-weight="800" fill="${c === '#fff' ? '#2a2a2a' : '#fff'}" font-family="-apple-system,system-ui,sans-serif">${t}</text>`).join(''),
+  house: sh() + `<path d="M24 58L60 26l36 32v38H24z" fill="#fff"/><path d="M18 60L60 22l42 38" stroke="#2a2a2a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 88c-9-7-16-12-16-19 0-5 4-8 8-8 4 0 7 3 8 5 1-2 4-5 8-5 4 0 8 3 8 8 0 7-7 12-16 19z" fill="#d65a3a"/>`,
+  clock: sh() + `<circle cx="38" cy="30" r="10" fill="#2a2a2a"/><circle cx="82" cy="30" r="10" fill="#2a2a2a"/><circle cx="60" cy="62" r="36" fill="#fff"/><circle cx="60" cy="62" r="36" fill="none" stroke="#2a2a2a" stroke-width="6"/><path d="M60 62V40M60 62l14 8" stroke="#2a2a2a" stroke-width="5" stroke-linecap="round"/><path d="M40 98l-6 6M80 98l6 6" stroke="#2a2a2a" stroke-width="5" stroke-linecap="round"/>`,
+  mug: sh() + `<path d="M28 44h52v38a14 14 0 0 1-14 14H42a14 14 0 0 1-14-14z" fill="#fff"/><path d="M80 52h6a12 12 0 0 1 0 24h-6" stroke="#fff" stroke-width="7" fill="none"/><path d="M28 44h52v8H28z" fill="#6b4a2f"/><path d="M44 36q-6-8 0-14M56 36q-6-8 0-14M68 36q-6-8 0-14" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".85"/>`,
+  ball: sh() + `<circle cx="60" cy="62" r="38" fill="#fff"/><path d="M60 46l14 10-5 16H51l-5-16z" fill="#2a2a2a"/><path d="M60 24v22M74 56l20-6M69 72l12 18M51 72L39 90M46 56l-20-6" stroke="#2a2a2a" stroke-width="3"/><circle cx="60" cy="62" r="38" fill="none" stroke="#2a2a2a" stroke-width="2" opacity=".2"/>`,
+  avocado: sh() + `<path d="M60 18c18 0 24 22 30 40 7 22-8 42-30 42S23 80 30 58c6-18 12-40 30-40z" fill="#3f6b2a"/><path d="M60 26c13 0 18 18 23 33 6 18-6 33-23 33S31 77 37 59c5-15 10-33 23-33z" fill="#d9e59a"/><circle cx="60" cy="70" r="15" fill="#8a5a3b"/><circle cx="55" cy="65" r="4" fill="#fff" opacity=".3"/>`,
+  bag: sh() + `<path d="M40 40a20 20 0 0 1 40 0" stroke="#2a2a2a" stroke-width="6" fill="none"/><path d="M24 40h72l-6 58H30z" fill="#fff"/><path d="M24 40h72l-1 10H25z" fill="#000" opacity=".08"/><circle cx="44" cy="52" r="4" fill="#2a2a2a"/><circle cx="76" cy="52" r="4" fill="#2a2a2a"/>`,
+  plate: sh() + `<circle cx="60" cy="62" r="34" fill="#fff"/><circle cx="60" cy="62" r="24" fill="none" stroke="#e6e1d8" stroke-width="3"/><path d="M14 30v24M10 30v14q0 8 4 10q4-2 4-10V30M14 54v44" stroke="#2a2a2a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M106 30q-8 10-6 30h6v38" stroke="#2a2a2a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+  suitcase: sh() + `<rect x="44" y="20" width="32" height="16" rx="6" fill="none" stroke="#2a2a2a" stroke-width="6"/><rect x="22" y="34" width="76" height="62" rx="10" fill="#fff"/><rect x="40" y="34" width="8" height="62" fill="#2a2a2a" opacity=".85"/><rect x="72" y="34" width="8" height="62" fill="#2a2a2a" opacity=".85"/>`,
+  key: sh() + `<circle cx="40" cy="56" r="22" fill="none" stroke="#fff" stroke-width="10"/><path d="M60 56h44M90 56v16M100 56v12" stroke="#fff" stroke-width="10" stroke-linecap="round"/>`,
+  plane: sh() + `<path d="M60 14c5 0 7 6 7 12v22l34 18v10l-34-10v18l10 8v8l-17-5-17 5v-8l10-8V76L19 86V76l34-18V26c0-6 2-12 7-12z" fill="#fff"/>`,
+  brief: sh() + `<path d="M46 34v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8" stroke="#2a2a2a" stroke-width="6" fill="none"/><rect x="18" y="34" width="84" height="62" rx="9" fill="#2a2a2a"/><path d="M18 56h84" stroke="#000" stroke-width="3" opacity=".4"/><rect x="54" y="50" width="12" height="12" rx="3" fill="#d8b36a"/>`,
+  heart: sh() + `<path d="M60 96C34 76 20 64 20 46c0-12 9-22 21-22 9 0 15 5 19 12 4-7 10-12 19-12 12 0 21 10 21 22 0 18-14 30-40 50z" fill="#fff"/><path d="M30 56h14l6-12 10 24 6-12h24" stroke="#d65a3a" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`,
+  plaster: sh() + `<g transform="rotate(-35 60 60)"><rect x="12" y="44" width="96" height="32" rx="16" fill="#f0c9a0"/><rect x="44" y="44" width="32" height="32" fill="#e3b083"/>${[[50,52],[58,52],[66,52],[50,62],[58,62],[66,62]].map(([x, y]) => `<circle cx="${x+2}" cy="${y+3}" r="1.8" fill="#c28a5d"/>`).join('')}</g>`,
+  smile: sh() + `<circle cx="60" cy="60" r="38" fill="#f7c948"/><circle cx="46" cy="52" r="5" fill="#2a2a2a"/><circle cx="74" cy="52" r="5" fill="#2a2a2a"/><path d="M42 70q18 18 36 0" stroke="#2a2a2a" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  phone: sh() + `<rect x="36" y="16" width="48" height="86" rx="10" fill="#2a2a2a"/><rect x="41" y="25" width="38" height="64" rx="4" fill="#cfe8f1"/><rect x="52" y="93" width="16" height="4" rx="2" fill="#fff" opacity=".6"/>`,
+  chat: sh() + `<rect x="12" y="24" width="60" height="40" rx="14" fill="#fff"/><path d="M26 62l-4 14 16-14z" fill="#fff"/><rect x="48" y="52" width="60" height="38" rx="14" fill="#2a2a2a" opacity=".85"/><path d="M94 88l4 12-16-12z" fill="#2a2a2a" opacity=".85"/>`,
+  buoy: sh() + `<circle cx="60" cy="60" r="38" fill="none" stroke="#fff" stroke-width="22"/><circle cx="60" cy="60" r="38" fill="none" stroke="#d65a3a" stroke-width="22" stroke-dasharray="20 39.7" stroke-dashoffset="10"/>`,
+  guitar: sh() + `<g transform="rotate(30 60 60)"><rect x="55" y="6" width="10" height="56" rx="3" fill="#6b4a2f"/><rect x="51" y="2" width="18" height="14" rx="4" fill="#2a2a2a"/><circle cx="60" cy="76" r="22" fill="#e9b46a"/><circle cx="60" cy="58" r="16" fill="#e9b46a"/><circle cx="60" cy="72" r="7" fill="#2a2a2a"/><rect x="52" y="86" width="16" height="4" rx="2" fill="#2a2a2a"/></g>`
+ };
+ return k => `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${I[k] || ''}</svg>`;
+})();
+const UNITS = [
+ {lv:'A1',n:1,es:'Saludos',de:'Begrüssen und verabschieden',ic:'hola',c:'#e2a93b',lesson:'es-a1-01'},
+ {lv:'A1',n:2,es:'Presentarse',de:'Sich vorstellen',ic:'badge',c:'#9bbf5c'},
+ {lv:'A1',n:3,es:'Números',de:'Zahlen und Alter',ic:'numbers',c:'#d0583a'},
+ {lv:'A1',n:4,es:'La familia',de:'Familie',ic:'house',c:'#8bbfd3'},
+ {lv:'A1',n:5,es:'La hora',de:'Uhrzeit und Wochentage',ic:'clock',c:'#6b98cf'},
+ {lv:'A1',n:6,es:'El día',de:'Alltag',ic:'mug',c:'#58ad75'},
+ {lv:'A1',n:7,es:'El tiempo libre',de:'Gewohnheiten und Freizeit',ic:'ball',c:'#b9594f'},
+ {lv:'A1',n:8,es:'Comer y beber',de:'Essen und Trinken',ic:'avocado',c:'#d4b268'},
+ {lv:'A1',n:9,es:'De compras',de:'Einkaufen',ic:'bag',c:'#c46aa0'},
+ {lv:'A1',n:10,es:'En el restaurante',de:'Im Restaurant, Abschluss A1',ic:'plate',c:'#5e8fbd'},
+ {lv:'A2',n:11,es:'De viaje',de:'Reisen und Ferien',ic:'suitcase',c:'#4a95b3'},
+ {lv:'A2',n:12,es:'El hotel',de:'Hotel und Unterkunft',ic:'key',c:'#a0b86e'},
+ {lv:'A2',n:13,es:'El aeropuerto',de:'Flughafen und Verkehrsmittel',ic:'plane',c:'#6c6aa0'},
+ {lv:'A2',n:14,es:'El trabajo',de:'Beruf und Arbeitsplatz',ic:'brief',c:'#7fc1ad'},
+ {lv:'A2',n:15,es:'La salud',de:'Gesundheit und Körper',ic:'heart',c:'#bf5a62'},
+ {lv:'A2',n:16,es:'En el médico',de:'Arztbesuche',ic:'plaster',c:'#9b8bd0'},
+ {lv:'B1',n:17,es:'Pasatiempos',de:'Freizeit und Interessen',ic:'ball',c:'#e0a36d'},
+ {lv:'B1',n:18,es:'Emociones',de:'Gefühle und Gedanken',ic:'smile',c:'#a983c9'},
+ {lv:'B1',n:19,es:'Por teléfono',de:'Telefonieren',ic:'phone',c:'#5d9d84'},
+ {lv:'B1',n:20,es:'Relaciones',de:'Gespräche und Beziehungen',ic:'chat',c:'#c8735a'},
+ {lv:'B2',n:21,es:'Emergencias',de:'Notfälle und Hilfe',ic:'buoy',c:'#4f7fb0'},
+ {lv:'B2',n:22,es:'Cultura',de:'Kultur und Redewendungen',ic:'guitar',c:'#b49a52'}
+];
+
+/* ================= Konjugation (verbs) ================= */
+const PERS = ['yo','tú','él, ella, usted','nosotros','ellos, ellas, ustedes'];
+const IMPV_P = ['','tú','usted','nosotros','ustedes'];
+const VERBS = [
+ {i:'hablar',de:'sprechen',g:'r'},{i:'trabajar',de:'arbeiten',g:'r'},{i:'estudiar',de:'lernen, studieren',g:'r'},{i:'comprar',de:'kaufen',g:'r'},{i:'llegar',de:'ankommen',g:'r'},{i:'buscar',de:'suchen',g:'r'},
+ {i:'comer',de:'essen',g:'r'},{i:'beber',de:'trinken',g:'r'},{i:'aprender',de:'lernen',g:'r'},{i:'vender',de:'verkaufen',g:'r'},{i:'vivir',de:'leben, wohnen',g:'r'},{i:'escribir',de:'schreiben',g:'r',pp:'escrito'},{i:'abrir',de:'öffnen',g:'r',pp:'abierto'},
+ {i:'empezar',de:'anfangen',g:'s',st:'ie'},{i:'pensar',de:'denken',g:'s',st:'ie'},{i:'entender',de:'verstehen',g:'s',st:'ie'},{i:'preferir',de:'lieber mögen',g:'s',st:'ie'},{i:'jugar',de:'spielen',g:'s',st:'ue'},{i:'encontrar',de:'finden',g:'s',st:'ue'},{i:'volver',de:'zurückkommen',g:'s',st:'ue',pp:'vuelto'},{i:'dormir',de:'schlafen',g:'s',st:'ue'},{i:'pedir',de:'bestellen, bitten',g:'s',st:'i'},
+ {i:'ser',de:'sein (Wesen, Herkunft)',g:'u',pp:'sido',ov:{pres:['soy','eres','es','somos','son'],ind:['fui','fuiste','fue','fuimos','fueron'],imp:['era','eras','era','éramos','eran'],subj:['sea','seas','sea','seamos','sean']},im:'sé'},
+ {i:'estar',de:'sein (Zustand, Ort)',g:'u',pt:'estuv',ov:{pres:['estoy','estás','está','estamos','están'],subj:['esté','estés','esté','estemos','estén']}},
+ {i:'ir',de:'gehen, fahren',g:'u',pp:'ido',ger:'yendo',im:'ve',imn:'vamos',ov:{pres:['voy','vas','va','vamos','van'],ind:['fui','fuiste','fue','fuimos','fueron'],imp:['iba','ibas','iba','íbamos','iban'],subj:['vaya','vayas','vaya','vayamos','vayan']}},
+ {i:'tener',de:'haben',g:'u',yo:'tengo',st:'ie',pt:'tuv',fu:'tendr',im:'ten'},
+ {i:'hacer',de:'machen, tun',g:'u',yo:'hago',pt:'hic',fu:'har',im:'haz',pp:'hecho'},
+ {i:'poder',de:'können',g:'u',st:'ue',pt:'pud',fu:'podr',ger:'pudiendo'},
+ {i:'querer',de:'wollen, lieben',g:'u',st:'ie',pt:'quis',fu:'querr'},
+ {i:'decir',de:'sagen',g:'u',yo:'digo',st:'i',pt:'dij',fu:'dir',im:'di',pp:'dicho'},
+ {i:'venir',de:'kommen',g:'u',yo:'vengo',st:'ie',pt:'vin',fu:'vendr',im:'ven'},
+ {i:'ver',de:'sehen',g:'u',yo:'veo',pp:'visto',ov:{pres:['veo','ves','ve','vemos','ven'],ind:['vi','viste','vio','vimos','vieron'],imp:['veía','veías','veía','veíamos','veían']}},
+ {i:'dar',de:'geben',g:'u',ov:{pres:['doy','das','da','damos','dan'],ind:['di','diste','dio','dimos','dieron'],subj:['dé','des','dé','demos','den']}},
+ {i:'saber',de:'wissen',g:'u',yo:'sé',sj:'sep',pt:'sup',fu:'sabr'},
+ {i:'poner',de:'legen, stellen',g:'u',yo:'pongo',pt:'pus',fu:'pondr',im:'pon',pp:'puesto'},
+ {i:'salir',de:'ausgehen, abfahren',g:'u',yo:'salgo',fu:'saldr',im:'sal'},
+ {i:'conocer',de:'kennen',g:'u',yo:'conozco'},
+ {i:'traer',de:'bringen',g:'u',yo:'traigo',pt:'traj'},
+ {i:'leer',de:'lesen',g:'u',ov:{ind:['leí','leíste','leyó','leímos','leyeron']}}
+];
+const HAB = {pres:['he','has','ha','hemos','han'],imp:['había','habías','había','habíamos','habían'],fut:['habré','habrás','habrá','habremos','habrán'],cond:['habría','habrías','habría','habríamos','habrían'],subj:['haya','hayas','haya','hayamos','hayan'],subjimp:['hubiera','hubieras','hubiera','hubiéramos','hubieran']};
+const TENSES = [
+ ['pres','Presente','Indikativ','A1','Was jetzt passiert oder regelmässig geschieht.','Hablo español todos los días.','Ich spreche jeden Tag Spanisch.'],
+ ['ind','Pretérito indefinido','Indikativ','A2','Eine abgeschlossene Handlung in der Vergangenheit. In Lateinamerika die häufigste Vergangenheitsform.','Ayer hablé con Ana.','Gestern habe ich mit Ana gesprochen.'],
+ ['imp','Pretérito imperfecto','Indikativ','A2','Gewohnheiten, Hintergrund und Beschreibungen in der Vergangenheit.','De niño vivía en Roma.','Als Kind wohnte ich in Rom.'],
+ ['perf','Pretérito perfecto','Indikativ','A2','Vergangenes mit Bezug zu heute. In Lateinamerika seltener als das Indefinido.','Hoy he trabajado mucho.','Heute habe ich viel gearbeitet.'],
+ ['plusc','Pluscuamperfecto','Indikativ','B1','Was vor einem anderen Ereignis schon geschehen war.','Cuando llegué, ya habían comido.','Als ich ankam, hatten sie schon gegessen.'],
+ ['fut','Futuro simple','Indikativ','B1','Zukunft und Vermutungen. Im Alltag oft ersetzt durch «ir a» + Infinitiv.','Mañana hablaré con él.','Morgen werde ich mit ihm sprechen.'],
+ ['futp','Futuro perfecto','Indikativ','B2','Was in der Zukunft abgeschlossen sein wird.','A las diez habré vuelto.','Um zehn werde ich zurück sein.'],
+ ['cond','Condicional','Indikativ','B1','Höfliche Wünsche und das deutsche «würde».','¿Podría hablar más despacio?','Könnten Sie langsamer sprechen?'],
+ ['condp','Condicional perfecto','Indikativ','B2','Was unter anderen Umständen geschehen wäre.','Habría venido, pero estaba enfermo.','Ich wäre gekommen, aber ich war krank.'],
+ ['subj','Presente de subjuntivo','Subjuntivo','B1','Nach Wünschen, Gefühlen, Zweifeln und Aufforderungen: «Quiero que …», «Ojalá …».','Quiero que vengas.','Ich will, dass du kommst.'],
+ ['subjimp','Imperfecto de subjuntivo','Subjuntivo','B2','In «wenn»-Sätzen, die nicht wirklich sind, und nach Wünschen in der Vergangenheit.','Si tuviera tiempo, viajaría.','Wenn ich Zeit hätte, würde ich reisen.'],
+ ['subjperf','Perfecto de subjuntivo','Subjuntivo','B2','Wie das Presente de subjuntivo, aber für Abgeschlossenes.','Espero que hayas dormido bien.','Ich hoffe, du hast gut geschlafen.'],
+ ['subjplusc','Pluscuamperfecto de subjuntivo','Subjuntivo','B2','Für «hätte» und «wäre» in der Vergangenheit.','Si lo hubiera sabido, habría venido.','Hätte ich es gewusst, wäre ich gekommen.'],
+ ['impv','Imperativo','Imperativo','A2','Aufforderungen und Bitten. «usted» und «ustedes» übernehmen die Formen des Subjuntivo.','¡Habla más despacio, por favor!','Sprich bitte langsamer!']
+];
+const TN = Object.fromEntries(TENSES.map(t => [t[0], t]));
+const CONJ = (() => {
+ const cache = {};
+ const acc = {a:'á',e:'é',i:'í',o:'ó',u:'ú'};
+ const changeLast = (s, from, to) => { const k = s.lastIndexOf(from); return k < 0 ? s : s.slice(0, k) + to + s.slice(k + from.length); };
+ function stemChange(s, st, weak){
+  if (!st) return s;
+  if (weak) return st === 'ue' ? changeLast(s, 'o', 'u') : changeLast(s, 'e', 'i');
+  if (st === 'ie') return changeLast(s, 'e', 'ie');
+  if (st === 'i') return changeLast(s, 'e', 'i');
+  return s.lastIndexOf('o') >= 0 ? changeLast(s, 'o', 'ue') : changeLast(s, 'u', 'ue');
+ }
+ function join(stem, end, v){
+  if (/^[eé]/.test(end) && v.i.endsWith('ar')) {
+   if (stem.endsWith('c')) stem = stem.slice(0, -1) + 'qu';
+   else if (stem.endsWith('g')) stem = stem + 'u';
+   else if (stem.endsWith('z')) stem = stem.slice(0, -1) + 'c';
+  }
+  return stem + end;
+ }
+ function conj(v){
+  if (cache[v.i]) return cache[v.i];
+  const ov = v.ov || {}, cls = v.i.slice(-2), base = v.i.slice(0, -2), ar = cls === 'ar', ir = cls === 'ir';
+  const r = {};
+  const E = {pres: ar ? ['o','as','a','amos','an'] : cls === 'er' ? ['o','es','e','emos','en'] : ['o','es','e','imos','en']};
+  r.pres = ov.pres || E.pres.map((e, p) => p === 0 && v.yo ? v.yo : (p === 3 ? base : stemChange(base, v.st)) + e);
+  if (ov.ind) r.ind = ov.ind;
+  else if (v.pt) { const s = v.pt; r.ind = ['e','iste','o','imos', s.endsWith('j') ? 'eron' : 'ieron'].map(e => s + e); if (s === 'hic') r.ind[2] = 'hizo'; }
+  else r.ind = (ar ? ['é','aste','ó','amos','aron'] : ['í','iste','ió','imos','ieron']).map((e, p) => join(ir && v.st && (p === 2 || p === 4) ? stemChange(base, v.st, true) : base, e, v));
+  r.imp = ov.imp || (ar ? ['aba','abas','aba','ábamos','aban'] : ['ía','ías','ía','íamos','ían']).map(e => base + e);
+  const fs = v.fu || v.i;
+  r.fut = ['é','ás','á','emos','án'].map(e => fs + e);
+  r.cond = ['ía','ías','ía','íamos','ían'].map(e => fs + e);
+  if (ov.subj) r.subj = ov.subj;
+  else {
+   const ys = v.sj || (v.yo ? v.yo.slice(0, -1) : stemChange(base, v.st));
+   const ns = v.sj || v.yo ? ys : ir && v.st ? stemChange(base, v.st, true) : base;
+   r.subj = (ar ? ['e','es','e','emos','en'] : ['a','as','a','amos','an']).map((e, p) => join(p === 3 ? ns : ys, e, v));
+  }
+  const st3 = r.ind[4].slice(0, -3), st3a = st3.slice(0, -1) + (acc[st3.slice(-1)] || st3.slice(-1));
+  r.subjimp = ['ra','ras','ra','ramos','ran'].map((e, p) => (p === 3 ? st3a : st3) + e);
+  r.pp = v.pp || (ar ? base + 'ado' : /[aeo]$/.test(base) ? base + 'ído' : base + 'ido');
+  r.ger = v.ger || (ar ? base + 'ando' : /[aeo]$/.test(base) ? base + 'yendo' : (ir && v.st ? stemChange(base, v.st, true) : base) + 'iendo');
+  r.perf = HAB.pres.map(h => h + ' ' + r.pp);
+  r.plusc = HAB.imp.map(h => h + ' ' + r.pp);
+  r.futp = HAB.fut.map(h => h + ' ' + r.pp);
+  r.condp = HAB.cond.map(h => h + ' ' + r.pp);
+  r.subjperf = HAB.subj.map(h => h + ' ' + r.pp);
+  r.subjplusc = HAB.subjimp.map(h => h + ' ' + r.pp);
+  r.impv = [null, v.im || r.pres[2], r.subj[2], v.imn || r.subj[3], r.subj[4]];
+  return cache[v.i] = r;
+ }
+ return conj;
+})();
+const VB = Object.fromEntries(VERBS.map(v => [v.i, v]));
+
+/* ================= Deutsche Übersetzung der Verbformen ================= */
+/* pr: ich, du, er/sie, wir · pt: ich, du, wir (Präteritum) · pp: Partizip II · aux: haben/sein · im: Imperativ du · sep: abtrennbare Vorsilbe · kii: Konjunktiv II ich, du, er, wir */
+const DEV = {
+ hablar:{inf:'sprechen',pr:['spreche','sprichst','spricht','sprechen'],pt:['sprach','sprachst','sprachen'],pp:'gesprochen',im:'sprich'},
+ trabajar:{inf:'arbeiten',pr:['arbeite','arbeitest','arbeitet','arbeiten'],pt:['arbeitete','arbeitetest','arbeiteten'],pp:'gearbeitet',im:'arbeite'},
+ estudiar:{inf:'studieren',pr:['studiere','studierst','studiert','studieren'],pt:['studierte','studiertest','studierten'],pp:'studiert',im:'studiere'},
+ comprar:{inf:'kaufen',pr:['kaufe','kaufst','kauft','kaufen'],pt:['kaufte','kauftest','kauften'],pp:'gekauft',im:'kauf'},
+ llegar:{inf:'kommen',sep:'an',pr:['komme','kommst','kommt','kommen'],pt:['kam','kamst','kamen'],pp:'angekommen',aux:'sein',im:'komm'},
+ buscar:{inf:'suchen',pr:['suche','suchst','sucht','suchen'],pt:['suchte','suchtest','suchten'],pp:'gesucht',im:'such'},
+ comer:{inf:'essen',pr:['esse','isst','isst','essen'],pt:['ass','assest','assen'],pp:'gegessen',im:'iss'},
+ beber:{inf:'trinken',pr:['trinke','trinkst','trinkt','trinken'],pt:['trank','trankst','tranken'],pp:'getrunken',im:'trink'},
+ aprender:{inf:'lernen',pr:['lerne','lernst','lernt','lernen'],pt:['lernte','lerntest','lernten'],pp:'gelernt',im:'lern'},
+ vender:{inf:'verkaufen',pr:['verkaufe','verkaufst','verkauft','verkaufen'],pt:['verkaufte','verkauftest','verkauften'],pp:'verkauft',im:'verkauf'},
+ vivir:{inf:'leben',pr:['lebe','lebst','lebt','leben'],pt:['lebte','lebtest','lebten'],pp:'gelebt',im:'leb'},
+ escribir:{inf:'schreiben',pr:['schreibe','schreibst','schreibt','schreiben'],pt:['schrieb','schriebst','schrieben'],pp:'geschrieben',im:'schreib'},
+ abrir:{inf:'öffnen',pr:['öffne','öffnest','öffnet','öffnen'],pt:['öffnete','öffnetest','öffneten'],pp:'geöffnet',im:'öffne'},
+ empezar:{inf:'fangen',sep:'an',pr:['fange','fängst','fängt','fangen'],pt:['fing','fingst','fingen'],pp:'angefangen',im:'fang'},
+ pensar:{inf:'denken',pr:['denke','denkst','denkt','denken'],pt:['dachte','dachtest','dachten'],pp:'gedacht',im:'denk'},
+ entender:{inf:'verstehen',pr:['verstehe','verstehst','versteht','verstehen'],pt:['verstand','verstandest','verstanden'],pp:'verstanden',im:'versteh'},
+ preferir:{inf:'ziehen',sep:'vor',pr:['ziehe','ziehst','zieht','ziehen'],pt:['zog','zogst','zogen'],pp:'vorgezogen',im:'zieh'},
+ jugar:{inf:'spielen',pr:['spiele','spielst','spielt','spielen'],pt:['spielte','spieltest','spielten'],pp:'gespielt',im:'spiel'},
+ encontrar:{inf:'finden',pr:['finde','findest','findet','finden'],pt:['fand','fandest','fanden'],pp:'gefunden',im:'finde'},
+ volver:{inf:'kommen',sep:'zurück',pr:['komme','kommst','kommt','kommen'],pt:['kam','kamst','kamen'],pp:'zurückgekommen',aux:'sein',im:'komm'},
+ dormir:{inf:'schlafen',pr:['schlafe','schläfst','schläft','schlafen'],pt:['schlief','schliefst','schliefen'],pp:'geschlafen',im:'schlaf'},
+ pedir:{inf:'bestellen',pr:['bestelle','bestellst','bestellt','bestellen'],pt:['bestellte','bestelltest','bestellten'],pp:'bestellt',im:'bestell'},
+ ser:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',kii:['wäre','wärst','wäre','wären']},
+ estar:{inf:'sein',pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],pp:'gewesen',aux:'sein',im:'sei',kii:['wäre','wärst','wäre','wären']},
+ ir:{inf:'gehen',pr:['gehe','gehst','geht','gehen'],pt:['ging','gingst','gingen'],pp:'gegangen',aux:'sein',im:'geh'},
+ tener:{inf:'haben',pr:['habe','hast','hat','haben'],pt:['hatte','hattest','hatten'],pp:'gehabt',im:'hab',kii:['hätte','hättest','hätte','hätten']},
+ hacer:{inf:'machen',pr:['mache','machst','macht','machen'],pt:['machte','machtest','machten'],pp:'gemacht',im:'mach'},
+ poder:{inf:'können',pr:['kann','kannst','kann','können'],pt:['konnte','konntest','konnten'],pp:'gekonnt',im:null,kii:['könnte','könntest','könnte','könnten']},
+ querer:{inf:'wollen',pr:['will','willst','will','wollen'],pt:['wollte','wolltest','wollten'],pp:'gewollt',im:'wolle'},
+ decir:{inf:'sagen',pr:['sage','sagst','sagt','sagen'],pt:['sagte','sagtest','sagten'],pp:'gesagt',im:'sag'},
+ venir:{inf:'kommen',pr:['komme','kommst','kommt','kommen'],pt:['kam','kamst','kamen'],pp:'gekommen',aux:'sein',im:'komm'},
+ ver:{inf:'sehen',pr:['sehe','siehst','sieht','sehen'],pt:['sah','sahst','sahen'],pp:'gesehen',im:'sieh'},
+ dar:{inf:'geben',pr:['gebe','gibst','gibt','geben'],pt:['gab','gabst','gaben'],pp:'gegeben',im:'gib'},
+ saber:{inf:'wissen',pr:['weiss','weisst','weiss','wissen'],pt:['wusste','wusstest','wussten'],pp:'gewusst',im:'wisse',kii:['wüsste','wüsstest','wüsste','wüssten']},
+ poner:{inf:'stellen',pr:['stelle','stellst','stellt','stellen'],pt:['stellte','stelltest','stellten'],pp:'gestellt',im:'stell'},
+ salir:{inf:'gehen',sep:'aus',pr:['gehe','gehst','geht','gehen'],pt:['ging','gingst','gingen'],pp:'ausgegangen',aux:'sein',im:'geh'},
+ conocer:{inf:'kennen',pr:['kenne','kennst','kennt','kennen'],pt:['kannte','kanntest','kannten'],pp:'gekannt',im:'kenne'},
+ traer:{inf:'bringen',pr:['bringe','bringst','bringt','bringen'],pt:['brachte','brachtest','brachten'],pp:'gebracht',im:'bring'},
+ leer:{inf:'lesen',pr:['lese','liest','liest','lesen'],pt:['las','last','lasen'],pp:'gelesen',im:'lies'}
+};
+const DE_AUX = {
+ haben:{pr:['habe','hast','hat','haben'],pt:['hatte','hattest','hatten'],kii:['hätte','hättest','hätte','hätten']},
+ sein:{pr:['bin','bist','ist','sind'],pt:['war','warst','waren'],kii:['wäre','wärst','wäre','wären']},
+ werden:{pr:['werde','wirst','wird','werden']}, wuerde:{pr:['würde','würdest','würde','würden']}
+};
+const DE_CONJ = (() => {
+ const SUBJ = ['ich','du','er, sie','wir','sie'];
+ const f4 = (a, p) => a[p === 4 ? 3 : p];                       /* sie (Plural) = wir-Form */
+ const f3 = (a, p) => a[[0, 1, 0, 2, 2][p]];                    /* Präteritum ich, du, er=ich, wir, sie=wir */
+ function row(d, t, p){
+  const sep = d.sep ? ' ' + d.sep : '', full = (d.sep || '') + d.inf, aux = DE_AUX[d.aux || 'haben'], auxInf = d.aux || 'haben';
+  const kii = (q) => d.kii ? f4(d.kii, q) : null;
+  const one = (q, s) => {
+   switch (t) {
+    case 'pres': return `${s} ${f4(d.pr, q)}${sep}`;
+    case 'ind': case 'imp': return `${s} ${f3(d.pt, q)}${sep}`;
+    case 'perf': return `${s} ${f4(aux.pr, q)} ${d.pp}`;
+    case 'plusc': return `${s} ${f3(aux.pt, q)} ${d.pp}`;
+    case 'fut': return `${s} ${f4(DE_AUX.werden.pr, q)} ${full}`;
+    case 'futp': return `${s} ${f4(DE_AUX.werden.pr, q)} ${d.pp} ${auxInf}`;
+    case 'cond': return kii(q) ? `${s} ${kii(q)}` : `${s} ${f4(DE_AUX.wuerde.pr, q)} ${full}`;
+    case 'condp': return `${s} ${f4(aux.kii, q)} ${d.pp}`;
+    case 'subj': return `dass ${s} ${d.sep ? d.sep + f4(d.pr, q) : f4(d.pr, q)}`;
+    case 'subjimp': return kii(q) ? `wenn ${s} ${kii(q)}` : `wenn ${s} ${full} ${f4(DE_AUX.wuerde.pr, q)}`;
+    case 'subjperf': return `dass ${s} ${d.pp} ${f4(aux.pr, q)}`;
+    case 'subjplusc': return `wenn ${s} ${d.pp} ${f4(aux.kii, q)}`;
+   }
+   return '';
+  };
+  if (t === 'impv') {
+   if (!d.im && p) return '–';
+   return ['', `${d.im}${sep}!`, `${d.pr[3]} Sie${sep}!`, `${d.pr[3]} wir${sep}!`, `${d.pr[3]} Sie${sep}! (mehrere)`][p];
+  }
+  const base = one(p, SUBJ[p]);
+  if (p === 2) return base + ' · ' + one(3, 'Sie');
+  if (p === 4) return base.replace(/\bsie\b/, 'sie, Sie');
+  return base;
+ }
+ return (inf, t, p) => { const d = DEV[inf]; return d ? row(d, t, p) : ''; };
+})();
+const DE_FORM = inf => { const d = DEV[inf]; return d ? {ger:(d.sep || '') + d.inf + 'd', pp:d.pp, inf:(d.sep || '') + d.inf} : null; };
+
+
+/* ================= Inhalte (content) ================= */
+const L1 = {
+ id:'es-a1-01', lang:'es', nr:1, title:'Saludos', de:'Begrüssen und verabschieden', minutes:14,
+ goal:'Du kannst Leute begrüssen, fragen, wie es ihnen geht, und dich verabschieden. Du weisst, wann du «tú» und wann «usted» sagst.',
+ intro:'Ana trifft Pietro an einem Morgen in Ciudad de México. Sie kennen sich noch nicht.',
+ dialog:[
+  {who:'Ana',es:'¡Hola! Buenos días.',de:'Hallo! Guten Morgen.'},
+  {who:'Pietro',es:'Buenos días. Soy Pietro. ¿Y tú?',de:'Guten Morgen. Ich bin Pietro. Und du?'},
+  {who:'Ana',es:'Soy Ana. Mucho gusto.',de:'Ich bin Ana. Freut mich.'},
+  {who:'Pietro',es:'Mucho gusto. ¿Cómo estás?',de:'Freut mich. Wie geht es dir?'},
+  {who:'Ana',es:'Bien, gracias. ¿Y tú?',de:'Gut, danke. Und dir?'},
+  {who:'Pietro',es:'Muy bien. ¡Hasta luego!',de:'Sehr gut. Bis später!'},
+  {who:'Ana',es:'¡Adiós!',de:'Tschüss!'}
+ ],
+ words:[
+  {id:'es-hola',es:'hola',de:'hallo',type:'Gruss',note:'Das h ist stumm: gesprochen «ola».',ex:'¡Hola, Ana!',exde:'Hallo, Ana!'},
+  {id:'es-buenos-dias',es:'buenos días',de:'guten Morgen, guten Tag',type:'Wendung',note:'Bis etwa Mittag. «días» mit Akzent auf dem i.',ex:'Buenos días, señora.',exde:'Guten Morgen, Frau …'},
+  {id:'es-buenas-tardes',es:'buenas tardes',de:'guten Tag (am Nachmittag)',type:'Wendung',note:'Vom Mittag bis zum Eindunkeln.',ex:'Buenas tardes, Pietro.',exde:'Guten Tag, Pietro.'},
+  {id:'es-buenas-noches',es:'buenas noches',de:'guten Abend, gute Nacht',type:'Wendung',note:'Zur Begrüssung am Abend und zum Abschied vor dem Schlafen.',ex:'Buenas noches, Ana.',exde:'Guten Abend, Ana.'},
+  {id:'es-como-estas',es:'¿Cómo estás?',de:'Wie geht es dir?',type:'Frage',note:'Für Freunde und Familie (tú). Fragezeichen auch am Anfang, umgedreht: ¿',ex:'Hola, Ana. ¿Cómo estás?',exde:'Hallo, Ana. Wie geht es dir?'},
+  {id:'es-como-esta-usted',es:'¿Cómo está usted?',de:'Wie geht es Ihnen?',type:'Frage',note:'Höflich (usted), ohne s am Ende von «está».',ex:'Buenos días, señor. ¿Cómo está usted?',exde:'Guten Morgen, Herr … Wie geht es Ihnen?'},
+  {id:'es-bien-gracias',es:'bien, gracias',de:'gut, danke',type:'Wendung',note:'In Lateinamerika klingt «gracias» wie «grasias», mit einem scharfen s.',ex:'Bien, gracias. ¿Y tú?',exde:'Gut, danke. Und dir?'},
+  {id:'es-y-tu',es:'¿Y tú?',de:'Und du? Und dir?',type:'Frage',note:'«tú» mit Akzent heisst «du». Ohne Akzent heisst «tu» «dein».',ex:'Soy Ana. ¿Y tú?',exde:'Ich bin Ana. Und du?'},
+  {id:'es-mucho-gusto',es:'mucho gusto',de:'freut mich',type:'Wendung',note:'Beim Kennenlernen. Antwort: ebenfalls «mucho gusto».',ex:'Soy Pietro. Mucho gusto.',exde:'Ich bin Pietro. Freut mich.'},
+  {id:'es-hasta-luego',es:'hasta luego',de:'bis später, tschüss',type:'Wendung',note:'Sehr häufig, auch wenn man sich nicht am selben Tag wiedersieht.',ex:'¡Hasta luego, Ana!',exde:'Tschüss, Ana!'},
+  {id:'es-adios',es:'adiós',de:'auf Wiedersehen, tschüss',type:'Gruss',note:'Akzent auf dem o. In Lateinamerika hört man auch oft «chao».',ex:'¡Adiós, Pietro!',exde:'Tschüss, Pietro!'}
+ ],
+ grammar:`<h2>tú oder usted</h2>
+<p>Im Spanischen gibt es wie im Deutschen ein «du» und ein «Sie».</p>
+<table><tr><td><b>tú</b></td><td>du: Freunde, Familie, Kinder, Gleichaltrige in lockerer Runde</td></tr><tr><td><b>usted</b></td><td>Sie: Fremde, ältere Menschen, Kundschaft, Arbeit</td></tr></table>
+<p>Die Verbform ändert sich mit: <b>¿Cómo estás?</b> (du) und <b>¿Cómo está usted?</b> (Sie). Bei usted fällt das s am Ende weg. In Lateinamerika sagt man in der Mehrzahl immer <b>ustedes</b>, auch unter Freunden.</p>
+<h2>soy und eres</h2>
+<p>Mit <b>soy</b> sagst du, wer du bist: <b>Soy Pietro.</b> Mit <b>eres</b> fragst oder sagst du, wer jemand ist: <b>¿Eres Ana?</b> (Bist du Ana?) Das «ich» (yo) und «du» (tú) lässt man meist weg, weil die Verbform schon zeigt, wer gemeint ist.</p>
+<table><tr><td><b>(yo) soy</b></td><td>ich bin</td></tr><tr><td><b>(tú) eres</b></td><td>du bist</td></tr></table>
+<h2>Frage- und Ausrufezeichen</h2>
+<p>Spanisch setzt sie auch am Anfang, umgedreht: <b>¿Cómo estás?</b> und <b>¡Hola!</b> In den Übungen musst du sie nicht tippen.</p>`,
+ tasks:[
+  {id:'p1',type:'pic',tag:'wortschatz',words:['es-buenas-noches'],q:'Welches Bild passt?',say:'Buenas noches',opts:['es-buenos-dias','es-buenas-tardes','es-buenas-noches','es-mucho-gusto'],a:2,explain:'«buenas noches» sagt man am Abend und in der Nacht.'},
+  {id:'t1',type:'mc',tag:'wortschatz',words:['es-hola'],q:'Was heisst «hola»?',opts:['hallo','danke','tschüss','bitte'],a:0,explain:'«hola» ist die übliche Begrüssung, zu jeder Tageszeit.'},
+  {id:'t2',type:'match',tag:'wortschatz',words:['es-buenos-dias','es-hasta-luego','es-mucho-gusto','es-buenas-noches','es-adios'],q:'Ordne zu.',pairs:[['buenos días','guten Morgen'],['hasta luego','bis später'],['mucho gusto','freut mich'],['buenas noches','gute Nacht'],['adiós','auf Wiedersehen']]},
+  {id:'p3',type:'pic',tag:'wortschatz',words:['es-mucho-gusto'],q:'Welches Bild passt?',say:'Mucho gusto',opts:['es-hola','es-mucho-gusto','es-y-tu','es-hasta-luego'],a:1,explain:'«mucho gusto» sagt man beim Kennenlernen, oft mit einem Händedruck.'},
+  {id:'t3',type:'mc',tag:'tu-usted',words:['es-como-esta-usted'],q:'Du triffst deine ältere Nachbarin, Señora López. Was fragst du?',opts:['¿Cómo estás?','¿Cómo está usted?'],a:1,explain:'Bei älteren oder fremden Menschen sagst du «usted». Darum «¿Cómo está usted?», ohne s.'},
+  {id:'t4',type:'gap',tag:'wortschatz',words:['es-buenas-tardes'],q:'Es ist 15 Uhr. Ergänze:',before:'Buenas',after:', señor.',de:'Guten Tag, mein Herr.',answers:['tardes'],wrongs:{'dias':'«buenos días» sagt man bis etwa Mittag. Am Nachmittag: «buenas tardes».','días':'«buenos días» sagt man bis etwa Mittag. Am Nachmittag: «buenas tardes».','noches':'«buenas noches» sagt man am Abend. Am Nachmittag: «buenas tardes».'},explain:'Am Nachmittag grüsst man mit «buenas tardes».'},
+  {id:'t5',type:'order',tag:'wortstellung',words:['es-y-tu'],q:'Bilde den Satz: «Ich bin Pietro. Und du?»',tokens:['Soy','Pietro.','¿Y','tú?','eres'],answers:['Soy Pietro. ¿Y tú?'],explain:'«soy» heisst «ich bin». «eres» heisst «du bist» und passt hier nicht.'},
+  {id:'t6',type:'translate',tag:'tu-usted',words:['es-como-estas'],q:'Übersetze (zu einem Freund):',de:'Wie geht es dir?',answers:['¿Cómo estás?','¿Qué tal?'],wrongs:{'como esta usted':'Das ist die höfliche Form. Zu einem Freund sagst du «¿Cómo estás?».','como esta':'Das ist die höfliche Form. Zu einem Freund sagst du «¿Cómo estás?».'},explain:'Zu Freunden sagst du «¿Cómo estás?», mit s am Ende.'},
+  {id:'p2',type:'pic',audio:true,tag:'tu-usted',words:['es-como-esta-usted'],q:'Hör zu. Welches Bild passt?',say:'¿Cómo está usted?',opts:['es-como-estas','es-bien-gracias','es-como-esta-usted','es-adios'],a:2,explain:'«¿Cómo está usted?» ist die höfliche Frage, zum Beispiel an eine ältere Person.'},
+  {id:'t7',type:'listen',tag:'wortschatz',words:['es-hasta-luego'],q:'Hör zu. Was hörst du?',say:'Hasta luego',opts:['buenos días','hasta luego','mucho gusto','adiós'],a:1,explain:'Du hast «hasta luego» gehört: bis später.'},
+  {id:'t8',type:'gap',tag:'ser',words:[],q:'Ergänze:',before:'Hola, yo',after:'Pietro.',de:'Hallo, ich bin Pietro.',answers:['soy'],wrongs:{'eres':'«eres» heisst «du bist». Für dich selbst brauchst du «soy».','es':'«es» heisst «er/sie ist». Für dich selbst brauchst du «soy».'},explain:'«yo soy» heisst «ich bin».'},
+  {id:'t9',type:'translate',tag:'wortschatz',words:['es-mucho-gusto'],q:'Übersetze ins Deutsche:',de:'Mucho gusto.',toDe:true,answers:['Freut mich.','Es freut mich.','Sehr erfreut.','Angenehm.'],explain:'«mucho gusto» sagt man beim Kennenlernen: freut mich.'},
+  {id:'t10',type:'translate',tag:'tu-usted',words:['es-buenos-dias','es-como-esta-usted'],q:'Übersetze (zu einem Kunden am Morgen):',de:'Guten Morgen! Wie geht es Ihnen?',answers:['¡Buenos días! ¿Cómo está usted?','¡Buenos días! ¿Cómo está?'],wrongs:{'buenos dias como estas':'Zu einem Kunden sagst du «usted»: «¿Cómo está usted?»'},explain:'Morgens «buenos días», und höflich «¿Cómo está usted?».'},
+  {id:'t11',type:'translate',tag:'wortschatz',words:['es-adios'],q:'Übersetze:',de:'Auf Wiedersehen!',answers:['¡Adiós!','¡Hasta luego!','¡Chao!'],explain:'«adiós» oder «hasta luego». Achte auf den Akzent in «adiós».'}
+ ]
+};
+const COURSE = {
+ es:{name:'Spanisch',variant:'Lateinamerika',voice:['es-MX','es-US','es-419','es-CO','es-AR'],lessons:[L1,
+  {nr:2,title:'Presentarse',de:'Sich vorstellen'},{nr:3,title:'Números',de:'Zahlen und Alter'},{nr:4,title:'La familia',de:'Familie'},{nr:5,title:'La hora',de:'Uhrzeit und Wochentage'},{nr:6,title:'El día',de:'Alltag'},{nr:7,title:'El tiempo libre',de:'Gewohnheiten und Freizeit'},{nr:8,title:'Comer y beber',de:'Essen und Trinken'},{nr:9,title:'De compras',de:'Einkaufen'},{nr:10,title:'En el restaurante',de:'Im Restaurant, Abschluss A1'}]}
+};
+const WORDS = {}; for (const l of COURSE.es.lessons) for (const w of (l.words||[])) WORDS[w.id] = w;
+const DE_EXTRA = {'¿qué tal?':'Wie geht’s?','chao':'Tschüss','¿eres ana?':'Bist du Ana?'};
+const deOf = t => { const k = norm(t); for (const w of Object.values(WORDS)) if (norm(w.es) === k) return w.de; for (const [x, d] of Object.entries(DE_EXTRA)) if (norm(x) === k) return d; return ''; };
+const TAGS = {
+ 'wortschatz':['Wortschatz','Wiederhole die Wörter im Vokabeltrainer.'],
+ 'tu-usted':['tú oder usted','usted für Fremde, Ältere und Kundschaft; tú für Freunde und Familie.'],
+ 'akzent':['Akzente','Akzente gehören zum Wort: días, cómo, está, tú, adiós.'],
+ 'wortstellung':['Satzbau','Achte auf die Reihenfolge und auf passende Verbformen.'],
+ 'ser':['soy oder eres','soy = ich bin, eres = du bist.'],
+ 'konjugation':['Konjugation','Übe die betroffene Zeitform im Konjugationstrainer.']
+};
+
+/* ================= Hilfen ================= */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DAY = 864e5, MIN = 6e4;
+const dayKey = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+const fmtDate = t => t ? new Date(t).toLocaleDateString('de-CH',{day:'numeric',month:'long',year:'numeric'}) : 'noch nie';
+const ICON = {
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zm0 0v16M8 7h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ cards:'<rect x="3" y="6" width="14" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 3h12a2 2 0 0 1 2 2v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ chart:'<path d="M4 20V10m6 10V4m6 16v-7m5 7H3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ more:'<circle cx="5" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="19" cy="12" r="1.8" fill="currentColor"/>',
+ speak:'<path d="M4 9v6h4l5 4V5L8 9zm12 0a4 4 0 0 1 0 6m2.5-9a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+ star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+ starOn:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor"/>',
+ ok:'<path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+ conj:'<rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9.5h18M3 15h18M9 4v16" stroke="currentColor" stroke-width="1.8"/>',
+ chat:'<path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+ gear:'<circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ coach:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+ hint:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5v6m0 3v.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'
+};
+const svg = (k, w = 24) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" aria-hidden="true">${ICON[k]}</svg>`;
+const sayBtn = (text, label) => `<button class="say" data-act="say" data-say="${esc(text)}" aria-label="${esc(label || 'Vorlesen: ' + text)}">${svg('speak')}</button>`;
+
+/* ================= Speicher (storage) ================= */
+const Store = {
+ db:null, mode:'memory', mem:{},
+ async open(){
+  try {
+   this.db = await new Promise((res, rej) => { const r = indexedDB.open('linguaviva', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+   this.mode = 'indexeddb'; return;
+  } catch (e) {}
+  try { localStorage.setItem('lv-test','1'); localStorage.removeItem('lv-test'); this.mode = 'local'; } catch (e) { this.mode = 'memory'; }
+ },
+ async get(k){
+  try {
+   if (this.mode === 'indexeddb') return await new Promise((res, rej) => { const r = this.db.transaction('kv').objectStore('kv').get(k); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+   if (this.mode === 'local') { const v = localStorage.getItem('lv-' + k); return v ? JSON.parse(v) : undefined; }
+  } catch (e) {}
+  return this.mem[k];
+ },
+ async set(k, v){
+  this.mem[k] = v;
+  try {
+   if (this.mode === 'indexeddb') await new Promise((res, rej) => { const t = this.db.transaction('kv','readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = res; t.onerror = () => rej(t.error); });
+   else if (this.mode === 'local') localStorage.setItem('lv-' + k, JSON.stringify(v));
+  } catch (e) {}
+ }
+};
+
+/* ================= Fortschritt (progress) ================= */
+const SCHEMA = 1, APP = '0.2.1';
+const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
+const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
+function migrate(s){
+ if (!s || typeof s !== 'object' || typeof s.schema !== 'number') return null;
+ if (s.schema > SCHEMA) throw new Error('newer');
+ const f = fresh();
+ const out = {...f, ...s, settings:{...f.settings, ...(s.settings||{})}, meta:{...f.meta, ...(s.meta||{})}, langs:{}};
+ for (const k of ['es','en']) out.langs[k] = {...newLang(), ...((s.langs||{})[k]||{})};
+ out.schema = SCHEMA; out.app = APP;
+ return out;
+}
+let S = fresh(), saveT = 0;
+const LG = () => S.langs[S.settings.lang];
+function save(){ clearTimeout(saveT); saveT = setTimeout(() => { S.meta.saved = Date.now(); Store.set('state', S); }, 250); }
+function logDay(tasks, ms){ const d = LG().days, k = dayKey(); d[k] = d[k] || {tasks:0, ms:0}; d[k].tasks += tasks; d[k].ms += Math.max(0, Math.min(ms, 10*MIN)); }
+function streak(){ const d = LG().days; let n = 0, t = new Date(); if (!d[dayKey(t)]) t = new Date(t - DAY); while (d[dayKey(t)] && d[dayKey(t)].tasks > 0) { n++; t = new Date(t - DAY); } return n; }
+
+/* ================= Lernalgorithmus (srs), SM-2-Prinzip ================= */
+const SRS = {
+ status(c){ if (!c || !c.seen) return 'neu'; if (c.last < 3) return 'unsicher'; if (c.interval >= 60) return 'gefestigt'; if (c.interval >= 7) return 'gelernt'; return 'bearbeitung'; },
+ next(c, g){
+  const n = {...c, seen:true, last:g, ease:c.ease || 2.5, reps:c.reps || 0, interval:c.interval || 0, lapses:c.lapses || 0};
+  if (g < 3) { n.reps = 0; n.lapses++; n.interval = 0; n.due = Date.now() + 10*MIN; n.ease = Math.max(1.3, n.ease - 0.2); return n; }
+  n.reps++;
+  n.interval = n.reps === 1 ? (g === 5 ? 3 : 1) : n.reps === 2 ? (g === 3 ? 2 : g === 5 ? 5 : 3) : Math.max(n.interval + 1, Math.round(n.interval * n.ease * (g === 3 ? 0.8 : g === 5 ? 1.3 : 1)));
+  n.ease = Math.max(1.3, n.ease + (0.1 - (5 - g) * (0.08 + (5 - g) * 0.02)));
+  const d = new Date(); d.setHours(4,0,0,0); n.due = d.getTime() + n.interval * DAY;
+  return n;
+ },
+ label(c, g){ const n = this.next(c, g); return n.interval === 0 ? '10 Min.' : n.interval === 1 ? '1 Tag' : n.interval + ' Tage'; },
+ dueList(){ const now = Date.now(); return Object.entries(LG().cards).filter(([id, c]) => c.seen && c.due <= now && WORDS[id]).sort((a, b) => a[1].due - b[1].due).map(([id]) => id); }
+};
+
+/* ================= Antwortprüfung (exercises) ================= */
+const strip = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+const norm = s => String(s).toLowerCase().normalize('NFC').replace(/[¿¡?!.,;:"«»]/g, ' ').replace(/\s+/g, ' ').trim();
+function dist(a, b){
+ const m = a.length, n = b.length, d = Array.from({length:m+1}, (_, i) => [i, ...Array(n).fill(0)]);
+ for (let j = 1; j <= n; j++) d[0][j] = j;
+ for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) {
+  d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+  if (i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) d[i][j] = Math.min(d[i][j], d[i-2][j-2] + 1);
+ }
+ return d[m][n];
+}
+function check(input, answers, wrongs){
+ const x = norm(input);
+ if (!x) return {kind:'empty'};
+ for (const a of answers) if (norm(a) === x) return {kind:'ok', a};
+ for (const a of answers) if (strip(norm(a)) === strip(x)) {
+  const aw = norm(a).split(' '), xw = x.split(' ');
+  const miss = aw.filter((w, i) => xw[i] !== undefined && w !== xw[i] && strip(w) === strip(xw[i]));
+  return {kind:'accent', a, miss};
+ }
+ for (const a of answers) { const t = norm(a); if (t.length >= 5 && dist(strip(t), strip(x)) <= 1) return {kind:'typo', a}; }
+ const w = wrongs && (wrongs[x] || wrongs[strip(x)]);
+ return {kind:'wrong', a:answers[0], why:w};
+}
+
+/* ================= Sprachausgabe (speech) ================= */
+const Speech = {
+ voice:null, ok:'speechSynthesis' in window,
+ pick(){
+  if (!this.ok) return;
+  try {
+   const vs = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang));
+   const pref = COURSE.es.voice;
+   vs.sort((a, b) => { const ia = pref.indexOf(a.lang.replace('_','-')), ib = pref.indexOf(b.lang.replace('_','-')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.localService - a.localService); });
+   this.voice = vs[0] || null;
+  } catch (e) {}
+ },
+ say(text, onend){
+  if (!this.ok) { toast('Sprachausgabe ist auf diesem Gerät nicht verfügbar.'); return; }
+  try {
+   speechSynthesis.cancel();
+   const u = new SpeechSynthesisUtterance(text);
+   u.lang = this.voice ? this.voice.lang : 'es-MX'; if (this.voice) u.voice = this.voice;
+   u.rate = S.settings.rate; if (onend) u.onend = onend;
+   speechSynthesis.speak(u);
+  } catch (e) { toast('Sprachausgabe nicht möglich.'); }
+ }
+};
+if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => Speech.pick(); } catch (e) {} }
+
+/* ================= Oberfläche (ui) ================= */
+const NAV = [['home','Start','home'],['courses','Kurse','book'],['practice','Üben','cards'],['stats','Statistik','chart'],['more','Mehr','more']];
+const SIDE = [['home','Startseite','home'],['courses','Sprachkurse','book'],['dict','Vokabeltrainer','cards'],['verbs','Konjugation','conj'],['grammar','Grammatik','book'],['talk','Konversation','chat'],['review','Wiederholungen','cards'],['stats','Lernstatistik','chart'],['coach','Sprachcoach','coach'],['more','Einstellungen','gear']];
+let vb = {v:'tener', t:'pres', sel:['pres'], only:false}, D = null, lvSel = 'A1';
+let view = 'home', P = null, R = null, dictQ = '', dictF = 'alle', dialog = null, persisted = 'unbekannt';
+const main = $('#main');
+
+function navHTML(){
+ const top = {verbs:'practice', dict:'practice', review:'practice', grammar:'practice', talk:'practice', coach:'more', lesson:'courses'}[view] || view;
+ $('#tabs').innerHTML = NAV.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${top === v ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
+ $('#side').innerHTML = SIDE.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${view === v || (v === 'courses' && view === 'lesson') ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
+}
+function render(keep){
+ navHTML();
+ const f = {home, courses, practice, verbs, dict, review, stats, more, lesson:lessonView, grammar, talk:soon('Konversation','Der Dialogtrainer mit verzweigten Gesprächen folgt in Block 0.6.'), coach:soon('Sprachcoach','Der regelbasierte Sprachcoach folgt in Block 0.6. Eine KI wird nur nach deiner ausdrücklichen Zustimmung angebunden.')}[view] || home;
+ main.innerHTML = f() + (dialog ? dialog : '');
+ afterLesson();
+ if (!keep) window.scrollTo({top:0});
+}
+const soon = (t, txt) => () => `<h1>${t}</h1><div class="card"><p>${txt}</p><button class="btn sec" data-act="go" data-v="home">Zur Startseite</button></div>`;
+function toast(msg){ dialog = `<div class="dlg" data-act="closeDlg"><div class="card" role="dialog" aria-modal="true"><p>${esc(msg)}</p><button class="btn wide" data-act="closeDlg">OK</button></div></div>`; render(); }
+
+/* ---------- Startseite ---------- */
+function home(){
+ const lg = LG(), today = lg.days[dayKey()] || {tasks:0, ms:0}, goal = S.settings.goal, pct = Math.min(1, today.tasks / goal);
+ const due = SRS.dueList().length, learned = Object.values(lg.cards).filter(c => ['gelernt','gefestigt'].includes(SRS.status(c))).length;
+ const seen = Object.values(lg.cards).filter(c => c.seen).length, st = streak();
+ const next = COURSE.es.lessons.find(l => l.words && !lg.lessons[l.id]) || COURSE.es.lessons[0];
+ const C = 326.7, backupOld = !S.meta.lastBackup || Date.now() - S.meta.lastBackup > 7*DAY;
+ const go = due ? `<button class="btn wide" data-act="go" data-v="review">${due} Wiederholungen starten</button>` : `<button class="btn wide" data-act="start" data-id="${next.id}">${lg.lessons[next.id] ? 'Lektion wiederholen' : 'Weiterlernen'}</button>`;
+ return `<section class="card hero">
+  <div class="ring" role="img" aria-label="Tagesziel: ${today.tasks} von ${goal} Aufgaben"><svg viewBox="0 0 132 132"><circle class="bgc" cx="66" cy="66" r="52"/><circle class="fg" cx="66" cy="66" r="52" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}"/></svg><b>${today.tasks}<small>von ${goal}</small></b></div>
+  <div><h1>${pct >= 1 ? 'Tagesziel erreicht' : today.tasks ? 'Schön, weiter so' : '¡Hola, Pietro!'}</h1><p class="mute">Spanisch · Lateinamerika · Niveau A1</p>${go}</div>
+ </section>
+ <div class="grid">
+  <div class="card"><small>Fällige Wiederholungen</small><div class="big">${due}</div></div>
+  <div class="card"><small>Wörter geübt</small><div class="big">${seen}</div><small>${learned} gelernt</small></div>
+  <div class="card"><small>Lernserie</small><div class="big">${st} ${st === 1 ? 'Tag' : 'Tage'}</div><small>Pausen kosten keinen Fortschritt</small></div>
+  <div class="card"><small>Lernzeit heute</small><div class="big">${Math.round(today.ms / MIN)} Min.</div></div>
+ </div>
+ <div class="row" style="margin:6px 0 2px"><h2 class="sp" style="margin:0">Spanisch A1</h2><button class="chip" data-act="go" data-v="courses">Alle Einheiten</button></div>
+ <div class="carousel">${UNITS.filter(u => u.lv === 'A1').map(unitCard).join('')}</div>
+ <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>
+ <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
+ <p class="note">Prototyp 0.2.1 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
+}
+
+/* ---------- Kurse ---------- */
+function unitCard(u){
+ const lg = LG(), l = u.lesson && COURSE.es.lessons.find(x => x.id === u.lesson), done = l && lg.lessons[l.id];
+ return `<button class="unit ${l ? '' : 'locked'}" style="--u:${u.c}" ${l ? `data-act="start" data-id="${u.lesson}"` : 'data-act="soonUnit"'} aria-label="Einheit ${u.n}: ${esc(u.de)}"><span class="un">Einheit ${u.n}</span><span class="ut">${esc(u.es)}</span><span class="ud">${esc(u.de)}</span><span class="ui">${UNIT_ICON(u.ic)}</span><span class="up">${l ? (done ? 'Fertig · ' + done.score + ' %' : l.tasks.length + ' Übungen') : 'In Vorbereitung'}</span>${done ? `<i class="ubar" style="width:${done.score}%"></i>` : ''}</button>`;
+}
+function courses(){
+ const us = UNITS.filter(u => u.lv === lvSel);
+ return `<h1>Spanisch</h1><p class="mute">Lateinamerika · angelehnt an den GER, kein offizieller Sprachnachweis</p>
+ <div class="seg" style="margin:14px 0 8px">${['A1','A2','B1','B2'].map(l => `<button data-act="lv" data-l="${l}" aria-pressed="${lvSel === l}">${l}</button>`).join('')}</div>
+ <div class="carousel" id="car">${us.map(unitCard).join('')}</div>
+ <div class="dots"><button class="x" data-act="car" data-d="-1" aria-label="Zurück">‹</button><span class="note">${us.length} Einheiten · seitlich wischen</span><button class="x" data-act="car" data-d="1" aria-label="Weiter">›</button></div>`;
+}
+
+/* ---------- Üben ---------- */
+function practice(){
+ const due = SRS.dueList().length;
+ return `<h1>Üben</h1>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="review"><div class="sp"><b>Wiederholungen</b><div class="mute">${due ? due + ' Karten fällig' : 'Gerade nichts fällig'}</div></div>${svg('cards')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="dict"><div class="sp"><b>Vokabeltrainer</b><div class="mute">Wörterbuch, Suche, Favoriten</div></div>${svg('book')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="verbs"><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben, alle Zeitformen, mit Übungen</div></div>${svg('conj')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="grammar"><div class="sp"><b>Grammatik</b><div class="mute">tú und usted, soy und eres</div></div>${svg('book')}</button>
+ <button class="card row" style="width:100%;text-align:left" data-act="go" data-v="talk"><div class="sp"><b>Konversation</b><div class="mute">folgt in Block 0.6</div></div>${svg('more')}</button>`;
+}
+function grammar(){ return `<h1>Grammatik</h1><div class="card gram">${L1.grammar}</div>`; }
+
+function dictList(){
+ const lg = LG(), q = strip(norm(dictQ));
+ const list = Object.values(WORDS).filter(w => (!q || strip(norm(w.es)).includes(q) || strip(norm(w.de)).includes(q)) && (dictF === 'alle' || (dictF === 'fav' ? lg.fav[w.id] : SRS.status(lg.cards[w.id]) === 'unsicher')));
+ return list.length ? list.map(w => { const s = SRS.status(lg.cards[w.id]); return `<div class="word"><div class="thumb">${PIC(w.id)}</div><div class="sp"><b>${esc(w.es)}</b> <span class="st ${s}">${{neu:'Neu',bearbeitung:'In Bearbeitung',unsicher:'Unsicher',gelernt:'Gelernt',gefestigt:'Gefestigt'}[s]}</span><div class="mute">${esc(w.de)}</div><div class="note">${esc(w.ex)} · ${esc(w.exde)}</div></div>${sayBtn(w.es)}<button class="star" data-act="fav" data-id="${w.id}" aria-pressed="${!!lg.fav[w.id]}" aria-label="Favorit">${svg(lg.fav[w.id] ? 'starOn' : 'star')}</button></div>`; }).join('') : '<p class="mute">Keine Wörter gefunden.</p>';
+}
+function dict(){
+ return `<h1>Vokabeltrainer</h1>
+ <input class="search" id="dq" type="search" placeholder="Suchen, spanisch oder deutsch" value="${esc(dictQ)}" aria-label="Wörter suchen">
+ <div class="seg" style="margin-bottom:14px">${[['alle','Alle'],['fav','Favoriten'],['unsicher','Unsicher']].map(([k, t]) => `<button data-act="dictF" data-f="${k}" aria-pressed="${dictF === k}">${t}</button>`).join('')}</div>
+ <div class="card" id="dlist">${dictList()}</div>`;
+}
+
+/* ---------- Wiederholungen ---------- */
+function review(){
+ if (!R) {
+  const due = SRS.dueList(), seen = Object.keys(LG().cards).filter(id => LG().cards[id].seen && WORDS[id]);
+  const nextDue = Object.values(LG().cards).filter(c => c.seen).map(c => c.due).sort((a, b) => a - b)[0];
+  if (!due.length) return `<h1>Wiederholungen</h1><div class="card"><p>${seen.length ? 'Gerade ist nichts fällig. Nächste Wiederholung: ' + fmtDate(nextDue) + '.' : 'Noch keine Wörter gelernt. Starte zuerst Lektion 1.'}</p>${seen.length ? '<button class="btn sec" data-act="practiceAll">Trotzdem üben (ohne Wertung)</button>' : '<button class="btn" data-act="start" data-id="es-a1-01">Lektion 1 starten</button>'}</div>`;
+  R = {q:due.slice(0, 30), i:0, show:false, free:false, t:Date.now(), n:0};
+ }
+ if (R.i >= R.q.length) { const n = R.n; logDay(0, 0); R = null; return `<h1>Geschafft</h1><div class="card"><p>Du hast ${n} Karten wiederholt. Die nächsten kommen zum passenden Zeitpunkt wieder.</p><button class="btn" data-act="go" data-v="home">Zur Startseite</button></div>`; }
+ const id = R.q[R.i], w = WORDS[id], c = LG().cards[id] || {};
+ return `<div class="prog"><button class="x" data-act="endReview" aria-label="Beenden">×</button><div class="bar"><i style="width:${R.i / R.q.length * 100}%"></i></div><small>${R.i + 1}/${R.q.length}</small></div>
+ <div class="card flash"><div class="pic" style="max-width:280px;margin:0 auto 14px">${PIC(id)}</div><small>Wie heisst das auf Spanisch?</small><div class="es" style="color:var(--ink);margin:10px 0">${esc(w.de)}</div>
+ ${R.show ? `<div class="row" style="justify-content:center"><div class="es" style="color:var(--acc)">${esc(w.es)}</div>${sayBtn(w.es)}</div><p class="note" style="margin-top:10px">${esc(w.ex)} · ${esc(w.exde)}</p>` : ''}</div>
+ ${R.show ? (R.free ? `<button class="btn wide" data-act="grade" data-g="4">Weiter</button>` : `<div class="grade">${[[0,'Nochmal'],[3,'Schwer'],[4,'Gut'],[5,'Leicht']].map(([g, t]) => `<button data-act="grade" data-g="${g}">${t}<small>${SRS.label(c, g)}</small></button>`).join('')}</div>`) : `<button class="btn wide" data-act="reveal">Antwort zeigen</button>`}`;
+}
+
+
+/* ---------- Konjugation ---------- */
+function verbs(){
+ if (D) return drill();
+ const v = VB[vb.v], r = CONJ(v), T = TN[vb.t];
+ const rows = vb.t === 'impv' ? [1,2,3,4].map(p => [IMPV_P[p], r.impv[p], DE_CONJ(v.i, 'impv', p)]) : PERS.map((p, i) => [p, r[vb.t][i], DE_CONJ(v.i, vb.t, i)]);
+ return `<h1>Konjugation</h1><p class="mute">Lateinamerikanisches Spanisch: fünf Formen pro Zeit. «vosotros» wird dort nicht verwendet.</p>
+ <div class="card"><select id="vsel" class="search" aria-label="Verb wählen">${[['r','Regelmässig'],['s','Mit Stammwechsel'],['u','Unregelmässig']].map(([g, t]) => `<optgroup label="${t}">${VERBS.filter(x => x.g === g).map(x => `<option value="${x.i}" ${x.i === vb.v ? 'selected' : ''}>${x.i} · ${esc(x.de)}</option>`).join('')}</optgroup>`).join('')}</select>
+ <div class="row"><div class="sp"><div class="es">${v.i}</div><div class="mute">${esc(v.de)}</div></div>${sayBtn(v.i)}</div>
+ <p class="note" style="margin:8px 0 0">Gerundio: <b>${r.ger}</b> (${esc(DE_FORM(v.i).ger)}) · Partizip: <b>${r.pp}</b> (${esc(DE_FORM(v.i).pp)})</p></div>
+ <div class="tenses">${['Indikativ','Subjuntivo','Imperativo'].map(m => `<div class="tg"><small>${m}</small><div class="chips">${TENSES.filter(t => t[2] === m).map(t => `<button class="chip" data-act="tense" data-t="${t[0]}" aria-pressed="${vb.t === t[0]}">${t[1]} <span class="lv">${t[3]}</span></button>`).join('')}</div></div>`).join('')}</div>
+ <div class="card"><div class="row"><h2 class="sp" style="margin:0">${T[1]}</h2><span class="tag">${T[3]}</span></div><p class="note" style="margin:6px 0 0">${esc(T[4])}</p>
+ <table class="conj">${rows.map(([p, f, d]) => `<tr><td>${p}</td><td>${esc(f)}<span class="tr">${esc(d)}</span></td><td>${sayBtn(f)}</td></tr>`).join('')}</table>${vb.t === 'imp' || vb.t === 'ind' ? '<p class="note" style="margin:8px 0 0">Indefinido und Imperfecto heissen auf Deutsch oft gleich. Der Unterschied liegt in der Verwendung: einmalig abgeschlossen (Indefinido) oder Gewohnheit und Hintergrund (Imperfecto).</p>' : ''}
+ <div class="row" style="margin-top:12px;flex-wrap:nowrap"><div class="sp"><b>${esc(T[5])}</b><div class="note">${esc(T[6])}</div></div>${sayBtn(T[5])}</div></div>
+ <div class="card"><h3>Üben</h3><p class="note">Wähle eine oder mehrere Zeitformen. Du bekommst 10 Aufgaben.</p><div class="chips" style="margin-bottom:12px">${TENSES.map(t => `<button class="chip" data-act="selT" data-t="${t[0]}" aria-pressed="${vb.sel.includes(t[0])}">${t[1]}</button>`).join('')}</div>
+ <div class="seg" style="margin-bottom:12px"><button data-act="only" data-o="0" aria-pressed="${!vb.only}">Alle Verben</button><button data-act="only" data-o="1" aria-pressed="${vb.only}">Nur «${v.i}»</button></div>
+ <button class="btn wide" data-act="drillStart" ${vb.sel.length ? '' : 'disabled'}>10 Aufgaben starten</button></div>`;
+}
+function drill(){
+ if (D.i >= D.items.length) {
+  const ok = D.res.filter(r => r.kind === 'ok' || r.kind === 'typo').length, bad = {};
+  D.items.forEach((it, k) => { const r = D.res[k]; if (r && r.kind !== 'ok' && r.kind !== 'typo') bad[it.t] = (bad[it.t] || 0) + 1; });
+  return `<div class="card"><span class="tag">Konjugation</span><h1 style="margin-top:10px">${ok >= 8 ? '¡Excelente!' : ok >= 5 ? 'Gut gemacht' : 'Weiter üben lohnt sich'}</h1><div class="big">${ok} von ${D.items.length} richtig</div>
+  ${Object.keys(bad).length ? '<h3 style="margin-top:14px">Noch unsicher</h3>' + Object.entries(bad).map(([t, n]) => `<p><b>${TN[t][1]}</b> · ${n}×<br><span class="note">${esc(TN[t][4])}</span></p>`).join('') : '<p style="margin-top:10px">Keine Fehler.</p>'}</div>
+  <div class="row"><button class="btn sec sp" data-act="dquit">Zur Übersicht</button><button class="btn sp" data-act="drillStart">Nochmal 10</button></div>`;
+ }
+ const it = D.items[D.i], v = VB[it.v], r = CONJ(v), form = r[it.t][it.p], res = D.res[D.i], T = TN[it.t], per = it.t === 'impv' ? IMPV_P[it.p] : PERS[it.p];
+ const full = it.t === 'impv' ? [1,2,3,4].map(p => [IMPV_P[p], r.impv[p], DE_CONJ(v.i, 'impv', p)]) : PERS.map((p, i) => [p, r[it.t][i], DE_CONJ(v.i, it.t, i)]);
+ const deT = DE_CONJ(v.i, it.t, it.p);
+ let fb = '';
+ if (res) fb = res.kind === 'ok' ? `<div class="fb ok"><strong>${svg('ok')}Richtig</strong><b>${esc(form)}</b><span class="tr">${esc(deT)}</span></div>` : res.kind === 'typo' ? `<div class="fb ok"><strong>${svg('ok')}Richtig, mit kleinem Tippfehler</strong>Gemeint ist: <b>${esc(form)}</b></div>`
+  : `<div class="fb warn"><strong>${svg('hint')}${res.kind === 'accent' ? 'Fast richtig: Akzent beachten' : 'Noch nicht ganz'}</strong>Richtig ist: <b>${esc(form)}</b><table class="conj">${full.map(([p, f, d]) => `<tr><td>${p}</td><td>${esc(f)}<span class="tr">${esc(d)}</span></td><td></td></tr>`).join('')}</table></div>`;
+ return `<div class="prog"><button class="x" data-act="dquit" aria-label="Beenden">×</button><div class="bar"><i style="width:${D.i / D.items.length * 100}%"></i></div><small>${D.i + 1}/${D.items.length}</small></div>
+ <div class="card"><div class="row"><span class="tag">${T[1]}</span><span class="note">${T[3]}</span></div><h2 style="margin:12px 0 2px">${per} · <span style="color:var(--acc)">${v.i}</span></h2><p class="mute">${esc(v.de)} · gesucht: <b>${esc(deT)}</b></p>
+ <input class="ans" id="dans" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="es" placeholder="Verbform eingeben" value="${esc(D.inp)}" ${res ? 'disabled' : ''} aria-label="Verbform">
+ ${res ? '' : `<div class="keys">${['á','é','í','ó','ú','ñ'].map(k => `<button data-act="key" data-k="${k}" aria-label="${k} einfügen">${k}</button>`).join('')}</div>`}${fb}</div>
+ ${res ? `<div class="row"><button class="say" data-act="say" data-say="${esc(form)}" aria-label="Vorlesen">${svg('speak')}</button><button class="btn sp" data-act="dnext">Weiter</button></div>` : '<button class="btn wide" data-act="dcheck">Prüfen</button>'}`;
+}
+
+/* ---------- Statistik ---------- */
+function stats(){
+ const lg = LG(), cards = Object.entries(lg.cards).filter(([id]) => WORDS[id]), total = Object.keys(WORDS).length;
+ const cnt = {neu:0, bearbeitung:0, unsicher:0, gelernt:0, gefestigt:0};
+ for (const w of Object.keys(WORDS)) cnt[SRS.status(lg.cards[w])]++;
+ const ans = lg.answers, good = ans.filter(a => a.kind !== 'wrong').length, rate = ans.length ? Math.round(good / ans.length * 100) : 0;
+ const errs = {}; for (const a of ans) if (a.kind === 'wrong' || a.kind === 'accent') { const t = a.kind === 'accent' ? 'akzent' : a.tag; errs[t] = (errs[t] || 0) + 1; }
+ const errList = Object.entries(errs).sort((a, b) => b[1] - a[1]);
+ const hard = cards.filter(([, c]) => c.lapses).sort((a, b) => b[1].lapses - a[1].lapses).slice(0, 5);
+ const days = []; for (let i = 6; i >= 0; i--) { const d = new Date(Date.now() - i*DAY), k = dayKey(d); days.push([d.toLocaleDateString('de-CH',{weekday:'short'}), (lg.days[k] || {}).tasks || 0]); }
+ const mx = Math.max(1, ...days.map(d => d[1])), mins = Math.round(Object.values(lg.days).reduce((s, d) => s + d.ms, 0) / MIN);
+ const lbl = {neu:'Neu', bearbeitung:'In Bearbeitung', unsicher:'Unsicher', gelernt:'Gelernt', gefestigt:'Gefestigt'};
+ return `<h1>Lernstatistik</h1>
+ <div class="grid"><div class="card"><small>Trefferquote</small><div class="big">${ans.length ? rate + ' %' : '–'}</div><small>${ans.length} Antworten</small></div><div class="card"><small>Lernzeit gesamt</small><div class="big">${mins} Min.</div></div></div>
+ <div class="card"><h3>Diese Woche</h3><div class="week">${days.map(([t, n]) => `<div><span>${n || ''}</span><i style="height:${n / mx * 80}%"></i>${t}</div>`).join('')}</div></div>
+ <div class="card"><h3>Wörter nach Lernstatus</h3>${Object.keys(cnt).map(k => `<div class="stat"><span>${lbl[k]}</span><div class="bar"><i style="width:${cnt[k] / total * 100}%"></i></div><span>${cnt[k]}</span></div>`).join('')}</div>
+ <div class="card"><h3>Deine häufigsten Fehler</h3>${errList.length ? errList.map(([t, n]) => `<p><b>${esc((TAGS[t] || [t])[0])}</b> · ${n}×<br><span class="note">${esc((TAGS[t] || ['', ''])[1])}</span></p>`).join('') : '<p class="mute">Noch keine Fehler gespeichert.</p>'}</div>
+ <div class="card"><h3>Schwierigste Wörter</h3>${hard.length ? hard.map(([id, c]) => `<p><b>${esc(WORDS[id].es)}</b> · ${esc(WORDS[id].de)} <span class="note">· ${c.lapses}× vergessen</span></p>`).join('') : '<p class="mute">Noch keine.</p>'}</div>`;
+}
+
+/* ---------- Einstellungen und Datensicherung ---------- */
+function more(){
+ const v = Speech.voice;
+ return `<h1>Einstellungen</h1>
+ <div class="card"><h3>Sprachausgabe</h3>
+  <p class="note">${Speech.ok ? (v ? 'Stimme: ' + esc(v.name) + ' (' + esc(v.lang) + ')' : 'Keine spanische Stimme gefunden.') : 'Dieses Gerät bietet keine Sprachausgabe.'}</p>
+  <div class="seg" style="margin-bottom:12px">${[[0.7,'Langsam'],[0.85,'Normal'],[1,'Schnell']].map(([r, t]) => `<button data-act="rate" data-r="${r}" aria-pressed="${S.settings.rate === r}">${t}</button>`).join('')}</div>
+  <button class="btn sec" data-act="say" data-say="Hola, ¿cómo estás? Mucho gusto.">Stimme testen</button>
+  <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch, eine Stimme aus Mexiko laden (zum Beispiel «Paulina», erweiterte Qualität).</p></div>
+ <div class="card"><h3>Tagesziel</h3><div class="seg">${[10,20,30].map(g => `<button data-act="goal" data-g="${g}" aria-pressed="${S.settings.goal === g}">${g} Aufgaben</button>`).join('')}</div></div>
+ <div class="card"><h3>Datensicherung</h3>
+  <p>Deine Lerndaten liegen nur auf diesem Gerät. iOS kann sie in seltenen Fällen löschen, zum Beispiel bei Speichermangel oder wenn du die App entfernst. Sichere darum regelmässig.</p>
+  <p class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)} · Speicherort: ${Store.mode === 'indexeddb' ? 'IndexedDB' : Store.mode === 'local' ? 'lokaler Speicher' : 'nur bis zum Schliessen (kein Speicher verfügbar)'} · Dauerhafte Speicherung: ${persisted}</p>
+  <div class="row"><button class="btn" data-act="export">Sicherung erstellen</button><button class="btn sec" data-act="importShow">Sicherung einlesen</button></div></div>
+ <div class="card"><h3>Lernstand zurücksetzen</h3><p class="note">Löscht allen Fortschritt auf diesem Gerät.</p><button class="btn sec" data-act="resetAsk">Zurücksetzen …</button></div>
+ <div class="card"><h3>Sprachcoach</h3><p class="note">Folgt in Block 0.6, zunächst regelbasiert. Eine KI wird nur nach deiner Zustimmung angebunden.</p></div>
+ <p class="note">Lingua Viva ${APP} · Prototyp · keine Werbung, kein Konto, keine Datenübertragung.</p>`;
+}
+function backupJSON(){ return JSON.stringify({format:'linguaviva-backup', version:SCHEMA, created:new Date().toISOString(), data:S}); }
+function validate(txt){
+ let o; try { o = JSON.parse(txt); } catch (e) { return {err:'Die Datei ist keine gültige Sicherung (kein lesbares Format).'}; }
+ if (!o || o.format !== 'linguaviva-backup' || !o.data) return {err:'Das ist keine Sicherung von Lingua Viva.'};
+ if (o.version > SCHEMA) return {err:'Diese Sicherung stammt aus einer neueren Version. Bitte zuerst die App aktualisieren.'};
+ let d; try { d = migrate(o.data); } catch (e) { return {err:'Diese Sicherung stammt aus einer neueren Version.'}; }
+ if (!d) return {err:'Die Sicherung ist unvollständig.'};
+ for (const k of ['es','en']) for (const c of Object.values(d.langs[k].cards)) if (typeof c !== 'object' || typeof (c.due || 0) !== 'number' || typeof (c.interval || 0) !== 'number') return {err:'Die Sicherung enthält fehlerhafte Lerndaten.'};
+ return {data:d, created:Date.parse(o.created) || 0};
+}
+
+/* ---------- Lektion ---------- */
+function startLesson(id){
+ const l = COURSE.es.lessons.find(x => x.id === id); if (!l) return;
+ P = {l, steps:['intro','dialog','words','grammar', ...l.tasks.map((t, i) => 'task' + i), 'summary'], i:0, res:{}, t:Date.now(), sel:null, inp:'', tok:[], m:{l:null, done:[], err:0, sh:null}};
+ view = 'lesson'; render();
+}
+function lessonView(){
+ const l = P.l, s = P.steps[P.i], pr = P.i / (P.steps.length - 1) * 100;
+ const head = `<div class="prog"><button class="x" data-act="quit" aria-label="Lektion verlassen">×</button><div class="bar"><i style="width:${pr}%"></i></div></div>`;
+ const next = (t = 'Weiter') => `<button class="btn wide" data-act="next" style="margin-top:10px">${t}</button>`;
+ if (s === 'intro') return head + `<div class="card"><div class="lhero">${PIC('intro')}</div><span class="tag">Lektion ${l.nr} · ${l.minutes} Min.</span><h1 style="margin-top:10px">${esc(l.title)}</h1><p class="mute">${esc(l.de)}</p><p>${esc(l.intro)}</p><p><b>Dein Ziel:</b> ${esc(l.goal)}</p></div>` + next('Los geht’s');
+ if (s === 'dialog') return head + `<div class="card"><div class="row"><h2 class="sp">Dialog</h2><button class="btn sec" data-act="playDialog">Alles anhören</button></div>${l.dialog.map(d => `<div class="line">${sayBtn(d.es)}<div><div class="who">${esc(d.who)}</div><div class="es">${esc(d.es)}</div><div class="de">${esc(d.de)}</div></div></div>`).join('')}</div>` + next();
+ if (s === 'words') return head + `<h2>Neue Wörter</h2><div class="tiles">${l.words.map(w => `<div class="tile"><div class="pic">${PIC(w.id)}</div><div class="tb"><div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div class="sp"><b class="es2">${esc(w.es)}</b><div class="de">${esc(w.de)}</div></div>${sayBtn(w.es)}</div><div class="note">${esc(w.note)}</div><div style="margin-top:8px;font-size:15px"><b>${esc(w.ex)}</b><span class="tr">${esc(w.exde)}</span></div></div></div>`).join('')}</div>` + next();
+ if (s === 'grammar') return head + `<div class="card gram">${l.grammar}</div>` + next('Zu den Übungen');
+ if (s === 'summary') return head + summary();
+ return head + taskView(l.tasks[+s.slice(4)]);
+}
+function taskView(t){
+ const r = P.res[t.id], done = !!r;
+ let body = '';
+ if (t.type === 'pic') {
+  const hide = t.audio && !P.showText && !done;
+  body = `<div class="row" style="margin-bottom:14px">${sayBtn(t.say, 'Anhören')}${hide ? '<button class="btn sec" data-act="showText">Text zeigen</button>' : `<div class="es">${esc(t.say)}${done ? `<span class="tr">${esc(deOf(t.say))}</span>` : ''}</div>`}</div><div class="picopts">${t.opts.map((id, i) => `<button class="picopt ${done ? (i === t.a ? 'good' : i === P.sel ? 'bad' : '') : P.sel === i ? 'sel' : ''}" data-act="pick" data-i="${i}" ${done ? 'disabled' : ''} aria-label="Bild ${i + 1}">${PIC(id)}${done ? `<span>${esc(WORDS[id].es)}<br><small>${esc(WORDS[id].de)}</small></span>` : ''}</button>`).join('')}</div>`;
+ } else if (t.type === 'mc' || t.type === 'listen') {
+  body = (t.type === 'listen' ? `<div class="row" style="margin-bottom:14px">${sayBtn(t.say, 'Satz anhören')}<button class="btn sec" data-act="showText" ${P.showText ? 'disabled' : ''}>${P.showText ? esc(t.say) : 'Kein Ton? Text zeigen'}</button></div>` : '') +
+   `<div class="opts">${t.opts.map((o, i) => `<button class="opt ${done ? (i === t.a ? 'good' : i === P.sel ? 'bad' : '') : P.sel === i ? 'sel' : ''}" data-act="pick" data-i="${i}" ${done ? 'disabled' : ''}>${esc(o)}${done && deOf(o) && t.type !== 'mc' || (done && t.type === 'mc' && deOf(o) && deOf(o) !== o) ? `<span class="tr">${esc(deOf(o))}</span>` : ''}</button>`).join('')}</div>`;
+ } else if (t.type === 'match') {
+  const m = P.m; if (!m.sh) m.sh = t.pairs.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % 5) - ((b * 7 + 3) % 5));
+  body = `<div class="match"><div class="col">${t.pairs.map((p, i) => `<button class="opt ${m.done.includes(i) ? 'done' : m.l === i ? 'sel' : ''}" data-act="mL" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}>${esc(p[0])}</button>`).join('')}</div><div class="col">${m.sh.map(i => `<button class="opt ${m.done.includes(i) ? 'done' : ''}" data-act="mR" data-i="${i}" ${m.done.includes(i) ? 'disabled' : ''}>${esc(t.pairs[i][1])}</button>`).join('')}</div></div>`;
+ } else if (t.type === 'order') {
+  const pool = t.tokens.map((x, i) => i).filter(i => !P.tok.includes(i));
+  body = `<div class="tok" aria-label="Dein Satz">${P.tok.map((i, k) => `<button data-act="untok" data-k="${k}" ${done ? 'disabled' : ''}>${esc(t.tokens[i])}</button>`).join('') || '<span class="mute" style="padding:10px">Tippe die Wörter in der richtigen Reihenfolge an.</span>'}</div><div class="tok pool">${pool.map(i => `<button data-act="tok" data-i="${i}" ${done ? 'disabled' : ''}>${esc(t.tokens[i])}</button>`).join('')}</div>`;
+ } else {
+  body = `${t.de && t.type === 'translate' ? `<div class="row" style="margin-bottom:12px">${t.toDe ? sayBtn(t.de) : ''}<div class="es">${esc(t.de)}</div></div>` : ''}
+  ${t.type === 'gap' ? `<div class="es" style="margin-bottom:10px">${esc(t.before)} <span style="color:var(--acc)">____</span> ${esc(t.after)}${t.de ? `<span class="tr">${esc(t.de)}</span>` : ''}</div>` : ''}
+  <input class="ans" id="ans" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="${t.toDe ? 'de' : 'es'}" placeholder="${t.toDe ? 'Auf Deutsch' : 'Auf Spanisch'}" value="${esc(P.inp)}" ${done ? 'disabled' : ''} aria-label="Deine Antwort">
+  ${t.toDe || done ? '' : `<div class="keys">${['á','é','í','ó','ú','ñ','ü'].map(k => `<button data-act="key" data-k="${k}" aria-label="${k} einfügen">${k}</button>`).join('')}</div>`}`;
+ }
+ const can = t.type === 'match' ? false : t.type === 'order' ? P.tok.length > 0 : (t.type === 'mc' || t.type === 'listen' || t.type === 'pic') ? P.sel !== null : true;
+ return `<div class="card"><span class="tag">Übung</span><h2 style="margin-top:10px">${esc(t.q)}</h2>${body}${done ? feedback(r, t) : ''}</div>` +
+  (done ? `<button class="btn wide" data-act="next">Weiter</button>` : t.type === 'match' ? '' : `<button class="btn wide" data-act="check" ${can ? '' : 'disabled'}>Prüfen</button>`);
+}
+function feedback(r, t){
+ if (r.kind === 'ok') return `<div class="fb ok"><strong>${svg('ok')}Richtig</strong>${t.type === 'gap' || t.type === 'order' || (t.type === 'translate' && !t.toDe) ? `<span class="tr">${esc(t.type === 'order' ? t.q.replace(/^.*«|»$/g, '') : t.de)}</span>` : ''}${r.a && norm(r.a) !== norm(r.input || '') && r.input ? '' : ''}${t.answers && t.answers.length > 1 ? `<span class="note">Auch richtig: ${t.answers.filter(a => norm(a) !== norm(r.a || '')).map(esc).join(' · ')}</span>` : ''}</div>`;
+ if (r.kind === 'typo') return `<div class="fb ok"><strong>${svg('ok')}Richtig, mit kleinem Tippfehler</strong>Gemeint ist: <b>${esc(r.a)}</b></div>`;
+ if (r.kind === 'accent') return `<div class="fb warn"><strong>${svg('hint')}Fast richtig</strong>Achte auf den Akzent: <b>${(r.miss.length ? r.miss : [r.a]).map(esc).join(', ')}</b>. Akzente gehören im Spanischen zum Wort und können die Bedeutung ändern (sí heisst «ja», si heisst «wenn»).</div>`;
+ if (r.kind === 'match') return `<div class="fb ${r.err ? 'warn' : 'ok'}"><strong>${svg(r.err ? 'hint' : 'ok')}${r.err ? 'Geschafft, mit ' + r.err + (r.err === 1 ? ' Fehlversuch' : ' Fehlversuchen') : 'Alles richtig zugeordnet'}</strong></div>`;
+ const tde = t.toDe ? '' : (t.type === 'translate' ? t.de : t.type === 'gap' ? t.de : deOf(r.a));
+ return `<div class="fb warn"><strong>${svg('hint')}Noch nicht ganz</strong>Richtig ist: <b>${esc(r.a)}</b>${tde ? `<span class="tr">${esc(tde)}</span>` : ''}${esc(r.why || t.explain)}</div>`;
+}
+function record(t, res){
+ P.res[t.id] = res;
+ const lg = LG(); lg.answers.push({t:Date.now(), task:L1.id + ':' + t.id, kind:res.kind === 'match' ? (res.err ? 'wrong' : 'ok') : res.kind, tag:t.tag, words:t.words});
+ if (lg.answers.length > 1000) lg.answers.splice(0, lg.answers.length - 1000);
+ logDay(1, Date.now() - P.t); P.t = Date.now(); save();
+}
+function summary(){
+ const l = P.l, res = Object.values(P.res), good = res.filter(r => r.kind === 'ok' || r.kind === 'typo' || (r.kind === 'match' && !r.err)).length, score = Math.round(good / l.tasks.length * 100);
+ const tags = {}; l.tasks.forEach(t => { const r = P.res[t.id]; if (r && (r.kind === 'wrong' || r.kind === 'accent' || (r.kind === 'match' && r.err))) { const k = r.kind === 'accent' ? 'akzent' : t.tag; tags[k] = (tags[k] || 0) + 1; } });
+ if (!P.saved) {
+  const lg = LG(), weak = new Set(); l.tasks.forEach(t => { const r = P.res[t.id]; if (r && r.kind !== 'ok' && r.kind !== 'typo' && !(r.kind === 'match' && !r.err)) (t.words || []).forEach(w => weak.add(w)); });
+  for (const w of l.words) { const c = lg.cards[w.id]; if (c && c.seen) { if (weak.has(w.id)) lg.cards[w.id] = SRS.next(c, 0); continue; } lg.cards[w.id] = weak.has(w.id) ? {...SRS.next({}, 0), lapses:0} : SRS.next({}, 4); }
+  const prev = lg.lessons[l.id]; lg.lessons[l.id] = {done:true, score:Math.max(score, prev ? prev.score : 0), date:Date.now(), runs:(prev ? prev.runs : 0) + 1};
+  P.saved = true; save();
+ }
+ const tl = Object.entries(tags);
+ return `<div class="card"><span class="tag">Lernkontrolle</span><h1 style="margin-top:10px">${score >= 80 ? '¡Muy bien!' : score >= 50 ? 'Gut gemacht' : 'Ein guter Anfang'}</h1><div class="big" style="margin-bottom:8px">${score} % richtig</div><p class="mute">${good} von ${l.tasks.length} Übungen ohne Fehler. Die Wörter dieser Lektion sind jetzt im Wiederholungsplan.</p></div>
+ <div class="card"><h3>Deine Fehlerauswertung</h3>${tl.length ? tl.map(([k, n]) => `<p><b>${esc(TAGS[k][0])}</b> · ${n}×<br><span class="note">${esc(TAGS[k][1])}</span></p>`).join('') + '<p class="note">Wörter mit Fehlern kommen in 10 Minuten wieder, die übrigen morgen.</p>' : '<p>Keine Fehler. Die Wörter kommen morgen zur ersten Wiederholung.</p>'}</div>
+ <button class="btn wide" data-act="finish">Fertig</button>`;
+}
+function afterLesson(){
+ const d = $('#dans');
+ if (d) { d.addEventListener('input', () => { D.inp = d.value; }); d.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); act.dcheck(); } }); }
+ const a = $('#ans');
+ if (a) { a.addEventListener('input', () => { P.inp = a.value; }); a.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); act.check(); } }); }
+}
+
+/* ================= Aktionen ================= */
+const act = {
+ go(b){ view = b.dataset.v; if (view !== 'review') R = null; if (view !== 'verbs') D = null; dialog = null; render(); },
+ tense(b){ vb.t = b.dataset.t; render(true); },
+ selT(b){ const t = b.dataset.t, i = vb.sel.indexOf(t); if (i < 0) vb.sel.push(t); else vb.sel.splice(i, 1); render(true); },
+ only(b){ vb.only = b.dataset.o === '1'; render(true); },
+ drillStart(){ const pool = vb.only ? [VB[vb.v]] : VERBS, items = []; for (let k = 0; k < 10; k++) { const v = pool[Math.floor(Math.random() * pool.length)], t = vb.sel[Math.floor(Math.random() * vb.sel.length)]; items.push({v:v.i, t, p:t === 'impv' ? 1 + Math.floor(Math.random() * 4) : Math.floor(Math.random() * 5)}); } D = {items, i:0, res:[], inp:'', t:Date.now()}; view = 'verbs'; render(); },
+ dcheck(){ if (!D || D.res[D.i]) return; const it = D.items[D.i], form = CONJ(VB[it.v])[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, [form]); if (r.kind === 'empty') return; D.res[D.i] = r; D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
+ dnext(){ D.i++; D.inp = ''; render(); },
+ dquit(){ D = null; render(); },
+ lv(b){ lvSel = b.dataset.l; render(true); },
+ car(b){ const c = $('#car'); if (c) c.scrollBy({left:(+b.dataset.d) * c.clientWidth * 0.8, behavior:'smooth'}); },
+ soonUnit(){ toast('Diese Einheit ist in Vorbereitung. Die Lektionen für A1 entstehen in Block 0.5.'); },
+
+ start(b){ startLesson(b.dataset.id); },
+ say(b){ Speech.say(b.dataset.say); },
+ playDialog(){ const ls = P.l.dialog.map(d => d.es); let i = 0; const step = () => { if (i < ls.length) Speech.say(ls[i++], () => setTimeout(step, 350)); }; step(); },
+ next(){ P.i = Math.min(P.i + 1, P.steps.length - 1); P.sel = null; P.inp = ''; P.tok = []; P.showText = false; P.m = {l:null, done:[], err:0, sh:null}; P.t = P.t || Date.now(); render(); },
+ quit(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Lektion verlassen?</h3><p class="note">Bereits gelöste Übungen bleiben in deiner Statistik.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Weiterlernen</button><button class="btn sp" data-act="quitYes">Verlassen</button></div></div></div>`; render(); },
+ quitYes(){ dialog = null; P = null; view = 'courses'; render(); },
+ finish(){ P = null; view = 'home'; render(); },
+ pick(b){ P.sel = +b.dataset.i; render(true); },
+ showText(){ P.showText = true; render(); },
+ key(b){ const a = $('#ans') || $('#dans'); if (!a) return; const s = a.selectionStart ?? a.value.length, e = a.selectionEnd ?? s; a.value = a.value.slice(0, s) + b.dataset.k + a.value.slice(e); if (P) P.inp = a.value; if (D) D.inp = a.value; a.focus(); try { a.setSelectionRange(s + 1, s + 1); } catch (x) {} },
+ tok(b){ P.tok.push(+b.dataset.i); render(); },
+ untok(b){ P.tok.splice(+b.dataset.k, 1); render(); },
+ mL(b){ P.m.l = +b.dataset.i; render(); },
+ mR(b){
+  const t = P.l.tasks[+P.steps[P.i].slice(4)], i = +b.dataset.i, m = P.m;
+  if (m.l === null) return;
+  if (m.l === i) { m.done.push(i); m.l = null; if (m.done.length === t.pairs.length) record(t, {kind:'match', err:m.err}); }
+  else { m.err++; m.l = null; b.classList.add('bad'); setTimeout(render, 450); return; }
+  render();
+ },
+ check(){
+  const t = P.l.tasks[+P.steps[P.i].slice(4)]; if (!t || P.res[t.id]) return;
+  let r;
+  if (t.type === 'mc' || t.type === 'listen' || t.type === 'pic') { if (P.sel === null) return; r = P.sel === t.a ? {kind:'ok'} : {kind:'wrong', a:t.type === 'pic' ? WORDS[t.opts[t.a]].es : t.opts[t.a]}; }
+  else if (t.type === 'order') r = check(P.tok.map(i => t.tokens[i]).join(' '), t.answers, t.wrongs);
+  else { const v = ($('#ans') || {}).value ?? P.inp; P.inp = v; r = t.type === 'gap' ? check(v, t.answers, t.wrongs) : check(v, t.answers, t.wrongs); if (r.kind === 'empty') return; r.input = v; }
+  if (t.type === 'order' && r.kind === 'typo') r = {kind:'wrong', a:t.answers[0]};
+  record(t, r); render();
+ },
+ reveal(){ R.show = true; render(); if (WORDS[R.q[R.i]]) Speech.say(WORDS[R.q[R.i]].es); },
+ grade(b){
+  const id = R.q[R.i], g = +b.dataset.g, lg = LG();
+  if (!R.free) { lg.cards[id] = SRS.next(lg.cards[id] || {}, g); if (g < 3) R.q.push(id); }
+  lg.answers.push({t:Date.now(), task:'review:' + id, kind:g < 3 ? 'wrong' : 'ok', tag:'wortschatz', words:[id]});
+  logDay(1, Date.now() - R.t); R.t = Date.now(); R.n++; R.i++; R.show = false; save(); render();
+ },
+ practiceAll(){ R = {q:Object.keys(LG().cards).filter(id => LG().cards[id].seen && WORDS[id]), i:0, show:false, free:true, t:Date.now(), n:0}; render(); },
+ endReview(){ R = null; view = 'practice'; render(); },
+ fav(b){ const f = LG().fav, id = b.dataset.id; if (f[id]) delete f[id]; else f[id] = true; save(); const l = $('#dlist'); if (l) l.innerHTML = dictList(); else render(); },
+ dictF(b){ dictF = b.dataset.f; render(); },
+ rate(b){ S.settings.rate = +b.dataset.r; save(); render(); },
+ goal(b){ S.settings.goal = +b.dataset.g; save(); render(); },
+ closeDlg(b, e){ if (e && e.target.closest('.card') && !e.target.closest('[data-act=closeDlg].btn')) return; dialog = null; render(); },
+ export(){
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung erstellen</h3><p class="note">Speichere die Datei in der Dateien-App oder in iCloud Drive. Im Prototyp-Fenster geht das Speichern als Datei nicht; kopiere dann den Text und lege ihn zum Beispiel in einer Notiz ab.</p><textarea id="bk" readonly>${esc(backupJSON())}</textarea><div class="row" style="margin-top:10px"><button class="btn sp" data-act="saveFile">Als Datei sichern</button><button class="btn sec sp" data-act="copy">Text kopieren</button></div><button class="btn sec wide" style="margin-top:10px" data-act="closeDlg">Schliessen</button></div></div>`;
+  render();
+ },
+ async copy(){ const t = $('#bk').value; try { await navigator.clipboard.writeText(t); S.meta.lastBackup = Date.now(); save(); toast('Sicherung kopiert. Bewahre den Text gut auf.'); } catch (e) { $('#bk').select(); toast('Kopieren wurde blockiert. Markiere den Text im Feld und kopiere ihn von Hand.'); } },
+ async saveFile(){
+  const t = $('#bk').value, name = 'linguaviva-sicherung-' + dayKey() + '.json';
+  try {
+   const file = new File([t], name, {type:'application/json'});
+   if (navigator.canShare && navigator.canShare({files:[file]})) { await navigator.share({files:[file], title:name}); }
+   else { const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = name; document.body.append(a); a.click(); a.remove(); }
+   S.meta.lastBackup = Date.now(); save(); toast('Sicherung erstellt: ' + name);
+  } catch (e) { if (e && e.name === 'AbortError') return; toast('Speichern als Datei ist hier nicht möglich. Nutze «Text kopieren».'); }
+ },
+ importShow(){
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung einlesen</h3><p class="note">Wähle eine Sicherungsdatei oder füge den kopierten Text ein. Vor dem Ersetzen zeigt die App, was die Sicherung enthält.</p><input type="file" id="bkf" accept=".json,application/json,text/plain" style="margin-bottom:10px"><textarea id="bkt" placeholder="Oder Text hier einfügen"></textarea><div class="row" style="margin-top:10px"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importCheck">Prüfen</button></div></div></div>`;
+  render();
+ },
+ async importCheck(){
+  const f = $('#bkf').files && $('#bkf').files[0], txt = f ? await f.text() : $('#bkt').value;
+  const v = validate(txt);
+  if (v.err) { toast(v.err); return; }
+  act._pending = v;
+  const es = v.data.langs.es, n = Object.values(es.cards).filter(c => c.seen).length, ls = Object.keys(es.lessons).length;
+  const older = v.created && S.meta.saved && v.created < S.meta.saved;
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung gefunden</h3><p>Erstellt: ${fmtDate(v.created)}<br>Spanisch: ${ls} Lektionen, ${n} Wörter geübt</p>${older ? '<p class="fb warn" style="margin-top:0">Diese Sicherung ist älter als dein aktueller Stand. Neuere Fortschritte gehen verloren.</p>' : ''}<p class="note">Dein aktueller Stand wird vorher intern gesichert.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importYes">Ersetzen</button></div></div></div>`;
+  render();
+ },
+ async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
+ swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
+ resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },
+ async resetYes(){ await Store.set('pre-reset', S); S = fresh(); dialog = null; R = null; save(); view = 'home'; render(); }
+};
+document.addEventListener('click', e => {
+ const b = e.target.closest('[data-act]'); if (!b) return;
+ const a = b.dataset.act;
+ if (a === 'closeDlg') { if (b.classList.contains('dlg') && e.target !== b) return; dialog = null; render(); return; }
+ if (act[a]) { e.preventDefault(); act[a](b); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } });
+document.addEventListener('input', e => { if (e.target.id === 'dq') { dictQ = e.target.value; const l = $('#dlist'); if (l) l.innerHTML = dictList(); } });
+
+window.LV_TEST = {CONJ, VB, check, DE_CONJ};
+/* ================= Start ================= */
+(async () => {
+ await Store.open();
+ try { const s = migrate(await Store.get('state')); if (s) S = s; } catch (e) { toast('Gespeicherter Lernstand stammt aus einer neueren Version und wurde nicht geladen.'); }
+ try { if (navigator.storage && navigator.storage.persist) { const p = await navigator.storage.persisted() || await navigator.storage.persist(); persisted = p ? 'gewährt' : 'nicht gewährt'; } } catch (e) {}
+ try { if ('serviceWorker' in navigator && (location.protocol === 'https:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) && window.top === window.self) navigator.serviceWorker.register('sw.js').then(reg => { const ask = w => { dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Neue Version bereit</h3><p class="note">Dein Lernstand bleibt erhalten.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Später</button><button class="btn sp" data-act="swUpdate">Jetzt aktualisieren</button></div></div></div>`; act._sw = w; render(true); }; if (reg.waiting && navigator.serviceWorker.controller) ask(reg.waiting); reg.addEventListener('updatefound', () => { const w = reg.installing; w && w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) ask(w); }); }); }).catch(() => {}); let reloaded = false; const hadCtl = !!navigator.serviceWorker.controller; navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadCtl && !reloaded) { reloaded = true; location.reload(); } }); } catch (e) {}
+ render();
+})();
+}
+</script>
+</body>
+</html>

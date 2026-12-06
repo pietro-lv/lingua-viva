@@ -2,7 +2,7 @@
    Bei jeder neuen Version VERSION erhöhen, sonst bleibt die alte Version im Cache.
    Fotos und Tonaufnahmen liegen im eigenen Speicher «lv-media». Er wird bei Updates NICHT gelöscht;
    die App füllt ihn im Hintergrund (Media.sync in index.html). */
-const VERSION = 'lv-0.2.5';
+const VERSION = 'lv-0.3.0';
 const MEDIA = 'lv-media';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',
   './assets/audio/es/index.json', './assets/photos/credits.json'];

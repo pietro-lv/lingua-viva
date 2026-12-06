@@ -574,7 +574,7 @@ const Store = {
 };
 
 /* ================= Fortschritt (progress) ================= */
-const SCHEMA = 1, APP = '0.2.5';
+const SCHEMA = 1, APP = '0.3.0';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
 const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true, voiceMode:'rec'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
@@ -788,7 +788,7 @@ function home(){
  <div class="carousel">${UNITS.filter(u => u.lv === 'A1').map(unitCard).join('')}</div>
  <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>
  <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
- <p class="note">Prototyp 0.2.5 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
+ <p class="note">Version 0.3.0 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
 }
 
 /* ---------- Kurse ---------- */

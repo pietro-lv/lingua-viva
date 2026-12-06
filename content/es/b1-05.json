@@ -1,0 +1,597 @@
+{
+ "id": "es-b1-05",
+ "lang": "es",
+ "level": "B1",
+ "nr": 5,
+ "title": "Quiero que vengas",
+ "de": "Ich möchte, dass du kommst",
+ "minutes": 14,
+ "can": [
+  "Kann Wünsche, Bitten und Hoffnungen gegenüber anderen Personen äussern («Quiero que …», «Espero que …»).",
+  "Kann Gefühle ausdrücken («Me alegro de que …»).",
+  "Kann den subjuntivo presente regelmässiger und häufiger unregelmässiger Verben bilden.",
+  "Kann «ojalá» und «es importante que» richtig verwenden."
+ ],
+ "goal": "Du kannst sagen, was du von anderen willst, hoffst oder fühlst, und bildest dafür den subjuntivo presente.",
+ "intro": "Carlos lädt Pietro in Bogotá zum Geburtstag seiner Frau ein. Beide sagen, was sie voneinander erwarten, hoffen und fühlen.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, el sábado es el cumpleaños de mi esposa. Queremos que vengas a cenar.",
+   "de": "Pietro, am Samstag hat meine Frau Geburtstag. Wir möchten, dass du zum Abendessen kommst."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué alegría! Me alegro mucho de que me invites.",
+   "de": "Wie schön! Ich freue mich sehr, dass du mich einlädst."
+  },
+  {
+   "who": "Carlos",
+   "text": "Mi esposa quiere que traigas fotos de Suiza. Desea conocer las montañas.",
+   "de": "Meine Frau möchte, dass du Fotos aus der Schweiz mitbringst. Sie möchte die Berge kennenlernen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Con gusto. Espero que a ella le gusten.",
+   "de": "Gern. Ich hoffe, sie gefallen ihr."
+  },
+  {
+   "who": "Carlos",
+   "text": "Seguro. ¿Prefieres que te recoja o que vayas en autobús?",
+   "de": "Bestimmt. Möchtest du lieber, dass ich dich abhole, oder dass du mit dem Bus kommst?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Te pido que no te molestes. Voy en autobús.",
+   "de": "Ich bitte dich, keine Umstände zu machen. Ich fahre mit dem Bus."
+  },
+  {
+   "who": "Carlos",
+   "text": "Está bien. Es importante que llegues antes de las ocho, porque mis padres cenan temprano.",
+   "de": "Gut. Es ist wichtig, dass du vor acht ankommst, denn meine Eltern essen früh zu Abend."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entendido. ¿Quieres que lleve algo de comer?",
+   "de": "Verstanden. Möchtest du, dass ich etwas zu essen mitbringe?"
+  },
+  {
+   "who": "Carlos",
+   "text": "No, pero es necesario que traigas hambre. Mi esposa cocina para veinte personas.",
+   "de": "Nein, aber du musst Hunger mitbringen. Meine Frau kocht für zwanzig Personen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Ojalá no llueva el sábado. Hoy estoy un poco triste por el mal tiempo.",
+   "de": "Hoffentlich regnet es am Samstag nicht. Heute bin ich wegen des schlechten Wetters ein bisschen traurig."
+  },
+  {
+   "who": "Carlos",
+   "text": "No te preocupes. Y espero que te quedes hasta tarde.",
+   "de": "Mach dir keine Sorgen. Und ich hoffe, du bleibst bis spät."
+  },
+  {
+   "who": "Pietro",
+   "text": "Con mucho gusto. Estoy muy contento de conocer a tu familia.",
+   "de": "Sehr gern. Ich bin sehr froh, deine Familie kennenzulernen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-desear",
+   "text": "desear",
+   "de": "wünschen, wollen",
+   "type": "Verb",
+   "note": "Regelmässig. Etwas formeller als «querer»: «Deseo que tengas suerte.» Im Laden: «¿Qué desea?» (Was wünschen Sie?).",
+   "ex": "Deseo que seas muy feliz.",
+   "exde": "Ich wünsche mir, dass du sehr glücklich bist.",
+   "emoji": "🌠"
+  },
+  {
+   "id": "es-pedir",
+   "text": "pedir",
+   "de": "bitten (um), bestellen",
+   "type": "Verb",
+   "note": "Unregelmässig (e wird i): pido, pides, pide. «pedir que» + subjuntivo = bitten, dass. Im Restaurant: bestellen.",
+   "ex": "Te pido que me ayudes.",
+   "exde": "Ich bitte dich, mir zu helfen.",
+   "emoji": "🙏"
+  },
+  {
+   "id": "es-esperar",
+   "text": "esperar",
+   "de": "hoffen, warten",
+   "type": "Verb",
+   "note": "Zwei Bedeutungen: «Espero que vengas» (Ich hoffe) und «Espero el autobús» (Ich warte auf den Bus). «esperar» braucht keine Präposition.",
+   "ex": "Espero que te guste la cena.",
+   "exde": "Ich hoffe, dir schmeckt das Abendessen.",
+   "emoji": "🤞"
+  },
+  {
+   "id": "es-ojala",
+   "text": "ojalá",
+   "de": "hoffentlich, wenn doch",
+   "type": "Adverb",
+   "note": "Kommt aus dem Arabischen («wenn Gott will»). Danach steht der subjuntivo, «que» darf fehlen: «Ojalá llueva.» Die Betonung liegt auf der letzten Silbe: o-ja-LÁ.",
+   "ex": "Ojalá tengamos buen tiempo.",
+   "exde": "Hoffentlich haben wir gutes Wetter.",
+   "emoji": "🍀"
+  },
+  {
+   "id": "es-la-alegria",
+   "text": "la alegría",
+   "de": "die Freude",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las alegrías",
+   "note": "«¡Qué alegría!» = Wie schön! Wie ich mich freue! Verb: «alegrar» (erfreuen).",
+   "ex": "¡Qué alegría verte!",
+   "exde": "Was für eine Freude, dich zu sehen!",
+   "emoji": "😄"
+  },
+  {
+   "id": "es-el-deseo",
+   "text": "el deseo",
+   "de": "der Wunsch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los deseos",
+   "note": "Auch für Geburtstagswünsche: «pedir un deseo» (sich etwas wünschen). «Mis mejores deseos» = Alles Gute.",
+   "ex": "Mi deseo es viajar por toda América Latina.",
+   "exde": "Mein Wunsch ist es, ganz Lateinamerika zu bereisen.",
+   "emoji": "🕯️"
+  },
+  {
+   "id": "es-alegrarse-de",
+   "text": "alegrarse de",
+   "de": "sich freuen über",
+   "type": "Verb",
+   "note": "Reflexiv, mit «de»: me alegro de, te alegras de. Mit Nebensatz: «Me alegro de que vengas» (subjuntivo).",
+   "ex": "Me alegro de que estés aquí.",
+   "exde": "Ich freue mich, dass du hier bist.",
+   "emoji": "🥳"
+  },
+  {
+   "id": "es-preocuparse",
+   "text": "preocuparse",
+   "de": "sich Sorgen machen",
+   "type": "Verb",
+   "note": "Reflexiv: me preocupo, te preocupas. «preocuparse por» = sich sorgen um. «Me preocupa» = Es beunruhigt mich.",
+   "ex": "Me preocupo por mi madre.",
+   "exde": "Ich mache mir Sorgen um meine Mutter.",
+   "emoji": "😟"
+  },
+  {
+   "id": "es-es-importante-que",
+   "text": "es importante que",
+   "de": "es ist wichtig, dass",
+   "type": "Wendung",
+   "note": "Danach steht der subjuntivo. Genauso: «es necesario que», «es mejor que», «es bueno que».",
+   "ex": "Es importante que duermas bien.",
+   "exde": "Es ist wichtig, dass du gut schläfst.",
+   "emoji": "❗"
+  },
+  {
+   "id": "es-es-necesario-que",
+   "text": "es necesario que",
+   "de": "es ist nötig, dass",
+   "type": "Wendung",
+   "note": "Danach der subjuntivo. Ist keine bestimmte Person gemeint, steht der Infinitiv: «Es necesario descansar.»",
+   "ex": "Es necesario que lleguemos temprano.",
+   "exde": "Es ist nötig, dass wir früh ankommen.",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "es-contento",
+   "text": "contento, contenta",
+   "de": "zufrieden, froh",
+   "type": "Adjektiv",
+   "note": "Passt sich an: él está contento, ella está contenta. Mit «estar» (Zustand). «contento con» = zufrieden mit.",
+   "ex": "Estoy muy contenta con mi trabajo.",
+   "exde": "Ich bin mit meiner Arbeit sehr zufrieden.",
+   "emoji": "😊"
+  },
+  {
+   "id": "es-triste",
+   "text": "triste",
+   "de": "traurig",
+   "type": "Adjektiv",
+   "note": "Gleiche Form für männlich und weiblich. Mit «estar» für den Moment, mit «ser» für den Charakter. «la tristeza» ist die Traurigkeit.",
+   "ex": "Estoy triste porque llueve.",
+   "exde": "Ich bin traurig, weil es regnet.",
+   "emoji": "😢"
+  }
+ ],
+ "grammar": "<h2>Der subjuntivo presente: die Formen</h2><p>Bis jetzt hast du Tatsachen und Pläne ausgedrückt (<b>indicativo</b>). Mit dem <b>subjuntivo</b> sagst du, was du <b>wünschst, erhoffst, verlangst oder fühlst</b>. Die Formen bildest du aus der <b>yo-Form der Gegenwart</b>: -o streichen und den <b>Gegenvokal</b> anhängen: -ar-Verben bekommen <b>e</b>, -er/-ir-Verben bekommen <b>a</b>.</p><table><tr><th>Person</th><th>hablar (hablo)</th><th>comer (como)</th><th>vivir (vivo)</th></tr><tr><td>yo</td><td>hable</td><td>coma</td><td>viva</td></tr><tr><td>tú</td><td>hables</td><td>comas</td><td>vivas</td></tr><tr><td>él, ella, usted</td><td>hable</td><td>coma</td><td>viva</td></tr><tr><td>nosotros</td><td>hablemos</td><td>comamos</td><td>vivamos</td></tr><tr><td>ustedes, ellos</td><td>hablen</td><td>coman</td><td>vivan</td></tr></table><p>Weil die yo-Form zählt, wandern die Unregelmässigkeiten mit: <b>tener → tenga, venir → venga, hacer → haga, decir → diga, traer → traiga, salir → salga, poner → ponga, conocer → conozca</b>. Stammwechsel bleiben: <b>poder → pueda, querer → quiera, pensar → piense</b> (bei nosotros nicht: queramos). Rechtschreibung: <b>llegar → llegue, buscar → busque, empezar → empiece, recoger → recoja</b>. Ganz unregelmässig sind: <b>ir → vaya, ser → sea, estar → esté, saber → sepa, dar → dé, haber → haya</b>.</p><h2>Wann steht der subjuntivo?</h2><p>Du brauchst ihn, wenn <b>eine Person etwas von einer anderen Person will, bittet, hofft oder fühlt</b>. Der Satz hat zwei Teile, verbunden mit <b>que</b>, und zwei verschiedene Personen:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Quiero que</b> vengas a cenar.</td><td>Ich möchte, dass du zum Abendessen kommst.</td></tr><tr><td><b>Espero que</b> a ella le gusten las fotos.</td><td>Ich hoffe, ihr gefallen die Fotos.</td></tr><tr><td><b>Te pido que</b> no te molestes.</td><td>Ich bitte dich, keine Umstände zu machen.</td></tr><tr><td><b>Me alegro de que</b> me invites.</td><td>Ich freue mich, dass du mich einlädst.</td></tr><tr><td><b>Prefiero que</b> vayas en autobús.</td><td>Ich möchte lieber, dass du mit dem Bus kommst.</td></tr></table><p>Wichtig: Ist es <b>dieselbe Person</b>, bleibt es beim Infinitiv, wie im Deutschen: «Quiero venir.» (Ich möchte kommen.) Aber: «Quiero que vengas.» (Ich möchte, dass du kommst.) «Quiero que vengo» ist falsch.</p><h2>Ojalá und «es importante que»</h2><p><b>Ojalá</b> (hoffentlich) steht mit dem subjuntivo, «que» darf fehlen: «Ojalá no llueva.» (Hoffentlich regnet es nicht.) Nach Wendungen, die etwas für wichtig, nötig oder gut erklären, steht ebenfalls der subjuntivo:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Es importante que</b> llegues temprano.</td><td>Es ist wichtig, dass du früh ankommst.</td></tr><tr><td><b>Es necesario que</b> traigas hambre.</td><td>Es ist nötig, dass du Hunger mitbringst.</td></tr><tr><td><b>Es mejor que</b> vayamos en taxi.</td><td>Es ist besser, dass wir mit dem Taxi fahren.</td></tr><tr><td><b>Ojalá</b> pueda llegar a tiempo.</td><td>Hoffentlich kann ich rechtzeitig ankommen.</td></tr></table><p>Auch nach «aconsejar que» aus Lektion 4 steht der subjuntivo: «Te aconsejo que descanses.» (Ich rate dir, dich auszuruhen.) Und nach «quizá» und «tal vez» (Lektion 3) darfst du jetzt den subjuntivo wählen: «Quizá vengan mañana.»</p>",
+ "tags": {
+  "es-b1-subj-form": [
+   "subjuntivo: Formen",
+   "yo-Form ohne -o + Gegenvokal: -ar → -e (hable), -er/-ir → -a (coma, viva). Unregelmässig wie die yo-Form: tenga, venga, haga, diga, traiga."
+  ],
+  "es-b1-subj-irreg": [
+   "subjuntivo: Sonderformen",
+   "ir → vaya, ser → sea, estar → esté, saber → sepa, dar → dé, haber → haya. Rechtschreibung: llegue, busque, empiece."
+  ],
+  "es-b1-subj-wunsch": [
+   "que + subjuntivo",
+   "Verschiedene Personen: quiero que vengas. Dieselbe Person: Infinitiv (quiero venir). Nach querer, esperar, pedir, preferir, alegrarse de que und es importante que."
+  ],
+  "es-b1-ojala": [
+   "ojalá",
+   "ojalá (que) + subjuntivo: Ojalá llueva = Hoffentlich regnet es. Nie mit dem Indikativ."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-preocuparse"
+   ],
+   "q": "Was heisst «preocuparse»?",
+   "opts": [
+    "sich Sorgen machen",
+    "sich freuen",
+    "sich erinnern",
+    "sich beeilen"
+   ],
+   "a": 0,
+   "explain": "«preocuparse» heisst sich Sorgen machen. «No te preocupes» heisst «Mach dir keine Sorgen»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-desear",
+    "es-pedir",
+    "es-esperar",
+    "es-el-deseo",
+    "es-la-alegria"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "desear",
+     "wünschen"
+    ],
+    [
+     "pedir",
+     "bitten"
+    ],
+    [
+     "esperar",
+     "hoffen"
+    ],
+    [
+     "el deseo",
+     "der Wunsch"
+    ],
+    [
+     "la alegría",
+     "die Freude"
+    ]
+   ],
+   "explain": "desear (wünschen), pedir (bitten), esperar (hoffen oder warten), el deseo (der Wunsch), la alegría (die Freude)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-triste",
+    "es-contento"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "triste",
+   "opts": [
+    "es-triste",
+    "es-contento",
+    "es-la-playa",
+    "es-el-hotel"
+   ],
+   "a": 0,
+   "explain": "«triste» heisst traurig. «contento» heisst froh, zufrieden."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-subj-form",
+   "words": [
+    "es-desear"
+   ],
+   "q": "Ergänze den subjuntivo von «venir» (tú):",
+   "before": "Queremos que",
+   "after": "a cenar.",
+   "de": "Wir möchten, dass du zum Abendessen kommst.",
+   "answers": [
+    "vengas"
+   ],
+   "wrongs": {
+    "vienes": "Nach «queremos que» steht der subjuntivo, nicht die normale Gegenwart: «vengas».",
+    "venir": "Weil zwei verschiedene Personen im Spiel sind (wir wollen, dass DU kommst), brauchst du «que» + subjuntivo: «vengas».",
+    "venga": "«venga» gehört zu él/ella/usted. Zu «tú» sagst du «vengas», mit s."
+   },
+   "explain": "Nach «querer que» steht der subjuntivo. «venir» → yo vengo → «vengas» (tú)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-subj-form",
+   "words": [
+    "es-pedir"
+   ],
+   "q": "Ergänze den subjuntivo von «traer» (tú):",
+   "before": "Mi esposa quiere que",
+   "after": "fotos de Suiza.",
+   "de": "Meine Frau möchte, dass du Fotos aus der Schweiz mitbringst.",
+   "answers": [
+    "traigas"
+   ],
+   "wrongs": {
+    "traes": "Nach «quiere que» steht der subjuntivo: «traigas».",
+    "traiga": "«traiga» gehört zu él/ella/usted. Zu «tú» sagst du «traigas», mit s.",
+    "traer": "Nach «que» brauchst du eine Verbform im subjuntivo: «traigas»."
+   },
+   "explain": "«traer» → yo traigo → «traigas» (tú)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-subj-form",
+   "words": [
+    "es-esperar"
+   ],
+   "q": "Ergänze den subjuntivo von «gustar»:",
+   "before": "Espero que a ella le",
+   "after": "las montañas.",
+   "de": "Ich hoffe, ihr gefallen die Berge.",
+   "answers": [
+    "gusten"
+   ],
+   "wrongs": {
+    "gustan": "Nach «espero que» steht der subjuntivo: «gusten» (Mehrzahl, -ar → -en).",
+    "guste": "«las montañas» ist Mehrzahl: Das Verb braucht die Mehrzahl: «gusten».",
+    "gusta": "Nach «espero que» steht der subjuntivo, und «las montañas» ist Mehrzahl: «gusten»."
+   },
+   "explain": "Weil «las montañas» Mehrzahl ist, steht «gusten» (mit n). Nach «espero que» steht der subjuntivo."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-ojala",
+   "words": [
+    "es-ojala"
+   ],
+   "q": "Ergänze den subjuntivo von «llover»:",
+   "before": "Ojalá no",
+   "after": "el sábado.",
+   "de": "Hoffentlich regnet es am Samstag nicht.",
+   "answers": [
+    "llueva"
+   ],
+   "wrongs": {
+    "llueve": "Nach «ojalá» steht nie die normale Gegenwart, sondern der subjuntivo: «llueva».",
+    "lloverá": "Nach «ojalá» steht der subjuntivo, nicht das futuro: «llueva».",
+    "llover": "Nach «ojalá» brauchst du die Verbform im subjuntivo: «llueva»."
+   },
+   "explain": "Nach «ojalá» steht immer der subjuntivo: llover → llueve → «llueva»."
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "tag": "es-b1-subj-form",
+   "words": [
+    "es-es-importante-que"
+   ],
+   "q": "Ergänze den subjuntivo von «llegar» (tú):",
+   "before": "Es importante que",
+   "after": "antes de las ocho.",
+   "de": "Es ist wichtig, dass du vor acht ankommst.",
+   "answers": [
+    "llegues"
+   ],
+   "wrongs": {
+    "llegas": "Nach «es importante que» steht der subjuntivo: «llegues».",
+    "leges": "«llegar» behält das «ll» und das «g» wird vor «e» zu «gu»: «llegues».",
+    "llegue": "«llegue» gehört zu yo oder él/ella/usted. Zu «tú» sagst du «llegues», mit s."
+   },
+   "explain": "Vor «e» wird «g» zu «gu», damit der Klang bleibt: llegar → «llegues»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-desear"
+   ],
+   "q": "Bilde den Satz: «Ich möchte, dass du zu mir nach Hause kommst.»",
+   "tokens": [
+    "Quiero",
+    "que",
+    "vengas",
+    "a",
+    "mi",
+    "casa.",
+    "venir"
+   ],
+   "answers": [
+    "Quiero que vengas a mi casa."
+   ],
+   "de": "Ich möchte, dass du zu mir nach Hause kommst.",
+   "explain": "«Quiero que» + subjuntivo (vengas). Der Infinitiv «venir» passt hier nicht, weil zwei Personen im Spiel sind."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-esperar"
+   ],
+   "q": "Bilde den Satz: «Ich hoffe, du bleibst bis spät.»",
+   "tokens": [
+    "Espero",
+    "que",
+    "te",
+    "quedes",
+    "hasta",
+    "tarde.",
+    "quedas"
+   ],
+   "answers": [
+    "Espero que te quedes hasta tarde."
+   ],
+   "de": "Ich hoffe, du bleibst bis spät.",
+   "explain": "«Espero que» + subjuntivo: «te quedes» (quedarse, tú)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-esperar"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich hoffe, dass du morgen kommst.",
+   "answers": [
+    "Espero que vengas mañana.",
+    "Mañana espero que vengas."
+   ],
+   "explain": "«Espero que» + subjuntivo: «vengas». Zwei verschiedene Personen (ich hoffe, du kommst)."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-desear"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich möchte morgen kommen.",
+   "answers": [
+    "Quiero venir mañana.",
+    "Mañana quiero venir."
+   ],
+   "wrongs": {
+    "quiero que vengo mañana": "Bei derselben Person steht der Infinitiv: «quiero venir».",
+    "quiero que venga mañana": "«que venga» wäre eine andere Person (er soll kommen). Bei «ich möchte kommen» steht der Infinitiv: «quiero venir»."
+   },
+   "explain": "Hier ist es dieselbe Person (ich will, ich komme): Infinitiv. «Quiero venir», nicht «quiero que vengo»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-es-necesario-que"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Es necesario que traigas hambre.",
+   "answers": [
+    "Es ist nötig, dass du Hunger mitbringst.",
+    "Es ist notwendig, dass du Hunger mitbringst.",
+    "Du musst Hunger mitbringen.",
+    "Du solltest Hunger mitbringen.",
+    "Es ist nötig, dass du hungrig kommst."
+   ],
+   "toDe": true,
+   "explain": "«Es necesario que» + subjuntivo heisst «es ist nötig, dass». «traer» heisst mitbringen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-ojala"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Ojalá no llueva el sábado.",
+   "opts": [
+    "Ojalá no llueva el sábado.",
+    "No llueve el sábado.",
+    "Ojalá no llovió el sábado.",
+    "Ojalá llueva el sábado."
+   ],
+   "optsDe": [
+    "Hoffentlich regnet es am Samstag nicht.",
+    "Es regnet am Samstag nicht.",
+    "Hoffentlich hat es am Samstag nicht geregnet.",
+    "Hoffentlich regnet es am Samstag."
+   ],
+   "a": 0,
+   "explain": "«Ojalá no llueva» heisst «Hoffentlich regnet es nicht». «no llueve» wäre eine Feststellung."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-alegrarse-de"
+   ],
+   "q": "Carlos lädt dich ein. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "Queremos que vengas a cenar el sábado.",
+     "de": "Wir möchten, dass du am Samstag zum Abendessen kommst."
+    }
+   ],
+   "opts": [
+    "¡Qué alegría! Me alegro de que me invites.",
+    "Ayer cené en un restaurante.",
+    "Sí, soy suizo."
+   ],
+   "optsDe": [
+    "Wie schön! Ich freue mich, dass du mich einlädst.",
+    "Gestern habe ich in einem Restaurant gegessen.",
+    "Ja, ich bin Schweizer."
+   ],
+   "a": 0,
+   "explain": "Carlos lädt dich ein. Du freust dich (alegrarse de que + subjuntivo) und fragst höflich nach."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "es-b1-subj-form",
+   "words": [
+    "es-es-importante-que"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Es",
+    "importante",
+    "que",
+    "tienes",
+    "paciencia."
+   ],
+   "a": 3,
+   "fix": "tengas",
+   "de": "Es ist wichtig, dass du Geduld hast.",
+   "explain": "Nach «es importante que» steht der subjuntivo: «tengas»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-subj-wunsch",
+   "words": [
+    "es-desear"
+   ],
+   "q": "Du möchtest selbst kommen. Welcher Satz ist richtig?",
+   "opts": [
+    "Quiero venir.",
+    "Quiero que vengo.",
+    "Quiero que venga.",
+    "Quiero que vengas."
+   ],
+   "optsDe": [
+    "Ich möchte kommen.",
+    "Ich möchte, dass ich komme. (falsch)",
+    "Ich möchte, dass er kommt.",
+    "Ich möchte, dass du kommst."
+   ],
+   "a": 0,
+   "explain": "Dieselbe Person: Infinitiv. «Quiero venir.» Mit «que» bräuchtest du eine andere Person und den subjuntivo."
+  }
+ ]
+}

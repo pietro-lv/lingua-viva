@@ -25,10 +25,10 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 - Stimme: Pietro wünscht eine männliche, warme, menschlich klingende Stimme (6.12.2026). Umsetzung: Stimmenauswahl in den Einstellungen (alle installierten iOS-Stimmen der Lernsprache, männliche bevorzugt, Auswahl wird gespeichert), Anleitung zum Laden einer erweiterten/Premium-Stimme in iOS.
 - Konjugationstrainer für alle Zeitformen ist Pflicht (Spanisch vorhanden, Englisch folgt mit dem Englischkurs).
 
-## Aufbau (Version 0.2.2)
+## Aufbau (Version 0.2.3)
 
 - `index.html`: die ganze App in einer Datei (Oberfläche, Inhalte Lektion 1, Speicher, Wiederholungsalgorithmus nach SM-2-Prinzip, Antwortprüfung, Sprachausgabe). Enthält eine Kopie von `src/pics.js` und `src/verbs.js` (inklusive deutscher Übersetzung aller Verbformen, `DEV` und `DE_CONJ`) (zum Testen getrennt abgelegt). Bei Änderungen an `src/` die Kopie in `index.html` nachführen oder, besser, beim nächsten Umbau die Module als eigene Dateien laden.
-- `sw.js`: Service Worker, Cache-first. Bei jeder neuen Version `VERSION` erhöhen und neue Dateien in `FILES` eintragen.
+- `sw.js`: Service Worker, Cache-first. Bei jeder neuen Version `VERSION` erhöhen und neue Dateien in `FILES` eintragen. Beim Installieren immer mit `cache: 'reload'` laden (GitHub Pages schickt `max-age=600`; ohne das übernahm 0.2.2 die alten Dateien, behoben in 0.2.3).
 - `manifest.webmanifest`, `icons/`: Installation auf dem Home-Bildschirm.
 - Daten: IndexedDB `linguaviva`, Schlüssel `state`, Schema-Version 1 mit `migrate()`. Sicherungsdatei-Format `linguaviva-backup`.
 
@@ -37,6 +37,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 - `node tests/conj_test.js`: 120 Verbformen gegen die Konjugation (muss 120/120 bestehen).
 - `python3 tests/walkthrough.py`: Durchlauf von Lektion 1 und einer Konjugationsübung im Browser (Playwright), Screenshots nach /tmp.
 - `python3 -m http.server 8765` im Projektordner, dann `python3 tests/offline.py`: Service Worker und Offline-Start.
+- `tests/update.py`: Update von der vorherigen auf die neue Version mit Cache-Headern wie bei GitHub Pages (Anleitung oben in der Datei).
 
 ## Nächste Schritte
 

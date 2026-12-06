@@ -1,0 +1,583 @@
+{
+ "id": "en-b2-03",
+ "lang": "en",
+ "level": "B2",
+ "nr": 3,
+ "title": "Feelings",
+ "de": "Gefühle ausdrücken",
+ "minutes": 15,
+ "can": [
+  "Kann mit -ed- und -ing-Adjektiven genau sagen, wie er sich fühlt und was das Gefühl auslöst.",
+  "Kann bei «remember», «forget», «stop», «regret» und «try» zwischen -ing und «to» unterscheiden.",
+  "Kann Gefühle wie Erleichterung, Enttäuschung, Verlegenheit und Dankbarkeit in einem Gespräch angemessen ausdrücken.",
+  "Kann auf Gefühlsäusserungen anderer passend reagieren."
+ ],
+ "goal": "Du kannst Gefühle genau beschreiben und zwischen Verben mit -ing und to sicher unterscheiden.",
+ "intro": "Nach einer wichtigen Präsentation haben Emma, Megan und Pietro den Kunden überzeugt. Im Büro sprechen sie darüber, wie sie sich gefühlt haben und was sie daraus lernen.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, the client said yes! I am absolutely delighted.",
+   "de": "Pietro, der Kunde hat ja gesagt! Ich bin überglücklich."
+  },
+  {
+   "who": "Pietro",
+   "text": "That is wonderful news. To be honest, I was so nervous this morning that I forgot to bring my notes.",
+   "de": "Das sind wunderbare Neuigkeiten. Ehrlich gesagt war ich heute Morgen so nervös, dass ich vergessen habe, meine Notizen mitzubringen."
+  },
+  {
+   "who": "Megan",
+   "text": "I remember you checking your pockets three times! But once you started talking, I was surprised how calm you looked.",
+   "de": "Ich erinnere mich, wie du dreimal deine Taschen kontrolliert hast! Aber sobald du angefangen hast zu reden, war ich überrascht, wie ruhig du gewirkt hast."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thanks. I was exhausted afterwards, though. It was a long meeting, and some of the questions were confusing.",
+   "de": "Danke. Danach war ich allerdings erschöpft. Es war eine lange Besprechung, und einige der Fragen waren verwirrend."
+  },
+  {
+   "who": "Emma",
+   "text": "Don't forget to send a thank-you e-mail! I regret not sending one after our last meeting. The client was disappointed.",
+   "de": "Vergiss nicht, eine Dankes-E-Mail zu schicken! Ich bereue, dass ich nach unserem letzten Treffen keine geschickt habe. Der Kunde war enttäuscht."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good point. I will remember to write it today. I am still a little embarrassed, too: I used the wrong name in my first sentence!",
+   "de": "Guter Hinweis. Ich denke daran, sie heute zu schreiben. Ich bin auch noch ein wenig verlegen: Im ersten Satz habe ich den falschen Namen benutzt!"
+  },
+  {
+   "who": "Megan",
+   "text": "Nobody noticed, I promise. I was more frustrated by the technology. The screen stopped working for five minutes!",
+   "de": "Niemand hat es bemerkt, versprochen. Mich hat die Technik mehr frustriert. Der Bildschirm hat fünf Minuten lang nicht funktioniert!"
+  },
+  {
+   "who": "Emma",
+   "text": "True. I tried restarting it, but nothing happened. Then I stopped worrying and started to laugh.",
+   "de": "Stimmt. Ich habe versucht, ihn neu zu starten, aber nichts passierte. Dann habe ich aufgehört, mir Sorgen zu machen, und habe angefangen zu lachen."
+  },
+  {
+   "who": "Pietro",
+   "text": "I was thrilled when it finally worked. I am grateful to both of you for your help.",
+   "de": "Ich war begeistert, als es endlich funktionierte. Ich bin euch beiden für eure Hilfe dankbar."
+  },
+  {
+   "who": "Megan",
+   "text": "You're welcome. We were all anxious, I think. I'll never forget the look on his face when he said yes.",
+   "de": "Gern geschehen. Wir waren, glaube ich, alle besorgt. Ich werde nie vergessen, wie er aussah, als er ja sagte."
+  },
+  {
+   "who": "Emma",
+   "text": "Let's celebrate on Friday! And Pietro, remember to book a table this time.",
+   "de": "Lasst uns am Freitag feiern! Und Pietro, denk diesmal daran, einen Tisch zu reservieren."
+  },
+  {
+   "who": "Pietro",
+   "text": "I will! I am not going to make the same mistake twice.",
+   "de": "Mache ich! Den gleichen Fehler mache ich nicht zweimal."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-delighted",
+   "text": "delighted",
+   "de": "hocherfreut, entzückt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹di-LAI-ted›. Stärker als «happy»: I'm delighted! Man sagt «delighted with/at something» oder «delighted to hear». Höflich auch: I'd be delighted to come (Ich komme sehr gern).",
+   "ex": "We were delighted with the result.",
+   "exde": "Wir waren mit dem Ergebnis hocherfreut.",
+   "emoji": "😄"
+  },
+  {
+   "id": "en-disappointed",
+   "text": "disappointed",
+   "de": "enttäuscht",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹dis-e-POIN-ted›. Man sagt «disappointed with/in someone» oder «disappointed that …». Die Sache ist «disappointing» (enttäuschend), das Nomen «disappointment».",
+   "ex": "The client was disappointed with the first offer.",
+   "exde": "Der Kunde war vom ersten Angebot enttäuscht.",
+   "emoji": "😞"
+  },
+  {
+   "id": "en-surprised",
+   "text": "surprised",
+   "de": "überrascht",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ser-PRAIST›. Man sagt «surprised at/by something». Die Sache ist «surprising» (überraschend): a surprising result. «Not surprisingly» heisst wenig überraschend.",
+   "ex": "I was surprised how calm you looked.",
+   "exde": "Ich war überrascht, wie ruhig du gewirkt hast.",
+   "emoji": "😮"
+  },
+  {
+   "id": "en-relieved",
+   "text": "relieved",
+   "de": "erleichtert",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ri-LIIWD›. Man sagt «relieved that …» oder «relieved to hear». Das Nomen ist «relief» (die Erleichterung): What a relief!",
+   "ex": "We were all relieved that it was over.",
+   "exde": "Wir waren alle erleichtert, dass es vorbei war.",
+   "emoji": "😮‍💨"
+  },
+  {
+   "id": "en-embarrassed",
+   "text": "embarrassed",
+   "de": "verlegen, beschämt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹im-BÄ-rest›, zwei r und zwei s. Man sagt «embarrassed about something». Die Sache ist «embarrassing» (peinlich): an embarrassing mistake. Nicht «peinlich» mit «painful» übersetzen.",
+   "ex": "I was embarrassed about the mistake.",
+   "exde": "Mir war der Fehler peinlich.",
+   "emoji": "😳"
+  },
+  {
+   "id": "en-exhausted",
+   "text": "exhausted",
+   "de": "erschöpft",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ig-SOS-ted›, das h spricht man nicht. Stärker als «tired». Die Sache ist «exhausting» (anstrengend, erschöpfend): an exhausting day.",
+   "ex": "The meeting was exhausting, and now I am exhausted.",
+   "exde": "Die Besprechung war anstrengend, und jetzt bin ich erschöpft.",
+   "emoji": "😩"
+  },
+  {
+   "id": "en-thrilled",
+   "text": "thrilled",
+   "de": "begeistert, ganz aufgeregt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹thrild›, th wie in «think». Sehr positiv: I'm thrilled for you! Man sagt «thrilled about/with/to see». Die Sache ist «thrilling» (aufregend, spannend).",
+   "ex": "I am thrilled that you can come.",
+   "exde": "Ich bin begeistert, dass du kommen kannst.",
+   "emoji": "🤩"
+  },
+  {
+   "id": "en-annoyed",
+   "text": "annoyed",
+   "de": "verärgert, genervt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹e-NOID›. Man sagt «annoyed with someone» und «annoyed at/about something». Die Sache ist «annoying» (nervig). Das Verb «annoy» heisst nerven.",
+   "ex": "She was annoyed about the delay.",
+   "exde": "Sie war über die Verzögerung verärgert.",
+   "emoji": "😒"
+  },
+  {
+   "id": "en-frustrated",
+   "text": "frustrated",
+   "de": "frustriert",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹FRAS-trei-ted›. Gefühl, wenn etwas nicht klappt: frustrated with the computer. Die Sache ist «frustrating» (frustrierend). Das Nomen ist «frustration».",
+   "ex": "Megan was frustrated by the broken screen.",
+   "exde": "Megan war vom kaputten Bildschirm frustriert.",
+   "emoji": "😤"
+  },
+  {
+   "id": "en-nervous",
+   "text": "nervous",
+   "de": "nervös, aufgeregt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹NÖR-wess›. Man sagt «nervous about something»: nervous about a presentation (vor einem Vortrag aufgeregt). Es heisst nervös oder aufgeregt vor etwas Wichtigem. Das Nomen ist «nerves» (Nerven).",
+   "ex": "I was nervous about the presentation.",
+   "exde": "Ich war vor der Präsentation nervös.",
+   "emoji": "😬"
+  },
+  {
+   "id": "en-anxious",
+   "text": "anxious",
+   "de": "ängstlich, besorgt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ÄNK-schess›. Stärker als «nervous», mit Sorge: anxious about the results (besorgt wegen der Ergebnisse). Das Nomen ist «anxiety» (die Besorgnis, die Angst).",
+   "ex": "We were all anxious until the client said yes.",
+   "exde": "Wir waren alle besorgt, bis der Kunde ja sagte.",
+   "emoji": "😰"
+  },
+  {
+   "id": "en-grateful",
+   "text": "grateful",
+   "de": "dankbar",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹GREIT-fel›. Man sagt «grateful to someone for something»: I'm grateful to you for your help. Das Nomen ist «gratitude». Im Alltag sagt man auch «thankful».",
+   "ex": "I am grateful for your help.",
+   "exde": "Ich bin dankbar für deine Hilfe.",
+   "emoji": "🙏"
+  },
+  {
+   "id": "en-confusing",
+   "text": "confusing",
+   "de": "verwirrend",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ken-FJUU-sing›. Die Sache ist «confusing», die Person ist «confused» (verwirrt): The map is confusing, so I'm confused. Das Verb heisst «confuse».",
+   "ex": "The client's questions were a bit confusing.",
+   "exde": "Die Fragen des Kunden waren ein wenig verwirrend.",
+   "emoji": "😵‍💫"
+  }
+ ],
+ "grammar": "<h2>Gefühle mit -ed und -ing</h2>\n<p>Viele Gefühlswörter gibt es in zwei Formen. Mit <b>-ed</b> sagst du, wie <b>du dich fühlst</b>. Mit <b>-ing</b> beschreibst du die <b>Sache oder Person</b>, die das Gefühl auslöst.</p>\n<table><tr><th>-ed (Gefühl)</th><th>-ing (Auslöser)</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>surprised</td><td>surprising</td><td>I was <b>surprised</b> by the <b>surprising</b> news.</td><td>Die überraschende Nachricht hat mich überrascht.</td></tr>\n<tr><td>annoyed</td><td>annoying</td><td>I'm <b>annoyed</b>. The noise is <b>annoying</b>.</td><td>Ich bin genervt. Der Lärm ist nervig.</td></tr>\n<tr><td>exhausted</td><td>exhausting</td><td>The meeting was <b>exhausting</b>, so I'm <b>exhausted</b>.</td><td>Die Besprechung war anstrengend, darum bin ich erschöpft.</td></tr>\n<tr><td>confused</td><td>confusing</td><td>The map is <b>confusing</b>, and I'm <b>confused</b>.</td><td>Die Karte ist verwirrend, und ich bin verwirrt.</td></tr>\n<tr><td>embarrassed / frustrated / disappointed</td><td>embarrassing / frustrating / disappointing</td><td>It was <b>embarrassing</b>. I was <b>embarrassed</b>.</td><td>Es war peinlich. Mir war es peinlich.</td></tr></table>\n<p>Eselsbrücke: Die <b>Person</b> bekommt <b>-ed</b>, die <b>Sache</b> bekommt <b>-ing</b>. Falsch ist «I am boring» für «Ich langweile mich» (das hiesse «Ich bin langweilig»). Nach den Adjektiven stehen feste Präpositionen: <b>delighted with</b>, <b>disappointed with</b>, <b>surprised at/by</b>, <b>annoyed with</b> (Person) / <b>about</b> (Sache), <b>nervous about</b>, <b>grateful for</b>, <b>relieved that</b>.</p>\n<h2>Verben + -ing oder to: die Bedeutung ändert sich</h2>\n<p>Du kennst schon Verben, die -ing oder to verlangen (B1). Bei fünf Verben ändert sich die <b>Bedeutung</b>, je nachdem, was folgt.</p>\n<table><tr><th>Verb</th><th>+ -ing</th><th>+ to + Grundform</th></tr>\n<tr><td><b>remember</b></td><td>I remember <b>seeing</b> you. (Ich erinnere mich, dass ich dich sah.)</td><td>Remember <b>to send</b> it. (Denk daran, es zu schicken.)</td></tr>\n<tr><td><b>forget</b></td><td>I'll never forget <b>meeting</b> him. (… ihn getroffen zu haben)</td><td>Don't forget <b>to call</b>. (Vergiss nicht anzurufen.)</td></tr>\n<tr><td><b>regret</b></td><td>I regret <b>not sending</b> it. (Ich bereue, es nicht geschickt zu haben.)</td><td>I regret <b>to say</b> that … (Ich muss leider sagen, dass …)</td></tr>\n<tr><td><b>stop</b></td><td>I stopped <b>worrying</b>. (Ich hörte auf, mir Sorgen zu machen.)</td><td>I stopped <b>to think</b>. (Ich hielt an, um nachzudenken.)</td></tr>\n<tr><td><b>try</b></td><td>I tried <b>restarting</b> it. (Ich probierte, es neu zu starten.)</td><td>I tried <b>to open</b> it. (Ich bemühte mich, es zu öffnen.)</td></tr></table>\n<p>Faustregel: <b>-ing</b> schaut <b>zurück</b> auf etwas, das schon passiert ist (oder ausprobiert wird). <b>to</b> schaut <b>nach vorn</b> auf eine Aufgabe, ein Ziel oder eine Absicht. Verneinung: <b>I regret not sending</b> (not vor der -ing-Form).</p>\n<h2>Gefühle in Sätzen ausdrücken</h2>\n<table><tr><th>Ausdruck</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>so … that …</b></td><td>I was <b>so</b> nervous <b>that</b> I forgot my notes.</td><td>Ich war so nervös, dass ich meine Notizen vergass.</td></tr>\n<tr><td><b>To my surprise, …</b></td><td><b>To my surprise</b>, he said yes.</td><td>Zu meiner Überraschung sagte er ja.</td></tr>\n<tr><td><b>What a relief!</b></td><td><b>What a relief</b> it is over!</td><td>Was für eine Erleichterung, dass es vorbei ist!</td></tr>\n<tr><td><b>It makes me feel …</b></td><td>Loud noise <b>makes me feel</b> anxious.</td><td>Lauter Lärm macht mich unruhig.</td></tr>\n<tr><td><b>I can't believe …</b></td><td><b>I can't believe</b> we did it!</td><td>Ich kann nicht glauben, dass wir es geschafft haben!</td></tr></table>\n<p>Mit <b>so</b> und <b>really</b> verstärkst du Gefühle (so relieved, really annoyed). Mit <b>a bit</b> und <b>a little</b> schwächst du sie ab. Für sehr starke Gefühle gibt es eigene Wörter: <b>delighted</b> (sehr froh), <b>thrilled</b> (begeistert), <b>exhausted</b> (sehr müde). Zu diesen sagst du nicht «very»: «very delighted» klingt unnatürlich, besser <b>absolutely delighted</b>.</p>",
+ "tags": {
+  "en-b2-ed-ing": [
+   "-ed oder -ing",
+   "Person fühlt etwas: -ed (I'm bored). Sache oder Person löst es aus: -ing (it's boring). Feste Präpositionen: surprised at, annoyed with, nervous about."
+  ],
+  "en-b2-verb-meaning": [
+   "remember, forget, stop, regret, try",
+   "-ing = schon passiert (remember seeing, regret not sending, stop worrying). to = Aufgabe oder Ziel (remember to send, stop to think)."
+  ],
+  "en-b2-feelings": [
+   "Gefühle ausdrücken",
+   "so … that …, To my surprise, What a relief, It makes me feel …, I can't believe … Bei starken Wörtern (delighted, exhausted) sagst du absolutely, nicht very."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-embarrassed"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "embarrassed",
+   "opts": [
+    "en-relieved",
+    "en-embarrassed",
+    "en-thrilled",
+    "en-grateful"
+   ],
+   "a": 1,
+   "explain": "«embarrassed» heisst verlegen oder beschämt, gesprochen ‹im-BÄ-rest›. «relieved» ist erleichtert, «thrilled» begeistert, «grateful» dankbar."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-ed-ing",
+   "words": [
+    "en-confusing"
+   ],
+   "q": "Welches Wort passt? «The instructions were ___. I did not understand them.»",
+   "opts": [
+    "confusing",
+    "confused",
+    "confuse"
+   ],
+   "a": 0,
+   "explain": "Die Anweisungen sind die Sache, die verwirrt: confusing. Eine Person, die verwirrt ist, wäre «confused».",
+   "optsDe": [
+    "verwirrend",
+    "verwirrt",
+    "verwirren"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-delighted",
+    "en-disappointed",
+    "en-surprised",
+    "en-relieved",
+    "en-nervous",
+    "en-grateful"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "delighted",
+     "hocherfreut"
+    ],
+    [
+     "disappointed",
+     "enttäuscht"
+    ],
+    [
+     "surprised",
+     "überrascht"
+    ],
+    [
+     "relieved",
+     "erleichtert"
+    ],
+    [
+     "nervous",
+     "nervös, aufgeregt"
+    ],
+    [
+     "grateful",
+     "dankbar"
+    ]
+   ],
+   "explain": "delighted = hocherfreut, disappointed = enttäuscht, surprised = überrascht, relieved = erleichtert, nervous = nervös, grateful = dankbar."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-ed-ing",
+   "words": [
+    "en-annoyed",
+    "en-frustrated"
+   ],
+   "q": "Ergänze:",
+   "before": "The client was",
+   "after": "by the long delay.",
+   "de": "Der Kunde war über die lange Verzögerung verärgert.",
+   "answers": [
+    "annoyed",
+    "frustrated"
+   ],
+   "wrongs": {
+    "annoying": "Der Kunde fühlt etwas, also -ed: annoyed. «annoying» beschreibt die Sache, die nervt.",
+    "frustrating": "Der Kunde fühlt etwas, also -ed: frustrated. «frustrating» beschreibt die Sache, die frustriert.",
+    "annoy": "Nach «was» brauchst du das Adjektiv: annoyed."
+   },
+   "explain": "Die Person fühlt etwas: -ed (annoyed, frustrated). Die Verzögerung wäre «annoying» oder «frustrating»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-verb-meaning",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "I'll never forget",
+   "after": "the client sign the form.",
+   "de": "Ich werde nie vergessen, wie ich den Kunden das Formular unterschreiben sah.",
+   "answers": [
+    "seeing"
+   ],
+   "wrongs": {
+    "to see": "Hier geht es um eine Erinnerung an etwas, das passiert ist: forget + -ing (seeing).",
+    "see": "Nach «forget» steht die -ing-Form: seeing.",
+    "saw": "Nach «forget» steht die -ing-Form: seeing."
+   },
+   "explain": "forget + -ing erinnert an etwas Vergangenes. forget + to wäre «vergessen, etwas zu tun»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-verb-meaning",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Please remember",
+   "after": "the thank-you e-mail today.",
+   "de": "Denk bitte daran, heute die Dankes-E-Mail zu schicken.",
+   "answers": [
+    "to send"
+   ],
+   "wrongs": {
+    "sending": "Hier geht es um eine Aufgabe, die noch kommt: remember + to send. «remember sending» wäre die Erinnerung an etwas Erledigtes.",
+    "send": "Nach «remember» brauchst du «to send» (Aufgabe).",
+    "to sending": "Nach «to» steht die Grundform: to send."
+   },
+   "explain": "remember + to = an eine Aufgabe denken. remember + -ing = sich an etwas Vergangenes erinnern."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-feelings",
+   "words": [
+    "en-anxious"
+   ],
+   "q": "Bilde den Satz: «Wir waren alle besorgt, bis der Kunde ja sagte.»",
+   "tokens": [
+    "We",
+    "were",
+    "all",
+    "anxious",
+    "until",
+    "the",
+    "client",
+    "said",
+    "yes.",
+    "anxiously"
+   ],
+   "answers": [
+    "We were all anxious until the client said yes."
+   ],
+   "de": "Wir waren alle besorgt, bis der Kunde ja sagte.",
+   "explain": "«anxious» ist das Adjektiv nach «were». «anxiously» (Adverb) ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-verb-meaning",
+   "words": [],
+   "q": "Bilde den Satz: «Emma bereut, keine Dankes-E-Mail geschickt zu haben.»",
+   "tokens": [
+    "Emma",
+    "regrets",
+    "not",
+    "sending",
+    "a",
+    "thank-you",
+    "e-mail.",
+    "to"
+   ],
+   "answers": [
+    "Emma regrets not sending a thank-you e-mail."
+   ],
+   "de": "Emma bereut, keine Dankes-E-Mail geschickt zu haben.",
+   "explain": "regret + not + -ing: Das Bedauern bezieht sich auf etwas Vergangenes."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-ed-ing",
+   "words": [
+    "en-exhausted"
+   ],
+   "q": "Übersetze:",
+   "de": "Das Meeting war anstrengend, und ich bin erschöpft.",
+   "answers": [
+    "The meeting was exhausting, and I'm exhausted.",
+    "The meeting was exhausting and I am exhausted.",
+    "The meeting was tiring, and I'm exhausted.",
+    "The meeting was tiring and I am exhausted."
+   ],
+   "wrongs": {
+    "the meeting was exhausted and i'm exhausting": "Die Sache (meeting) bekommt -ing, die Person -ed: The meeting was exhausting, and I'm exhausted.",
+    "the meeting was exhausted and i am exhausted": "Das Meeting löst die Erschöpfung aus: exhausting."
+   },
+   "explain": "Sache = exhausting, Person = exhausted."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-verb-meaning",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Ich darf nicht vergessen, ihr heute zu danken.",
+   "answers": [
+    "I mustn't forget to thank her today.",
+    "I must not forget to thank her today.",
+    "I need to remember to thank her today.",
+    "I have to remember to thank her today.",
+    "I must remember to thank her today.",
+    "I can't forget to thank her today.",
+    "I shouldn't forget to thank her today."
+   ],
+   "wrongs": {
+    "i mustn't forget thanking her today": "Eine Aufgabe, die noch kommt: forget + to thank.",
+    "i mustn't forget to thanking her today": "Nach «to» steht die Grundform: to thank."
+   },
+   "explain": "forget + to + Grundform = vergessen, etwas zu tun."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-b2-ed-ing",
+   "words": [
+    "en-grateful"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "I'm grateful to both of you for your help.",
+   "answers": [
+    "Ich bin euch beiden für eure Hilfe dankbar.",
+    "Ich bin euch beiden dankbar für eure Hilfe.",
+    "Ich bin euch beiden für die Hilfe dankbar.",
+    "Ich bin Ihnen beiden für Ihre Hilfe dankbar.",
+    "Ich bin euch beiden dankbar für die Hilfe."
+   ],
+   "toDe": true,
+   "explain": "«grateful to someone for something» heisst jemandem für etwas dankbar sein."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-ed-ing",
+   "words": [
+    "en-surprised"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I was surprised by the result.",
+   "opts": [
+    "I was surprised by the result.",
+    "The result was surprising.",
+    "I was relieved by the result."
+   ],
+   "optsDe": [
+    "Das Ergebnis hat mich überrascht.",
+    "Das Ergebnis war überraschend.",
+    "Das Ergebnis hat mich erleichtert."
+   ],
+   "a": 0,
+   "explain": "Du hast «I was surprised» gehört: Die Person fühlt es (-ed). «The result was surprising» beschreibt dagegen die Sache."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I regret not sending the e-mail.",
+   "opts": [
+    "I regret not sending the e-mail.",
+    "I regret sending the e-mail.",
+    "I remember sending the e-mail."
+   ],
+   "optsDe": [
+    "Ich bereue, die E-Mail nicht geschickt zu haben.",
+    "Ich bereue, die E-Mail geschickt zu haben.",
+    "Ich erinnere mich, die E-Mail geschickt zu haben."
+   ],
+   "a": 0,
+   "explain": "Du hast «regret not sending» gehört: Das Bedauern gilt dem, was nicht passiert ist. Ohne «not» wäre es das Gegenteil."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-feelings",
+   "words": [
+    "en-thrilled"
+   ],
+   "q": "Emma erzählt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "My brother Jake is coming to visit for a whole month!",
+     "de": "Mein Bruder Jake kommt für einen ganzen Monat zu Besuch!"
+    }
+   ],
+   "opts": [
+    "That's great news! I'm thrilled for you.",
+    "That's great news! I'm thrilling for you.",
+    "That's great news! It's thrilled for you."
+   ],
+   "optsDe": [
+    "Das sind tolle Neuigkeiten! Ich freue mich riesig für dich.",
+    "Das sind tolle Neuigkeiten! Ich freue mich riesig für dich.",
+    "Das sind tolle Neuigkeiten! Ich freue mich riesig für dich."
+   ],
+   "a": 0,
+   "explain": "Du fühlst etwas, also -ed: «I'm thrilled». «thrilling» beschreibt eine spannende Sache."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-ed-ing",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "was",
+    "really",
+    "annoying",
+    "at",
+    "the",
+    "delay."
+   ],
+   "a": 3,
+   "fix": "annoyed",
+   "de": "Ich war über die Verzögerung wirklich verärgert.",
+   "explain": "Ich fühle etwas, also -ed: annoyed. «annoying» heisst nervig und beschreibt die Sache."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b2-verb-meaning",
+   "words": [],
+   "q": "Pietro sagt: «I stopped to think.» Was heisst das?",
+   "opts": [
+    "Er blieb stehen, um nachzudenken.",
+    "Er hörte auf, nachzudenken.",
+    "Er dachte nicht mehr daran."
+   ],
+   "a": 0,
+   "explain": "«stop + to + Grundform» heisst anhalten, um etwas zu tun. «stop + -ing» wäre aufhören (I stopped thinking)."
+  }
+ ]
+}

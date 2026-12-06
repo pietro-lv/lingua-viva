@@ -1,0 +1,585 @@
+{
+ "id": "en-b1-06",
+ "lang": "en",
+ "level": "B1",
+ "nr": 6,
+ "title": "Opinions",
+ "de": "Meinungen, zustimmen, widersprechen",
+ "minutes": 13,
+ "can": [
+  "Kann Meinungen äussern und begründen und nach der Meinung anderer fragen.",
+  "Kann höflich zustimmen und widersprechen.",
+  "Kann mit tag questions um Bestätigung bitten."
+ ],
+ "goal": "Du kannst deine Meinung sagen, zustimmen oder höflich widersprechen und mit «isn't it?» um Bestätigung bitten.",
+ "intro": "Beim Mittagessen streiten Emma, Megan und Pietro freundlich darüber, welche Pizza in Chicago die beste ist: Deep-Dish oder Thin-Crust.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, we need your opinion. Which is better, deep-dish pizza or thin-crust pizza?",
+   "de": "Pietro, wir brauchen deine Meinung. Was ist besser, Deep-Dish-Pizza oder Pizza mit dünnem Boden?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I think deep-dish is too heavy. Honestly, I prefer thin-crust. It's lighter, isn't it?",
+   "de": "Ich finde Deep-Dish zu schwer. Ehrlich gesagt mag ich dünne Pizza lieber. Sie ist leichter, nicht wahr?"
+  },
+  {
+   "who": "Megan",
+   "text": "I don't agree at all! In my opinion, deep-dish is the real Chicago pizza.",
+   "de": "Da bin ich überhaupt nicht einverstanden! Meiner Meinung nach ist Deep-Dish die echte Chicagoer Pizza."
+  },
+  {
+   "who": "Emma",
+   "text": "I suppose it depends on the day. You can't eat deep-dish every day, can you?",
+   "de": "Ich nehme an, es hängt vom Tag ab. Man kann nicht jeden Tag Deep-Dish essen, oder?"
+  },
+  {
+   "who": "Megan",
+   "text": "That's a good point, but I believe it's worth it. It's delicious, isn't it, Pietro?",
+   "de": "Das ist ein gutes Argument, aber ich glaube, es lohnt sich. Sie ist köstlich, nicht wahr, Pietro?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I have to agree. I've eaten it twice, and it was great. But I couldn't finish it.",
+   "de": "Ja, da muss ich zustimmen. Ich habe sie zweimal gegessen, und sie war toll. Aber ich konnte sie nicht aufessen."
+  },
+  {
+   "who": "Emma",
+   "text": "See, Megan? You won't convince Pietro to love only deep-dish.",
+   "de": "Siehst du, Megan? Du wirst Pietro nicht überzeugen, nur Deep-Dish zu lieben."
+  },
+  {
+   "who": "Megan",
+   "text": "Maybe not. But we can discuss it again after lunch. Let's order both!",
+   "de": "Vielleicht nicht. Aber wir können nach dem Mittagessen noch einmal darüber reden. Bestellen wir beides!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Exactly! Then we don't have to argue.",
+   "de": "Genau! Dann müssen wir nicht streiten."
+  },
+  {
+   "who": "Emma",
+   "text": "We're not arguing, we're discussing! It's a friendly discussion, isn't it?",
+   "de": "Wir streiten nicht, wir diskutieren! Es ist eine freundliche Diskussion, nicht wahr?"
+  },
+  {
+   "who": "Megan",
+   "text": "Right. It's an interesting topic, though. Everyone in Chicago has an opinion about pizza.",
+   "de": "Stimmt. Es ist aber ein interessantes Thema. Jeder in Chicago hat eine Meinung zur Pizza."
+  },
+  {
+   "who": "Pietro",
+   "text": "I see your point. In Switzerland, people disagree about sausages: Cervelat or Bratwurst?",
+   "de": "Ich verstehe, was du meinst. In der Schweiz ist man sich bei den Würsten uneinig: Cervelat oder Bratwurst?"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-opinion",
+   "text": "opinion",
+   "de": "die Meinung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹e-PIN-jen›. «In my opinion, …» heisst Meiner Meinung nach. Man «hat» eine Meinung: have an opinion. «What's your opinion?» fragt nach deiner Meinung.",
+   "ex": "In my opinion, deep-dish is too heavy.",
+   "exde": "Meiner Meinung nach ist Deep-Dish zu schwer.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "en-agree",
+   "text": "agree",
+   "de": "zustimmen, einverstanden sein",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-GRII›. Achtung: Im Englischen ist «agree» ein Verb, kein Adjektiv. Du sagst «I agree» (nicht «I am agree»). Mit Person: agree with you. Mit Plan: agree to a plan.",
+   "ex": "I agree with you.",
+   "exde": "Ich stimme dir zu.",
+   "emoji": "👍"
+  },
+  {
+   "id": "en-disagree",
+   "text": "disagree",
+   "de": "nicht einverstanden sein, widersprechen",
+   "type": "Verb",
+   "note": "Aussprache: ‹dis-e-GRII›. «I disagree» ist höflicher, wenn du dazusagst: I see your point, but I disagree. «I don't agree» klingt etwas milder.",
+   "ex": "I see your point, but I disagree.",
+   "exde": "Ich verstehe deinen Punkt, aber ich sehe das anders.",
+   "emoji": "🙅"
+  },
+  {
+   "id": "en-argue",
+   "text": "argue",
+   "de": "streiten, argumentieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹AR-gju›. «argue» heisst streiten, oft laut oder im Ärger: They argue about money. Eine sachliche Debatte heisst eher «discuss». Substantiv: an argument (ein Streit oder ein Argument).",
+   "ex": "We don't have to argue about pizza.",
+   "exde": "Wir müssen nicht über Pizza streiten.",
+   "emoji": "😠"
+  },
+  {
+   "id": "en-point",
+   "text": "point",
+   "de": "der Punkt, das Argument",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹point›. «a good point» ist ein gutes Argument: That's a good point. «I see your point» heisst Ich verstehe, was du meinst. «What's the point?» heisst Was soll das?",
+   "ex": "That's a good point.",
+   "exde": "Das ist ein gutes Argument.",
+   "emoji": "📌"
+  },
+  {
+   "id": "en-discuss",
+   "text": "discuss",
+   "de": "besprechen, diskutieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹dis-KAS›. Wichtig: «discuss» braucht kein «about». Man sagt «discuss the topic» (nicht «discuss about»). Das Substantiv heisst «discussion».",
+   "ex": "Let's discuss it after lunch.",
+   "exde": "Besprechen wir es nach dem Mittagessen.",
+   "emoji": "💬"
+  },
+  {
+   "id": "en-topic",
+   "text": "topic",
+   "de": "das Thema",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TO-pik›. «topic» ist das Thema eines Gesprächs oder eines Textes. «Change the topic» heisst das Thema wechseln. Für den Titel eines Buches sagt man eher «subject».",
+   "ex": "That's an interesting topic.",
+   "exde": "Das ist ein interessantes Thema.",
+   "emoji": "📚"
+  },
+  {
+   "id": "en-exactly",
+   "text": "exactly",
+   "de": "genau",
+   "type": "Adverb",
+   "note": "Aussprache: ‹ig-SÄKT-li›. Als Antwort bedeutet «Exactly!» Genau!, du stimmst voll zu. Auch: exactly the same (genau gleich), at exactly five o'clock (um Punkt fünf).",
+   "ex": "Exactly! That's what I think.",
+   "exde": "Genau! Das denke ich auch.",
+   "emoji": "🎯"
+  },
+  {
+   "id": "en-honestly",
+   "text": "honestly",
+   "de": "ehrlich gesagt",
+   "type": "Adverb",
+   "note": "Aussprache: ‹ON-ist-li›, das h am Anfang spricht man nicht. «Honestly, …» steht am Anfang und sagt, dass du deine echte Meinung gibst. Ähnlich: «to be honest».",
+   "ex": "Honestly, I prefer thin-crust.",
+   "exde": "Ehrlich gesagt mag ich Thin-Crust lieber.",
+   "emoji": "🙂"
+  },
+  {
+   "id": "en-believe",
+   "text": "believe",
+   "de": "glauben, meinen",
+   "type": "Verb",
+   "note": "Aussprache: ‹bi-LIIW›. «I believe (that) …» heisst Ich glaube, dass … Es ist fester als «I think». «believe in» heisst glauben an: I believe in you.",
+   "ex": "I believe it's worth it.",
+   "exde": "Ich glaube, es lohnt sich.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "en-suppose",
+   "text": "suppose",
+   "de": "annehmen, vermuten",
+   "type": "Verb",
+   "note": "Aussprache: ‹se-POUS›. «I suppose so» heisst Ich nehme es an, es kann sein. Es klingt zögernd. Die Antwort «I suppose not» heisst Ich glaube eher nicht.",
+   "ex": "I suppose it depends on the day.",
+   "exde": "Ich nehme an, es hängt vom Tag ab.",
+   "emoji": "🫤"
+  },
+  {
+   "id": "en-convince",
+   "text": "convince",
+   "de": "überzeugen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ken-WINS›. «convince someone» heisst jemanden überzeugen: You can't convince me. Auch mit «that»: He convinced me that it was a good idea.",
+   "ex": "You can't convince me to love deep-dish.",
+   "exde": "Du kannst mich nicht überzeugen, Deep-Dish zu lieben.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "en-pizza",
+   "text": "pizza",
+   "de": "die Pizza",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PIT-se›. In Chicago gibt es zwei berühmte Arten: «deep-dish» (hoch, in einer Form gebacken) und «thin-crust» (dünner Boden). Mehrzahl: pizzas.",
+   "ex": "Everyone in Chicago has an opinion about pizza.",
+   "exde": "Jeder in Chicago hat eine Meinung zur Pizza.",
+   "emoji": "🍕",
+   "photoHint": "pizza on a table"
+  }
+ ],
+ "grammar": "<h2>Meinung äussern</h2>\n<p>Im Gespräch sagst du nicht immer «ich meine». Diese Wendungen helfen dir, deine Meinung unterschiedlich stark zu sagen.</p>\n<table><tr><th>Wendung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>I think</b> / <b>I believe</b></td><td>I think deep-dish is too heavy.</td><td>Ich finde Deep-Dish zu schwer.</td></tr>\n<tr><td><b>In my opinion, …</b></td><td>In my opinion, it's the best pizza.</td><td>Meiner Meinung nach ist es die beste Pizza.</td></tr>\n<tr><td><b>Honestly, …</b> / <b>To be honest, …</b></td><td>Honestly, I prefer thin-crust.</td><td>Ehrlich gesagt mag ich dünne Pizza lieber.</td></tr>\n<tr><td><b>I suppose</b></td><td>I suppose it depends on the day.</td><td>Ich nehme an, es hängt vom Tag ab.</td></tr></table>\n<p>Bei einer verneinten Meinung verneinst du <b>think</b>: «I <b>don't think</b> it's a good idea» (nicht «I think it isn't a good idea»). Das klingt natürlicher und weicher. Kurze Antworten: <b>I think so.</b> / <b>I don't think so.</b> / <b>I suppose so.</b></p>\n<h2>Zustimmen und widersprechen</h2>\n<table><tr><th>Stärke</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>voll zustimmen</td><td><b>I totally agree. / Exactly! / That's true.</b></td><td>Ich stimme voll zu. / Genau! / Das stimmt.</td></tr>\n<tr><td>teilweise</td><td><b>I see your point, but …</b></td><td>Ich verstehe dich, aber …</td></tr>\n<tr><td>vorsichtig widersprechen</td><td><b>I'm not sure about that. / I don't really agree.</b></td><td>Da bin ich nicht sicher. / Da stimme ich nicht ganz zu.</td></tr>\n<tr><td>klar widersprechen</td><td><b>I disagree. / I don't agree at all.</b></td><td>Ich sehe das anders. / Ich bin überhaupt nicht einverstanden.</td></tr></table>\n<p><b>agree</b> ist ein Verb: «I agree» (nicht «I am agree»). Höflich widersprichst du mit «I see your point, but …», das klingt freundlicher als ein hartes «No, you're wrong». «discuss» braucht kein «about»: <b>discuss the topic</b>.</p>\n<h2>Tag questions: «oder?», «nicht wahr?»</h2>\n<p>Eine <b>tag question</b> ist ein kleines Anhängsel am Satzende. Du bittest damit um Bestätigung. Die Regel: <b>positiver Satz → negatives Anhängsel</b> und <b>negativer Satz → positives Anhängsel</b>. Das Hilfsverb ist dasselbe wie im Satz.</p>\n<table><tr><th>Satz</th><th>Anhängsel</th><th>Deutsch</th></tr>\n<tr><td>It's delicious,</td><td><b>isn't it?</b></td><td>Es ist köstlich, nicht wahr?</td></tr>\n<tr><td>You tried it,</td><td><b>didn't you?</b></td><td>Du hast es probiert, oder?</td></tr>\n<tr><td>You can't eat it every day,</td><td><b>can you?</b></td><td>Man kann es nicht jeden Tag essen, oder?</td></tr>\n<tr><td>She doesn't like it,</td><td><b>does she?</b></td><td>Sie mag es nicht, oder?</td></tr>\n<tr><td>You've been there,</td><td><b>haven't you?</b></td><td>Du warst schon dort, oder?</td></tr></table>\n<p>Mit steigender Stimme fragst du wirklich (Ich weiss es nicht). Mit fallender Stimme erwartest du ein «Ja» (Ich bin ziemlich sicher). Gibt es im Satz kein Hilfsverb, nimmst du <b>do/does/did</b>. Bei «I am» heisst das Anhängsel <b>aren't I?</b>.</p>",
+ "tags": {
+  "en-b1-opinions": [
+   "Meinung äussern",
+   "I think / I believe / In my opinion / Honestly. Verneint: I don't think …, nicht «I think … isn't». discuss ohne «about»."
+  ],
+  "en-b1-agree-disagree": [
+   "Zustimmen und widersprechen",
+   "I agree (Verb, nicht «I am agree»). Höflich widersprechen: I see your point, but …; klar: I disagree."
+  ],
+  "en-b1-tag-questions": [
+   "Tag questions",
+   "Positiver Satz + negatives Anhängsel (isn't it?), negativer Satz + positives (can you?). Dasselbe Hilfsverb wie im Satz, sonst do/does/did."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-pizza"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "pizza",
+   "opts": [
+    "en-pizza",
+    "en-bread",
+    "en-salad",
+    "en-soup"
+   ],
+   "a": 0,
+   "explain": "«pizza» ist die Pizza, gesprochen ‹PIT-se›. «bread» ist das Brot, «salad» der Salat, «soup» die Suppe."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-agree-disagree",
+   "words": [
+    "en-disagree"
+   ],
+   "q": "Du bist nicht einverstanden und willst höflich bleiben. Welcher Satz passt am besten?",
+   "opts": [
+    "I see your point, but I don't agree.",
+    "No. You're wrong.",
+    "I'm not agree with you."
+   ],
+   "optsDe": [
+    "Ich verstehe deinen Punkt, aber ich bin nicht einverstanden.",
+    "Nein. Du hast unrecht.",
+    "Ich bin mit dir nicht einverstanden."
+   ],
+   "a": 0,
+   "explain": "«I see your point, but …» zeigt, dass du zugehört hast, und klingt höflich. «No. You're wrong» ist hart, und «I'm not agree» ist falsch gebaut: agree ist ein Verb (I don't agree)."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-opinion",
+    "en-agree",
+    "en-argue",
+    "en-topic",
+    "en-convince",
+    "en-exactly"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "opinion",
+     "die Meinung"
+    ],
+    [
+     "agree",
+     "zustimmen"
+    ],
+    [
+     "argue",
+     "streiten"
+    ],
+    [
+     "topic",
+     "das Thema"
+    ],
+    [
+     "convince",
+     "überzeugen"
+    ],
+    [
+     "exactly",
+     "genau"
+    ]
+   ],
+   "explain": "opinion = Meinung, agree = zustimmen, argue = streiten, topic = Thema, convince = überzeugen, exactly = genau."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-tag-questions",
+   "words": [
+    "en-pizza"
+   ],
+   "q": "Ergänze:",
+   "before": "It's delicious,",
+   "after": "it?",
+   "de": "Es ist köstlich, nicht wahr?",
+   "answers": [
+    "isn't"
+   ],
+   "wrongs": {
+    "is": "Zu einer positiven Aussage gehört ein negatives Anhängsel: isn't it?",
+    "doesn't": "Das Hilfsverb muss zum Satz passen: It «is» … → isn't it?",
+    "wasn't": "Der Satz steht im Präsens (It's), also isn't it?, nicht «wasn't it?»."
+   },
+   "explain": "Positiver Satz (It's delicious) → negatives Anhängsel (isn't it?) mit demselben Verb «be»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-tag-questions",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "You didn't like it,",
+   "after": "you?",
+   "de": "Du hast es nicht gemocht, oder?",
+   "answers": [
+    "did"
+   ],
+   "wrongs": {
+    "didn't": "Nach einer verneinten Aussage steht ein positives Anhängsel: did you?",
+    "do": "Der Satz steht in der Vergangenheit (didn't), also did you?, nicht «do you?».",
+    "were": "Das Hilfsverb muss zum Satz passen: didn't → did you?"
+   },
+   "explain": "Verneinter Satz (didn't like) → positives Anhängsel mit demselben Hilfsverb: did you?"
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-opinions",
+   "words": [
+    "en-believe"
+   ],
+   "q": "Ergänze:",
+   "before": "I",
+   "after": "think that's a good idea.",
+   "de": "Ich glaube nicht, dass das eine gute Idee ist.",
+   "answers": [
+    "don't",
+    "do not"
+   ],
+   "wrongs": {
+    "doesn't": "Zu «I» passt «don't», nicht «doesn't».",
+    "not": "Dir fehlt «do»: I don't think …",
+    "am not": "Mit «think» verneinst du mit «do»: I don't think …"
+   },
+   "explain": "Bei einer verneinten Meinung verneinst du das Verb «think»: I don't think that's a good idea."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-tag-questions",
+   "words": [
+    "en-topic"
+   ],
+   "q": "Bilde den Satz: «Es ist ein interessantes Thema, nicht wahr?»",
+   "tokens": [
+    "It's",
+    "an",
+    "interesting",
+    "topic,",
+    "isn't",
+    "it?",
+    "doesn't"
+   ],
+   "answers": [
+    "It's an interesting topic, isn't it?"
+   ],
+   "de": "Es ist ein interessantes Thema, nicht wahr?",
+   "explain": "Positiver Satz mit «is» → negatives Anhängsel: isn't it?"
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-agree-disagree",
+   "words": [
+    "en-point",
+    "en-disagree"
+   ],
+   "q": "Bilde den Satz: «Ich verstehe deinen Punkt, aber ich sehe das anders.»",
+   "tokens": [
+    "I",
+    "see",
+    "your",
+    "point,",
+    "but",
+    "I",
+    "disagree.",
+    "agree"
+   ],
+   "answers": [
+    "I see your point, but I disagree."
+   ],
+   "de": "Ich verstehe deinen Punkt, aber ich sehe das anders.",
+   "explain": "«I see your point, but …» ist die höfliche Art zu widersprechen. «disagree» ist das Gegenteil von «agree»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-opinions",
+   "words": [
+    "en-opinion"
+   ],
+   "q": "Übersetze:",
+   "de": "Meiner Meinung nach ist Deep-Dish zu schwer.",
+   "answers": [
+    "In my opinion, deep-dish is too heavy.",
+    "In my opinion, deep-dish pizza is too heavy.",
+    "In my opinion deep-dish is too heavy."
+   ],
+   "wrongs": {
+    "for my opinion deep-dish is too heavy": "Es heisst «In my opinion», nicht «for my opinion».",
+    "in my opinion deep-dish are too heavy": "«deep-dish» ist Einzahl: deep-dish is too heavy.",
+    "at my opinion deep-dish is too heavy": "Es heisst «In my opinion», nicht «at»."
+   },
+   "explain": "«In my opinion» heisst Meiner Meinung nach. Es steht meist am Satzanfang mit Komma."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-tag-questions",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Du hast es probiert, nicht wahr?",
+   "answers": [
+    "You tried it, didn't you?",
+    "You have tried it, haven't you?",
+    "You've tried it, haven't you?"
+   ],
+   "wrongs": {
+    "you tried it isn't it": "Das Anhängsel muss zum Verb passen: tried → didn't you?",
+    "you tried it, don't you": "Zum past simple (tried) passt «didn't you», nicht «don't you».",
+    "you tried it, did you": "Ein positiver Satz braucht ein negatives Anhängsel: didn't you?"
+   },
+   "explain": "Positiver Satz → negatives Anhängsel. Zu «tried» (past simple) passt «didn't you?», zu «have tried» passt «haven't you?»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-honestly",
+    "en-believe"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Honestly, I believe it depends on the day.",
+   "answers": [
+    "Ehrlich gesagt glaube ich, es hängt vom Tag ab.",
+    "Ehrlich gesagt glaube ich, dass es vom Tag abhängt.",
+    "Ich glaube ehrlich gesagt, es hängt vom Tag ab.",
+    "Ich glaube ehrlich gesagt, dass es vom Tag abhängt.",
+    "Ich glaube ehrlich, es hängt vom Tag ab.",
+    "Ich glaube ehrlich, dass es vom Tag abhängt.",
+    "Ehrlich, ich glaube, es hängt vom Tag ab.",
+    "Ehrlich, ich glaube, dass es vom Tag abhängt."
+   ],
+   "toDe": true,
+   "explain": "«honestly» heisst ehrlich gesagt, «believe» glauben, «depend on» hängt ab von."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-tag-questions",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "You can't eat it every day, can you?",
+   "opts": [
+    "You can't eat it every day, can you?",
+    "You can eat it every day, can't you?",
+    "You can't eat it every day, can't you?"
+   ],
+   "optsDe": [
+    "Man kann es nicht jeden Tag essen, oder?",
+    "Man kann es jeden Tag essen, oder?",
+    "Man kann es nicht jeden Tag essen, oder nicht?"
+   ],
+   "a": 0,
+   "explain": "Du hast «can't … can you?» gehört: verneinter Satz, positives Anhängsel. Das dritte hätte zwei Verneinungen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-agree"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I totally agree with you.",
+   "opts": [
+    "I totally agree with you.",
+    "I don't agree with you.",
+    "I'm not sure about that."
+   ],
+   "optsDe": [
+    "Ich stimme dir voll zu.",
+    "Ich bin nicht deiner Meinung.",
+    "Da bin ich nicht sicher."
+   ],
+   "a": 0,
+   "explain": "Du hast «totally agree» gehört: volle Zustimmung. «don't agree» und «not sure» drücken Zweifel aus."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-opinions",
+   "words": [
+    "en-discuss",
+    "en-argue"
+   ],
+   "q": "Megan schlägt etwas vor. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "Let's discuss the pizza again after lunch, OK?",
+     "de": "Besprechen wir die Pizza nach dem Mittagessen noch einmal, einverstanden?"
+    }
+   ],
+   "opts": [
+    "Sure! But let's not argue this time.",
+    "Sure! But I'm not agree with you.",
+    "Sure! But let's not to argue."
+   ],
+   "optsDe": [
+    "Klar! Aber streiten wir diesmal nicht.",
+    "Klar! Aber ich bin nicht mit dir einverstanden.",
+    "Klar! Aber lasst uns nicht streiten."
+   ],
+   "a": 0,
+   "explain": "«let's not» + Grundform ist richtig: let's not argue. «I'm not agree» ist falsch (I don't agree), und nach «let's not» steht kein «to»."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-tag-questions",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "It's",
+    "delicious,",
+    "doesn't",
+    "it?"
+   ],
+   "a": 2,
+   "fix": "isn't",
+   "de": "Es ist köstlich, nicht wahr?",
+   "explain": "Das Anhängsel nimmt das Verb des Satzes: It «is» → «isn't it?», nicht «doesn't it?»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-opinions",
+   "words": [
+    "en-suppose"
+   ],
+   "q": "Du antwortest zögernd: «I suppose so.» Was heisst das?",
+   "opts": [
+    "Ich nehme es an, es kann sein.",
+    "Ich bin ganz sicher.",
+    "Ich glaube eher nicht."
+   ],
+   "a": 0,
+   "explain": "«I suppose so» ist zögernd zustimmend: Ich nehme es an. Das Gegenteil, eher nein, ist «I suppose not»."
+  }
+ ]
+}

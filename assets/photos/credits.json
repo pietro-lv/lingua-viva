@@ -540,6 +540,21 @@
   ]
  },
  {
+  "id": "water",
+  "motiv": "Glas Wasser auf einem Tisch",
+  "file": "File:Glass of water ouside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_water_ouside.jpg",
+  "artist": "Kurt Kaiser",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Glass of water ouside.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
   "id": "coffee",
   "motiv": "Tasse Kaffee",
   "file": "File:A small cup of coffee.JPG",
@@ -720,6 +735,21 @@
   ]
  },
  {
+  "id": "menu",
+  "motiv": "Speisekarte auf einem Restauranttisch",
+  "file": "File:DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DZ6_2642_An_intimate_table_for_two_soft_light_fresh_orchids_and_a_menu_waiting_to_be_opened.jpg",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+   1.3333,
+   0.0,
+   0.5
+  ]
+ },
+ {
   "id": "waiter-tray",
   "motiv": "Kellner trägt ein Tablett mit Kaffee und Wasser",
   "file": "File:Waiter carries a tray with drinks and desserts in a cafe.jpg",
@@ -851,36 +881,6 @@
    "Classic alarm clock 20180513.jpg",
    1.3333,
    0.5,
-   0.5
-  ]
- },
- {
-  "id": "water",
-  "motiv": "Glas Wasser auf einem Tisch",
-  "file": "File:Glass of water ouside.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_water_ouside.jpg",
-  "artist": "Kurt Kaiser",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "spec": [
-   "Glass of water ouside.jpg",
-   1.3333,
-   0.5,
-   0.5
-  ]
- },
- {
-  "id": "menu",
-  "motiv": "Speisekarte auf einem Restauranttisch",
-  "file": "File:DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:DZ6_2642_An_intimate_table_for_two_soft_light_fresh_orchids_and_a_menu_waiting_to_be_opened.jpg",
-  "artist": "PattayaPatrol",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "spec": [
-   "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
-   1.3333,
-   0.0,
    0.5
   ]
  },
@@ -1046,6 +1046,291 @@
    "PSX 20180429 075750.jpg",
    1.3333,
    1.0,
+   0.5
+  ]
+ },
+ {
+  "id": "mother-baby-hand",
+  "motiv": "Babyhand hält den Finger der Mutter",
+  "file": "File:The start of Unconditional Eternal Love.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_start_of_Unconditional_Eternal_Love.jpg",
+  "artist": "Faysal9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "The start of Unconditional Eternal Love.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "grandmother",
+  "motiv": "Ältere Frau spaziert auf dem Trottoir, von hinten",
+  "file": "File:Elderly woman wearing a black coat walking through Praça de Londres, Lisbon, Portugal julesvernex2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_woman_wearing_a_black_coat_walking_through_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg",
+  "artist": "Jules Verne Times Two",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Elderly woman wearing a black coat walking through Praça de Londres, Lisbon, Portugal julesvernex2.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "intro-en",
+  "motiv": "Skyline von Chicago im Herbst",
+  "file": "File:Skyline de Chicago desde el centro, Illinois, Estados Unidos, 2012-10-20, DD 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_de_Chicago_desde_el_centro,_Illinois,_Estados_Unidos,_2012-10-20,_DD_06.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Skyline de Chicago desde el centro, Illinois, Estados Unidos, 2012-10-20, DD 06.jpg",
+   2.0,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-good-night",
+  "motiv": "Mondsichel am Nachthimmel",
+  "file": "File:Waxing Crescent Moon in Kurseong September 2026 by Paramanu Sarkar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Waxing_Crescent_Moon_in_Kurseong_September_2026_by_Paramanu_Sarkar.jpg",
+  "artist": "Paramanu Sarkar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Waxing Crescent Moon in Kurseong September 2026 by Paramanu Sarkar.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-name",
+  "motiv": "Namensschilder «Hello, my name is»",
+  "file": "File:Hello My Name Is (15283079263).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hello_My_Name_Is_(15283079263).jpg",
+  "artist": "Travis Wise from Bay Area, California, United States",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Hello My Name Is (15283079263).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-the-united-states",
+  "motiv": "Freiheitsstatue in New York",
+  "file": "File:LibertyStatue.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:LibertyStatue.JPG",
+  "artist": "Jyothis at Malayalam Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "LibertyStatue.JPG",
+   1.3333,
+   0.5,
+   0.3
+  ]
+ },
+ {
+  "id": "en-switzerland",
+  "motiv": "Matterhorn, Schweiz",
+  "file": "File:Matterhorn, March 2019 (01).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matterhorn,_March_2019_(01).jpg",
+  "artist": "Liridon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Matterhorn, March 2019 (01).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-go-to-work",
+  "motiv": "Strasse in Chicago unter der Hochbahn",
+  "file": "File:Morning Routines (105362915).jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morning_Routines_(105362915).jpeg",
+  "artist": "Michael Davis",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "spec": [
+   "Morning Routines (105362915).jpeg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-come-home",
+  "motiv": "Hand schliesst die Haustür mit dem Schlüssel auf",
+  "file": "File:Closeup of a man's hand inserting a key into the door lock of a gate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_man%27s_hand_inserting_a_key_into_the_door_lock_of_a_gate.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Closeup of a man's hand inserting a key into the door lock of a gate.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-tea",
+  "motiv": "Tasse Tee mit Teebeutel",
+  "file": "File:City of London Cemetery café tea bag mug of tea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_London_Cemetery_caf%C3%A9_tea_bag_mug_of_tea.jpg",
+  "artist": "Acabashi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "City of London Cemetery café tea bag mug of tea.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-fruit",
+  "motiv": "Platte mit frischem Obst",
+  "file": "File:20241117 Fruit Platter anagoria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20241117_Fruit_Platter_anagoria.jpg",
+  "artist": "Anagoria",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "20241117 Fruit Platter anagoria.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-apple",
+  "motiv": "Roter Apfel",
+  "file": "File:Red Apple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+  "artist": "Abhijit Tembhekar from Mumbai, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Red Apple.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-egg",
+  "motiv": "Eier in einer Eierschachtel",
+  "file": "File:Eierkarton 10 (fcm).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eierkarton_10_(fcm).jpg",
+  "artist": "Photograph: Frank C. Müller, Frankfurt am Main",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Eierkarton 10 (fcm).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-jacket",
+  "motiv": "Graue Jacke mit Kapuze",
+  "file": "File:Windbreaker Jacket, Hood Outside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Windbreaker_Jacket,_Hood_Outside.jpg",
+  "artist": "Ingolfson",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Windbreaker Jacket, Hood Outside.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-red",
+  "motiv": "Roter Regenschirm",
+  "file": "File:Red Umbrella 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Umbrella_1.jpg",
+  "artist": "DLG Images",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Red Umbrella 1.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-blue",
+  "motiv": "Blaue Tür in einer Steinmauer",
+  "file": "File:Dorfkirche Sanitz (main door), 2025-04-20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dorfkirche_Sanitz_(main_door),_2025-04-20.jpg",
+  "artist": "Radomianin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Dorfkirche Sanitz (main door), 2025-04-20.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-black",
+  "motiv": "Schwarzer Regenschirm mit Regentropfen",
+  "file": "File:Black umbrella splashing in the garden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_umbrella_splashing_in_the_garden.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Black umbrella splashing in the garden.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-white",
+  "motiv": "Weisse Handtücher",
+  "file": "File:InterContinental Grand Yokohoma 17 (47853039322).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:InterContinental_Grand_Yokohoma_17_(47853039322).jpg",
+  "artist": "Blake Handley from Victoria, Canada",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "InterContinental Grand Yokohoma 17 (47853039322).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "en-cheap",
+  "motiv": "Preisschild «$10.00 each» an einem Kleiderständer",
+  "file": "File:Clothes... (58987235).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clothes..._(58987235).jpg",
+  "artist": "Diego Torres Silvestre from Sao Paulo, Brazil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Clothes... (58987235).jpg",
+   1.3333,
+   0.5,
    0.5
   ]
  }

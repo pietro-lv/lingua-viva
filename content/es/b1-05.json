@@ -423,29 +423,6 @@
    "explain": "«Quiero que» + subjuntivo (vengas). Der Infinitiv «venir» passt hier nicht, weil zwei Personen im Spiel sind."
   },
   {
-   "id": "t9",
-   "type": "order",
-   "tag": "es-b1-subj-wunsch",
-   "words": [
-    "es-esperar"
-   ],
-   "q": "Bilde den Satz: «Ich hoffe, du bleibst bis spät.»",
-   "tokens": [
-    "Espero",
-    "que",
-    "te",
-    "quedes",
-    "hasta",
-    "tarde.",
-    "quedas"
-   ],
-   "answers": [
-    "Espero que te quedes hasta tarde."
-   ],
-   "de": "Ich hoffe, du bleibst bis spät.",
-   "explain": "«Espero que» + subjuntivo: «te quedes» (quedarse, tú)."
-  },
-  {
    "id": "t10",
    "type": "translate",
    "tag": "es-b1-subj-wunsch",

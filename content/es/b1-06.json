@@ -1,0 +1,616 @@
+{
+ "id": "es-b1-06",
+ "lang": "es",
+ "level": "B1",
+ "nr": 6,
+ "title": "Opiniones",
+ "de": "Meinungen",
+ "minutes": 14,
+ "can": [
+  "Kann eine Meinung äussern und begründen («Creo que …», «En mi opinión …»).",
+  "Kann zustimmen und höflich widersprechen («Estoy de acuerdo», «No creo que sea …»).",
+  "Kann Vor- und Nachteile abwägen («por un lado … por otro lado»).",
+  "Kann den Unterschied zwischen «creo que» (Indikativ) und «no creo que» (subjuntivo) anwenden."
+ ],
+ "goal": "Du kannst deine Meinung sagen, zustimmen oder widersprechen und Vor- und Nachteile gegeneinander abwägen.",
+ "intro": "Im Unterricht in Lima diskutieren Pietro und Lucía ein Thema: Ist es besser, in der Stadt oder in einem Dorf zu leben? Beide haben ihre eigene Meinung.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, el tema de hoy es: ¿es mejor vivir en la ciudad o en un pueblo? ¿Cuál es tu opinión?",
+   "de": "Pietro, das heutige Thema lautet: Ist es besser, in der Stadt oder in einem Dorf zu leben? Was ist deine Meinung?"
+  },
+  {
+   "who": "Pietro",
+   "text": "En mi opinión, un pueblo es mejor. Creo que la vida es más tranquila.",
+   "de": "Meiner Meinung nach ist ein Dorf besser. Ich glaube, das Leben ist ruhiger."
+  },
+  {
+   "who": "Lucía",
+   "text": "No estoy de acuerdo. Yo creo que en la ciudad hay más trabajo y más cultura.",
+   "de": "Da bin ich nicht einverstanden. Ich glaube, in der Stadt gibt es mehr Arbeit und mehr Kultur."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es verdad, pero no creo que sea fácil vivir con tanto ruido.",
+   "de": "Das stimmt, aber ich glaube nicht, dass es einfach ist, mit so viel Lärm zu leben."
+  },
+  {
+   "who": "Lucía",
+   "text": "Por un lado, tienes razón: hay mucho ruido. Por otro lado, el transporte es una gran ventaja.",
+   "de": "Einerseits hast du Recht: Es gibt viel Lärm. Andererseits ist der öffentliche Verkehr ein grosser Vorteil."
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, tiene ventajas. Pero me parece que las desventajas son más grandes.",
+   "de": "Ja, sie hat Vorteile. Aber mir scheint, die Nachteile sind grösser."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿No crees que a la gente le gusta estar cerca de sus amigos?",
+   "de": "Glaubst du nicht, dass die Leute gern in der Nähe ihrer Freunde sind?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Claro, pero no pienso que sea imposible tener amigos en un pueblo.",
+   "de": "Klar, aber ich denke nicht, dass es unmöglich ist, in einem Dorf Freunde zu haben."
+  },
+  {
+   "who": "Lucía",
+   "text": "Tienes razón. Entonces estamos de acuerdo en una cosa: lo importante es sentirse bien.",
+   "de": "Du hast Recht. Dann sind wir uns in einer Sache einig: Wichtig ist, sich wohlzufühlen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Exacto. No digo que la ciudad sea mala; digo que yo prefiero la tranquilidad.",
+   "de": "Genau. Ich sage nicht, dass die Stadt schlecht ist; ich sage, dass ich die Ruhe vorziehe."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Estás a favor de vivir siempre en un pueblo?",
+   "de": "Bist du dafür, immer in einem Dorf zu leben?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No siempre. Ahora vivo en una ciudad y estoy contento. Pero no creo que sea mi lugar para siempre.",
+   "de": "Nicht immer. Jetzt lebe ich in einer Stadt und bin zufrieden. Aber ich glaube nicht, dass sie mein Ort für immer ist."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-opinion",
+   "text": "la opinión",
+   "de": "die Meinung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las opiniones",
+   "note": "Endung -ión: weiblich. «¿Cuál es tu opinión?» = Was meinst du? «en mi opinión» = meiner Meinung nach. «cambiar de opinión» = seine Meinung ändern.",
+   "ex": "Respeto tu opinión.",
+   "exde": "Ich respektiere deine Meinung.",
+   "emoji": "💬"
+  },
+  {
+   "id": "es-tener-razon",
+   "text": "tener razón",
+   "de": "Recht haben",
+   "type": "Wendung",
+   "note": "Auf Spanisch «hat» man Recht (tener), man «ist» es nicht: «tienes razón», nicht «eres razón». Gegenteil: «no tener razón» (nicht Recht haben).",
+   "ex": "Tienes razón: es mejor llegar temprano.",
+   "exde": "Du hast Recht: Es ist besser, früh anzukommen.",
+   "emoji": "✔️"
+  },
+  {
+   "id": "es-estar-de-acuerdo",
+   "text": "estar de acuerdo",
+   "de": "einverstanden sein, einer Meinung sein",
+   "type": "Wendung",
+   "note": "«estar de acuerdo con» + Person, «en que» + Satz: «Estoy de acuerdo contigo.» «No estoy de acuerdo.» Kurz: «¡De acuerdo!» = Einverstanden!",
+   "ex": "Estoy de acuerdo con Lucía.",
+   "exde": "Ich bin mit Lucía einer Meinung.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-discutir",
+   "text": "discutir",
+   "de": "diskutieren, streiten",
+   "type": "Verb",
+   "note": "Regelmässig. Kann freundlich («über etwas diskutieren: discutir un tema») oder streitig sein («streiten»). Der Ton zeigt, was gemeint ist.",
+   "ex": "Siempre discutimos sobre fútbol.",
+   "exde": "Wir diskutieren immer über Fussball.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-el-tema",
+   "text": "el tema",
+   "de": "das Thema",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los temas",
+   "note": "Männlich, obwohl es auf -a endet (wie «el día», «el problema»). Mehrzahl: los temas.",
+   "ex": "El tema de hoy es muy interesante.",
+   "exde": "Das heutige Thema ist sehr interessant.",
+   "emoji": "📌"
+  },
+  {
+   "id": "es-la-ventaja",
+   "text": "la ventaja",
+   "de": "der Vorteil",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ventajas",
+   "note": "Gegenteil: «la desventaja». Man sagt «tener ventajas» (Vorteile haben) oder «sacar ventaja» (Vorteil ziehen).",
+   "ex": "Vivir cerca del trabajo tiene muchas ventajas.",
+   "exde": "Nahe der Arbeit zu wohnen hat viele Vorteile.",
+   "emoji": "➕"
+  },
+  {
+   "id": "es-la-desventaja",
+   "text": "la desventaja",
+   "de": "der Nachteil",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las desventajas",
+   "note": "Mit «des-» wird das Gegenteil gebildet: ventaja – desventaja. Im Plural: las desventajas.",
+   "ex": "La desventaja es el ruido.",
+   "exde": "Der Nachteil ist der Lärm.",
+   "emoji": "➖"
+  },
+  {
+   "id": "es-a-favor",
+   "text": "estar a favor de",
+   "de": "dafür sein, für etwas sein",
+   "type": "Wendung",
+   "note": "Immer mit «de»: «Estoy a favor de la idea.» Ohne Objekt: «Estoy a favor.» (Ich bin dafür.)",
+   "ex": "Estoy a favor de vivir en un pueblo.",
+   "exde": "Ich bin dafür, in einem Dorf zu wohnen.",
+   "emoji": "👍"
+  },
+  {
+   "id": "es-en-contra",
+   "text": "estar en contra de",
+   "de": "dagegen sein",
+   "type": "Wendung",
+   "note": "Gegenteil von «a favor de». «en contra de la idea» oder einfach «en contra».",
+   "ex": "Mi amigo está en contra de esa idea.",
+   "exde": "Mein Freund ist gegen diese Idee.",
+   "emoji": "👎"
+  },
+  {
+   "id": "es-me-parece-que",
+   "text": "me parece que",
+   "de": "ich finde, dass; mir scheint, dass",
+   "type": "Wendung",
+   "note": "Weicher als «creo que». Bejaht: Indikativ («me parece que es bueno»). Verneint: subjuntivo («no me parece que sea bueno»).",
+   "ex": "Me parece que la ciudad es muy grande.",
+   "exde": "Ich finde, die Stadt ist sehr gross.",
+   "emoji": "🧐"
+  },
+  {
+   "id": "es-en-mi-opinion",
+   "text": "en mi opinión",
+   "de": "meiner Meinung nach",
+   "type": "Wendung",
+   "note": "Gleich: «para mí» (für mich) und «a mi parecer» (förmlicher). Danach steht der Indikativ.",
+   "ex": "En mi opinión, es una buena idea.",
+   "exde": "Meiner Meinung nach ist es eine gute Idee.",
+   "emoji": "🙋"
+  },
+  {
+   "id": "es-por-un-lado",
+   "text": "por un lado … por otro lado",
+   "de": "einerseits … andererseits",
+   "type": "Wendung",
+   "note": "Zum Abwägen. Auch «por una parte … por otra parte». Zwischen den Teilen oft ein Komma.",
+   "ex": "Por un lado es caro; por otro lado, es muy cómodo.",
+   "exde": "Einerseits ist es teuer, andererseits ist es sehr bequem.",
+   "emoji": "⚖️"
+  }
+ ],
+ "grammar": "<h2>Eine Meinung äussern: Indikativ</h2><p>Wenn du <b>etwas glaubst oder findest</b>, steht nach «que» der <b>Indikativ</b>, ganz normal:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Creo que</b> la vida es más tranquila.</td><td>Ich glaube, das Leben ist ruhiger.</td></tr><tr><td><b>Pienso que</b> tienes razón.</td><td>Ich denke, du hast Recht.</td></tr><tr><td><b>Me parece que</b> las desventajas son más grandes.</td><td>Mir scheint, die Nachteile sind grösser.</td></tr><tr><td><b>En mi opinión</b>, un pueblo es mejor.</td><td>Meiner Meinung nach ist ein Dorf besser.</td></tr><tr><td><b>Para mí</b>, lo importante es sentirse bien.</td><td>Für mich ist wichtig, sich wohlzufühlen.</td></tr></table><p>Wenn du fragst: «¿Crees que es fácil?», steht ebenfalls der Indikativ.</p><h2>«No creo que» + subjuntivo</h2><p>Sobald du <b>verneinst</b>, dass etwas so ist, oder daran <b>zweifelst</b>, steht der <b>subjuntivo</b>: Du behauptest die Sache nicht mehr als Tatsache.</p><table><tr><th>Bejaht: Indikativ</th><th>Verneint: subjuntivo</th><th>Deutsch (verneint)</th></tr><tr><td>Creo que <b>es</b> fácil.</td><td>No creo que <b>sea</b> fácil.</td><td>Ich glaube nicht, dass es einfach ist.</td></tr><tr><td>Pienso que <b>tiene</b> razón.</td><td>No pienso que <b>tenga</b> razón.</td><td>Ich denke nicht, dass er Recht hat.</td></tr><tr><td>Me parece que <b>vienen</b>.</td><td>No me parece que <b>vengan</b>.</td><td>Ich finde nicht, dass sie kommen.</td></tr><tr><td>Digo que <b>es</b> mala.</td><td>No digo que <b>sea</b> mala.</td><td>Ich sage nicht, dass sie schlecht ist.</td></tr></table><p>Typische Fehler: «No creo que es fácil» (richtig: <b>sea</b>) und «Creo que sea fácil» (richtig: <b>es</b>). Die Formen von ser, tener und venir im subjuntivo kennst du aus Lektion 5: sea, tenga, venga. Nur «No creo.» ohne Nebensatz ist einfach «Ich glaube nicht.»</p><h2>Zustimmen und widersprechen</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Estoy de acuerdo</b> (contigo).</td><td>Ich bin einverstanden (mit dir).</td></tr><tr><td><b>No estoy de acuerdo</b>.</td><td>Ich bin nicht einverstanden.</td></tr><tr><td><b>Tienes razón</b>. / No tienes razón.</td><td>Du hast Recht. / Du hast nicht Recht.</td></tr><tr><td>Yo también. / Yo tampoco.</td><td>Ich auch. / Ich auch nicht.</td></tr><tr><td><b>Por un lado</b> …, <b>por otro lado</b> …</td><td>Einerseits …, andererseits …</td></tr><tr><td>Estoy <b>a favor de</b> la idea. / Estoy <b>en contra de</b> la idea.</td><td>Ich bin für die Idee. / Ich bin gegen die Idee.</td></tr></table><p>Im Spanischen «hat» man Recht: <b>tener razón</b>, nicht «ser razón». Und man «ist» einverstanden mit <b>estar de acuerdo</b>.</p>",
+ "tags": {
+  "es-b1-creo-que": [
+   "creo que + Indikativ",
+   "Bejahte Meinung: creo que, pienso que, me parece que, en mi opinión + Indikativ (es, tiene, vienen)."
+  ],
+  "es-b1-no-creo-que": [
+   "no creo que + subjuntivo",
+   "Verneinte Meinung oder Zweifel: no creo que, no pienso que, no me parece que + subjuntivo (sea, tenga, venga)."
+  ],
+  "es-b1-zustimmen": [
+   "zustimmen und widersprechen",
+   "tener razón (nicht ser), estar de acuerdo (mit de), estar a favor de, estar en contra de, por un lado … por otro lado."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-tener-razon"
+   ],
+   "q": "Was heisst «tener razón»?",
+   "opts": [
+    "Recht haben",
+    "einen Grund haben",
+    "Zeit haben",
+    "Hunger haben"
+   ],
+   "a": 0,
+   "explain": "«tener razón» heisst Recht haben. Auf Spanisch «hat» man Recht, man «ist» es nicht."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-opinion",
+    "es-la-ventaja",
+    "es-la-desventaja",
+    "es-el-tema",
+    "es-discutir"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la opinión",
+     "die Meinung"
+    ],
+    [
+     "la ventaja",
+     "der Vorteil"
+    ],
+    [
+     "la desventaja",
+     "der Nachteil"
+    ],
+    [
+     "el tema",
+     "das Thema"
+    ],
+    [
+     "discutir",
+     "diskutieren"
+    ]
+   ],
+   "explain": "la opinión (die Meinung), la ventaja (der Vorteil), la desventaja (der Nachteil), el tema (das Thema, männlich), discutir (diskutieren)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-tema"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el pueblo",
+   "opts": [
+    "es-el-pueblo",
+    "es-la-ciudad",
+    "es-la-playa",
+    "es-el-mar"
+   ],
+   "a": 0,
+   "explain": "«el pueblo» ist das Dorf. «la ciudad» ist die Stadt, «el mar» das Meer."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-creo-que",
+   "words": [
+    "es-en-mi-opinion"
+   ],
+   "q": "Ergänze die richtige Form von «ser»:",
+   "before": "Creo que la vida",
+   "after": "más tranquila en un pueblo.",
+   "de": "Ich glaube, das Leben in einem Dorf ist ruhiger.",
+   "answers": [
+    "es"
+   ],
+   "wrongs": {
+    "sea": "Nach «creo que» (bejaht) steht der Indikativ, nicht der subjuntivo: «es».",
+    "ser": "Nach «que» brauchst du eine konjugierte Form: «es».",
+    "está": "Hier ist die Eigenschaft gemeint (ruhig sein): «ser», also «es»."
+   },
+   "explain": "Nach «creo que» (bejaht) steht der Indikativ: «la vida es más tranquila»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-no-creo-que",
+   "words": [
+    "es-me-parece-que"
+   ],
+   "q": "Ergänze den subjuntivo von «ser»:",
+   "before": "No creo que",
+   "after": "fácil vivir con tanto ruido.",
+   "de": "Ich glaube nicht, dass es einfach ist, mit so viel Lärm zu leben.",
+   "answers": [
+    "sea"
+   ],
+   "wrongs": {
+    "es": "Nach «no creo que» steht der subjuntivo: «sea».",
+    "esté": "Eine Eigenschaft (einfach sein) braucht «ser»: «sea», nicht «esté».",
+    "ser": "Nach «que» brauchst du eine konjugierte Form im subjuntivo: «sea»."
+   },
+   "explain": "Nach «no creo que» (Zweifel, Verneinung) steht der subjuntivo: «sea»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-zustimmen",
+   "words": [
+    "es-tener-razon"
+   ],
+   "q": "Ergänze die richtige Form von «tener» (tú):",
+   "before": "Tú",
+   "after": "razón.",
+   "de": "Du hast Recht.",
+   "answers": [
+    "tienes"
+   ],
+   "wrongs": {
+    "eres": "Auf Spanisch «ist» man nicht Recht, man «hat» es: «tienes razón».",
+    "estás": "Auf Spanisch «ist» man nicht Recht, man «hat» es: «tienes razón».",
+    "tengas": "«tengas» ist der subjuntivo. Hier ist eine Feststellung: «tienes»."
+   },
+   "explain": "Auf Spanisch «hat» man Recht: «tienes razón»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-zustimmen",
+   "words": [
+    "es-estar-de-acuerdo"
+   ],
+   "q": "Ergänze die fehlenden Wörter:",
+   "before": "No estoy",
+   "after": "contigo.",
+   "de": "Ich bin nicht deiner Meinung.",
+   "answers": [
+    "de acuerdo"
+   ],
+   "wrongs": {
+    "acuerdo": "Es fehlt «de»: «estar de acuerdo».",
+    "en acuerdo": "Es heisst «estar de acuerdo», mit «de».",
+    "de acuerdos": "«acuerdo» bleibt in der Einzahl: «de acuerdo»."
+   },
+   "explain": "«estar de acuerdo»: einverstanden sein. Das «de» gehört dazu."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-creo-que",
+   "words": [
+    "es-en-mi-opinion"
+   ],
+   "q": "Bilde den Satz: «Meiner Meinung nach ist ein Dorf besser.»",
+   "tokens": [
+    "En",
+    "mi",
+    "opinión,",
+    "un",
+    "pueblo",
+    "es",
+    "mejor.",
+    "sea"
+   ],
+   "answers": [
+    "En mi opinión, un pueblo es mejor.",
+    "Un pueblo es mejor en mi opinión."
+   ],
+   "de": "Meiner Meinung nach ist ein Dorf besser.",
+   "explain": "«En mi opinión» steht vorn oder hinten, danach der Indikativ: «es»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-no-creo-que",
+   "words": [
+    "es-me-parece-que"
+   ],
+   "q": "Bilde den Satz: «Ich glaube nicht, dass es einfach ist.»",
+   "tokens": [
+    "No",
+    "creo",
+    "que",
+    "sea",
+    "fácil.",
+    "es"
+   ],
+   "answers": [
+    "No creo que sea fácil."
+   ],
+   "de": "Ich glaube nicht, dass es einfach ist.",
+   "explain": "«No creo que» + subjuntivo: «sea». «es» wäre der Indikativ und ist hier falsch."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-no-creo-que",
+   "words": [
+    "es-la-ventaja"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich glaube nicht, dass das Leben in der Stadt einfach ist.",
+   "answers": [
+    "No creo que la vida en la ciudad sea fácil.",
+    "No creo que la vida en la ciudad sea sencilla.",
+    "No creo que vivir en la ciudad sea fácil.",
+    "No creo que vivir en la ciudad sea sencillo.",
+    "No creo que sea fácil vivir en la ciudad.",
+    "No creo que sea fácil la vida en la ciudad."
+   ],
+   "wrongs": {
+    "no creo que la vida en la ciudad es fácil": "Nach «no creo que» steht der subjuntivo: «sea».",
+    "creo que la vida en la ciudad no es fácil": "Das heisst «Ich glaube, das Leben in der Stadt ist nicht einfach» und ist inhaltlich ähnlich, aber die Aufgabe will die Verneinung von «creo»: «No creo que … sea …»."
+   },
+   "explain": "Nach «no creo que» steht der subjuntivo: «sea»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-creo-que",
+   "words": [
+    "es-me-parece-que",
+    "es-la-ventaja"
+   ],
+   "q": "Übersetze:",
+   "de": "Meiner Meinung nach hat die Stadt viele Vorteile.",
+   "answers": [
+    "En mi opinión, la ciudad tiene muchas ventajas.",
+    "La ciudad tiene muchas ventajas en mi opinión.",
+    "Para mí, la ciudad tiene muchas ventajas.",
+    "Me parece que la ciudad tiene muchas ventajas.",
+    "En mi opinión la ciudad tiene muchas ventajas.",
+    "Para mí la ciudad tiene muchas ventajas."
+   ],
+   "explain": "Nach bejahtem «me parece que» oder «creo que» steht der Indikativ: «tiene»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-zustimmen",
+   "words": [
+    "es-estar-de-acuerdo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Estoy de acuerdo, pero no creo que sea tan fácil.",
+   "answers": [
+    "Ich bin einverstanden, aber ich glaube nicht, dass es so einfach ist.",
+    "Ich bin einverstanden, aber ich glaube nicht, dass es so leicht ist.",
+    "Ich bin einverstanden, aber ich denke nicht, dass es so einfach ist.",
+    "Ich bin einverstanden, aber ich denke nicht, dass es so leicht ist.",
+    "Ich bin deiner Meinung, aber ich glaube nicht, dass es so einfach ist.",
+    "Ich bin deiner Meinung, aber ich glaube nicht, dass es so leicht ist.",
+    "Ich bin deiner Meinung, aber ich denke nicht, dass es so einfach ist.",
+    "Ich bin deiner Meinung, aber ich denke nicht, dass es so leicht ist.",
+    "Ich stimme zu, aber ich glaube nicht, dass es so einfach ist.",
+    "Ich stimme zu, aber ich glaube nicht, dass es so leicht ist.",
+    "Ich stimme zu, aber ich denke nicht, dass es so einfach ist.",
+    "Ich stimme zu, aber ich denke nicht, dass es so leicht ist.",
+    "Ich stimme dir zu, aber ich glaube nicht, dass es so einfach ist.",
+    "Ich stimme dir zu, aber ich glaube nicht, dass es so leicht ist.",
+    "Ich stimme dir zu, aber ich denke nicht, dass es so einfach ist.",
+    "Ich stimme dir zu, aber ich denke nicht, dass es so leicht ist."
+   ],
+   "toDe": true,
+   "explain": "«Estoy de acuerdo» heisst «ich bin einverstanden». «no creo que sea» heisst «ich glaube nicht, dass es … ist»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-en-contra"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "No creo que sea fácil.",
+   "opts": [
+    "Creo que es fácil.",
+    "No creo que sea fácil.",
+    "No creo que sea difícil.",
+    "Creo que no es fácil."
+   ],
+   "optsDe": [
+    "Ich glaube, es ist einfach.",
+    "Ich glaube nicht, dass es einfach ist.",
+    "Ich glaube nicht, dass es schwierig ist.",
+    "Ich glaube, es ist nicht einfach."
+   ],
+   "a": 1,
+   "explain": "«No creo que sea fácil»: Ich glaube nicht, dass es einfach ist. «Creo que es fácil» wäre das Gegenteil."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-zustimmen",
+   "words": [
+    "es-por-un-lado"
+   ],
+   "q": "Lucía fragt nach deiner Meinung. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "Yo creo que la ciudad es mejor. ¿Estás de acuerdo?",
+     "de": "Ich glaube, die Stadt ist besser. Bist du einverstanden?"
+    }
+   ],
+   "opts": [
+    "No del todo. Por un lado tienes razón, pero no creo que sea mejor para todos.",
+    "Ayer fui a la ciudad.",
+    "Me llamo Pietro."
+   ],
+   "optsDe": [
+    "Nicht ganz. Einerseits hast du Recht, aber ich glaube nicht, dass sie für alle besser ist.",
+    "Gestern bin ich in die Stadt gegangen.",
+    "Ich heisse Pietro."
+   ],
+   "a": 0,
+   "explain": "Lucía fragt, ob du einverstanden bist. Die passende Antwort wägt ab («por un lado …») und nutzt nach «no creo que» den subjuntivo."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-creo-que",
+   "words": [
+    "es-en-mi-opinion"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Creo",
+    "que",
+    "la",
+    "ciudad",
+    "sea",
+    "muy",
+    "grande."
+   ],
+   "a": 4,
+   "fix": "es",
+   "de": "Ich glaube, die Stadt ist sehr gross.",
+   "explain": "Nach bejahtem «creo que» steht der Indikativ: «es». Der subjuntivo kommt erst bei «no creo que»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "es-b1-zustimmen",
+   "words": [
+    "es-a-favor",
+    "es-en-contra"
+   ],
+   "q": "Was heisst «estar en contra de»?",
+   "opts": [
+    "dagegen sein",
+    "dafür sein",
+    "einverstanden sein",
+    "Recht haben"
+   ],
+   "a": 0,
+   "explain": "«en contra de» heisst «gegen», «a favor de» heisst «für»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-no-creo-que",
+   "words": [
+    "es-la-desventaja"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "No creo que tienes razón.",
+    "No creo que tengas razón.",
+    "No creo que tener razón.",
+    "No creo que eres razón."
+   ],
+   "optsDe": [
+    "Ich glaube nicht, dass du Recht hast. (Indikativ, falsch)",
+    "Ich glaube nicht, dass du Recht hast.",
+    "Ich glaube nicht, Recht zu haben. (falsch)",
+    "Ich glaube nicht, dass du Recht bist. (falsch)"
+   ],
+   "a": 1,
+   "explain": "Nach «no creo que» steht der subjuntivo von «tener»: «tengas»."
+  }
+ ]
+}

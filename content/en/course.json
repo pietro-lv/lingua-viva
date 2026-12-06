@@ -191,39 +191,93 @@
   },
   {
    "level": "B1",
-   "nr": 17,
-   "title": "Hobbies",
-   "de": "Freizeit und Interessen",
-   "icon": "ball",
-   "color": "#e0a36d",
-   "lesson": "en-b1-17"
+   "nr": 1,
+   "title": "Experiences",
+   "de": "Von Erfahrungen berichten",
+   "icon": "suitcase",
+   "color": "#e2a93b",
+   "lesson": "en-b1-01"
   },
   {
    "level": "B1",
-   "nr": 18,
-   "title": "Feelings",
-   "de": "Gefühle und Gedanken",
+   "nr": 2,
+   "title": "Memories",
+   "de": "Erinnerungen, Anekdoten",
+   "icon": "heart",
+   "color": "#4a95b3",
+   "lesson": "en-b1-02"
+  },
+  {
+   "level": "B1",
+   "nr": 3,
+   "title": "What will happen?",
+   "de": "Zukunft, Vorhersagen",
+   "icon": "clock",
+   "color": "#8bbfd3",
+   "lesson": "en-b1-03"
+  },
+  {
+   "level": "B1",
+   "nr": 4,
+   "title": "Would you mind?",
+   "de": "Höfliche Bitten, Ratschläge",
    "icon": "smile",
-   "color": "#a983c9",
-   "lesson": "en-b1-18"
+   "color": "#d4b268",
+   "lesson": "en-b1-04"
   },
   {
    "level": "B1",
-   "nr": 19,
-   "title": "On the phone",
-   "de": "Telefonieren",
+   "nr": 5,
+   "title": "If I were you",
+   "de": "Zweiter Konditional, Wünsche",
    "icon": "phone",
-   "color": "#5d9d84",
-   "lesson": "en-b1-19"
+   "color": "#6b98cf",
+   "lesson": "en-b1-05"
   },
   {
    "level": "B1",
-   "nr": 20,
-   "title": "Relationships",
-   "de": "Gespräche und Beziehungen",
+   "nr": 6,
+   "title": "Opinions",
+   "de": "Meinungen, zustimmen, widersprechen",
    "icon": "chat",
-   "color": "#c8735a",
-   "lesson": "en-b1-20"
+   "color": "#bf5a62",
+   "lesson": "en-b1-06"
+  },
+  {
+   "level": "B1",
+   "nr": 7,
+   "title": "Rules and instructions",
+   "de": "Regeln, Pflichten, Anweisungen",
+   "icon": "key",
+   "color": "#6c6aa0",
+   "lesson": "en-b1-07"
+  },
+  {
+   "level": "B1",
+   "nr": 8,
+   "title": "At work",
+   "de": "Arbeitsleben, E-Mails, Besprechungen",
+   "icon": "brief",
+   "color": "#a0b86e",
+   "lesson": "en-b1-08"
+  },
+  {
+   "level": "B1",
+   "nr": 9,
+   "title": "News and media",
+   "de": "Nachrichten, Medien, Technik",
+   "icon": "bag",
+   "color": "#c46aa0",
+   "lesson": "en-b1-09"
+  },
+  {
+   "level": "B1",
+   "nr": 10,
+   "title": "Travel and the world",
+   "de": "Reisen, Umwelt, Zusammenfassung B1",
+   "icon": "plane",
+   "color": "#7fc1ad",
+   "lesson": "en-b1-10"
   },
   {
    "level": "B2",

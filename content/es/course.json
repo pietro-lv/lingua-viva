@@ -198,39 +198,93 @@
   },
   {
    "level": "B1",
-   "nr": 17,
-   "title": "Pasatiempos",
-   "de": "Freizeit und Interessen",
-   "icon": "ball",
-   "color": "#e0a36d",
-   "lesson": "es-b1-17"
+   "nr": 1,
+   "title": "Experiencias",
+   "de": "Erfahrungen",
+   "icon": "suitcase",
+   "color": "#e2a93b",
+   "lesson": "es-b1-01"
   },
   {
    "level": "B1",
-   "nr": 18,
-   "title": "Emociones",
-   "de": "Gefühle und Gedanken",
+   "nr": 2,
+   "title": "Recuerdos",
+   "de": "Erinnerungen",
+   "icon": "heart",
+   "color": "#4a95b3",
+   "lesson": "es-b1-02"
+  },
+  {
+   "level": "B1",
+   "nr": 3,
+   "title": "Mañana será otro día",
+   "de": "Morgen ist ein neuer Tag",
+   "icon": "clock",
+   "color": "#8bbfd3",
+   "lesson": "es-b1-03"
+  },
+  {
+   "level": "B1",
+   "nr": 4,
+   "title": "Me gustaría",
+   "de": "Ich würde gern",
    "icon": "smile",
-   "color": "#a983c9",
-   "lesson": "es-b1-18"
+   "color": "#d4b268",
+   "lesson": "es-b1-04"
   },
   {
    "level": "B1",
-   "nr": 19,
-   "title": "Por teléfono",
-   "de": "Telefonieren",
+   "nr": 5,
+   "title": "Quiero que vengas",
+   "de": "Ich möchte, dass du kommst",
    "icon": "phone",
-   "color": "#5d9d84",
-   "lesson": "es-b1-19"
+   "color": "#6b98cf",
+   "lesson": "es-b1-05"
   },
   {
    "level": "B1",
-   "nr": 20,
-   "title": "Relaciones",
-   "de": "Gespräche und Beziehungen",
+   "nr": 6,
+   "title": "Opiniones",
+   "de": "Meinungen",
    "icon": "chat",
-   "color": "#c8735a",
-   "lesson": "es-b1-20"
+   "color": "#bf5a62",
+   "lesson": "es-b1-06"
+  },
+  {
+   "level": "B1",
+   "nr": 7,
+   "title": "Mandatos y consejos",
+   "de": "Aufforderungen und Ratschläge",
+   "icon": "key",
+   "color": "#6c6aa0",
+   "lesson": "es-b1-07"
+  },
+  {
+   "level": "B1",
+   "nr": 8,
+   "title": "En el trabajo",
+   "de": "Im Berufsleben",
+   "icon": "brief",
+   "color": "#a0b86e",
+   "lesson": "es-b1-08"
+  },
+  {
+   "level": "B1",
+   "nr": 9,
+   "title": "Medios y noticias",
+   "de": "Medien und Nachrichten",
+   "icon": "bag",
+   "color": "#c46aa0",
+   "lesson": "es-b1-09"
+  },
+  {
+   "level": "B1",
+   "nr": 10,
+   "title": "Viajar y vivir",
+   "de": "Reisen und Leben",
+   "icon": "plane",
+   "color": "#7fc1ad",
+   "lesson": "es-b1-10"
   },
   {
    "level": "B2",

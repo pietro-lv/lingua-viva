@@ -3,7 +3,7 @@
    Die Liste der App-Dateien steht in files.json (erzeugt mit tools/build_files.py): Oberfläche, Skripte, Kursinhalte, Ton-Index.
    Fotos und Tonaufnahmen liegen im eigenen Speicher «lv-media». Er wird bei Updates NICHT gelöscht;
    die App füllt ihn im Hintergrund (Media in js/speech.js). */
-const VERSION = 'lv-1.1.2';
+const VERSION = 'lv-1.2.0';
 const MEDIA = 'lv-media';
 self.addEventListener('install', e => {
   /* cache:'reload' holt jede Datei frisch vom Server und nie aus dem Zwischenspeicher des Browsers,

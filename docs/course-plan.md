@@ -123,3 +123,39 @@ Pietro lebt weiter in Chicago; Emma, Mrs. Miller, Megan, Jake kehren wieder. Fre
 | 10 | Travel and the world | Reisen, Umwelt, Zusammenfassung B1 | zero/first/second conditional Wiederholung, gerund vs. infinitive, Wiederholung B1 | environment, tourism, recycle, save |
 
 Jede B1-Lektion: wie in A1/A2 höchstens 14 Lernwörter mit eigener Karte (neue IDs, keine Duplikate), deutsche Übersetzung unter jedem Satz, Kann-Beschreibungen nach GER B1, 16 Übungen mit mindestens 8 Typen.
+
+## Spanisch B2 (Lateinamerika), Plan Curricular des Instituto Cervantes
+
+Pietro ist fortgeschritten und nimmt am Leben vor Ort teil; Ana, Carlos, Lucía, Señora López, Señora Ramírez kehren wieder. Fremde und Ältere mit «usted». Längere Texte, auch Leseverstehen und Meinungsaufsätze.
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | Hipótesis | Annahmen, Bedingungen | si + imperfecto de subjuntivo + condicional, si + pluscuamperfecto de subjuntivo (Einführung) | suponer, la hipótesis, en caso de que |
+| 2 | Si hubiera sabido | Bedauern, irreale Vergangenheit | condicional perfecto, pluscuamperfecto de subjuntivo, ojalá + Vergangenheit | lamentar, arrepentirse, la oportunidad perdida |
+| 3 | Emociones | Gefühle ausdrücken | subjuntivo nach Gefühlen (me alegra que, siento que), perfecto de subjuntivo | la alegría, la tristeza, sorprender, lamentar |
+| 4 | Debates | Diskutieren, argumentieren | Konnektoren (a pesar de, puesto que, mientras que, por lo tanto), subjuntivo nach aunque | el argumento, la postura, afirmar, negar |
+| 5 | La prensa | Medien, Berichte, Kritik | indirekte Rede mit Zeitverschiebung, se impersonal, pasiva refleja | el titular, el reportaje, la fuente, informar |
+| 6 | Sociedad | Gesellschaft, Politik neutral, Umwelt | gerundio, participio als Adjektiv, Relativsätze mit subjuntivo | la sociedad, el derecho, la contaminación, sostenible |
+| 7 | El mundo laboral | Bewerbung, Verhandeln, Besprechen | futuro perfecto, subjuntivo in Zeitsätzen (cuando + subj.), cartas formales | la solicitud, la oferta, negociar, el contrato |
+| 8 | Cultura y arte | Literatur, Film, Musik | Ausdrücke für Vermutung, lo + Adjektiv, Perífrasis (acabar de, llevar + gerundio, soler) | la novela, el cineasta, la exposición, reseñar |
+| 9 | Expresiones | Redewendungen, Register, Humor | feste Wendungen, Register formal/informal, Diminutive, Verstärkungen | echar de menos, tomar el pelo, el refrán |
+| 10 | Repaso B2 | Zusammenfassung, Reden und Schreiben | Wiederholung Subjuntivo/Konditional/Passiv, Textstruktur | resumir, concluir, destacar |
+
+## Englisch B2 (amerikanisch), English Profile
+
+Pietro lebt weiter in Chicago; Emma, Mrs. Miller, Megan, Jake, Mike, Anna kehren wieder. Fremde und Ältere werden gesiezt. Längere Texte, Leseverstehen, Meinungsaufsätze.
+
+| Nr | Titel | Thema | Grammatik | Wortschatz (Auswahl) |
+|---|---|---|---|---|
+| 1 | Hypotheses | Annahmen, Bedingungen | second/third conditional, mixed conditionals, unless/provided that | suppose, hypothesis, in case, otherwise |
+| 2 | If only | Bedauern, Wünsche | I wish/if only + past perfect, should have, would have | regret, opportunity, missed chance |
+| 3 | Feelings | Gefühle ausdrücken | verbs + -ing/to (remember, regret, stop), emotive adjectives (-ed/-ing) | delighted, disappointed, surprised, relieved |
+| 4 | Debates | Diskutieren, argumentieren | linking (despite, whereas, therefore, nevertheless), concession, contrast | argument, point of view, claim, deny |
+| 5 | The press | Medien, Berichte, Kritik | reported speech mit Zeitverschiebung, reporting verbs (admit, suggest, deny) | headline, report, source, inform |
+| 6 | Society | Gesellschaft, Umwelt | passive (alle Zeiten), have something done, causative | society, right, pollution, sustainable |
+| 7 | The world of work | Bewerbung, Verhandeln | future perfect/continuous, formal letters, modals of deduction (must/can't have) | application, offer, negotiate, contract |
+| 8 | Culture and art | Literatur, Film, Musik | relative clauses (non-defining), participle clauses, cleft sentences | novel, filmmaker, exhibition, review |
+| 9 | Idioms and register | Redewendungen, Register | phrasal verbs, idioms, formal vs. informal | miss out, make fun of, saying |
+| 10 | B2 review | Zusammenfassung, Reden und Schreiben | Wiederholung Konditionale/Passiv/indirekte Rede, Textstruktur | summarize, conclude, emphasize |
+
+Jede B2-Lektion: höchstens 14 Lernwörter mit eigener Karte (neue IDs, keine Duplikate), deutsche Übersetzung unter jedem Satz, Kann-Beschreibungen nach GER B2, 16 Übungen mit mindestens 8 Typen.

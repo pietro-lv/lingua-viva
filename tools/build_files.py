@@ -3,6 +3,7 @@ Fotos und Tonaufnahmen gehören nicht dazu; die lädt die App selbst in den Medi
 Aufruf nach jeder Änderung an Dateien der App: python3 tools/build_files.py  (die Tests prüfen, dass files.json aktuell ist)."""
 import glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HIDDEN = ['en']   # Sprachen in Arbeit: ihre Dateien liegen schon im Projekt, die App lädt sie aber erst nach der Freigabe
 
 def files():
     os.chdir(ROOT)
@@ -14,6 +15,7 @@ def files():
     out += sorted(glob.glob('content/*/*.json'))
     out += sorted(glob.glob('assets/audio/*/index.json'))
     if os.path.exists('assets/photos/credits.json'): out.append('assets/photos/credits.json')
+    out = [f for f in out if not any(f.startswith(f'content/{h}/') or f.startswith(f'assets/audio/{h}/') for h in HIDDEN)]
     missing = [f for f in out if not os.path.exists(f)]
     if missing: sys.exit('Fehlt: ' + ', '.join(missing))
     return out

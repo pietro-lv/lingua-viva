@@ -561,9 +561,9 @@ const Store = {
 };
 
 /* ================= Fortschritt (progress) ================= */
-const SCHEMA = 1, APP = '0.2.1';
+const SCHEMA = 1, APP = '0.2.2';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
-const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
+const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:''}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
  if (!s || typeof s !== 'object' || typeof s.schema !== 'number') return null;
  if (s.schema > SCHEMA) throw new Error('newer');
@@ -575,7 +575,10 @@ function migrate(s){
 }
 let S = fresh(), saveT = 0;
 const LG = () => S.langs[S.settings.lang];
-function save(){ clearTimeout(saveT); saveT = setTimeout(() => { S.meta.saved = Date.now(); Store.set('state', S); }, 250); }
+function saveNow(){ clearTimeout(saveT); saveT = 0; S.meta.saved = Date.now(); return Store.set('state', S); }
+function save(){ clearTimeout(saveT); saveT = setTimeout(saveNow, 120); }
+addEventListener('pagehide', () => { if (saveT) saveNow(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && saveT) saveNow(); });
 function logDay(tasks, ms){ const d = LG().days, k = dayKey(); d[k] = d[k] || {tasks:0, ms:0}; d[k].tasks += tasks; d[k].ms += Math.max(0, Math.min(ms, 10*MIN)); }
 function streak(){ const d = LG().days; let n = 0, t = new Date(); if (!d[dayKey(t)]) t = new Date(t - DAY); while (d[dayKey(t)] && d[dayKey(t)].tasks > 0) { n++; t = new Date(t - DAY); } return n; }
 
@@ -630,7 +633,9 @@ const Speech = {
    const vs = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang));
    const pref = COURSE.es.voice;
    vs.sort((a, b) => { const ia = pref.indexOf(a.lang.replace('_','-')), ib = pref.indexOf(b.lang.replace('_','-')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.localService - a.localService); });
-   this.voice = vs[0] || null;
+   this.list = vs;
+   const chosen = S.settings.voice && vs.find(v => v.voiceURI === S.settings.voice);
+   this.voice = chosen || vs[0] || null;
   } catch (e) {}
  },
  say(text, onend){
@@ -644,7 +649,29 @@ const Speech = {
   } catch (e) { toast('Sprachausgabe nicht möglich.'); }
  }
 };
-if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => Speech.pick(); } catch (e) {} }
+if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => { Speech.pick(); if (view === 'more') render(true); }; } catch (e) {} }
+
+/* ================= Töne bei richtig und falsch ================= */
+/* Kurze, weiche Töne direkt im Browser erzeugt (keine Tondateien, funktioniert offline). Auf dem iPhone stumm, wenn der Lautlos-Schalter aktiv ist. */
+const Sound = {
+ ctx:null,
+ play(kind){
+  if (!S.settings.sound) return;
+  try {
+   const C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+   const c = this.ctx = this.ctx || new C(); if (c.state === 'suspended') c.resume();
+   const t = c.currentTime + 0.02;
+   const notes = kind === 'ok' ? [[659.25, 0], [987.77, 0.1]] : kind === 'near' ? [[587.33, 0], [698.46, 0.12]] : kind === 'tick' ? [[880, 0]] : [[329.63, 0], [261.63, 0.14]];
+   for (const [f, d] of notes) {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = kind === 'bad' ? 'triangle' : 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t + d); g.gain.exponentialRampToValueAtTime(kind === 'tick' ? 0.08 : 0.16, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + (kind === 'tick' ? 0.12 : 0.32));
+    o.connect(g); g.connect(c.destination); o.start(t + d); o.stop(t + d + 0.35);
+   }
+  } catch (e) {}
+ },
+ forResult(r){ this.play(r.kind === 'ok' || r.kind === 'typo' || (r.kind === 'match' && !r.err) ? 'ok' : r.kind === 'accent' ? 'near' : 'bad'); }
+};
 
 /* ================= Oberfläche (ui) ================= */
 const NAV = [['home','Start','home'],['courses','Kurse','book'],['practice','Üben','cards'],['stats','Statistik','chart'],['more','Mehr','more']];
@@ -690,7 +717,7 @@ function home(){
  <div class="carousel">${UNITS.filter(u => u.lv === 'A1').map(unitCard).join('')}</div>
  <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>
  <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
- <p class="note">Prototyp 0.2.1 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
+ <p class="note">Prototyp 0.2.2 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
 }
 
 /* ---------- Kurse ---------- */
@@ -810,10 +837,11 @@ function more(){
  const v = Speech.voice;
  return `<h1>Einstellungen</h1>
  <div class="card"><h3>Sprachausgabe</h3>
-  <p class="note">${Speech.ok ? (v ? 'Stimme: ' + esc(v.name) + ' (' + esc(v.lang) + ')' : 'Keine spanische Stimme gefunden.') : 'Dieses Gerät bietet keine Sprachausgabe.'}</p>
+  ${Speech.ok ? ((Speech.list || []).length ? `<label class="note" for="vvoice">Stimme</label><select id="vvoice" class="search" aria-label="Stimme wählen"><option value="">Automatisch${v && !S.settings.voice ? ' (' + esc(v.name) + ')' : ''}</option>${Speech.list.map(x => `<option value="${esc(x.voiceURI)}" ${S.settings.voice === x.voiceURI ? 'selected' : ''}>${esc(x.name)} · ${esc(x.lang)}</option>`).join('')}</select>` : '<p class="note">Keine spanische Stimme gefunden.</p>') : '<p class="note">Dieses Gerät bietet keine Sprachausgabe.</p>'}
   <div class="seg" style="margin-bottom:12px">${[[0.7,'Langsam'],[0.85,'Normal'],[1,'Schnell']].map(([r, t]) => `<button data-act="rate" data-r="${r}" aria-pressed="${S.settings.rate === r}">${t}</button>`).join('')}</div>
   <button class="btn sec" data-act="say" data-say="Hola, ¿cómo estás? Mucho gusto.">Stimme testen</button>
-  <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch, eine Stimme aus Mexiko laden (zum Beispiel «Paulina», erweiterte Qualität).</p></div>
+  <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch, eine Stimme laden, am besten in der Qualität «Erweitert» oder «Premium». Männliche Stimmen erkennst du am Namen, zum Beispiel «Juan» aus Mexiko. Danach die App neu starten und hier die Stimme wählen.</p></div>
+ <div class="card"><h3>Töne</h3><p class="note">Ein kurzer Ton bei richtigen und falschen Antworten. Ist der Lautlos-Schalter am iPhone aktiv, bleibt es still.</p><div class="row"><div class="seg sp">${[[true,'Ein'],[false,'Aus']].map(([o, t]) => `<button data-act="sound" data-o="${o ? 1 : 0}" aria-pressed="${S.settings.sound === o}">${t}</button>`).join('')}</div><button class="btn sec" data-act="soundTest">Testen</button></div></div>
  <div class="card"><h3>Tagesziel</h3><div class="seg">${[10,20,30].map(g => `<button data-act="goal" data-g="${g}" aria-pressed="${S.settings.goal === g}">${g} Aufgaben</button>`).join('')}</div></div>
  <div class="card"><h3>Datensicherung</h3>
   <p>Deine Lerndaten liegen nur auf diesem Gerät. iOS kann sie in seltenen Fällen löschen, zum Beispiel bei Speichermangel oder wenn du die App entfernst. Sichere darum regelmässig.</p>
@@ -885,7 +913,7 @@ function feedback(r, t){
  return `<div class="fb warn"><strong>${svg('hint')}Noch nicht ganz</strong>Richtig ist: <b>${esc(r.a)}</b>${tde ? `<span class="tr">${esc(tde)}</span>` : ''}${esc(r.why || t.explain)}</div>`;
 }
 function record(t, res){
- P.res[t.id] = res;
+ P.res[t.id] = res; Sound.forResult(res);
  const lg = LG(); lg.answers.push({t:Date.now(), task:L1.id + ':' + t.id, kind:res.kind === 'match' ? (res.err ? 'wrong' : 'ok') : res.kind, tag:t.tag, words:t.words});
  if (lg.answers.length > 1000) lg.answers.splice(0, lg.answers.length - 1000);
  logDay(1, Date.now() - P.t); P.t = Date.now(); save();
@@ -918,7 +946,7 @@ const act = {
  selT(b){ const t = b.dataset.t, i = vb.sel.indexOf(t); if (i < 0) vb.sel.push(t); else vb.sel.splice(i, 1); render(true); },
  only(b){ vb.only = b.dataset.o === '1'; render(true); },
  drillStart(){ const pool = vb.only ? [VB[vb.v]] : VERBS, items = []; for (let k = 0; k < 10; k++) { const v = pool[Math.floor(Math.random() * pool.length)], t = vb.sel[Math.floor(Math.random() * vb.sel.length)]; items.push({v:v.i, t, p:t === 'impv' ? 1 + Math.floor(Math.random() * 4) : Math.floor(Math.random() * 5)}); } D = {items, i:0, res:[], inp:'', t:Date.now()}; view = 'verbs'; render(); },
- dcheck(){ if (!D || D.res[D.i]) return; const it = D.items[D.i], form = CONJ(VB[it.v])[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, [form]); if (r.kind === 'empty') return; D.res[D.i] = r; D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
+ dcheck(){ if (!D || D.res[D.i]) return; const it = D.items[D.i], form = CONJ(VB[it.v])[it.t][it.p], val = ($('#dans') || {}).value ?? D.inp; const r = check(val, [form]); if (r.kind === 'empty') return; D.res[D.i] = r; Sound.forResult(r); D.inp = val; const lg = LG(); lg.answers.push({t:Date.now(), task:'conj:' + it.t + ':' + it.v + ':' + it.p, kind:r.kind, tag:'konjugation', words:[]}); logDay(1, Date.now() - D.t); D.t = Date.now(); save(); render(true); },
  dnext(){ D.i++; D.inp = ''; render(); },
  dquit(){ D = null; render(); },
  lv(b){ lvSel = b.dataset.l; render(true); },
@@ -941,8 +969,8 @@ const act = {
  mR(b){
   const t = P.l.tasks[+P.steps[P.i].slice(4)], i = +b.dataset.i, m = P.m;
   if (m.l === null) return;
-  if (m.l === i) { m.done.push(i); m.l = null; if (m.done.length === t.pairs.length) record(t, {kind:'match', err:m.err}); }
-  else { m.err++; m.l = null; b.classList.add('bad'); setTimeout(render, 450); return; }
+  if (m.l === i) { m.done.push(i); m.l = null; if (m.done.length === t.pairs.length) record(t, {kind:'match', err:m.err}); else Sound.play('tick'); }
+  else { m.err++; m.l = null; Sound.play('bad'); b.classList.add('bad'); setTimeout(render, 450); return; }
   render();
  },
  check(){
@@ -998,6 +1026,8 @@ const act = {
  },
  async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
  swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
+ sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
+ soundTest(){ const on = S.settings.sound; S.settings.sound = true; Sound.play('ok'); setTimeout(() => { Sound.play('bad'); S.settings.sound = on; }, 650); },
  resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },
  async resetYes(){ await Store.set('pre-reset', S); S = fresh(); dialog = null; R = null; save(); view = 'home'; render(); }
 };
@@ -1007,7 +1037,7 @@ document.addEventListener('click', e => {
  if (a === 'closeDlg') { if (b.classList.contains('dlg') && e.target !== b) return; dialog = null; render(); return; }
  if (act[a]) { e.preventDefault(); act[a](b); }
 });
-document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } });
+document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voice = e.target.value; save(); Speech.pick(); Speech.say('Hola, ¿cómo estás? Mucho gusto.'); render(true); } });
 document.addEventListener('input', e => { if (e.target.id === 'dq') { dictQ = e.target.value; const l = $('#dlist'); if (l) l.innerHTML = dictList(); } });
 
 window.LV_TEST = {CONJ, VB, check, DE_CONJ};

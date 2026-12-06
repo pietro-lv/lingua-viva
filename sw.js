@@ -1,6 +1,6 @@
 /* Lingua Viva Service Worker: speichert alle Dateien für den Offline-Betrieb.
    Bei jeder neuen Version VERSION erhöhen, sonst bleibt die alte Version im Cache. */
-const VERSION = 'lv-0.2.1';
+const VERSION = 'lv-0.2.2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)));

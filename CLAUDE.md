@@ -25,7 +25,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 - Stimme: Pietro wünscht eine männliche, warme, menschlich klingende Stimme (6.12.2026). Umsetzung: Stimmenauswahl in den Einstellungen (alle installierten iOS-Stimmen der Lernsprache, männliche bevorzugt, Auswahl wird gespeichert), Anleitung zum Laden einer erweiterten/Premium-Stimme in iOS.
 - Konjugationstrainer für alle Zeitformen ist Pflicht (Spanisch vorhanden, Englisch folgt mit dem Englischkurs).
 
-## Aufbau (Version 0.2.1)
+## Aufbau (Version 0.2.2)
 
 - `index.html`: die ganze App in einer Datei (Oberfläche, Inhalte Lektion 1, Speicher, Wiederholungsalgorithmus nach SM-2-Prinzip, Antwortprüfung, Sprachausgabe). Enthält eine Kopie von `src/pics.js` und `src/verbs.js` (inklusive deutscher Übersetzung aller Verbformen, `DEV` und `DE_CONJ`) (zum Testen getrennt abgelegt). Bei Änderungen an `src/` die Kopie in `index.html` nachführen oder, besser, beim nächsten Umbau die Module als eigene Dateien laden.
 - `sw.js`: Service Worker, Cache-first. Bei jeder neuen Version `VERSION` erhöhen und neue Dateien in `FILES` eintragen.
@@ -40,7 +40,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 
 ## Nächste Schritte
 
-1. Erledigt 6.12.2026: GitHub Pages aktiv unter https://pietro-lv.github.io/lingua-viva/ ; Installation und Offline-Start auf iPhone 13 von Pietro bestätigt. iPad-Test folgt. Stimmenauswahl (siehe oben) als nächste kleine Änderung.
+1. Erledigt 6.12.2026: GitHub Pages aktiv unter https://pietro-lv.github.io/lingua-viva/ ; Installation und Offline-Start auf iPhone 13 und iPad von Pietro bestätigt. Version 0.2.2: Töne bei richtig/falsch (Web Audio, offline, abschaltbar unter Mehr › Töne) und Stimmenauswahl (Mehr › Sprachausgabe). Auf echten Geräten noch zu bestätigen.
 2. Fotos: Pexels-API, Schlüssel nur als Umgebungsvariable `PEXELS_API_KEY`, nie ins Repository. Pro Wort ein passendes Foto auswählen, auf etwa 800 px Breite als WebP oder JPEG (unter 80 KB) nach `assets/photos/<wort-id>.webp`, Quelle und Fotograf in `docs/photo-sources.md`. Fotos lokal ausliefern und in `sw.js` cachen; die App lädt zur Laufzeit nie von Pexels. Für Begriffe ohne gutes Foto (z. B. tú/usted) die Zeichnung behalten.
 3. Module in eigene Dateien aufteilen (ui, content, exercises, srs, progress, storage, backup, speech, coach), Kursinhalte als JSON pro Lektion.
 4. Block 0.3 bis 0.6 gemäss Fahrplan im Konzept: alle A1-Lektionen beider Sprachen, Dialogtrainer, Englisch-Konjugation, Einstufungstest.

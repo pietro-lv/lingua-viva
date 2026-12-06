@@ -9,7 +9,7 @@ function home(){
  const go = due ? `<button class="btn wide" data-act="go" data-v="review">${due} Wiederholungen starten</button>` : !next ? '' : `<button class="btn wide" data-act="start" data-id="${next.id}">${lg.lessons[next.id] ? 'Lektion wiederholen' : 'Weiterlernen'}</button>`;
  return `<section class="card hero">
   <div class="ring" role="img" aria-label="Tagesziel: ${today.tasks} von ${goal} Aufgaben"><svg viewBox="0 0 132 132"><circle class="bgc" cx="66" cy="66" r="52"/><circle class="fg" cx="66" cy="66" r="52" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}"/></svg><b>${today.tasks}<small>von ${goal}</small></b></div>
-  <div><h1>${pct >= 1 ? 'Tagesziel erreicht' : today.tasks ? 'Schön, weiter so' : '¡Hola, Pietro!'}</h1><p class="mute">${L.name} · ${L.variant} · Niveau ${lv}</p>${go}</div>
+  <div><h1>${pct >= 1 ? 'Tagesziel erreicht' : today.tasks ? 'Schön, weiter so' : ({es:'¡Hola, Pietro!', en:'Hello, Pietro!'}[LANG()] || '¡Hola, Pietro!')}</h1><p class="mute">${L.name} · ${L.variant} · Niveau ${lv}</p>${go}</div>
  </section>
  <div class="grid">
   <div class="card"><small>Fällige Wiederholungen</small><div class="big">${due}</div></div>

@@ -22,6 +22,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 - Kursübersicht als farbige Themenkarten zum Wischen (A1 bis B2), angelehnt an die Wirkung von Rosetta Stone, aber eigenständig gestaltet.
 - Wortbilder und Bildübungen: Pietro wünscht echte Fotos, solange gratis. Weg: Pexels-API mit kostenlosem Schlüssel (siehe unten). Bis dahin eigene SVG-Zeichnungen (`src/pics.js`).
 - Stufen nach GER (Companion Volume 2020), jede Lektion mit Kann-Beschreibungen als Lernziel. Grammatik und Wortschatz je Stufe: Spanisch nach dem Plan Curricular des Instituto Cervantes, Englisch nach dem English Profile (Cambridge). Stufentests im Stil von DELE/SIELE bzw. Cambridge, ausdrücklich ohne Zertifikat. A1 bis B2 vollständig offline; C1 später mit dem Sprachcoach (optionale KI nur mit Zustimmung); C2 vorerst nicht.
+- Stimme: Pietro wünscht eine männliche, warme, menschlich klingende Stimme (6.12.2026). Umsetzung: Stimmenauswahl in den Einstellungen (alle installierten iOS-Stimmen der Lernsprache, männliche bevorzugt, Auswahl wird gespeichert), Anleitung zum Laden einer erweiterten/Premium-Stimme in iOS.
 - Konjugationstrainer für alle Zeitformen ist Pflicht (Spanisch vorhanden, Englisch folgt mit dem Englischkurs).
 
 ## Aufbau (Version 0.2.1)
@@ -39,7 +40,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 
 ## Nächste Schritte
 
-1. GitHub Pages einschalten (Branch `main`, Ordner `/`), Installation auf iPhone und iPad mit Pietro testen (Prüfliste im Konzept, Abnahmeplan Nr. 11 bis 15).
+1. Erledigt 6.12.2026: GitHub Pages aktiv unter https://pietro-lv.github.io/lingua-viva/ ; Installation und Offline-Start auf iPhone 13 von Pietro bestätigt. iPad-Test folgt. Stimmenauswahl (siehe oben) als nächste kleine Änderung.
 2. Fotos: Pexels-API, Schlüssel nur als Umgebungsvariable `PEXELS_API_KEY`, nie ins Repository. Pro Wort ein passendes Foto auswählen, auf etwa 800 px Breite als WebP oder JPEG (unter 80 KB) nach `assets/photos/<wort-id>.webp`, Quelle und Fotograf in `docs/photo-sources.md`. Fotos lokal ausliefern und in `sw.js` cachen; die App lädt zur Laufzeit nie von Pexels. Für Begriffe ohne gutes Foto (z. B. tú/usted) die Zeichnung behalten.
 3. Module in eigene Dateien aufteilen (ui, content, exercises, srs, progress, storage, backup, speech, coach), Kursinhalte als JSON pro Lektion.
 4. Block 0.3 bis 0.6 gemäss Fahrplan im Konzept: alle A1-Lektionen beider Sprachen, Dialogtrainer, Englisch-Konjugation, Einstufungstest.

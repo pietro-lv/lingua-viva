@@ -1,0 +1,605 @@
+{
+ "id": "en-b2-01",
+ "lang": "en",
+ "level": "B2",
+ "nr": 1,
+ "title": "Hypotheses",
+ "de": "Annahmen und Bedingungen",
+ "minutes": 15,
+ "can": [
+  "Kann mit dem second und dem third conditional über unwirkliche Situationen in Gegenwart, Zukunft und Vergangenheit sprechen.",
+  "Kann mit gemischten Konditionalsätzen ausdrücken, wie frühere Ereignisse die Gegenwart verändert hätten.",
+  "Kann mit «unless», «provided that», «in case» und «otherwise» Bedingungen und Vorsichtsmassnahmen genau formulieren.",
+  "Kann in einer Besprechung Annahmen und mögliche Szenarien abwägen und einen Ersatzplan vorschlagen."
+ ],
+ "goal": "Du kannst Annahmen und unwirkliche Bedingungen genau ausdrücken und in einer Besprechung mögliche Szenarien durchspielen.",
+ "intro": "Megan, Emma und Pietro planen das Firmenpicknick im Lincoln Park in Chicago. Weil Regen vorhergesagt ist, überlegen sie, was passieren könnte und welcher Ersatzplan sinnvoll wäre.",
+ "dialog": [
+  {
+   "who": "Megan",
+   "text": "Okay, let's talk about the company picnic in Lincoln Park. The forecast says rain, but nobody knows for sure. What is our backup plan?",
+   "de": "Gut, reden wir über das Firmenpicknick im Lincoln Park. Die Vorhersage sagt Regen, aber niemand weiss es sicher. Was ist unser Ersatzplan?"
+  },
+  {
+   "who": "Emma",
+   "text": "If we canceled the picnic now, a lot of people would be upset. I would rather move it indoors.",
+   "de": "Wenn wir das Picknick jetzt absagen würden, wären viele Leute verärgert. Ich würde es lieber nach drinnen verlegen."
+  },
+  {
+   "who": "Pietro",
+   "text": "I agree. Suppose we rent the hall near the office. Provided that it is free, we could hold everything there.",
+   "de": "Ich stimme zu. Nehmen wir an, wir mieten den Saal beim Büro. Vorausgesetzt, er ist frei, könnten wir alles dort durchführen."
+  },
+  {
+   "who": "Megan",
+   "text": "I called them this morning. Unless somebody else has booked it, it is available. If I had known earlier, I would have reserved it for us.",
+   "de": "Ich habe heute Morgen angerufen. Wenn ihn nicht jemand anderes gebucht hat, ist er frei. Hätte ich es früher gewusst, hätte ich ihn für uns reserviert."
+  },
+  {
+   "who": "Emma",
+   "text": "Don't worry. In case the hall is not free, I know a restaurant with a big garden tent.",
+   "de": "Keine Sorge. Falls der Saal nicht frei ist, kenne ich ein Restaurant mit einem grossen Gartenzelt."
+  },
+  {
+   "who": "Pietro",
+   "text": "What would we do if only thirty people came? We would waste a lot of food.",
+   "de": "Was würden wir tun, wenn nur dreissig Leute kämen? Wir würden viel Essen verschwenden."
+  },
+  {
+   "who": "Megan",
+   "text": "In that scenario, we would still hold the picnic, but we would order less. The risk is small anyway.",
+   "de": "In diesem Fall würden wir das Picknick trotzdem durchführen, aber weniger bestellen. Das Risiko ist sowieso klein."
+  },
+  {
+   "who": "Emma",
+   "text": "Honestly, if the weather were better, we would not be having this discussion at all!",
+   "de": "Ehrlich gesagt, wenn das Wetter besser wäre, würden wir diese Diskussion gar nicht führen!"
+  },
+  {
+   "who": "Pietro",
+   "text": "True. If I hadn't checked the forecast yesterday, I wouldn't know about the rain now.",
+   "de": "Stimmt. Hätte ich gestern die Vorhersage nicht geprüft, wüsste ich jetzt nichts vom Regen."
+  },
+  {
+   "who": "Megan",
+   "text": "Exactly. So here is the plan: we decide on Friday at noon. If it is dry, we go to the park. Otherwise, we use the hall.",
+   "de": "Genau. Also der Plan: Wir entscheiden am Freitag um zwölf Uhr. Wenn es trocken ist, gehen wir in den Park. Sonst nehmen wir den Saal."
+  },
+  {
+   "who": "Emma",
+   "text": "Perfect. And if the hall also falls through, we'll order pizza for everyone and eat in the office!",
+   "de": "Perfekt. Und wenn auch der Saal nicht klappt, bestellen wir Pizza für alle und essen im Büro!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Deep-dish for everybody! Under those circumstances, I think everyone would be happy.",
+   "de": "Deep-Dish für alle! Unter diesen Umständen wären wohl alle zufrieden."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-hypothesis",
+   "text": "hypothesis",
+   "de": "die Hypothese, die Annahme",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹hai-PO-the-sis›. Mehrzahl: hypotheses ‹hai-PO-the-siis›. Eine Vermutung, die man prüfen kann: Our hypothesis is that … Im Alltag sagt man meist «idea» oder «guess».",
+   "ex": "Our hypothesis is that people will come even if it rains.",
+   "exde": "Unsere Annahme ist, dass die Leute auch bei Regen kommen.",
+   "emoji": "🔬"
+  },
+  {
+   "id": "en-assumption",
+   "text": "assumption",
+   "de": "die Annahme, die Vermutung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹e-SAMP-schen›. Etwas, das man für wahr hält, ohne es zu wissen: on the assumption that … (in der Annahme, dass …). Das Verb ist «assume».",
+   "ex": "That is a risky assumption.",
+   "exde": "Das ist eine riskante Annahme.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "en-scenario",
+   "text": "scenario",
+   "de": "das Szenario, der denkbare Fall",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹se-NÄ-ri-o›, in den USA oft ‹se-NE-ri-o›. Ein möglicher Ablauf: the worst-case scenario (der schlimmste Fall), the best-case scenario (der beste Fall).",
+   "ex": "In the worst-case scenario, only thirty people will come.",
+   "exde": "Im schlimmsten Fall kommen nur dreissig Leute.",
+   "emoji": "🎬"
+  },
+  {
+   "id": "en-outcome",
+   "text": "outcome",
+   "de": "das Ergebnis, der Ausgang",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹AUT-kam›. Was am Ende herauskommt: a good outcome (ein gutes Ergebnis). «result» ist ähnlich, «outcome» betont, wie etwas ausgeht.",
+   "ex": "We are happy with the outcome of the meeting.",
+   "exde": "Wir sind mit dem Ergebnis der Besprechung zufrieden.",
+   "emoji": "🏁"
+  },
+  {
+   "id": "en-risk",
+   "text": "risk",
+   "de": "das Risiko; riskieren",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹risk›. «take a risk» heisst ein Risiko eingehen, «at risk» heisst gefährdet. Auch als Verb: Don't risk it! (Riskier es nicht!)",
+   "ex": "There is a small risk of rain on Saturday.",
+   "exde": "Am Samstag besteht ein kleines Regenrisiko.",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "en-circumstances",
+   "text": "circumstances",
+   "de": "die Umstände",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SÖR-kem-stän-ssis›. Fast immer Mehrzahl: under these circumstances (unter diesen Umständen), under no circumstances (auf keinen Fall).",
+   "ex": "Under these circumstances, we should change the plan.",
+   "exde": "Unter diesen Umständen sollten wir den Plan ändern.",
+   "emoji": "🌦️"
+  },
+  {
+   "id": "en-backup",
+   "text": "backup",
+   "de": "der Ersatz, die Reserve, die Sicherung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BÄK-ap›. a backup plan ist ein Ersatzplan (Plan B). Bei Computern ist es die Datensicherung. Als Verb schreibt man getrennt: back up (sichern).",
+   "ex": "Every good plan needs a backup.",
+   "exde": "Jeder gute Plan braucht einen Ersatz.",
+   "emoji": "💾"
+  },
+  {
+   "id": "en-assume",
+   "text": "assume",
+   "de": "annehmen, voraussetzen",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-SUUM›. «assume» heisst annehmen, ohne es sicher zu wissen: Let's assume that … (Nehmen wir an, dass …). Nicht mit «annehmen» im Sinne von «akzeptieren» verwechseln, das heisst «accept».",
+   "ex": "Let's assume that sixty people will come.",
+   "exde": "Nehmen wir an, dass sechzig Leute kommen.",
+   "emoji": "🧩"
+  },
+  {
+   "id": "en-cancel",
+   "text": "cancel",
+   "de": "absagen, stornieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹KÄN-sel›. Amerikanisch meist «canceled», britisch «cancelled»; beides ist richtig. Die Absage heisst «cancellation». Man sagt «cancel a meeting» oder «cancel a trip».",
+   "ex": "We might have to cancel the picnic.",
+   "exde": "Vielleicht müssen wir das Picknick absagen.",
+   "emoji": "❌"
+  },
+  {
+   "id": "en-in-case",
+   "text": "in case",
+   "de": "für den Fall, dass",
+   "type": "Wendung",
+   "note": "Aussprache: ‹in KEIS›. «in case» nennt eine Vorsichtsmassnahme: Take a coat in case it gets cold (für den Fall, dass es kalt wird). Danach steht present simple, nie «will». Nicht mit «if» gleichsetzen.",
+   "ex": "Take an extra shirt in case you get wet.",
+   "exde": "Nimm ein zusätzliches Hemd mit, für den Fall, dass du nass wirst.",
+   "emoji": "🎒"
+  },
+  {
+   "id": "en-otherwise",
+   "text": "otherwise",
+   "de": "sonst, andernfalls",
+   "type": "Adverb",
+   "note": "Aussprache: ‹A-der-wais›. «otherwise» steht zwischen zwei Sätzen oder am Satzanfang: Book now. Otherwise it will be too late. Im Deutschen ist das «sonst».",
+   "ex": "Book the hall today. Otherwise it will be gone.",
+   "exde": "Buche den Saal heute. Sonst ist er weg.",
+   "emoji": "↪️"
+  },
+  {
+   "id": "en-unless",
+   "text": "unless",
+   "de": "es sei denn, wenn nicht",
+   "type": "Konjunktion",
+   "note": "Aussprache: ‹en-LESS›. «unless» heisst «if … not»: Unless it rains = If it doesn't rain. Nach «unless» steht present simple und nie eine Verneinung: Unless you hurry, we'll be late.",
+   "ex": "We'll go to the park unless it rains.",
+   "exde": "Wir gehen in den Park, es sei denn, es regnet.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "en-provided-that",
+   "text": "provided that",
+   "de": "vorausgesetzt, dass",
+   "type": "Konjunktion",
+   "note": "Aussprache: ‹pre-WAI-ded that›. Bedeutet «nur wenn» und ist formeller als «if». «that» kann man weglassen. Ähnlich: as long as (solange). Danach present simple.",
+   "ex": "You can come, provided that you bring a friend.",
+   "exde": "Du kannst kommen, vorausgesetzt, du bringst einen Freund mit.",
+   "emoji": "✅"
+  }
+ ],
+ "grammar": "<h2>Second und third conditional: unwirkliche Bedingungen</h2>\n<p>Du kennst das <b>second conditional</b> schon (Lektion B1-5). Es spricht über etwas, das jetzt oder in der Zukunft <b>unwahrscheinlich oder erfunden</b> ist. Neu ist das <b>third conditional</b>: Es spricht über die <b>Vergangenheit</b>, die nicht mehr zu ändern ist.</p>\n<table><tr><th>Form</th><th>if-Satz</th><th>Hauptsatz</th><th>Deutsch</th></tr>\n<tr><td><b>second</b> (jetzt/Zukunft)</td><td>If it <b>rained</b>,</td><td>we <b>would move</b> the picnic.</td><td>Wenn es regnen würde, würden wir das Picknick verlegen.</td></tr>\n<tr><td><b>third</b> (Vergangenheit)</td><td>If we <b>had booked</b> the hall,</td><td>we <b>wouldn't have worried</b>.</td><td>Hätten wir den Saal gebucht, hätten wir uns keine Sorgen gemacht.</td></tr></table>\n<p>Das second conditional nimmt <b>past simple</b> + <b>would</b> + Grundform. Für alle Personen sagt man <b>were</b>: If I <b>were</b> you … Das third conditional nimmt <b>past perfect</b> (had + Partizip) + <b>would have</b> + Partizip. Statt «would» gehen auch <b>could</b> (könnte) und <b>might</b> (könnte vielleicht): If I had known, I <b>could have</b> helped.</p>\n<p>Die grösste Falle: Im if-Satz steht <b>nie</b> «would». «If I would have known» ist falsch, richtig ist <b>If I had known</b>. Die Kurzform <b>'d</b> kann «had» oder «would» sein: «If I'd known, I'd have called» heisst «If I had known, I would have called».</p>\n<h2>Mixed conditionals: Vergangenheit und Gegenwart gemischt</h2>\n<p>Manchmal gehört die Bedingung in eine andere Zeit als die Folge. Dann mischst du die beiden Formen. Frag dich: Wann war die Bedingung, und wann ist die Folge?</p>\n<table><tr><th>Bedingung</th><th>Folge</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>Vergangenheit: <b>had + Partizip</b></td><td>Gegenwart: <b>would + Grundform</b></td><td>If I <b>hadn't checked</b> the forecast, I <b>wouldn't know</b> about the rain now.</td><td>Hätte ich die Vorhersage nicht geprüft, wüsste ich jetzt nichts vom Regen.</td></tr>\n<tr><td>Gegenwart: <b>past simple</b></td><td>Vergangenheit: <b>would have + Partizip</b></td><td>If the hall <b>were</b> bigger, we <b>would have booked</b> it.</td><td>Wenn der Saal grösser wäre, hätten wir ihn gebucht.</td></tr></table>\n<p>Im ersten Beispiel erkennst du die Gegenwart an <b>now</b>. Im zweiten Beispiel beschreibt «were bigger» eine Eigenschaft, die immer noch gilt (der Saal ist klein), aber die Folge (das Buchen) war früher.</p>\n<h2>unless, provided that, in case, otherwise</h2>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>unless</b></td><td>wenn nicht, es sei denn</td><td>We'll go <b>unless</b> it rains.</td><td>Wir gehen, es sei denn, es regnet.</td></tr>\n<tr><td><b>provided that</b> / <b>as long as</b></td><td>nur wenn, vorausgesetzt</td><td>You can come <b>provided that</b> you call first.</td><td>Du kannst kommen, vorausgesetzt, du rufst vorher an.</td></tr>\n<tr><td><b>in case</b></td><td>für den Fall, dass (Vorsicht)</td><td>Take a coat <b>in case</b> it gets cold.</td><td>Nimm einen Mantel mit, falls es kalt wird.</td></tr>\n<tr><td><b>otherwise</b></td><td>sonst, andernfalls</td><td>Book now. <b>Otherwise</b> it will be gone.</td><td>Buche jetzt. Sonst ist es weg.</td></tr></table>\n<p>Nach <b>unless</b>, <b>provided that</b> und <b>in case</b> steht das <b>present simple</b>, auch wenn es um die Zukunft geht: «in case it <b>rains</b>», nicht «in case it will rain». Achtung: <b>unless</b> hat die Verneinung schon in sich. «Unless it doesn't rain» ist falsch. Und <b>in case</b> ist nicht dasselbe wie <b>if</b>: «Take an umbrella <b>in case</b> it rains» heisst, du nimmst ihn <i>vorher</i> mit, falls es regnet. «If it rains, take an umbrella» heisst, du nimmst ihn erst dann.</p>",
+ "tags": {
+  "en-b2-conditional-3": [
+   "Third conditional",
+   "Vergangenheit, nicht mehr änderbar: if + had + Partizip, would have + Partizip. Im if-Satz nie «would». Statt would auch could oder might."
+  ],
+  "en-b2-mixed": [
+   "Mixed conditionals",
+   "Bedingung und Folge in verschiedenen Zeiten: if + had + Partizip, would + Grundform (Folge jetzt). Oder if + past simple, would have + Partizip (Folge früher)."
+  ],
+  "en-b2-linkers-if": [
+   "unless, in case, provided that",
+   "unless = wenn nicht (keine zweite Verneinung). in case = für den Fall, dass (Vorsicht). provided that = nur wenn. Danach present simple, nie will."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-cancel"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "cancel",
+   "opts": [
+    "en-backup",
+    "en-scenario",
+    "en-cancel",
+    "en-risk"
+   ],
+   "a": 2,
+   "explain": "«cancel» heisst absagen oder stornieren, gesprochen ‹KÄN-sel›. «backup» ist der Ersatz, «scenario» der denkbare Fall, «risk» das Risiko."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-conditional-3",
+   "words": [],
+   "q": "Welcher Satz ist richtig? Es geht um etwas, das in der Vergangenheit nicht passiert ist.",
+   "opts": [
+    "If we had booked the hall, we would have stayed dry.",
+    "If we would have booked the hall, we would have stayed dry.",
+    "If we booked the hall, we would have stayed dry."
+   ],
+   "a": 0,
+   "explain": "Das third conditional braucht im if-Satz das past perfect (had booked). «would have» steht nur im Hauptsatz.",
+   "optsDe": [
+    "Hätten wir den Saal gebucht, wären wir trocken geblieben.",
+    "Hätten wir den Saal gebucht, wären wir trocken geblieben.",
+    "Hätten wir den Saal gebucht, wären wir trocken geblieben."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-hypothesis",
+    "en-assumption",
+    "en-outcome",
+    "en-risk",
+    "en-backup",
+    "en-circumstances"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "hypothesis",
+     "die Hypothese"
+    ],
+    [
+     "assumption",
+     "die Annahme"
+    ],
+    [
+     "outcome",
+     "das Ergebnis"
+    ],
+    [
+     "risk",
+     "das Risiko"
+    ],
+    [
+     "backup",
+     "der Ersatz, die Reserve"
+    ],
+    [
+     "circumstances",
+     "die Umstände"
+    ]
+   ],
+   "explain": "hypothesis = Hypothese, assumption = Annahme, outcome = Ergebnis, risk = Risiko, backup = Ersatz, circumstances = Umstände (meist in der Mehrzahl)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-conditional-3",
+   "words": [
+    "en-backup"
+   ],
+   "q": "Ergänze:",
+   "before": "If we had booked the hall, we",
+   "after": "worried so much.",
+   "de": "Hätten wir den Saal gebucht, hätten wir uns nicht so viele Sorgen gemacht.",
+   "answers": [
+    "wouldn't have",
+    "would not have"
+   ],
+   "wrongs": {
+    "wouldn't worry": "Für die Vergangenheit brauchst du would have + Partizip: wouldn't have worried.",
+    "wouldn't have worry": "Nach «would have» steht das Partizip: worried.",
+    "hadn't": "«hadn't» gehört in den if-Satz. Im Hauptsatz steht wouldn't have."
+   },
+   "explain": "Third conditional: if + had + Partizip, would have + Partizip. Hier fehlt «would have» (verneint: wouldn't have) vor dem Partizip «worried»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-linkers-if",
+   "words": [
+    "en-unless"
+   ],
+   "q": "Ergänze:",
+   "before": "The hall is available",
+   "after": "somebody else has booked it.",
+   "de": "Der Saal ist frei, es sei denn, jemand anderes hat ihn gebucht.",
+   "answers": [
+    "unless"
+   ],
+   "wrongs": {
+    "if": "«if» heisst nur «wenn». Gemeint ist «wenn nicht»: unless.",
+    "if not": "«if not» passt hier nicht in den Satz. «unless» heisst schon «wenn nicht».",
+    "otherwise": "«otherwise» (sonst) steht zwischen zwei Sätzen, nicht als Konjunktion im Satz."
+   },
+   "explain": "«unless» = «if … not». Es verbindet zwei Satzteile und braucht keine eigene Verneinung."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-mixed",
+   "words": [
+    "en-outcome"
+   ],
+   "q": "Ergänze:",
+   "before": "If I hadn't checked the forecast yesterday, I",
+   "after": "about the rain now.",
+   "de": "Hätte ich gestern die Vorhersage nicht geprüft, wüsste ich jetzt nichts vom Regen.",
+   "answers": [
+    "wouldn't know",
+    "would not know"
+   ],
+   "wrongs": {
+    "wouldn't have known": "«now» zeigt: Die Folge gilt jetzt. Dann steht would + Grundform: wouldn't know.",
+    "didn't know": "Im Hauptsatz brauchst du would: wouldn't know.",
+    "wouldn't knew": "Nach «would» steht die Grundform: know."
+   },
+   "explain": "Mixed conditional: Die Bedingung liegt in der Vergangenheit (hadn't checked), die Folge gilt jetzt (would + Grundform)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-linkers-if",
+   "words": [
+    "en-unless"
+   ],
+   "q": "Bilde den Satz: «Wir bleiben im Büro, es sei denn, es ist trocken.»",
+   "tokens": [
+    "We'll",
+    "stay",
+    "in",
+    "the",
+    "office",
+    "unless",
+    "it's",
+    "dry.",
+    "if"
+   ],
+   "answers": [
+    "We'll stay in the office unless it's dry."
+   ],
+   "de": "Wir bleiben im Büro, es sei denn, es ist trocken.",
+   "explain": "Nach «unless» steht present simple (it's dry), nicht «will» und keine zweite Verneinung."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-conditional-3",
+   "words": [],
+   "q": "Bilde den Satz: «Hätte ich es gewusst, hätte ich den Saal reserviert.»",
+   "tokens": [
+    "If",
+    "I",
+    "had",
+    "known,",
+    "I",
+    "would",
+    "have",
+    "reserved",
+    "the",
+    "hall.",
+    "did"
+   ],
+   "answers": [
+    "If I had known, I would have reserved the hall."
+   ],
+   "de": "Hätte ich es gewusst, hätte ich den Saal reserviert.",
+   "explain": "if + had known, would have + Partizip (reserved). «did» ist überzählig."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-conditional-3",
+   "words": [
+    "en-scenario"
+   ],
+   "q": "Übersetze:",
+   "de": "Was würden wir tun, wenn nur dreissig Leute kämen?",
+   "answers": [
+    "What would we do if only thirty people came?",
+    "What would we do if only thirty people showed up?",
+    "What would we do if only thirty people turned up?",
+    "What would we do if only thirty people were to come?",
+    "What would we do if only thirty came?"
+   ],
+   "wrongs": {
+    "what would we do if only thirty people would come": "Nach «if» steht kein «would»: if only thirty people came.",
+    "what will we do if only thirty people came": "Zu «if + Vergangenheit» gehört «would», nicht «will»."
+   },
+   "explain": "Second conditional: Frage mit would + Grundform, if-Satz im past simple (came)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-conditional-3",
+   "words": [
+    "en-cancel"
+   ],
+   "q": "Übersetze:",
+   "de": "Wenn ich die Vorhersage gesehen hätte, wäre ich zu Hause geblieben.",
+   "answers": [
+    "If I had seen the forecast, I would have stayed at home.",
+    "If I had seen the forecast, I would have stayed home.",
+    "If I'd seen the forecast, I'd have stayed at home.",
+    "If I'd seen the forecast, I'd have stayed home.",
+    "I would have stayed at home if I had seen the forecast.",
+    "I would have stayed home if I had seen the forecast.",
+    "I'd have stayed home if I'd seen the forecast.",
+    "I'd have stayed at home if I'd seen the forecast."
+   ],
+   "wrongs": {
+    "if i would have seen the forecast i would have stayed at home": "Im if-Satz steht nie «would have». Richtig: If I had seen …",
+    "if i saw the forecast i would have stayed at home": "Für die Vergangenheit brauchst du im if-Satz das past perfect: had seen."
+   },
+   "explain": "Third conditional: if + had seen, would have stayed. Man kann den if-Satz auch ans Ende stellen, dann ohne Komma."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-backup",
+    "en-in-case"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "We need a backup plan in case the weather is bad.",
+   "answers": [
+    "Wir brauchen einen Ersatzplan für den Fall, dass das Wetter schlecht ist.",
+    "Wir brauchen einen Ersatzplan, falls das Wetter schlecht ist.",
+    "Wir brauchen einen Plan B, falls das Wetter schlecht ist.",
+    "Wir brauchen einen Plan B für den Fall, dass das Wetter schlecht ist.",
+    "Wir brauchen einen Ersatzplan für den Fall, dass das Wetter schlecht wird.",
+    "Wir brauchen einen Ersatzplan, falls das Wetter schlecht wird.",
+    "Wir brauchen einen Plan B, falls das Wetter schlecht wird."
+   ],
+   "toDe": true,
+   "explain": "«backup plan» ist der Ersatzplan (Plan B), «in case» heisst für den Fall, dass."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-conditional-3",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "If it rained, we would stay inside.",
+   "opts": [
+    "If it rained, we would stay inside.",
+    "If it rains, we will stay inside.",
+    "If it had rained, we would have stayed inside."
+   ],
+   "optsDe": [
+    "Wenn es regnen würde, blieben wir drinnen.",
+    "Wenn es regnet, bleiben wir drinnen.",
+    "Wenn es geregnet hätte, wären wir drinnen geblieben."
+   ],
+   "a": 0,
+   "explain": "Du hast «rained» und «would stay» gehört: second conditional (unwahrscheinlich). «rains … will» wäre das first conditional, «had rained … would have stayed» das third."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-otherwise"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Book the hall today, otherwise it will be gone.",
+   "opts": [
+    "Book the hall today, otherwise it will be gone.",
+    "Book the hall today, otherwise it would be gone.",
+    "Book the hall today, unless it will be gone."
+   ],
+   "optsDe": [
+    "Buche den Saal heute, sonst ist er weg.",
+    "Buche den Saal heute, sonst wäre er weg.",
+    "Buche den Saal heute, es sei denn, er ist weg."
+   ],
+   "a": 0,
+   "explain": "Du hast «otherwise it will be gone» gehört: sonst ist er weg. «unless» würde bedeuten «es sei denn»."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-linkers-if",
+   "words": [
+    "en-scenario",
+    "en-provided-that",
+    "en-backup"
+   ],
+   "q": "Emma fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Let's think about the worst scenario. What if the hall is already booked?",
+     "de": "Denken wir an den schlimmsten Fall. Was, wenn der Saal schon gebucht ist?"
+    }
+   ],
+   "opts": [
+    "Then we would ask about the garden tent, provided that it is big enough.",
+    "Then we would asked about the garden tent, provided that it will be big enough.",
+    "Then we ask about the garden tent, unless it is big enough."
+   ],
+   "optsDe": [
+    "Dann würden wir wegen des Gartenzelts fragen, vorausgesetzt, es ist gross genug.",
+    "Dann würden wir wegen des Gartenzelts fragen, vorausgesetzt, es ist gross genug.",
+    "Dann fragen wir wegen des Gartenzelts, es sei denn, es ist gross genug."
+   ],
+   "a": 0,
+   "explain": "Die erste Antwort ist richtig: would + Grundform (ask) und provided that + present simple (is). Bei der zweiten fehlt die Grundform und nach «provided that» steht kein will. «unless» würde den Sinn umdrehen."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-conditional-3",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "If",
+    "I",
+    "would",
+    "have",
+    "known,",
+    "I",
+    "would",
+    "have",
+    "called."
+   ],
+   "a": 2,
+   "fix": "had",
+   "de": "Wenn ich es gewusst hätte, hätte ich angerufen.",
+   "explain": "Im if-Satz des third conditional steht «had» (past perfect), nicht «would»: If I had known."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-assume"
+   ],
+   "q": "Welches Wort passt? «Don't ___ that everybody knows the plan.»",
+   "opts": [
+    "assume",
+    "cancel",
+    "risk"
+   ],
+   "a": 0,
+   "explain": "«assume» heisst annehmen: Geh nicht davon aus, dass alle den Plan kennen. «cancel» heisst absagen, «risk» riskieren.",
+   "optsDe": [
+    "annehmen",
+    "absagen",
+    "riskieren"
+   ]
+  }
+ ]
+}

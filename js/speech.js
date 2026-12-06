@@ -1,4 +1,6 @@
 /* ================= Sprachausgabe (speech) ================= */
+const MALE = new Set(['juan', 'diego', 'jorge', 'carlos', 'pablo', 'enrique', 'andrés', 'andres', 'miguel', 'francisco', 'eddy', 'reed', 'rocko', 'grandpa', 'daniel', 'alex', 'aaron', 'fred', 'arthur', 'gordon', 'tom', 'oliver', 'rishi', 'lee', 'evan', 'nathan', 'ralph']);
+const shortName = v => String(v.name).split(/[\s(]/)[0];
 const Speech = {
  voice:null, ok:'speechSynthesis' in window,
  pick(){
@@ -7,9 +9,14 @@ const Speech = {
    const lg = LANG(), vs = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith(lg));
    const pref = CUR().ttsLangs || [LANGS[lg].tts];
    vs.sort((a, b) => { const ia = pref.indexOf(a.lang.replace('_','-')), ib = pref.indexOf(b.lang.replace('_','-')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.localService - a.localService); });
-   this.list = vs;
-   const want = (S.settings.voices || {})[lg] || (lg === 'es' ? S.settings.voice : ''), chosen = want && vs.find(v => v.voiceURI === want);
-   this.voice = chosen || vs[0] || null;
+   /* Doppelte Einträge (gleicher Name und gleiche Sprache, etwa Paulina einfach und erweitert) zusammenfassen: die beste Qualität bleibt */
+   const rank = v => ({Premium:0, erweitert:1, Standard:2, einfach:3})[vq(v)] ?? 2, seen = new Map();
+   for (const v of vs) { const k = shortName(v) + '|' + v.lang.replace('_', '-').toLowerCase(), o = seen.get(k); if (!o || rank(v) < rank(o)) seen.set(k, v); }
+   const uniq = vs.filter(v => seen.get(shortName(v) + '|' + v.lang.replace('_', '-').toLowerCase()) === v);
+   this.list = uniq;
+   const want = (S.settings.voices || {})[lg] || (lg === 'es' ? S.settings.voice : ''), chosen = want && uniq.find(v => v.voiceURI === want);
+   /* «Automatisch»: eine männliche Stimme bevorzugen, wenn eine installiert ist, sonst die bisherige Reihenfolge */
+   this.voice = chosen || uniq.find(v => MALE.has(shortName(v).toLowerCase())) || uniq[0] || null;
   } catch (e) {}
  },
  say(text, onend){

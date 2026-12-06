@@ -1,0 +1,628 @@
+{
+ "id": "es-b2-01",
+ "lang": "es",
+ "level": "B2",
+ "nr": 1,
+ "title": "Hipótesis",
+ "de": "Annahmen und Bedingungen",
+ "minutes": 14,
+ "can": [
+  "Kann ausgedachte Situationen mit «si» + subjuntivo imperfecto + condicional genau und frei formulieren.",
+  "Kann Bedingungen und Vorbehalte mit «en caso de que», «a menos que» und «con tal de que» ausdrücken.",
+  "Kann Annahmen über mögliche Entwicklungen abwägen und begründen.",
+  "Kann einfache Sätze über Vergangenes, das nicht geschehen ist, verstehen («si hubiera … habría …»)."
+ ],
+ "goal": "Du kannst Annahmen und Bedingungen genau ausdrücken und erste Sätze über Unwirkliches in der Vergangenheit verstehen.",
+ "intro": "Es ist Sonntag in Bogotá. Pietro und Carlos sitzen im Park und überlegen, was wäre, wenn Pietro länger bliebe und eine Vollzeitstelle suchte.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, ¿alguna vez has pensado en quedarte en Bogotá más tiempo?",
+   "de": "Pietro, hast du schon einmal daran gedacht, länger in Bogotá zu bleiben?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Lo he pensado mucho. Si me quedara un año más, tendría que buscar un trabajo de tiempo completo.",
+   "de": "Ich habe viel darüber nachgedacht. Wenn ich ein Jahr länger bliebe, müsste ich eine Vollzeitstelle suchen."
+  },
+  {
+   "who": "Carlos",
+   "text": "Suponiendo que la señora Ramírez te ofreciera más horas, ¿aceptarías?",
+   "de": "Angenommen, Señora Ramírez würde dir mehr Stunden anbieten, würdest du annehmen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Probablemente sí, a menos que mi hermana me necesite en Suiza. Tiene dos hijos y a veces necesita ayuda.",
+   "de": "Wahrscheinlich ja, es sei denn, meine Schwester braucht mich in der Schweiz. Sie hat zwei Kinder und braucht manchmal Hilfe."
+  },
+  {
+   "who": "Carlos",
+   "text": "Es una posibilidad real. ¿Y si tu apartamento fuera más caro que ahora? ¿Te mudarías?",
+   "de": "Das ist eine reale Möglichkeit. Und wenn dein Apartment teurer wäre als jetzt? Würdest du umziehen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Si tuviera que pagar mucho más, buscaría otro, con tal de que estuviera cerca de la oficina.",
+   "de": "Müsste ich viel mehr bezahlen, würde ich ein anderes suchen, sofern es nahe beim Büro wäre."
+  },
+  {
+   "who": "Carlos",
+   "text": "Yo, en tu lugar, hablaría primero con la señora Duarte, por si acaso.",
+   "de": "An deiner Stelle würde ich zuerst mit Señora Duarte sprechen, für alle Fälle."
+  },
+  {
+   "who": "Pietro",
+   "text": "Buena idea. En caso de que suba el alquiler, tendré que pensarlo de nuevo.",
+   "de": "Gute Idee. Falls sie die Miete erhöht, muss ich es mir nochmals überlegen."
+  },
+  {
+   "who": "Carlos",
+   "text": "Y si hubieras llegado un año antes, ¿qué habría sido diferente?",
+   "de": "Und wenn du ein Jahr früher gekommen wärst, was wäre anders gewesen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Si hubiera llegado antes, habría conocido a más gente, pero no habría encontrado este trabajo.",
+   "de": "Wäre ich früher gekommen, hätte ich mehr Leute kennengelernt, aber ich hätte diese Stelle nicht gefunden."
+  },
+  {
+   "who": "Carlos",
+   "text": "Entonces tal vez todo salió como debía. Y si tuvieras que decidir hoy, ¿qué harías?",
+   "de": "Dann ist vielleicht alles so gekommen, wie es sollte. Und wenn du heute entscheiden müsstest, was würdest du tun?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Me quedaría. Si tuviera que explicárselo a mi hermana, le diría que aquí me siento en casa.",
+   "de": "Ich bliebe. Müsste ich es meiner Schwester erklären, würde ich ihr sagen, dass ich mich hier zu Hause fühle."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-suponer",
+   "text": "suponer",
+   "de": "annehmen, vermuten",
+   "type": "Verb",
+   "note": "Unregelmässig wie «poner»: supongo, supones, supone. Partizip: supuesto. «Suponiendo que» + subjuntivo = angenommen, dass.",
+   "ex": "Supongo que tienes razón.",
+   "exde": "Ich nehme an, dass du recht hast.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "es-la-hipotesis",
+   "text": "la hipótesis",
+   "de": "die Hypothese, die Annahme",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las hipótesis",
+   "note": "Die Mehrzahl ist gleich wie die Einzahl: «las hipótesis». Das «h» am Anfang spricht man nicht.",
+   "ex": "Es solo una hipótesis: todavía no sabemos si es verdad.",
+   "exde": "Das ist nur eine Hypothese: Wir wissen noch nicht, ob es stimmt.",
+   "emoji": "🧪"
+  },
+  {
+   "id": "es-la-suposicion",
+   "text": "la suposición",
+   "de": "die Vermutung, die Annahme",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las suposiciones",
+   "note": "Endung -ción: weiblich. Mehrzahl: «las suposiciones». Gehört zum Verb «suponer».",
+   "ex": "Tu suposición es lógica, pero nadie la ha comprobado.",
+   "exde": "Deine Vermutung ist logisch, aber niemand hat sie überprüft.",
+   "emoji": "💭"
+  },
+  {
+   "id": "es-imaginarse",
+   "text": "imaginarse",
+   "de": "sich vorstellen, annehmen",
+   "type": "Verb",
+   "note": "Reflexiv: me imagino, te imaginas. «Me imagino que …» heisst «Ich nehme an, dass …» und steht mit Indikativ.",
+   "ex": "Me imagino que llegarán tarde.",
+   "exde": "Ich nehme an, dass sie spät ankommen werden.",
+   "emoji": "🌈"
+  },
+  {
+   "id": "es-la-posibilidad",
+   "text": "la posibilidad",
+   "de": "die Möglichkeit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las posibilidades",
+   "note": "Endung -dad: weiblich. «Existe la posibilidad de que» + subjuntivo. Gegenteil: «la imposibilidad».",
+   "ex": "Existe la posibilidad de que llueva.",
+   "exde": "Es besteht die Möglichkeit, dass es regnet.",
+   "emoji": "🎲"
+  },
+  {
+   "id": "es-probable",
+   "text": "probable",
+   "de": "wahrscheinlich",
+   "type": "Adjektiv",
+   "note": "Für männlich und weiblich gleich. «Es probable que» + subjuntivo. Als Adverb: «probablemente» (Lektion B1-3).",
+   "ex": "Es probable que Carlos llegue más tarde.",
+   "exde": "Es ist wahrscheinlich, dass Carlos später kommt.",
+   "emoji": "📈"
+  },
+  {
+   "id": "es-improbable",
+   "text": "improbable",
+   "de": "unwahrscheinlich",
+   "type": "Adjektiv",
+   "note": "Mit «im-» vor p, b: «improbable», «imposible». «Es improbable que» + subjuntivo.",
+   "ex": "Es improbable que nieve en Bogotá.",
+   "exde": "Es ist unwahrscheinlich, dass es in Bogotá schneit.",
+   "emoji": "❄️"
+  },
+  {
+   "id": "es-el-riesgo",
+   "text": "el riesgo",
+   "de": "das Risiko",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los riesgos",
+   "note": "Das Verb dazu: «arriesgar» (riskieren). «correr el riesgo de» + Infinitiv = Gefahr laufen zu.",
+   "ex": "Vivir lejos de la familia tiene sus riesgos.",
+   "exde": "Weit weg von der Familie zu leben hat seine Risiken.",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "es-la-condicion",
+   "text": "la condición",
+   "de": "die Bedingung, der Zustand",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las condiciones",
+   "note": "Endung -ción: weiblich. «con la condición de que» + subjuntivo = unter der Bedingung, dass.",
+   "ex": "Acepto, con la condición de que me avisen antes.",
+   "exde": "Ich nehme an, unter der Bedingung, dass man mir vorher Bescheid gibt.",
+   "emoji": "📜"
+  },
+  {
+   "id": "es-en-caso-de-que",
+   "text": "en caso de que",
+   "de": "falls, für den Fall, dass",
+   "type": "Wendung",
+   "note": "Immer mit subjuntivo: «en caso de que llueva». Mit Substantiv ohne «que»: «en caso de lluvia» (bei Regen).",
+   "ex": "Llévate un paraguas en caso de que llueva.",
+   "exde": "Nimm einen Regenschirm mit, falls es regnet.",
+   "emoji": "☔"
+  },
+  {
+   "id": "es-a-menos-que",
+   "text": "a menos que",
+   "de": "es sei denn, ausser wenn",
+   "type": "Wendung",
+   "note": "Immer mit subjuntivo: «a menos que llame». Gleichbedeutend: «salvo que», «excepto que».",
+   "ex": "Iré a la fiesta, a menos que esté muy cansado.",
+   "exde": "Ich gehe zum Fest, es sei denn, ich bin sehr müde.",
+   "emoji": "✋"
+  },
+  {
+   "id": "es-con-tal-de-que",
+   "text": "con tal de que",
+   "de": "sofern, vorausgesetzt, dass",
+   "type": "Wendung",
+   "note": "Immer mit subjuntivo. Bleibt das Subjekt gleich: «con tal de» + Infinitiv («con tal de llegar a tiempo»).",
+   "ex": "Firmo, con tal de que me paguen a tiempo.",
+   "exde": "Ich unterschreibe, sofern man mich pünktlich bezahlt.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-por-si-acaso",
+   "text": "por si acaso",
+   "de": "für alle Fälle",
+   "type": "Wendung",
+   "note": "Fester Ausdruck. Er steht oft allein: «Llévalo, por si acaso.» Mit Verb folgt Indikativ: «por si acaso llueve».",
+   "ex": "Llevo una chaqueta, por si acaso.",
+   "exde": "Ich nehme eine Jacke mit, für alle Fälle.",
+   "emoji": "🧥"
+  },
+  {
+   "id": "es-y-si",
+   "text": "¿Y si …?",
+   "de": "Und wenn …?",
+   "type": "Frage",
+   "note": "Eröffnet eine Annahme. Danach folgt ein Satz mit «si»: «¿Y si fuera cierto?» (Und wenn es stimmte?).",
+   "ex": "¿Y si no hubiera tiempo?",
+   "exde": "Und wenn es keine Zeit gäbe?",
+   "emoji": "❓"
+  }
+ ],
+ "grammar": "<h2>Si + subjuntivo imperfecto + condicional: ausgedachte Fälle</h2><p>Aus B1 kennst du die Grundform: Ein <b>ausgedachter oder unwahrscheinlicher</b> Fall steht mit <b>si + subjuntivo imperfecto</b>, die Folge im <b>condicional</b>. Auf B2 gehört dazu, dass du die Sätze frei <b>umstellen</b> kannst und mit mehr Verben sicher bist.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Si me quedara</b> un año más, <b>tendría</b> que buscar otro trabajo.</td><td>Wenn ich ein Jahr länger bliebe, müsste ich eine andere Stelle suchen.</td></tr><tr><td><b>Tendría</b> que buscar otro trabajo <b>si me quedara</b> un año más.</td><td>Ich müsste eine andere Stelle suchen, wenn ich ein Jahr länger bliebe.</td></tr><tr><td>¿Y <b>si tuvieras</b> que decidir hoy?</td><td>Und wenn du heute entscheiden müsstest?</td></tr><tr><td>Habla <b>como si fuera</b> el jefe.</td><td>Er spricht, als wäre er der Chef.</td></tr></table><p>Die Form kommt aus der <b>ellos-Form des indefinido</b> (-ron streichen, -ra anhängen). Wichtige unregelmässige Verben: <b>estar → estuviera, decir → dijera, venir → viniera, poner → pusiera, saber → supiera, querer → quisiera, dar → diera, ofrecer → ofreciera</b>. Merke: Nach «si» steht <b>nie</b> das condicional («si tendría» ist falsch). Gleichwertig sind die Endungen mit -se («tuviese», «fuese»). Nach «como si» steht <b>immer</b> der subjuntivo imperfecto: der Vergleich ist ausgedacht.</p><h2>Bedingungen nennen: en caso de que, a menos que, con tal de que</h2><p>Einige feste Wendungen leiten einen Nebensatz ein, der eine <b>Bedingung</b> oder einen <b>Vorbehalt</b> ausdrückt. Alle verlangen den <b>subjuntivo</b>, weil die Bedingung noch nicht sicher ist.</p><table><tr><th>Wendung</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td><b>en caso de que</b></td><td>Llévate un paraguas <b>en caso de que llueva</b>.</td><td>Nimm einen Schirm mit, falls es regnet.</td></tr><tr><td><b>a menos que</b></td><td>Voy, <b>a menos que esté</b> cansado.</td><td>Ich gehe, es sei denn, ich bin müde.</td></tr><tr><td><b>con tal de que</b></td><td>Firmo <b>con tal de que me paguen</b> a tiempo.</td><td>Ich unterschreibe, sofern man mich pünktlich bezahlt.</td></tr><tr><td><b>suponiendo que</b></td><td><b>Suponiendo que</b> me <b>ofrezcan</b> más horas, aceptaré.</td><td>Angenommen, man bietet mir mehr Stunden an, nehme ich an.</td></tr><tr><td><b>por si acaso</b></td><td>Llevo dinero <b>por si acaso</b>.</td><td>Ich nehme Geld mit, für alle Fälle.</td></tr></table><p>Steht der Hauptsatz im <b>condicional</b>, rutscht der Nebensatz in den <b>subjuntivo imperfecto</b>: «Aceptaría con tal de que me pagaran a tiempo.» (Ich würde annehmen, sofern man mich pünktlich bezahlte.) Bleibt das Subjekt gleich, nimmst du den Infinitiv: «en caso de necesitar ayuda» (falls man Hilfe braucht), «con tal de llegar a tiempo».</p><h2>Was nicht geschehen ist: ein erster Blick</h2><p>Für <b>Vergangenes, das anders hätte sein können</b>, brauchst du zwei zusammengesetzte Formen: im si-Teil den <b>subjuntivo pluscuamperfecto</b> (<b>hubiera</b> + Partizip) und im Hauptsatz das <b>condicional perfecto</b> (<b>habría</b> + Partizip). Mehr dazu in der nächsten Lektion.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Si hubiera llegado</b> antes, <b>habría conocido</b> a más gente.</td><td>Wäre ich früher gekommen, hätte ich mehr Leute kennengelernt.</td></tr><tr><td>¿Qué <b>habría pasado</b> si no <b>hubieras venido</b>?</td><td>Was wäre geschehen, wenn du nicht gekommen wärst?</td></tr></table><p>Hilfsverb: <b>hubiera, hubieras, hubiera, hubiéramos, hubieran</b> (si-Teil) und <b>habría, habrías, habría, habríamos, habrían</b> (Folge). Dazu das Partizip (llegado, conocido, hecho, dicho). Fehler: «Si habría llegado» ist falsch: Nach «si» steht nie «habría».</p>",
+ "tags": {
+  "es-b2-si-imperfecto": [
+   "si + subjuntivo imperfecto",
+   "Ausgedachter Fall: si tuviera, viajaría. Nach «si» nie das condicional; nach «como si» immer subjuntivo imperfecto."
+  ],
+  "es-b2-condicion": [
+   "Bedingungen mit subjuntivo",
+   "en caso de que, a menos que, con tal de que, suponiendo que verlangen den subjuntivo: en caso de que llueva."
+  ],
+  "es-b2-hubiera": [
+   "hubiera + Partizip",
+   "Irreale Vergangenheit: si hubiera llegado, habría conocido. Nach «si» nie «habría»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-hipotesis",
+    "es-la-suposicion"
+   ],
+   "q": "Welches Wort passt? «Es solo una ___: todavía no sabemos si es verdad.»",
+   "opts": [
+    "hipótesis",
+    "regla",
+    "basura",
+    "luz"
+   ],
+   "optsDe": [
+    "Hypothese",
+    "Regel",
+    "Müll",
+    "Licht"
+   ],
+   "a": 0,
+   "explain": "«la hipótesis» ist eine Annahme, die noch nicht bewiesen ist. «la regla» ist die Regel, «la basura» der Müll, «la luz» das Licht."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-suponer",
+    "es-la-posibilidad",
+    "es-el-riesgo",
+    "es-la-condicion",
+    "es-por-si-acaso"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "suponer",
+     "annehmen"
+    ],
+    [
+     "la posibilidad",
+     "die Möglichkeit"
+    ],
+    [
+     "el riesgo",
+     "das Risiko"
+    ],
+    [
+     "la condición",
+     "die Bedingung"
+    ],
+    [
+     "por si acaso",
+     "für alle Fälle"
+    ]
+   ],
+   "explain": "suponer (annehmen), la posibilidad (die Möglichkeit), el riesgo (das Risiko), la condición (die Bedingung), por si acaso (für alle Fälle)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-riesgo",
+    "es-por-si-acaso",
+    "es-la-condicion",
+    "es-la-suposicion"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el riesgo",
+   "opts": [
+    "es-el-riesgo",
+    "es-por-si-acaso",
+    "es-la-condicion",
+    "es-la-suposicion"
+   ],
+   "a": 0,
+   "explain": "«el riesgo» ist das Risiko (Warnschild). «por si acaso» heisst für alle Fälle (Jacke), «la condición» die Bedingung, «la suposición» die Vermutung."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-si-imperfecto",
+   "words": [
+    "es-y-si"
+   ],
+   "q": "Ergänze die Form von «ofrecer» (subjuntivo imperfecto):",
+   "before": "Si me",
+   "after": "más horas, aceptaría.",
+   "de": "Wenn man mir mehr Stunden anbieten würde, würde ich annehmen.",
+   "answers": [
+    "ofrecieran",
+    "ofreciesen"
+   ],
+   "wrongs": {
+    "ofrecen": "Für einen ausgedachten Fall steht nach «si» der subjuntivo imperfecto: «ofrecieran».",
+    "ofrecerían": "Nach «si» steht nie das condicional (das gehört in den Hauptsatz): «ofrecieran».",
+    "ofrezcan": "Das ist der subjuntivo presente. Nach «si» ausgedacht steht der imperfecto: «ofrecieran»."
+   },
+   "explain": "Nach «si» steht bei einem ausgedachten Fall der subjuntivo imperfecto: ofrecieron → «ofrecieran»."
+  },
+  {
+   "id": "t5",
+   "type": "mc",
+   "tag": "es-b2-si-imperfecto",
+   "words": [
+    "es-y-si"
+   ],
+   "q": "Welche Form ist richtig? «Si yo ___ tú, hablaría con ella.»",
+   "opts": [
+    "fuera",
+    "sería",
+    "fui",
+    "soy"
+   ],
+   "optsDe": [
+    "wäre (subjuntivo imperfecto)",
+    "würde sein (condicional)",
+    "war (indefinido)",
+    "bin (Gegenwart)"
+   ],
+   "a": 0,
+   "explain": "«Si yo fuera tú, …» heisst «Wenn ich du wäre, …». Nach «si» steht der subjuntivo imperfecto von «ser»: fuera."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-en-caso-de-que"
+   ],
+   "q": "Ergänze den subjuntivo von «llover»:",
+   "before": "Llévate el paraguas en caso de que",
+   "after": "mañana.",
+   "de": "Nimm den Regenschirm mit, falls es morgen regnet.",
+   "answers": [
+    "llueva"
+   ],
+   "wrongs": {
+    "llueve": "Nach «en caso de que» steht der subjuntivo, nicht der Indikativ: «llueva».",
+    "lloverá": "Nach «en caso de que» steht der subjuntivo, nicht das futuro: «llueva».",
+    "llovería": "Das condicional passt hier nicht. Nach «en caso de que» im Präsens steht «llueva»."
+   },
+   "explain": "Nach «en caso de que» steht immer der subjuntivo: llueve → «llueva»."
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-a-menos-que"
+   ],
+   "q": "Ergänze den subjuntivo von «venir» (tú):",
+   "before": "No iré a la fiesta, a menos que",
+   "after": "conmigo.",
+   "de": "Ich gehe nicht zum Fest, es sei denn, du kommst mit.",
+   "answers": [
+    "vengas"
+   ],
+   "wrongs": {
+    "vienes": "Nach «a menos que» steht der subjuntivo: «vengas».",
+    "vendrás": "Das futuro ist hier falsch. Nach «a menos que» steht der subjuntivo: «vengas».",
+    "venías": "Das ist das imperfecto des Indikativs. Gefragt ist der subjuntivo presente: «vengas»."
+   },
+   "explain": "Nach «a menos que» steht immer der subjuntivo: tú vienes → «vengas»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-si-imperfecto",
+   "words": [],
+   "q": "Bilde den Satz: «Wenn ich mehr verdienen würde, würde ich in ein grösseres Apartment umziehen.»",
+   "tokens": [
+    "Si",
+    "ganara",
+    "más",
+    "dinero,",
+    "me",
+    "mudaría",
+    "a",
+    "un",
+    "apartamento",
+    "más",
+    "grande.",
+    "ganaría"
+   ],
+   "answers": [
+    "Si ganara más dinero, me mudaría a un apartamento más grande.",
+    "Me mudaría a un apartamento más grande si ganara más dinero."
+   ],
+   "de": "Wenn ich mehr Geld verdienen würde, würde ich in ein grösseres Apartment umziehen.",
+   "explain": "Nach «si» steht der subjuntivo imperfecto («ganara»), im Hauptsatz das condicional («mudaría»). «ganaría» ist das Ablenkwort."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-con-tal-de-que"
+   ],
+   "q": "Bilde den Satz: «Ich nehme die Stelle an, sofern man mich pünktlich bezahlt.»",
+   "tokens": [
+    "Acepto",
+    "el",
+    "trabajo",
+    "con",
+    "tal",
+    "de",
+    "que",
+    "me",
+    "paguen",
+    "a",
+    "tiempo.",
+    "pagan"
+   ],
+   "answers": [
+    "Acepto el trabajo con tal de que me paguen a tiempo.",
+    "Con tal de que me paguen a tiempo, acepto el trabajo."
+   ],
+   "de": "Ich nehme die Stelle an, sofern man mich pünktlich bezahlt.",
+   "explain": "«con tal de que» verlangt den subjuntivo: «paguen», nicht «pagan»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-a-menos-que"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir reisen morgen ab, es sei denn, es regnet.",
+   "answers": [
+    "Salimos mañana, a menos que llueva.",
+    "Viajamos mañana, a menos que llueva.",
+    "Mañana salimos, a menos que llueva.",
+    "Mañana viajamos, a menos que llueva.",
+    "Salimos mañana, salvo que llueva.",
+    "Viajamos mañana, salvo que llueva."
+   ],
+   "wrongs": {
+    "a menos que llueve": "Nach «a menos que» steht der subjuntivo: «llueva»."
+   },
+   "explain": "«a menos que» steht mit subjuntivo: «a menos que llueva». «salvo que» ist gleichwertig."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-probable"
+   ],
+   "q": "Übersetze:",
+   "de": "Es ist wahrscheinlich, dass Carlos später kommt.",
+   "answers": [
+    "Es probable que Carlos llegue más tarde.",
+    "Es probable que Carlos llegue tarde.",
+    "Es probable que Carlos venga más tarde.",
+    "Es probable que Carlos venga tarde."
+   ],
+   "wrongs": {
+    "es probable que carlos llega mas tarde": "Nach «es probable que» steht der subjuntivo: «llegue»."
+   },
+   "explain": "«es probable que» steht mit subjuntivo: «llegue» oder «venga»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-si-imperfecto",
+   "words": [
+    "es-improbable"
+   ],
+   "q": "Übersetze:",
+   "de": "Es improbable que nieve en Bogotá.",
+   "answers": [
+    "Es ist unwahrscheinlich, dass es in Bogotá schneit.",
+    "Es ist unwahrscheinlich, dass es in Bogotá schneien wird.",
+    "Es ist unwahrscheinlich, dass es in Bogotá schneit"
+   ],
+   "toDe": true,
+   "explain": "«improbable» = unwahrscheinlich; «nieve» ist der subjuntivo von «nevar»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-hubiera",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Si hubiera llegado antes, habría conocido a más gente.",
+   "opts": [
+    "Si hubiera llegado antes, habría conocido a más gente.",
+    "Si llegara antes, conocería a más gente.",
+    "Si llego antes, conoceré a más gente.",
+    "Si hubiera llegado antes, conocería a más gente."
+   ],
+   "optsDe": [
+    "Wäre ich früher gekommen, hätte ich mehr Leute kennengelernt.",
+    "Würde ich früher kommen, würde ich mehr Leute kennenlernen.",
+    "Wenn ich früher komme, lerne ich mehr Leute kennen.",
+    "Wäre ich früher gekommen, würde ich jetzt mehr Leute kennen."
+   ],
+   "a": 0,
+   "explain": "«hubiera llegado … habría conocido»: irreale Vergangenheit, beide Teile mit Hilfsverb. Die anderen Sätze sprechen über Gegenwart oder Zukunft oder mischen die Zeiten."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-condicion",
+   "words": [
+    "es-por-si-acaso"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Llevo un paraguas, por si acaso.",
+   "opts": [
+    "Llevo un paraguas, por si acaso.",
+    "Llevo un paraguas, a menos que llueva.",
+    "Llevo un paraguas, con tal de que llueva.",
+    "Llevo un paraguas porque llueve."
+   ],
+   "optsDe": [
+    "Ich nehme einen Schirm mit, für alle Fälle.",
+    "Ich nehme einen Schirm mit, es sei denn, es regnet.",
+    "Ich nehme einen Schirm mit, sofern es regnet.",
+    "Ich nehme einen Schirm mit, weil es regnet."
+   ],
+   "a": 0,
+   "explain": "«por si acaso» heisst für alle Fälle: Du bist vorsichtig, auch wenn es vielleicht gar nicht regnet."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-si-imperfecto",
+   "words": [
+    "es-y-si",
+    "es-imaginarse"
+   ],
+   "q": "Carlos stellt dir eine Was-wäre-wenn-Frage. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Y si tu hermana te necesitara en Suiza? ¿Qué harías?",
+     "de": "Und wenn deine Schwester dich in der Schweiz brauchen würde? Was würdest du tun?"
+    }
+   ],
+   "opts": [
+    "Me imagino que volvería a casa unas semanas y luego regresaría aquí.",
+    "Sí, mi hermana vive en Suiza desde hace años.",
+    "Ayer la llamé por teléfono."
+   ],
+   "optsDe": [
+    "Ich nehme an, dass ich ein paar Wochen nach Hause zurückkehren und dann wieder hierherkommen würde.",
+    "Ja, meine Schwester lebt seit Jahren in der Schweiz.",
+    "Gestern habe ich sie angerufen."
+   ],
+   "a": 0,
+   "explain": "Carlos fragt «was würdest du tun?». Die passende Antwort nennt eine Handlung im condicional («volvería … regresaría»)."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-hubiera",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Si",
+    "habría",
+    "llegado",
+    "antes,",
+    "habría",
+    "conocido",
+    "a",
+    "más",
+    "gente."
+   ],
+   "a": 1,
+   "fix": "hubiera",
+   "de": "Wäre ich früher gekommen, hätte ich mehr Leute kennengelernt.",
+   "explain": "Im si-Teil steht der subjuntivo pluscuamperfecto: «hubiera llegado». «Habría» gehört nur in die Folge."
+  }
+ ]
+}

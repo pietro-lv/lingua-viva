@@ -1,0 +1,581 @@
+{
+ "id": "en-b2-02",
+ "lang": "en",
+ "level": "B2",
+ "nr": 2,
+ "title": "If only",
+ "de": "Bedauern und Wünsche",
+ "minutes": 15,
+ "can": [
+  "Kann mit «I wish» und «If only» Bedauern über Vergangenes und Wünsche für die Gegenwart ausdrücken.",
+  "Kann mit «should have», «could have» und «might have» über verpasste Möglichkeiten und Fehler sprechen.",
+  "Kann sich entschuldigen, Verantwortung übernehmen und auf Bedauern mitfühlend reagieren.",
+  "Kann in einem längeren Gespräch eine Erfahrung im Nachhinein bewerten."
+ ],
+ "goal": "Du kannst Bedauern und Wünsche ausdrücken, verpasste Möglichkeiten beschreiben und dich angemessen entschuldigen.",
+ "intro": "Pietro hat die Architektur-Bootsfahrt in Chicago zu spät gebucht, sie ist ausverkauft. Bei Mrs. Miller erzählt er davon, und sie berichtet, was sie selbst in all den Jahren verpasst hat.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Come in, Pietro! You look tired. Is something wrong?",
+   "de": "Kommen Sie herein, Pietro! Sie sehen müde aus. Stimmt etwas nicht?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh, nothing serious. I wish I had booked the architecture boat tour last week. Now it is sold out until the end of the month.",
+   "de": "Ach, nichts Schlimmes. Ich wünschte, ich hätte letzte Woche die Architektur-Bootsfahrt gebucht. Jetzt ist sie bis Ende des Monats ausverkauft."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Oh, what a pity! You should have booked earlier. But don't blame yourself. Everybody overlooks something once in a while.",
+   "de": "Oh, wie schade! Sie hätten früher buchen sollen. Aber machen Sie sich keine Vorwürfe. Jeder übersieht ab und zu etwas."
+  },
+  {
+   "who": "Pietro",
+   "text": "Emma warned me that it gets busy in summer, and I ignored her advice. If only I had listened to her!",
+   "de": "Emma hat mich gewarnt, dass es im Sommer voll wird, und ich habe ihren Rat ignoriert. Hätte ich nur auf sie gehört!"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Frank and I have the same story. We always wanted to take that tour, but we kept saying «next year». I wish we hadn't waited so long.",
+   "de": "Frank und mir geht es genauso. Wir wollten diese Fahrt immer machen, sagten aber ständig «nächstes Jahr». Ich wünschte, wir hätten nicht so lange gewartet."
+  },
+  {
+   "who": "Pietro",
+   "text": "You could have gone so many times in all these years!",
+   "de": "Sie hätten in all den Jahren so oft hinfahren können!"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "I know. In hindsight, it was foolish. We were always in such a rush that we never made time. Frank really deserves a day on the river.",
+   "de": "Ich weiss. Im Nachhinein war es dumm. Wir waren immer so in Eile, dass wir uns nie Zeit genommen haben. Frank hat einen Tag auf dem Fluss wirklich verdient."
+  },
+  {
+   "who": "Pietro",
+   "text": "Then let's go together! I'll call the company and apologize for asking so late. Maybe somebody canceled.",
+   "de": "Dann fahren wir zusammen! Ich rufe die Firma an und entschuldige mich, dass ich so spät frage. Vielleicht hat jemand storniert."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "That would be wonderful! I have no excuse for waiting so long. Next time, I will be more sensible and plan ahead.",
+   "de": "Das wäre wunderbar! Ich habe keine Ausrede dafür, so lange gewartet zu haben. Nächstes Mal bin ich vernünftiger und plane im Voraus."
+  },
+  {
+   "who": "Pietro",
+   "text": "Don't worry. I just wish the weather would stay like this until then.",
+   "de": "Keine Sorge. Ich wünschte nur, das Wetter bliebe bis dahin so."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "So do I. It would be such a shame to miss the tour twice.",
+   "de": "Ich auch. Es wäre so schade, die Fahrt zweimal zu verpassen."
+  },
+  {
+   "who": "Pietro",
+   "text": "I will call tomorrow morning and tell you the result.",
+   "de": "Ich rufe morgen früh an und sage Ihnen das Ergebnis."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-hindsight",
+   "text": "hindsight",
+   "de": "der Rückblick, im Nachhinein",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹HAIND-ssait›. «in hindsight» heisst im Nachhinein betrachtet. Es gibt eine bekannte Redensart: Hindsight is always 20/20 (im Nachhinein ist man immer klüger).",
+   "ex": "In hindsight, it was a foolish decision.",
+   "exde": "Im Nachhinein war es eine dumme Entscheidung.",
+   "emoji": "🔍"
+  },
+  {
+   "id": "en-blame",
+   "text": "blame",
+   "de": "die Schuld geben; die Schuld",
+   "type": "Verb",
+   "note": "Aussprache: ‹bleim›. Man sagt «blame someone for something»: She blamed him for the delay. «blame yourself» heisst sich Vorwürfe machen. Als Nomen: take the blame (die Schuld auf sich nehmen).",
+   "ex": "Please don't blame yourself for the mistake.",
+   "exde": "Mach dir bitte keine Vorwürfe wegen des Fehlers.",
+   "emoji": "👉"
+  },
+  {
+   "id": "en-apologize",
+   "text": "apologize",
+   "de": "sich entschuldigen",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-PO-le-dschais›. Man sagt «apologize for something» oder «apologize to someone». Britisch schreibt man «apologise». Das Nomen ist «apology» (die Entschuldigung).",
+   "ex": "I apologize for being late.",
+   "exde": "Ich entschuldige mich für die Verspätung.",
+   "emoji": "🙇"
+  },
+  {
+   "id": "en-excuse",
+   "text": "excuse",
+   "de": "die Ausrede, die Entschuldigung",
+   "type": "Substantiv",
+   "note": "Aussprache als Nomen: ‹ik-SKJUUSS›. Als Verb ‹ik-SKJUUS› (entschuldigen). «no excuse» heisst keine Ausrede: There is no excuse for that. Für eine echte Entschuldigung sagt man «apology».",
+   "ex": "I have no excuse for waiting so long.",
+   "exde": "Ich habe keine Ausrede dafür, dass ich so lange gewartet habe.",
+   "emoji": "🙅"
+  },
+  {
+   "id": "en-pity",
+   "text": "pity",
+   "de": "schade; das Bedauern",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PI-ti›. «What a pity!» heisst Wie schade! «It's a pity that …» heisst Es ist schade, dass … Auch Mitleid: feel pity for someone. Ähnlich ist «shame»: What a shame!",
+   "ex": "It is a pity that the tour is sold out.",
+   "exde": "Es ist schade, dass die Fahrt ausverkauft ist.",
+   "emoji": "😔"
+  },
+  {
+   "id": "en-overlook",
+   "text": "overlook",
+   "de": "übersehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ou-ver-LUK›. Etwas aus Versehen nicht bemerken: I overlooked the date. Auch: über etwas hinwegsehen (nicht beachten). Nicht mit «look over» (durchsehen, prüfen) verwechseln.",
+   "ex": "She overlooked a small mistake in the text.",
+   "exde": "Sie hat einen kleinen Fehler im Text übersehen.",
+   "emoji": "👀"
+  },
+  {
+   "id": "en-deserve",
+   "text": "deserve",
+   "de": "verdienen (im Sinne von zustehen)",
+   "type": "Verb",
+   "note": "Aussprache: ‹di-SÖRW›. «deserve» heisst, dass einem etwas zusteht: You deserve a break. Nicht mit «earn» (Geld verdienen) verwechseln.",
+   "ex": "Frank really deserves a day on the river.",
+   "exde": "Frank hat einen Tag auf dem Fluss wirklich verdient.",
+   "emoji": "🏆"
+  },
+  {
+   "id": "en-foolish",
+   "text": "foolish",
+   "de": "töricht, dumm",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹FUU-lisch›. Klingt freundlicher als «stupid». It was foolish of me … heisst Es war dumm von mir … Das Nomen ist «fool» (der Narr).",
+   "ex": "It was foolish of me to wait so long.",
+   "exde": "Es war dumm von mir, so lange zu warten.",
+   "emoji": "🤪"
+  },
+  {
+   "id": "en-sensible",
+   "text": "sensible",
+   "de": "vernünftig",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹SEN-ssi-bel›. Achtung, falscher Freund: «sensible» heisst vernünftig, nicht sensibel. Sensibel heisst «sensitive». a sensible decision = eine vernünftige Entscheidung.",
+   "ex": "It was sensible of you to ask first.",
+   "exde": "Es war vernünftig von dir, zuerst zu fragen.",
+   "emoji": "🧠"
+  },
+  {
+   "id": "en-ignore",
+   "text": "ignore",
+   "de": "ignorieren, nicht beachten",
+   "type": "Verb",
+   "note": "Aussprache: ‹ig-NOR›. Etwas absichtlich nicht beachten: ignore the advice, ignore a message. Nicht mit «Ignoranz» verwechseln, das Nomen heisst «ignorance» (Unwissen).",
+   "ex": "I ignored her advice, and that was a mistake.",
+   "exde": "Ich habe ihren Rat ignoriert, und das war ein Fehler.",
+   "emoji": "🙉"
+  },
+  {
+   "id": "en-warn",
+   "text": "warn",
+   "de": "warnen",
+   "type": "Verb",
+   "note": "Aussprache: ‹worn›. Man sagt «warn someone about something» oder «warn someone to do something». Das Nomen ist «warning» (die Warnung): a warning sign.",
+   "ex": "Emma warned me that it gets busy in summer.",
+   "exde": "Emma hat mich gewarnt, dass es im Sommer voll wird.",
+   "emoji": "🚨"
+  },
+  {
+   "id": "en-rush",
+   "text": "rush",
+   "de": "hetzen, sich beeilen; die Eile",
+   "type": "Verb",
+   "note": "Aussprache: ‹rasch›. «in a rush» heisst in Eile. «rush hour» ist die Hauptverkehrszeit. Man sagt «Don't rush!» (Nur keine Hektik!).",
+   "ex": "We were always in such a rush.",
+   "exde": "Wir waren immer in solcher Eile.",
+   "emoji": "🏃"
+  },
+  {
+   "id": "en-sold-out",
+   "text": "sold out",
+   "de": "ausverkauft",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ssould AUT›. Gilt für Tickets, Konzerte und Waren: The concert is sold out. Man schreibt es ohne Strich als Prädikat (is sold out) und mit Strich vor dem Nomen (a sold-out show).",
+   "ex": "The boat tour is sold out until the end of the month.",
+   "exde": "Die Bootsfahrt ist bis Ende des Monats ausverkauft.",
+   "emoji": "🎟️"
+  }
+ ],
+ "grammar": "<h2>wish und if only: Wünsche und Bedauern</h2>\n<p>Mit <b>I wish</b> oder <b>If only</b> sagst du, dass etwas <b>anders sein sollte</b>, als es ist. <b>If only</b> ist stärker und gefühlvoller. Die Zeitform «rutscht» eine Stufe zurück:</p>\n<table><tr><th>Worum geht es?</th><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>jetzt (nicht wahr)</td><td>wish + <b>past simple</b></td><td>I wish I <b>had</b> more time. If only I <b>were</b> there.</td><td>Ich wünschte, ich hätte mehr Zeit. Wäre ich nur dort.</td></tr>\n<tr><td>früher (Bedauern)</td><td>wish + <b>past perfect</b></td><td>I wish I <b>had booked</b> earlier. If only we <b>hadn't waited</b>.</td><td>Ich wünschte, ich hätte früher gebucht. Hätten wir nur nicht gewartet.</td></tr>\n<tr><td>Änderung, Ärger</td><td>wish + <b>would</b></td><td>I wish it <b>would</b> stop raining.</td><td>Ich wünschte, es würde aufhören zu regnen.</td></tr></table>\n<p>Nach <b>wish</b> sagt man für alle Personen <b>were</b> (I wish I <b>were</b> taller). <b>wish + would</b> brauchst du, wenn eine andere Person oder eine Sache sich ändern soll, oft mit leichtem Ärger. Über dich selbst sagst du es so nicht: «I wish I would be» ist falsch, sag «I wish I could be».</p>\n<h2>should have, could have, would have, might have</h2>\n<p>Für Vergangenes, das nicht so war, brauchst du ein Modalverb + <b>have</b> + Partizip.</p>\n<table><tr><th>Form</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>should have</b> / <b>ought to have</b></td><td>hätte sollen (Kritik, Bedauern)</td><td>You <b>should have</b> booked earlier.</td><td>Du hättest früher buchen sollen.</td></tr>\n<tr><td><b>shouldn't have</b></td><td>hätte nicht sollen</td><td>We <b>shouldn't have</b> rushed.</td><td>Wir hätten nicht hetzen sollen.</td></tr>\n<tr><td><b>could have</b></td><td>hätte können</td><td>You <b>could have</b> called me.</td><td>Du hättest mich anrufen können.</td></tr>\n<tr><td><b>would have</b></td><td>hätte (getan)</td><td>I <b>would have</b> gone with you.</td><td>Ich wäre mit dir gegangen.</td></tr>\n<tr><td><b>might have</b></td><td>hätte vielleicht</td><td>They <b>might have</b> canceled.</td><td>Vielleicht haben sie abgesagt.</td></tr></table>\n<p>Gesprochen klingt <b>should have</b> wie ‹SCHUD-ev›, darum schreiben viele fälschlich <b>«should of»</b>. Richtig ist immer <b>should have</b> (oder <b>should've</b>). Nach <b>have</b> steht das Partizip: should have <b>called</b>, could have <b>gone</b>.</p>\n<h2>Sich entschuldigen, Schuld und Bedauern</h2>\n<table><tr><th>Ausdruck</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>apologize for</b> + -ing</td><td>I apologize <b>for being</b> late.</td><td>Ich entschuldige mich für die Verspätung.</td></tr>\n<tr><td><b>blame</b> someone <b>for</b> …</td><td>Don't <b>blame yourself for</b> it.</td><td>Mach dir deswegen keine Vorwürfe.</td></tr>\n<tr><td><b>It's my fault</b> / <b>no excuse</b></td><td>It's my fault. I have no excuse.</td><td>Das ist meine Schuld. Ich habe keine Ausrede.</td></tr>\n<tr><td><b>What a pity</b> / <b>It's a pity that</b></td><td>It's a pity that it's sold out.</td><td>Es ist schade, dass es ausverkauft ist.</td></tr></table>\n<p>Nach <b>apologize for</b> und <b>blame … for</b> steht die <b>-ing-Form</b>, nicht der Infinitiv: «I apologize for <b>being</b> late», nicht «for to be late». Mit <b>In hindsight, …</b> beginnst du einen Satz, wenn du etwas im Nachhinein anders siehst. Das ist höflich und klingt natürlich.</p>",
+ "tags": {
+  "en-b2-wish": [
+   "wish und if only",
+   "wish + past simple = Wunsch für jetzt. wish + past perfect = Bedauern über früher. wish + would = jemand/etwas soll sich ändern. Nach wish: were für alle Personen."
+  ],
+  "en-b2-modal-perfect": [
+   "should have, could have",
+   "Modalverb + have + Partizip für Vergangenes, das nicht so war. Nie «should of». should have = hätte sollen, could have = hätte können."
+  ],
+  "en-b2-apologize-blame": [
+   "apologize, blame, excuse",
+   "apologize for + -ing, blame someone for + -ing, no excuse for. It's a pity that … = Es ist schade, dass …"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-sold-out"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "sold out",
+   "opts": [
+    "en-deserve",
+    "en-sold-out",
+    "en-rush",
+    "en-pity"
+   ],
+   "a": 1,
+   "explain": "«sold out» heisst ausverkauft, gesprochen ‹ssould AUT›. «deserve» ist verdienen, «rush» die Eile, «pity» das Bedauern."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Pietro sagt: «I wish I had booked earlier.» Was stimmt?",
+   "opts": [
+    "Er hat nicht früher gebucht und bedauert das.",
+    "Er hat früher gebucht und ist zufrieden.",
+    "Er wird morgen früher buchen."
+   ],
+   "a": 0,
+   "explain": "«wish + past perfect» (had booked) drückt Bedauern über die Vergangenheit aus: Es ist nicht so gewesen, und er wünscht es sich anders."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-hindsight",
+    "en-blame",
+    "en-apologize",
+    "en-pity",
+    "en-overlook",
+    "en-deserve"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "hindsight",
+     "im Nachhinein, der Rückblick"
+    ],
+    [
+     "blame",
+     "die Schuld geben"
+    ],
+    [
+     "apologize",
+     "sich entschuldigen"
+    ],
+    [
+     "pity",
+     "schade, das Bedauern"
+    ],
+    [
+     "overlook",
+     "übersehen"
+    ],
+    [
+     "deserve",
+     "verdienen"
+    ]
+   ],
+   "explain": "hindsight = Rückblick, blame = Schuld geben, apologize = sich entschuldigen, pity = schade, overlook = übersehen, deserve = verdienen (zustehen)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "I wish I",
+   "after": "the boat tour earlier.",
+   "de": "Ich wünschte, ich hätte die Bootsfahrt früher gebucht.",
+   "answers": [
+    "had booked"
+   ],
+   "wrongs": {
+    "booked": "Für die Vergangenheit brauchst du nach «wish» das past perfect: had booked.",
+    "would book": "«wish + would» passt nicht zu deinem eigenen Fehler in der Vergangenheit. Richtig: I wish I had booked.",
+    "have booked": "Nach «wish» steht «had», nicht «have»: had booked."
+   },
+   "explain": "Bedauern über die Vergangenheit: wish + had + Partizip (had booked)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "If only we",
+   "after": "so long!",
+   "de": "Hätten wir nur nicht so lange gewartet!",
+   "answers": [
+    "hadn't waited",
+    "had not waited"
+   ],
+   "wrongs": {
+    "didn't wait": "Für Bedauern über früher brauchst du das past perfect: hadn't waited.",
+    "wouldn't have waited": "Nach «if only» steht hier das past perfect: hadn't waited.",
+    "haven't waited": "«haven't» ist present perfect. Nach «if only» für früher brauchst du «hadn't»."
+   },
+   "explain": "«If only» + past perfect drückt starkes Bedauern über die Vergangenheit aus."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-modal-perfect",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "booked earlier.",
+   "de": "Du hättest früher buchen sollen.",
+   "answers": [
+    "should have",
+    "ought to have",
+    "should've"
+   ],
+   "wrongs": {
+    "should of": "«should of» ist ein häufiger Schreibfehler. Man hört ‹should've›, schreibt aber should have.",
+    "should": "Für die Vergangenheit brauchst du should have + Partizip.",
+    "must have": "«must have» heisst «muss … haben» (eine Vermutung). Hier ist ein Vorwurf gemeint: should have."
+   },
+   "explain": "should have + Partizip = hätte sollen. Gesprochen ‹should've›, geschrieben should have."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Bilde den Satz: «Ich wünschte, es würde aufhören zu regnen.»",
+   "tokens": [
+    "I",
+    "wish",
+    "it",
+    "would",
+    "stop",
+    "raining.",
+    "will"
+   ],
+   "answers": [
+    "I wish it would stop raining."
+   ],
+   "de": "Ich wünschte, es würde aufhören zu regnen.",
+   "explain": "«wish + would» drückt aus, dass sich etwas ändern soll. «will» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Bilde den Satz: «Hätten wir nur nicht so lange gewartet!»",
+   "tokens": [
+    "If",
+    "only",
+    "we",
+    "hadn't",
+    "waited",
+    "so",
+    "long!",
+    "wouldn't"
+   ],
+   "answers": [
+    "If only we hadn't waited so long!"
+   ],
+   "de": "Hätten wir nur nicht so lange gewartet!",
+   "explain": "«If only» + hadn't + Partizip: Bedauern über früher."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Ich wünschte, ich hätte auf Emma gehört.",
+   "answers": [
+    "I wish I had listened to Emma.",
+    "I wish I'd listened to Emma.",
+    "If only I had listened to Emma.",
+    "If only I'd listened to Emma."
+   ],
+   "wrongs": {
+    "i wish i listened to emma": "Für die Vergangenheit brauchst du das past perfect: had listened.",
+    "i wish i would listen to emma": "«wish + would» passt hier nicht. Für Bedauern: I wish I had listened.",
+    "i wish i have listened to emma": "Nach «wish» steht «had», nicht «have»."
+   },
+   "explain": "Bedauern über früher: wish oder if only + had + Partizip."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-modal-perfect",
+   "words": [
+    "en-rush"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir hätten nicht so hetzen sollen.",
+   "answers": [
+    "We shouldn't have rushed so much.",
+    "We should not have rushed so much.",
+    "We shouldn't have rushed.",
+    "We should not have rushed.",
+    "We shouldn't have rushed like that.",
+    "We should not have rushed like that.",
+    "We shouldn't have been in such a rush.",
+    "We should not have been in such a rush."
+   ],
+   "wrongs": {
+    "we shouldn't rushed": "Es fehlt «have»: shouldn't have rushed.",
+    "we shouldn't of rushed": "Nicht «of», sondern have: shouldn't have rushed.",
+    "we shouldn't rush so much": "Für etwas Vergangenes brauchst du shouldn't have + Partizip."
+   },
+   "explain": "shouldn't have + Partizip = hätte nicht sollen. «rush» heisst hetzen."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-warn",
+    "en-ignore"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Emma warned me, but I ignored her advice.",
+   "answers": [
+    "Emma hat mich gewarnt, aber ich habe ihren Rat ignoriert.",
+    "Emma hat mich gewarnt, aber ich habe ihren Rat nicht beachtet.",
+    "Emma warnte mich, aber ich ignorierte ihren Rat.",
+    "Emma hat mich gewarnt, aber ich habe ihren Ratschlag ignoriert.",
+    "Emma warnte mich, aber ich habe ihren Rat ignoriert."
+   ],
+   "toDe": true,
+   "explain": "«warn» heisst warnen, «ignore» ignorieren oder nicht beachten."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-wish",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I wish I had listened to her.",
+   "opts": [
+    "I wish I had listened to her.",
+    "I wish I listened to her.",
+    "I wish I would listen to her."
+   ],
+   "optsDe": [
+    "Ich wünschte, ich hätte auf sie gehört.",
+    "Ich wünschte, ich würde auf sie hören (jetzt).",
+    "Ich wünschte, ich würde auf sie hören (in Zukunft)."
+   ],
+   "a": 0,
+   "explain": "Du hast «had listened» gehört: Bedauern über die Vergangenheit. «listened» allein wäre ein Wunsch für jetzt."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-ignore"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "You shouldn't have ignored the advice.",
+   "opts": [
+    "You shouldn't have ignored the advice.",
+    "You shouldn't ignore the advice.",
+    "You shouldn't have asked for advice."
+   ],
+   "optsDe": [
+    "Du hättest den Rat nicht ignorieren sollen.",
+    "Du solltest den Rat nicht ignorieren.",
+    "Du hättest nicht um Rat fragen sollen."
+   ],
+   "a": 0,
+   "explain": "Du hast «shouldn't have ignored» gehört: ein Vorwurf über die Vergangenheit. Ohne «have» wäre es ein Rat für jetzt."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-apologize-blame",
+   "words": [
+    "en-blame",
+    "en-excuse"
+   ],
+   "q": "Mrs. Miller sagt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "I have no excuse for waiting so long.",
+     "de": "Ich habe keine Ausrede dafür, so lange gewartet zu haben."
+    }
+   ],
+   "opts": [
+    "Please don't blame yourself. We can still go together.",
+    "Please don't blame you. We can still go together.",
+    "Please don't blame yourself. We could still have gone together."
+   ],
+   "optsDe": [
+    "Machen Sie sich bitte keine Vorwürfe. Wir können immer noch zusammen hinfahren.",
+    "Machen Sie sich bitte keine Vorwürfe. Wir können immer noch zusammen hinfahren.",
+    "Machen Sie sich bitte keine Vorwürfe. Wir hätten immer noch zusammen hinfahren können."
+   ],
+   "a": 0,
+   "explain": "«blame yourself» ist die feste Form (nicht «blame you»). Und «can still go» steht für die Zukunft: Es ist noch möglich. «could have gone» wäre Vergangenheit."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-modal-perfect",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "She",
+    "should",
+    "of",
+    "called",
+    "earlier."
+   ],
+   "a": 2,
+   "fix": "have",
+   "de": "Sie hätte früher anrufen sollen.",
+   "explain": "Es heisst «should have», nicht «should of». Das «of» entsteht nur, weil ‹should've› so klingt."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-foolish",
+    "en-sensible"
+   ],
+   "q": "Welches Wort ist das Gegenteil von «foolish»?",
+   "opts": [
+    "sensible",
+    "sold out",
+    "tired"
+   ],
+   "a": 0,
+   "explain": "«foolish» heisst töricht, «sensible» vernünftig (nicht sensibel!). «sold out» ist ausverkauft.",
+   "optsDe": [
+    "vernünftig",
+    "ausverkauft",
+    "müde"
+   ]
+  }
+ ]
+}

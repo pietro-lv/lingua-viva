@@ -1,0 +1,839 @@
+{
+ "id": "es-b2-02",
+ "lang": "es",
+ "level": "B2",
+ "nr": 2,
+ "title": "Si hubiera sabido",
+ "de": "Bedauern und irreale Vergangenheit",
+ "minutes": 14,
+ "can": [
+  "Kann ausdrücken, was in der Vergangenheit anders hätte sein können («si hubiera sabido, habría …»).",
+  "Kann Bedauern und Reue ausdrücken («ojalá hubiera …», «me arrepiento de no haber …», «debería haber …»).",
+  "Kann in einem Gespräch auf Bedauern des anderen angemessen reagieren und Trost spenden.",
+  "Kann Texte über verpasste Gelegenheiten und Fehlentscheidungen verstehen."
+ ],
+ "goal": "Du kannst ausdrücken, was anders hätte sein können, und Bedauern oder Reue angemessen äussern.",
+ "intro": "Pietro hat in Lima ein Konzert verpasst, weil er zu spät nach Karten gefragt hat. Mit Lucía spricht er über verpasste Gelegenheiten und darüber, was sie anders gemacht hätten.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, te veo triste. ¿Qué te pasa?",
+   "de": "Pietro, du siehst traurig aus. Was ist los?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Ayer me enteré de que ya no hay entradas para el concierto de la orquesta. Si lo hubiera sabido antes, habría comprado una.",
+   "de": "Gestern habe ich erfahren, dass es für das Konzert des Orchesters keine Karten mehr gibt. Hätte ich es früher gewusst, hätte ich eine gekauft."
+  },
+  {
+   "who": "Lucía",
+   "text": "¡Qué lástima! Yo también dejé pasar una oportunidad la semana pasada: no acepté un curso de cocina y ahora me arrepiento.",
+   "de": "Wie schade! Auch ich habe letzte Woche eine Gelegenheit verstreichen lassen: Ich habe einen Kochkurs nicht angenommen und bereue es jetzt."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Por qué no lo aceptaste?",
+   "de": "Warum hast du ihn nicht angenommen?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Pensé que no tendría tiempo. Si hubiera organizado mejor mi agenda, habría podido ir.",
+   "de": "Ich dachte, ich hätte keine Zeit. Hätte ich meine Agenda besser organisiert, hätte ich gehen können."
+  },
+  {
+   "who": "Pietro",
+   "text": "Ojalá hubiera preguntado antes por las entradas. Habría sido un concierto precioso.",
+   "de": "Hätte ich doch früher nach den Karten gefragt. Es wäre ein wunderschönes Konzert gewesen."
+  },
+  {
+   "who": "Lucía",
+   "text": "Ojalá hubiéramos ido juntos. Lo habríamos disfrutado mucho.",
+   "de": "Wären wir doch zusammen gegangen. Wir hätten es sehr genossen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es cierto. Si me lo hubieras dicho, habría comprado dos.",
+   "de": "Das stimmt. Hättest du es mir gesagt, hätte ich zwei gekauft."
+  },
+  {
+   "who": "Lucía",
+   "text": "No lo sabía. Si lo hubiera sabido, te lo habría dicho. Pero no tengas remordimientos, no fue tu error.",
+   "de": "Ich wusste es nicht. Hätte ich es gewusst, hätte ich es dir gesagt. Aber du musst keine Gewissensbisse haben, es war nicht dein Fehler."
+  },
+  {
+   "who": "Pietro",
+   "text": "De venir a Lima no me arrepiento, eso sí. Si no hubiera venido, hoy no tendría tantos amigos.",
+   "de": "Dass ich nach Lima gekommen bin, bereue ich nicht, das nicht. Wäre ich nicht gekommen, hätte ich heute nicht so viele Freunde."
+  },
+  {
+   "who": "Lucía",
+   "text": "Entonces no todo fue un error. En diciembre hay otro concierto. Esta vez, compra las entradas a tiempo.",
+   "de": "Dann war nicht alles ein Fehler. Im Dezember gibt es ein anderes Konzert. Kauf diesmal die Karten rechtzeitig."
+  },
+  {
+   "who": "Pietro",
+   "text": "Las compro hoy mismo. Esta vez voy a aprovechar la oportunidad.",
+   "de": "Ich kaufe sie noch heute. Diesmal werde ich die Gelegenheit nutzen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-lamentar",
+   "text": "lamentar",
+   "de": "bedauern",
+   "type": "Verb",
+   "note": "Regelmässig. «Lo lamento mucho» = Das tut mir sehr leid. Mit «que» + subjuntivo (Lektion 3): «Lamento que no puedas venir».",
+   "ex": "Lamento no haber llamado antes.",
+   "exde": "Ich bedaure es, nicht früher angerufen zu haben.",
+   "emoji": "😔"
+  },
+  {
+   "id": "es-arrepentirse",
+   "text": "arrepentirse de",
+   "de": "bereuen",
+   "type": "Verb",
+   "note": "Reflexiv und mit «de»: me arrepiento de, te arrepientes de. Stammwechsel e → ie. Danach Infinitiv oder «haber» + Partizip.",
+   "ex": "Me arrepiento de haber esperado tanto.",
+   "exde": "Ich bereue es, so lange gewartet zu haben.",
+   "emoji": "😞"
+  },
+  {
+   "id": "es-la-oportunidad",
+   "text": "la oportunidad",
+   "de": "die Gelegenheit, die Chance",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las oportunidades",
+   "note": "Endung -dad: weiblich. «aprovechar una oportunidad» = eine Gelegenheit nutzen; «una oportunidad perdida» = eine verpasste Chance.",
+   "ex": "Es una oportunidad única en la vida.",
+   "exde": "Das ist eine einmalige Gelegenheit.",
+   "emoji": "🌟"
+  },
+  {
+   "id": "es-el-error",
+   "text": "el error",
+   "de": "der Fehler",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los errores",
+   "note": "Mehrzahl: «los errores». «cometer un error» = einen Fehler machen. Gleichbedeutend, aber fürs Alltagsgespräch: «la equivocación».",
+   "ex": "Fue un error esperar tanto.",
+   "exde": "Es war ein Fehler, so lange zu warten.",
+   "emoji": "❌"
+  },
+  {
+   "id": "es-equivocarse",
+   "text": "equivocarse",
+   "de": "sich irren, einen Fehler machen",
+   "type": "Verb",
+   "note": "Reflexiv. Vor e wird c zu qu: «me equivoqué». «equivocarse de» + Substantiv: «equivocarse de calle» (sich in der Strasse irren).",
+   "ex": "Me equivoqué de fecha y llegué un día tarde.",
+   "exde": "Ich habe mich im Datum geirrt und bin einen Tag zu spät gekommen.",
+   "emoji": "🙈"
+  },
+  {
+   "id": "es-el-remordimiento",
+   "text": "el remordimiento",
+   "de": "die Reue, die Gewissensbisse",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los remordimientos",
+   "note": "Auch in der Mehrzahl: «tener remordimientos». Stärker als «lamentar»: Es geht um das eigene Verhalten.",
+   "ex": "Siento remordimiento por no haber llamado a mi hermana.",
+   "exde": "Ich habe Gewissensbisse, weil ich meine Schwester nicht angerufen habe.",
+   "emoji": "😣"
+  },
+  {
+   "id": "es-aprovechar",
+   "text": "aprovechar",
+   "de": "nutzen, ausnutzen",
+   "type": "Verb",
+   "note": "Regelmässig. «aprovechar el tiempo / la oportunidad». Verwandt: «¡Buen provecho!» (Guten Appetit).",
+   "ex": "Hay que aprovechar el buen tiempo.",
+   "exde": "Man muss das gute Wetter nutzen.",
+   "emoji": "🌞"
+  },
+  {
+   "id": "es-desperdiciar",
+   "text": "desperdiciar",
+   "de": "verschwenden, vergeuden",
+   "type": "Verb",
+   "note": "Regelmässig. Für Zeit, Essen, Wasser, Chancen: «desperdiciar agua». Fast gleich: «malgastar».",
+   "ex": "No quiero desperdiciar otra oportunidad.",
+   "exde": "Ich will nicht noch eine Gelegenheit vergeuden.",
+   "emoji": "💸"
+  },
+  {
+   "id": "es-dejar-pasar",
+   "text": "dejar pasar",
+   "de": "verstreichen lassen, verpassen",
+   "type": "Wendung",
+   "note": "Wörtlich «vorbeigehen lassen»: «dejar pasar una oportunidad». Auch: «déjame pasar» = Lass mich durch.",
+   "ex": "No dejes pasar esta oportunidad.",
+   "exde": "Lass diese Gelegenheit nicht verstreichen.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "es-enterarse",
+   "text": "enterarse de",
+   "de": "erfahren, mitbekommen",
+   "type": "Verb",
+   "note": "Reflexiv mit «de»: «me enteré de que …» = Ich habe erfahren, dass … «¿Te enteraste?» = Hast du es mitbekommen?",
+   "ex": "Me enteré de la noticia ayer.",
+   "exde": "Ich habe gestern von der Nachricht erfahren.",
+   "emoji": "👂"
+  },
+  {
+   "id": "es-la-entrada",
+   "text": "la entrada",
+   "de": "die Eintrittskarte, der Eingang",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las entradas",
+   "note": "Zwei Bedeutungen: Karte und Eingang. In Mexiko oft «el boleto», in Kolumbien und Peru auch «la boleta».",
+   "ex": "Compré dos entradas para el concierto.",
+   "exde": "Ich habe zwei Eintrittskarten für das Konzert gekauft.",
+   "emoji": "🎟️"
+  },
+  {
+   "id": "es-la-orquesta",
+   "text": "la orquesta",
+   "de": "das Orchester",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las orquestas",
+   "note": "Betonung auf der zweiten Silbe: or-QUES-ta. Ein kleineres Ensemble heisst «el conjunto» oder «la banda».",
+   "ex": "La orquesta toca el sábado por la noche.",
+   "exde": "Das Orchester spielt am Samstagabend.",
+   "emoji": "🎻",
+   "photoHint": "symphony orchestra concert hall"
+  },
+  {
+   "id": "es-a-tiempo",
+   "text": "a tiempo",
+   "de": "rechtzeitig, pünktlich",
+   "type": "Wendung",
+   "note": "«llegar a tiempo» = rechtzeitig ankommen; Gegenteil: «llegar tarde». «justo a tiempo» = gerade noch rechtzeitig.",
+   "ex": "Llegamos a tiempo al concierto.",
+   "exde": "Wir sind rechtzeitig zum Konzert gekommen.",
+   "emoji": "⏰"
+  },
+  {
+   "id": "es-que-lastima",
+   "text": "¡Qué lástima!",
+   "de": "Wie schade!",
+   "type": "Wendung",
+   "note": "«la lástima» = das Bedauern. In Lateinamerika sagt man oft auch «¡Qué pena!». Mit «que» + subjuntivo: «Qué lástima que no vengas».",
+   "ex": "¡Qué lástima! Ya no hay entradas.",
+   "exde": "Wie schade! Es gibt keine Karten mehr.",
+   "emoji": "😕"
+  }
+ ],
+ "grammar": "<h2>Das condicional perfecto: «habría comprado»</h2><p>Das <b>condicional perfecto</b> sagt, was <b>geschehen wäre</b>, aber nicht geschehen ist. Es besteht aus dem <b>condicional von «haber»</b> und dem <b>Partizip</b>:</p><table><tr><th>Person</th><th>haber</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>yo</td><td><b>habría</b></td><td>habría comprado</td><td>ich hätte gekauft</td></tr><tr><td>tú</td><td><b>habrías</b></td><td>habrías ido</td><td>du wärst gegangen</td></tr><tr><td>él / ella / usted</td><td><b>habría</b></td><td>habría podido</td><td>er hätte gekonnt</td></tr><tr><td>nosotros</td><td><b>habríamos</b></td><td>habríamos disfrutado</td><td>wir hätten genossen</td></tr><tr><td>ustedes / ellos</td><td><b>habrían</b></td><td>habrían llegado</td><td>sie wären angekommen</td></tr></table><p>Unregelmässige Partizipien kennst du schon: <b>hecho, dicho, visto, puesto, escrito, abierto, vuelto, roto</b>. Mit Pronomen stehen diese vor «habría»: «te lo habría dicho» (ich hätte es dir gesagt).</p><h2>Der subjuntivo pluscuamperfecto: «si hubiera sabido»</h2><p>Im <b>si-Teil</b> über Vergangenes, das <b>nicht geschehen ist</b>, steht der <b>subjuntivo pluscuamperfecto</b>: <b>hubiera</b> (oder <b>hubiese</b>) + Partizip. Die Folge steht im <b>condicional perfecto</b>:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Si lo hubiera sabido</b>, <b>habría comprado</b> una entrada.</td><td>Hätte ich es gewusst, hätte ich eine Karte gekauft.</td></tr><tr><td><b>Si me lo hubieras dicho</b>, <b>habría comprado</b> dos.</td><td>Hättest du es mir gesagt, hätte ich zwei gekauft.</td></tr><tr><td><b>De haberlo sabido</b>, habría ido.</td><td>Hätte ich es gewusst, wäre ich gegangen.</td></tr><tr><td><b>Si no hubiera venido</b>, hoy <b>tendría</b> menos amigos.</td><td>Wäre ich nicht gekommen, hätte ich heute weniger Freunde.</td></tr></table><p>Die Formen von «hubiera»: <b>hubiera, hubieras, hubiera, hubiéramos, hubieran</b>. Du kannst die Teile mischen: Die Ursache liegt in der Vergangenheit, die Folge in der Gegenwart (letzte Zeile: «tendría»). Im Alltag hörst du oft <b>hubiera</b> auch im Hauptsatz («si lo hubiera sabido, te lo hubiera dicho»); in Prüfungen und Texten schreibst du «habría». <b>De haber + Partizip</b> ersetzt den si-Satz und klingt etwas gehobener. Fehler: «si habría sabido» ist falsch.</p><h2>Bedauern ausdrücken: ojalá, arrepentirse, deber + haber</h2><p>Mit <b>ojalá</b> + subjuntivo wünschst du dir etwas, das nicht (mehr) möglich ist. Je nach Zeit wählst du die Form:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>Ojalá <b>tuviera</b> más tiempo.</td><td>Hätte ich doch mehr Zeit. (jetzt, unwahrscheinlich)</td></tr><tr><td>Ojalá <b>hubiera preguntado</b> antes.</td><td>Hätte ich doch früher gefragt. (Vergangenheit)</td></tr><tr><td>Me <b>arrepiento de</b> no <b>haber ido</b>.</td><td>Ich bereue es, nicht gegangen zu sein.</td></tr><tr><td><b>Debería haber</b> aprovechado la oportunidad.</td><td>Ich hätte die Gelegenheit nutzen sollen.</td></tr><tr><td><b>Podrías haber</b> avisado.</td><td>Du hättest Bescheid geben können.</td></tr></table><p>Nach «arrepentirse de» und «lamentar» steht bei gleichem Subjekt der Infinitiv: «haber» + Partizip bezieht sich auf Vergangenes («me arrepiento de haber esperado»). Mit «no» davor: «de no haber ido».</p>",
+ "tags": {
+  "es-b2-condicional-perfecto": [
+   "condicional perfecto",
+   "habría + Partizip: «habría comprado», «te lo habría dicho». Der Hauptsatz der irrealen Vergangenheit."
+  ],
+  "es-b2-pluscuamperfecto-subj": [
+   "subjuntivo pluscuamperfecto",
+   "hubiera + Partizip nach «si»: «si lo hubiera sabido». Nach «si» nie «habría» oder «había»."
+  ],
+  "es-b2-ojala-pasado": [
+   "ojalá und Bedauern",
+   "Ojalá + hubiera + Partizip für Vergangenes; me arrepiento de + haber + Partizip; debería haber + Partizip."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-error"
+   ],
+   "q": "Welches Wort passt? «Comprar las entradas tan tarde fue un ___.»",
+   "opts": [
+    "error",
+    "remordimiento",
+    "orquesta",
+    "riesgo"
+   ],
+   "optsDe": [
+    "Fehler",
+    "Reue",
+    "Orchester",
+    "Risiko"
+   ],
+   "a": 0,
+   "explain": "«un error» ist ein Fehler. «el remordimiento» ist die Reue, «la orquesta» das Orchester, «el riesgo» das Risiko."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-lamentar",
+    "es-aprovechar",
+    "es-desperdiciar",
+    "es-equivocarse",
+    "es-el-remordimiento"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "lamentar",
+     "bedauern"
+    ],
+    [
+     "aprovechar",
+     "nutzen"
+    ],
+    [
+     "desperdiciar",
+     "verschwenden"
+    ],
+    [
+     "equivocarse",
+     "sich irren"
+    ],
+    [
+     "el remordimiento",
+     "die Gewissensbisse"
+    ]
+   ],
+   "explain": "lamentar (bedauern), aprovechar (nutzen), desperdiciar (verschwenden), equivocarse (sich irren), el remordimiento (Gewissensbisse)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-entrada",
+    "es-la-orquesta",
+    "es-el-error",
+    "es-a-tiempo"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la entrada",
+   "opts": [
+    "es-la-entrada",
+    "es-la-orquesta",
+    "es-el-error",
+    "es-a-tiempo"
+   ],
+   "a": 0,
+   "explain": "«la entrada» ist die Eintrittskarte. «la orquesta» ist das Orchester, «el error» der Fehler, «a tiempo» heisst rechtzeitig."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-condicional-perfecto",
+   "words": [
+    "es-enterarse",
+    "es-la-entrada"
+   ],
+   "q": "Ergänze das condicional perfecto von «comprar» (yo):",
+   "before": "Si lo hubiera sabido,",
+   "after": "una entrada.",
+   "de": "Hätte ich es gewusst, hätte ich eine Karte gekauft.",
+   "answers": [
+    "habría comprado",
+    "hubiera comprado"
+   ],
+   "wrongs": {
+    "compraría": "Das condicional einfach passt zur Gegenwart. Für Vergangenes brauchst du «habría comprado».",
+    "había comprado": "Das ist das pluscuamperfecto des Indikativs. Die Folge braucht das condicional perfecto: «habría comprado».",
+    "habría compré": "Nach «habría» steht das Partizip: «habría comprado»."
+   },
+   "explain": "Die Folge der irrealen Vergangenheit steht im condicional perfecto: habría + Partizip."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-pluscuamperfecto-subj",
+   "words": [
+    "es-dejar-pasar"
+   ],
+   "q": "Ergänze «hubiera» in der richtigen Person (tú):",
+   "before": "Si me lo",
+   "after": "dicho, habría comprado dos entradas.",
+   "de": "Hättest du es mir gesagt, hätte ich zwei Karten gekauft.",
+   "answers": [
+    "hubieras",
+    "hubieses"
+   ],
+   "wrongs": {
+    "habías": "Das ist das pluscuamperfecto des Indikativs. Nach «si» (irreal) steht der subjuntivo: «hubieras».",
+    "habrías": "Das condicional gehört in den Folgesatz, nie nach «si»: «hubieras».",
+    "hubiera": "Das passt zu «yo», «él» oder «usted». Für «tú» brauchst du «hubieras»."
+   },
+   "explain": "Nach «si» steht bei irrealer Vergangenheit hubiera + Partizip; für «tú»: hubieras."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-arrepentirse"
+   ],
+   "q": "Ergänze das Hilfsverb:",
+   "before": "Me arrepiento de no",
+   "after": "ido al concierto.",
+   "de": "Ich bereue es, nicht zum Konzert gegangen zu sein.",
+   "answers": [
+    "haber"
+   ],
+   "wrongs": {
+    "he": "Nach «de» steht der Infinitiv, nicht eine konjugierte Form: «de no haber ido».",
+    "había": "Nach «de» steht der Infinitiv: «haber».",
+    "hubiera": "Nach «de» steht der Infinitiv: «de no haber ido»."
+   },
+   "explain": "Nach «de» steht der Infinitiv: «de no haber ido»."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-lamentar"
+   ],
+   "q": "Wähle die richtige Form: «Ojalá ___ preguntado antes.» (Hätte ich doch früher gefragt.)",
+   "opts": [
+    "hubiera",
+    "habría",
+    "había",
+    "he"
+   ],
+   "optsDe": [
+    "hätte (subjuntivo)",
+    "hätte (condicional)",
+    "hatte (Indikativ)",
+    "habe"
+   ],
+   "a": 0,
+   "explain": "Nach «ojalá» steht der subjuntivo: «hubiera preguntado». «habría» ist das condicional und steht nie nach «ojalá»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-pluscuamperfecto-subj",
+   "words": [
+    "es-dejar-pasar"
+   ],
+   "q": "Bilde den Satz: «Hätte ich meine Agenda besser organisiert, hätte ich gehen können.»",
+   "tokens": [
+    "Si",
+    "hubiera",
+    "organizado",
+    "mejor",
+    "mi",
+    "agenda,",
+    "habría",
+    "podido",
+    "ir.",
+    "habías"
+   ],
+   "answers": [
+    "Si hubiera organizado mejor mi agenda, habría podido ir.",
+    "Habría podido ir si hubiera organizado mejor mi agenda."
+   ],
+   "de": "Hätte ich meine Agenda besser organisiert, hätte ich gehen können.",
+   "explain": "si-Teil: «hubiera organizado»; Folge: «habría podido». «habías» ist das Ablenkwort."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-la-oportunidad",
+    "es-dejar-pasar"
+   ],
+   "q": "Bilde den Satz: «Du hättest die Gelegenheit nicht verstreichen lassen sollen.»",
+   "tokens": [
+    "No",
+    "deberías",
+    "haber",
+    "dejado",
+    "pasar",
+    "la",
+    "oportunidad.",
+    "habrías"
+   ],
+   "answers": [
+    "No deberías haber dejado pasar la oportunidad."
+   ],
+   "de": "Du hättest die Gelegenheit nicht verstreichen lassen sollen.",
+   "explain": "«deberías haber + Partizip» heisst «du hättest … sollen». «dejar pasar» = verstreichen lassen."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-condicional-perfecto",
+   "words": [
+    "es-enterarse",
+    "es-la-entrada"
+   ],
+   "q": "Übersetze:",
+   "de": "Hätte ich es früher gewusst, hätte ich eine Karte gekauft.",
+   "answers": [
+    "Si yo lo hubiera sabido antes, habría comprado una entrada.",
+    "Si yo lo hubiera sabido antes, habría comprado una boleto.",
+    "Si yo lo hubiera sabido antes, habría comprado una boleta.",
+    "Si yo lo hubiera sabido antes, hubiera comprado una entrada.",
+    "Si yo lo hubiera sabido antes, hubiera comprado una boleto.",
+    "Si yo lo hubiera sabido antes, hubiera comprado una boleta.",
+    "Si yo lo hubiera sabido, habría comprado una entrada.",
+    "Si yo lo hubiera sabido, habría comprado una boleto.",
+    "Si yo lo hubiera sabido, habría comprado una boleta.",
+    "Si yo lo hubiera sabido, hubiera comprado una entrada.",
+    "Si yo lo hubiera sabido, hubiera comprado una boleto.",
+    "Si yo lo hubiera sabido, hubiera comprado una boleta.",
+    "Si yo lo hubiese sabido antes, habría comprado una entrada.",
+    "Si yo lo hubiese sabido antes, habría comprado una boleto.",
+    "Si yo lo hubiese sabido antes, habría comprado una boleta.",
+    "Si yo lo hubiese sabido antes, hubiera comprado una entrada.",
+    "Si yo lo hubiese sabido antes, hubiera comprado una boleto.",
+    "Si yo lo hubiese sabido antes, hubiera comprado una boleta.",
+    "Si yo lo hubiese sabido, habría comprado una entrada.",
+    "Si yo lo hubiese sabido, habría comprado una boleto.",
+    "Si yo lo hubiese sabido, habría comprado una boleta.",
+    "Si yo lo hubiese sabido, hubiera comprado una entrada.",
+    "Si yo lo hubiese sabido, hubiera comprado una boleto.",
+    "Si yo lo hubiese sabido, hubiera comprado una boleta.",
+    "Si yo hubiera sabido antes, habría comprado una entrada.",
+    "Si yo hubiera sabido antes, habría comprado una boleto.",
+    "Si yo hubiera sabido antes, habría comprado una boleta.",
+    "Si yo hubiera sabido antes, hubiera comprado una entrada.",
+    "Si yo hubiera sabido antes, hubiera comprado una boleto.",
+    "Si yo hubiera sabido antes, hubiera comprado una boleta.",
+    "Si yo hubiera sabido, habría comprado una entrada.",
+    "Si yo hubiera sabido, habría comprado una boleto.",
+    "Si yo hubiera sabido, habría comprado una boleta.",
+    "Si yo hubiera sabido, hubiera comprado una entrada.",
+    "Si yo hubiera sabido, hubiera comprado una boleto.",
+    "Si yo hubiera sabido, hubiera comprado una boleta.",
+    "Si yo hubiese sabido antes, habría comprado una entrada.",
+    "Si yo hubiese sabido antes, habría comprado una boleto.",
+    "Si yo hubiese sabido antes, habría comprado una boleta.",
+    "Si yo hubiese sabido antes, hubiera comprado una entrada.",
+    "Si yo hubiese sabido antes, hubiera comprado una boleto.",
+    "Si yo hubiese sabido antes, hubiera comprado una boleta.",
+    "Si yo hubiese sabido, habría comprado una entrada.",
+    "Si yo hubiese sabido, habría comprado una boleto.",
+    "Si yo hubiese sabido, habría comprado una boleta.",
+    "Si yo hubiese sabido, hubiera comprado una entrada.",
+    "Si yo hubiese sabido, hubiera comprado una boleto.",
+    "Si yo hubiese sabido, hubiera comprado una boleta.",
+    "Si lo hubiera sabido antes, habría comprado una entrada.",
+    "Si lo hubiera sabido antes, habría comprado una boleto.",
+    "Si lo hubiera sabido antes, habría comprado una boleta.",
+    "Si lo hubiera sabido antes, hubiera comprado una entrada.",
+    "Si lo hubiera sabido antes, hubiera comprado una boleto.",
+    "Si lo hubiera sabido antes, hubiera comprado una boleta.",
+    "Si lo hubiera sabido, habría comprado una entrada.",
+    "Si lo hubiera sabido, habría comprado una boleto.",
+    "Si lo hubiera sabido, habría comprado una boleta.",
+    "Si lo hubiera sabido, hubiera comprado una entrada.",
+    "Si lo hubiera sabido, hubiera comprado una boleto.",
+    "Si lo hubiera sabido, hubiera comprado una boleta.",
+    "Si lo hubiese sabido antes, habría comprado una entrada.",
+    "Si lo hubiese sabido antes, habría comprado una boleto.",
+    "Si lo hubiese sabido antes, habría comprado una boleta.",
+    "Si lo hubiese sabido antes, hubiera comprado una entrada.",
+    "Si lo hubiese sabido antes, hubiera comprado una boleto.",
+    "Si lo hubiese sabido antes, hubiera comprado una boleta.",
+    "Si lo hubiese sabido, habría comprado una entrada.",
+    "Si lo hubiese sabido, habría comprado una boleto.",
+    "Si lo hubiese sabido, habría comprado una boleta.",
+    "Si lo hubiese sabido, hubiera comprado una entrada.",
+    "Si lo hubiese sabido, hubiera comprado una boleto.",
+    "Si lo hubiese sabido, hubiera comprado una boleta.",
+    "Si hubiera sabido antes, habría comprado una entrada.",
+    "Si hubiera sabido antes, habría comprado una boleto.",
+    "Si hubiera sabido antes, habría comprado una boleta.",
+    "Si hubiera sabido antes, hubiera comprado una entrada.",
+    "Si hubiera sabido antes, hubiera comprado una boleto.",
+    "Si hubiera sabido antes, hubiera comprado una boleta.",
+    "Si hubiera sabido, habría comprado una entrada.",
+    "Si hubiera sabido, habría comprado una boleto.",
+    "Si hubiera sabido, habría comprado una boleta.",
+    "Si hubiera sabido, hubiera comprado una entrada.",
+    "Si hubiera sabido, hubiera comprado una boleto.",
+    "Si hubiera sabido, hubiera comprado una boleta.",
+    "Si hubiese sabido antes, habría comprado una entrada.",
+    "Si hubiese sabido antes, habría comprado una boleto.",
+    "Si hubiese sabido antes, habría comprado una boleta.",
+    "Si hubiese sabido antes, hubiera comprado una entrada.",
+    "Si hubiese sabido antes, hubiera comprado una boleto.",
+    "Si hubiese sabido antes, hubiera comprado una boleta.",
+    "Si hubiese sabido, habría comprado una entrada.",
+    "Si hubiese sabido, habría comprado una boleto.",
+    "Si hubiese sabido, habría comprado una boleta.",
+    "Si hubiese sabido, hubiera comprado una entrada.",
+    "Si hubiese sabido, hubiera comprado una boleto.",
+    "Si hubiese sabido, hubiera comprado una boleta.",
+    "Habría comprado una entrada si yo lo hubiera sabido antes.",
+    "Habría comprado una entrada si yo lo hubiera sabido.",
+    "Habría comprado una entrada si yo lo hubiese sabido antes.",
+    "Habría comprado una entrada si yo lo hubiese sabido.",
+    "Habría comprado una entrada si yo hubiera sabido antes.",
+    "Habría comprado una entrada si yo hubiera sabido.",
+    "Habría comprado una entrada si yo hubiese sabido antes.",
+    "Habría comprado una entrada si yo hubiese sabido.",
+    "Habría comprado una entrada si lo hubiera sabido antes.",
+    "Habría comprado una entrada si lo hubiera sabido.",
+    "Habría comprado una entrada si lo hubiese sabido antes.",
+    "Habría comprado una entrada si lo hubiese sabido.",
+    "Habría comprado una entrada si hubiera sabido antes.",
+    "Habría comprado una entrada si hubiera sabido.",
+    "Habría comprado una entrada si hubiese sabido antes.",
+    "Habría comprado una entrada si hubiese sabido.",
+    "Habría comprado una boleto si yo lo hubiera sabido antes.",
+    "Habría comprado una boleto si yo lo hubiera sabido.",
+    "Habría comprado una boleto si yo lo hubiese sabido antes.",
+    "Habría comprado una boleto si yo lo hubiese sabido.",
+    "Habría comprado una boleto si yo hubiera sabido antes.",
+    "Habría comprado una boleto si yo hubiera sabido.",
+    "Habría comprado una boleto si yo hubiese sabido antes.",
+    "Habría comprado una boleto si yo hubiese sabido.",
+    "Habría comprado una boleto si lo hubiera sabido antes.",
+    "Habría comprado una boleto si lo hubiera sabido.",
+    "Habría comprado una boleto si lo hubiese sabido antes.",
+    "Habría comprado una boleto si lo hubiese sabido.",
+    "Habría comprado una boleto si hubiera sabido antes.",
+    "Habría comprado una boleto si hubiera sabido.",
+    "Habría comprado una boleto si hubiese sabido antes.",
+    "Habría comprado una boleto si hubiese sabido.",
+    "Habría comprado una boleta si yo lo hubiera sabido antes.",
+    "Habría comprado una boleta si yo lo hubiera sabido.",
+    "Habría comprado una boleta si yo lo hubiese sabido antes.",
+    "Habría comprado una boleta si yo lo hubiese sabido.",
+    "Habría comprado una boleta si yo hubiera sabido antes.",
+    "Habría comprado una boleta si yo hubiera sabido.",
+    "Habría comprado una boleta si yo hubiese sabido antes.",
+    "Habría comprado una boleta si yo hubiese sabido.",
+    "Habría comprado una boleta si lo hubiera sabido antes.",
+    "Habría comprado una boleta si lo hubiera sabido.",
+    "Habría comprado una boleta si lo hubiese sabido antes.",
+    "Habría comprado una boleta si lo hubiese sabido.",
+    "Habría comprado una boleta si hubiera sabido antes.",
+    "Habría comprado una boleta si hubiera sabido.",
+    "Habría comprado una boleta si hubiese sabido antes.",
+    "Habría comprado una boleta si hubiese sabido.",
+    "Hubiera comprado una entrada si yo lo hubiera sabido antes.",
+    "Hubiera comprado una entrada si yo lo hubiera sabido.",
+    "Hubiera comprado una entrada si yo lo hubiese sabido antes.",
+    "Hubiera comprado una entrada si yo lo hubiese sabido.",
+    "Hubiera comprado una entrada si yo hubiera sabido antes.",
+    "Hubiera comprado una entrada si yo hubiera sabido.",
+    "Hubiera comprado una entrada si yo hubiese sabido antes.",
+    "Hubiera comprado una entrada si yo hubiese sabido.",
+    "Hubiera comprado una entrada si lo hubiera sabido antes.",
+    "Hubiera comprado una entrada si lo hubiera sabido.",
+    "Hubiera comprado una entrada si lo hubiese sabido antes.",
+    "Hubiera comprado una entrada si lo hubiese sabido.",
+    "Hubiera comprado una entrada si hubiera sabido antes.",
+    "Hubiera comprado una entrada si hubiera sabido.",
+    "Hubiera comprado una entrada si hubiese sabido antes.",
+    "Hubiera comprado una entrada si hubiese sabido.",
+    "Hubiera comprado una boleto si yo lo hubiera sabido antes.",
+    "Hubiera comprado una boleto si yo lo hubiera sabido.",
+    "Hubiera comprado una boleto si yo lo hubiese sabido antes.",
+    "Hubiera comprado una boleto si yo lo hubiese sabido.",
+    "Hubiera comprado una boleto si yo hubiera sabido antes.",
+    "Hubiera comprado una boleto si yo hubiera sabido.",
+    "Hubiera comprado una boleto si yo hubiese sabido antes.",
+    "Hubiera comprado una boleto si yo hubiese sabido.",
+    "Hubiera comprado una boleto si lo hubiera sabido antes.",
+    "Hubiera comprado una boleto si lo hubiera sabido.",
+    "Hubiera comprado una boleto si lo hubiese sabido antes.",
+    "Hubiera comprado una boleto si lo hubiese sabido.",
+    "Hubiera comprado una boleto si hubiera sabido antes.",
+    "Hubiera comprado una boleto si hubiera sabido.",
+    "Hubiera comprado una boleto si hubiese sabido antes.",
+    "Hubiera comprado una boleto si hubiese sabido.",
+    "Hubiera comprado una boleta si yo lo hubiera sabido antes.",
+    "Hubiera comprado una boleta si yo lo hubiera sabido.",
+    "Hubiera comprado una boleta si yo lo hubiese sabido antes.",
+    "Hubiera comprado una boleta si yo lo hubiese sabido.",
+    "Hubiera comprado una boleta si yo hubiera sabido antes.",
+    "Hubiera comprado una boleta si yo hubiera sabido.",
+    "Hubiera comprado una boleta si yo hubiese sabido antes.",
+    "Hubiera comprado una boleta si yo hubiese sabido.",
+    "Hubiera comprado una boleta si lo hubiera sabido antes.",
+    "Hubiera comprado una boleta si lo hubiera sabido.",
+    "Hubiera comprado una boleta si lo hubiese sabido antes.",
+    "Hubiera comprado una boleta si lo hubiese sabido.",
+    "Hubiera comprado una boleta si hubiera sabido antes.",
+    "Hubiera comprado una boleta si hubiera sabido.",
+    "Hubiera comprado una boleta si hubiese sabido antes.",
+    "Hubiera comprado una boleta si hubiese sabido.",
+    "De haberlo sabido antes, habría comprado una entrada.",
+    "De haberlo sabido antes, habría comprado una boleto.",
+    "De haberlo sabido antes, habría comprado una boleta.",
+    "De haberlo sabido antes, hubiera comprado una entrada.",
+    "De haberlo sabido antes, hubiera comprado una boleto.",
+    "De haberlo sabido antes, hubiera comprado una boleta.",
+    "De haberlo sabido, habría comprado una entrada.",
+    "De haberlo sabido, habría comprado una boleto.",
+    "De haberlo sabido, habría comprado una boleta.",
+    "De haberlo sabido, hubiera comprado una entrada.",
+    "De haberlo sabido, hubiera comprado una boleto.",
+    "De haberlo sabido, hubiera comprado una boleta.",
+    "De haber sabido antes, habría comprado una entrada.",
+    "De haber sabido antes, habría comprado una boleto.",
+    "De haber sabido antes, habría comprado una boleta.",
+    "De haber sabido antes, hubiera comprado una entrada.",
+    "De haber sabido antes, hubiera comprado una boleto.",
+    "De haber sabido antes, hubiera comprado una boleta.",
+    "De haber sabido, habría comprado una entrada.",
+    "De haber sabido, habría comprado una boleto.",
+    "De haber sabido, habría comprado una boleta.",
+    "De haber sabido, hubiera comprado una entrada.",
+    "De haber sabido, hubiera comprado una boleto.",
+    "De haber sabido, hubiera comprado una boleta."
+   ],
+   "wrongs": {
+    "si lo habria sabido antes habria comprado una entrada": "Nach «si» steht nie «habría». Richtig ist «hubiera sabido»."
+   },
+   "explain": "si-Teil: «hubiera sabido»; Folge: «habría comprado». Statt «entrada» sagt man in Mexiko «boleto»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-arrepentirse",
+    "es-aprovechar",
+    "es-la-oportunidad"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich bereue es, die Gelegenheit nicht genutzt zu haben.",
+   "answers": [
+    "Me arrepiento de no haber aprovechado la oportunidad.",
+    "Me arrepiento de no haber aprovechado esa oportunidad.",
+    "Me arrepiento de haber desaprovechado la oportunidad."
+   ],
+   "explain": "«arrepentirse de» + Infinitiv; bei Vergangenem «haber» + Partizip: «de no haber aprovechado»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-lamentar"
+   ],
+   "q": "Übersetze:",
+   "de": "Ojalá hubiéramos ido juntos.",
+   "answers": [
+    "Wären wir doch zusammen gegangen.",
+    "Wären wir doch gemeinsam gegangen.",
+    "Wären wir nur zusammen gegangen.",
+    "Wären wir nur gemeinsam gegangen.",
+    "Ich wünschte, wir wären zusammen gegangen.",
+    "Ich wünschte, wir wären gemeinsam gegangen."
+   ],
+   "toDe": true,
+   "explain": "«ojalá hubiéramos ido» = Wären wir doch gegangen: ein Wunsch über Vergangenes, das nicht geschehen ist."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-condicional-perfecto",
+   "words": [
+    "es-enterarse"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Si lo hubiera sabido, habría comprado una entrada.",
+   "opts": [
+    "Si lo hubiera sabido, habría comprado una entrada.",
+    "Si lo supiera, compraría una entrada.",
+    "Si lo sé, compraré una entrada.",
+    "Si lo hubiera sabido, compraría una entrada."
+   ],
+   "optsDe": [
+    "Hätte ich es gewusst, hätte ich eine Karte gekauft.",
+    "Wüsste ich es, würde ich eine Karte kaufen.",
+    "Wenn ich es weiss, kaufe ich eine Karte.",
+    "Hätte ich es gewusst, würde ich eine Karte kaufen."
+   ],
+   "a": 0,
+   "explain": "«hubiera sabido … habría comprado»: beide Teile sind zusammengesetzt, das ist die irreale Vergangenheit."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-arrepentirse"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Me arrepiento de no haber ido al concierto.",
+   "opts": [
+    "Me arrepiento de no haber ido al concierto.",
+    "Me alegro de haber ido al concierto.",
+    "Me arrepiento de no ir al concierto.",
+    "Me arrepentí de ir al concierto."
+   ],
+   "optsDe": [
+    "Ich bereue es, nicht zum Konzert gegangen zu sein.",
+    "Ich freue mich, zum Konzert gegangen zu sein.",
+    "Ich bereue es, nicht zum Konzert zu gehen.",
+    "Ich bereute es, zum Konzert zu gehen."
+   ],
+   "a": 0,
+   "explain": "«de no haber ido» = nicht gegangen zu sein. «me alegro» wäre das Gegenteil: ich freue mich."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-ojala-pasado",
+   "words": [
+    "es-que-lastima",
+    "es-a-tiempo"
+   ],
+   "q": "Lucía erzählt von einem Missgeschick. Wie reagierst du freundlich?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "Ayer perdí el último autobús y llegué tarde a la cita. Ahora lo lamento.",
+     "de": "Gestern habe ich den letzten Bus verpasst und bin zu spät zum Termin gekommen. Jetzt tut es mir leid."
+    }
+   ],
+   "opts": [
+    "¡Qué lástima! Si hubieras salido antes, habrías llegado a tiempo.",
+    "Sí, mañana tomaré el autobús a las ocho.",
+    "No me gusta el café con leche."
+   ],
+   "optsDe": [
+    "Wie schade! Wärst du früher losgegangen, wärst du rechtzeitig angekommen.",
+    "Ja, morgen nehme ich den Bus um acht.",
+    "Ich mag keinen Milchkaffee."
+   ],
+   "a": 0,
+   "explain": "Lucía erzählt ein Missgeschick. Du zeigst Mitgefühl («¡Qué lástima!») und nennst, was sie hätte anders machen können."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-condicional-perfecto",
+   "words": [
+    "es-aprovechar"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Si",
+    "hubieras",
+    "venido,",
+    "habíamos",
+    "disfrutado",
+    "mucho."
+   ],
+   "a": 3,
+   "fix": "habríamos",
+   "de": "Wärst du gekommen, hätten wir es sehr genossen.",
+   "explain": "Die Folge der irrealen Vergangenheit steht im condicional perfecto: «habríamos disfrutado». «habíamos» wäre pluscuamperfecto des Indikativs."
+  }
+ ]
+}

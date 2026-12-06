@@ -1,0 +1,675 @@
+{
+ "id": "es-b2-04",
+ "lang": "es",
+ "level": "B2",
+ "nr": 4,
+ "title": "Debates",
+ "de": "Diskutieren und argumentieren",
+ "minutes": 14,
+ "can": [
+  "Kann in einer Diskussion einen Standpunkt mit Argumenten begründen und auf Einwände eingehen.",
+  "Kann Gedanken mit Verbindern wie «a pesar de que», «puesto que», «mientras que» und «por lo tanto» logisch verknüpfen.",
+  "Kann bei «aunque» zwischen Indikativ und subjuntivo unterscheiden.",
+  "Kann Argumente in Debatten und Zeitungstexten verstehen und widerlegen."
+ ],
+ "goal": "Du kannst in einer Diskussion deinen Standpunkt begründen, mit Verbindern ordnen und auf Einwände reagieren.",
+ "intro": "Lucía und Pietro sitzen in Lima in einem Café und diskutieren, ob man mit gedruckten Büchern oder auf dem Bildschirm besser lernt. Beide verteidigen ihren Standpunkt.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, para empezar el debate: yo defiendo los libros en papel. Mi postura es clara: se aprende mejor.",
+   "de": "Pietro, um die Debatte zu beginnen: Ich verteidige gedruckte Bücher. Mein Standpunkt ist klar: Man lernt besser."
+  },
+  {
+   "who": "Pietro",
+   "text": "Admito que el papel tiene ventajas, pero no estoy convencido. ¿Qué pruebas tienes?",
+   "de": "Ich gebe zu, dass Papier Vorteile hat, aber ich bin nicht überzeugt. Welche Belege hast du?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Hay datos de varios estudios: la gente recuerda más cuando lee en papel. Además, la pantalla cansa los ojos.",
+   "de": "Es gibt Daten aus mehreren Studien: Die Leute erinnern sich an mehr, wenn sie auf Papier lesen. Ausserdem ermüdet der Bildschirm die Augen."
+  },
+  {
+   "who": "Pietro",
+   "text": "A pesar de que esos estudios existen, yo los cuestiono, puesto que muchos usan pantallas viejas.",
+   "de": "Obwohl es diese Studien gibt, stelle ich sie infrage, denn viele verwenden alte Bildschirme."
+  },
+  {
+   "who": "Lucía",
+   "text": "Es una objeción razonable. Pero aunque las pantallas sean mejores ahora, el papel no necesita batería.",
+   "de": "Das ist ein vernünftiger Einwand. Aber auch wenn die Bildschirme heute besser sein mögen, braucht Papier keinen Akku."
+  },
+  {
+   "who": "Pietro",
+   "text": "Mientras que tú llevas un libro en la mochila, yo llevo cien en el celular. Por lo tanto, para mí la pantalla es más práctica.",
+   "de": "Während du ein Buch im Rucksack trägst, trage ich hundert auf dem Handy. Deshalb ist für mich der Bildschirm praktischer."
+  },
+  {
+   "who": "Lucía",
+   "text": "Práctica, sí, pero eso no prueba que se aprenda mejor. Niego que sea lo mismo.",
+   "de": "Praktisch, ja, aber das beweist nicht, dass man besser lernt. Ich bestreite, dass das dasselbe ist."
+  },
+  {
+   "who": "Pietro",
+   "text": "En eso tienes razón. Solo afirmo que el celular ayuda a quien tiene poco tiempo. Desde mi punto de vista, las dos formas se complementan.",
+   "de": "Da hast du recht. Ich behaupte nur, dass das Handy dem hilft, der wenig Zeit hat. Aus meiner Sicht ergänzen sich beide Formen."
+  },
+  {
+   "who": "Lucía",
+   "text": "Quiero rebatir tu argumento, pero admito que tienes razón en parte. De todos modos, no creo que te convenza, ¿verdad?",
+   "de": "Ich möchte dein Argument widerlegen, aber ich gebe zu, dass du teilweise recht hast. Trotzdem glaube ich nicht, dass ich dich überzeugen werde, oder?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Quizá sí, con mejores pruebas. En primer lugar, dime cuántos libros lees al mes; en segundo lugar, cómo los lees.",
+   "de": "Vielleicht doch, mit besseren Belegen. Erstens: Sag mir, wie viele Bücher du im Monat liest; zweitens, wie du sie liest."
+  },
+  {
+   "who": "Lucía",
+   "text": "Leo tres libros al mes, siempre en papel. En conclusión, mi experiencia apoya mi postura, aunque no sea una prueba científica.",
+   "de": "Ich lese drei Bücher im Monat, immer auf Papier. Zusammengefasst stützt meine Erfahrung meinen Standpunkt, auch wenn sie kein wissenschaftlicher Beweis ist."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entonces, como se dice en los debates: empate. Yo invito el café.",
+   "de": "Dann, wie man in Debatten sagt: Unentschieden. Ich lade zum Kaffee ein."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-argumento",
+   "text": "el argumento",
+   "de": "das Argument",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los argumentos",
+   "note": "Mehrzahl: «los argumentos». «presentar un argumento», «un argumento válido». Nicht mit «la discusión» (Streit, Gespräch) verwechseln.",
+   "ex": "Tu argumento es fuerte, pero incompleto.",
+   "exde": "Dein Argument ist stark, aber unvollständig.",
+   "emoji": "💬"
+  },
+  {
+   "id": "es-la-postura",
+   "text": "la postura",
+   "de": "die Haltung, der Standpunkt",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las posturas",
+   "note": "Auch die Körperhaltung. «adoptar una postura» = einen Standpunkt einnehmen.",
+   "ex": "Mi postura es clara: prefiero el papel.",
+   "exde": "Mein Standpunkt ist klar: Ich bevorzuge Papier.",
+   "emoji": "🧍"
+  },
+  {
+   "id": "es-afirmar",
+   "text": "afirmar",
+   "de": "behaupten, versichern",
+   "type": "Verb",
+   "note": "Regelmässig. Danach steht der Indikativ: «Afirmo que es verdad». Gegenteil: «negar».",
+   "ex": "El autor afirma que leer mejora la memoria.",
+   "exde": "Der Autor behauptet, dass Lesen das Gedächtnis verbessert.",
+   "emoji": "☝️"
+  },
+  {
+   "id": "es-negar",
+   "text": "negar",
+   "de": "bestreiten, verneinen",
+   "type": "Verb",
+   "note": "Stammwechsel e → ie: niego, niegas, niega. «Negar que» + subjuntivo. «negarse a» + Infinitiv = sich weigern.",
+   "ex": "Niego que eso sea un problema.",
+   "exde": "Ich bestreite, dass das ein Problem ist.",
+   "emoji": "🙅"
+  },
+  {
+   "id": "es-convencer",
+   "text": "convencer",
+   "de": "überzeugen",
+   "type": "Verb",
+   "note": "Vor o/a wird c zu z: «convenzo», «convenza». «convencer a alguien de algo». Dazu: «estar convencido» (überzeugt sein).",
+   "ex": "Ese argumento no me convence.",
+   "exde": "Dieses Argument überzeugt mich nicht.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-defender",
+   "text": "defender",
+   "de": "verteidigen",
+   "type": "Verb",
+   "note": "Stammwechsel e → ie: defiendo, defiendes. «defender una idea / una opinión / a alguien».",
+   "ex": "Defiendo mi opinión con datos.",
+   "exde": "Ich verteidige meine Meinung mit Daten.",
+   "emoji": "🛡️"
+  },
+  {
+   "id": "es-rebatir",
+   "text": "rebatir",
+   "de": "widerlegen, entkräften",
+   "type": "Verb",
+   "note": "Regelmässig. «rebatir un argumento» = ein Argument widerlegen. Gehobener Ausdruck, gut für Debatten und Texte.",
+   "ex": "Es difícil rebatir esos datos.",
+   "exde": "Diese Daten sind schwer zu widerlegen.",
+   "emoji": "🔁"
+  },
+  {
+   "id": "es-la-prueba",
+   "text": "la prueba",
+   "de": "der Beweis, der Test",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las pruebas",
+   "note": "Zwei Bedeutungen: Beweis («una prueba clara») und Test/Probe («una prueba de manejo»). Mehrzahl: «las pruebas».",
+   "ex": "No tienes ninguna prueba de eso.",
+   "exde": "Du hast dafür keinen Beweis.",
+   "emoji": "🔎"
+  },
+  {
+   "id": "es-el-punto-de-vista",
+   "text": "el punto de vista",
+   "de": "der Standpunkt, die Sichtweise",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los puntos de vista",
+   "note": "Mehrzahl: «los puntos de vista». «desde mi punto de vista» = aus meiner Sicht.",
+   "ex": "Desde mi punto de vista, ambos tienen razón.",
+   "exde": "Aus meiner Sicht haben beide recht.",
+   "emoji": "👁️"
+  },
+  {
+   "id": "es-el-debate",
+   "text": "el debate",
+   "de": "die Debatte, die Diskussion",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los debates",
+   "note": "Betonung: de-BA-te. «abrir / cerrar el debate», «un debate abierto». Endet auf -e, ist aber männlich.",
+   "ex": "El debate empezó a las siete.",
+   "exde": "Die Debatte begann um sieben.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-la-objecion",
+   "text": "la objeción",
+   "de": "der Einwand",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las objeciones",
+   "note": "Endung -ción: weiblich. Mehrzahl: «las objeciones». «plantear / tener una objeción».",
+   "ex": "Tengo una objeción a tu propuesta.",
+   "exde": "Ich habe einen Einwand gegen deinen Vorschlag.",
+   "emoji": "✋"
+  },
+  {
+   "id": "es-admitir",
+   "text": "admitir",
+   "de": "zugeben, zulassen",
+   "type": "Verb",
+   "note": "Regelmässig. «Admito que» + Indikativ. Auch zulassen: «No se admiten perros» (Hunde nicht erlaubt).",
+   "ex": "Admito que me equivoqué.",
+   "exde": "Ich gebe zu, dass ich mich geirrt habe.",
+   "emoji": "🙋"
+  },
+  {
+   "id": "es-cuestionar",
+   "text": "cuestionar",
+   "de": "infrage stellen",
+   "type": "Verb",
+   "note": "Regelmässig. Kommt von «la cuestión» (Frage, Sache). Nicht mit «preguntar» (fragen) verwechseln.",
+   "ex": "Muchos cuestionan ese estudio.",
+   "exde": "Viele stellen diese Studie infrage.",
+   "emoji": "🤨"
+  },
+  {
+   "id": "es-el-dato",
+   "text": "el dato",
+   "de": "die Angabe, die Information",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los datos",
+   "note": "Meist in der Mehrzahl: «los datos» (die Daten). «los datos personales» = persönliche Daten.",
+   "ex": "Los datos muestran un cambio claro.",
+   "exde": "Die Daten zeigen eine klare Veränderung.",
+   "emoji": "📊"
+  }
+ ],
+ "grammar": "<h2>Verbinder für Gegensatz, Grund und Folge</h2><p>Im Gespräch verbindest du Gedanken mit kleinen Wörtern. Auf B2 brauchst du mehr als «pero» und «porque»:</p><table><tr><th>Funktion</th><th>Verbinder</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Einräumung</td><td><b>a pesar de</b> + Substantiv / Infinitiv<br><b>a pesar de que</b> + Satz</td><td><b>A pesar de</b> la lluvia, salimos. / <b>A pesar de que</b> llueve, salimos.</td><td>Trotz des Regens gingen wir. / Obwohl es regnet, gehen wir.</td></tr><tr><td>Gegensatz</td><td><b>mientras que</b>, <b>en cambio</b>, <b>no obstante</b></td><td>Tú llevas un libro, <b>mientras que</b> yo llevo cien.</td><td>Du trägst ein Buch, während ich hundert trage.</td></tr><tr><td>Grund</td><td><b>puesto que</b>, <b>ya que</b>, <b>dado que</b></td><td>No voy, <b>puesto que</b> estoy cansado.</td><td>Ich gehe nicht, da ich müde bin.</td></tr><tr><td>Folge</td><td><b>por lo tanto</b>, <b>por consiguiente</b>, <b>así que</b></td><td>Viajo mucho; <b>por lo tanto</b>, leo en el celular.</td><td>Ich reise viel; daher lese ich auf dem Handy.</td></tr></table><p><b>Puesto que, ya que, dado que</b> nennen einen <b>bekannten Grund</b> und stehen mit dem <b>Indikativ</b>. «Por lo tanto» und «por consiguiente» stehen am Satzanfang oder nach einem Strichpunkt, meist mit Komma; sie klingen schriftlicher als «por eso» oder «así que». «En cambio» und «no obstante» ähneln «sin embargo» (B1): «Es caro; <b>no obstante</b>, vale la pena.»</p><h2>aunque: Indikativ oder subjuntivo?</h2><p>Nach <b>aunque</b> entscheidet die Art der Information:</p><table><tr><th>Modus</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td><b>Indikativ</b>: Tatsache, du sagst etwas Neues</td><td><b>Aunque llueve</b>, salgo.</td><td>Obwohl es regnet (es regnet wirklich), gehe ich raus.</td></tr><tr><td><b>subjuntivo presente</b>: offen oder egal</td><td><b>Aunque llueva</b>, saldré.</td><td>Auch wenn es regnen sollte, gehe ich raus.</td></tr><tr><td><b>subjuntivo</b>: bekannt, aber unwichtig</td><td><b>Aunque sea</b> caro, lo compro.</td><td>Auch wenn es teuer ist (egal, wie teuer), kaufe ich es.</td></tr><tr><td><b>subjuntivo imperfecto</b> + condicional: ausgedacht</td><td><b>Aunque tuviera</b> tiempo, no iría.</td><td>Auch wenn ich Zeit hätte, würde ich nicht gehen.</td></tr></table><p>Mit dem <b>subjuntivo</b> sagst du: «Das spielt für meine Entscheidung keine Rolle.» Mit dem <b>Indikativ</b> stellst du die Tatsache fest. Dasselbe gilt oft für «a pesar de que»: Bei einer Tatsache steht der Indikativ.</p><h2>Argumentieren: gliedern, behaupten, widersprechen</h2><table><tr><th>Aufgabe</th><th>Wendung</th><th>Deutsch</th></tr><tr><td>gliedern</td><td><b>En primer lugar</b> … <b>en segundo lugar</b> … <b>por último</b> …</td><td>Erstens … zweitens … zuletzt …</td></tr><tr><td>Standpunkt nennen</td><td><b>Desde mi punto de vista</b> … / <b>Mi postura es</b> …</td><td>Aus meiner Sicht … / Mein Standpunkt ist …</td></tr><tr><td>behaupten, zugeben</td><td><b>Afirmo que</b> es cierto. / <b>Admito que</b> me equivoqué.</td><td>Ich behaupte, dass es stimmt. / Ich gebe zu, dass ich mich geirrt habe.</td></tr><tr><td>bestreiten</td><td><b>Niego que</b> sea cierto.</td><td>Ich bestreite, dass es stimmt.</td></tr><tr><td>widerlegen, überzeugen</td><td><b>Rebato</b> tu argumento. / <b>Me convences</b>.</td><td>Ich widerlege dein Argument. / Du überzeugst mich.</td></tr></table><p>Merke den Unterschied: <b>afirmar</b> und <b>admitir</b> + «que» + <b>Indikativ</b> (du stellst fest), aber <b>negar</b> + «que» + <b>subjuntivo</b> («niego que sea»). Fehler: «niego que es».</p>",
+ "tags": {
+  "es-b2-conectores": [
+   "Verbinder (puesto que, por lo tanto …)",
+   "puesto que, ya que, dado que (Grund, Indikativ); por lo tanto, por consiguiente (Folge); mientras que, en cambio (Gegensatz); a pesar de + Substantiv."
+  ],
+  "es-b2-aunque": [
+   "aunque + Indikativ oder subjuntivo",
+   "Tatsache = Indikativ (aunque llueve); offen oder egal = subjuntivo (aunque llueva, aunque sea caro)."
+  ],
+  "es-b2-argumentar": [
+   "Argumentieren",
+   "afirmar/admitir + que + Indikativ; negar que + subjuntivo; en primer lugar, desde mi punto de vista, rebatir, convencer."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-rebatir"
+   ],
+   "q": "Was bedeutet «rebatir un argumento»?",
+   "opts": [
+    "ein Argument widerlegen",
+    "einem Argument zustimmen",
+    "ein Argument beginnen",
+    "ein Argument übersetzen"
+   ],
+   "a": 0,
+   "explain": "«rebatir» heisst widerlegen oder entkräften. Wer ein Argument rebate, zeigt, warum es nicht stimmt."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-argumento",
+    "es-la-postura",
+    "es-afirmar",
+    "es-negar",
+    "es-convencer"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el argumento",
+     "das Argument"
+    ],
+    [
+     "la postura",
+     "der Standpunkt"
+    ],
+    [
+     "afirmar",
+     "behaupten"
+    ],
+    [
+     "negar",
+     "bestreiten"
+    ],
+    [
+     "convencer",
+     "überzeugen"
+    ]
+   ],
+   "explain": "el argumento (das Argument), la postura (der Standpunkt), afirmar (behaupten), negar (bestreiten), convencer (überzeugen)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-debate",
+    "es-la-prueba",
+    "es-el-dato",
+    "es-la-objecion"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el debate",
+   "opts": [
+    "es-el-debate",
+    "es-la-prueba",
+    "es-el-dato",
+    "es-la-objecion"
+   ],
+   "a": 0,
+   "explain": "«el debate» ist die Debatte. «la prueba» ist der Beweis, «el dato» die Angabe, «la objeción» der Einwand."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-conectores",
+   "words": [
+    "es-el-argumento"
+   ],
+   "q": "Ergänze den Verbinder (Grund):",
+   "before": "Quiero un libro en papel,",
+   "after": "el papel no necesita batería.",
+   "de": "Ich möchte ein Papierbuch, denn Papier braucht keinen Akku.",
+   "answers": [
+    "puesto que",
+    "ya que",
+    "dado que"
+   ],
+   "wrongs": {
+    "a pesar de que": "«a pesar de que» heisst «obwohl» und passt nicht: Der Akku ist hier der Grund.",
+    "por lo tanto": "«por lo tanto» (deshalb) nennt eine Folge, keinen Grund.",
+    "aunque": "«aunque» heisst «obwohl». Hier brauchst du einen Grund: «puesto que», «ya que»."
+   },
+   "explain": "«puesto que», «ya que» und «dado que» nennen einen bekannten Grund (wie «da» im Deutschen)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-conectores",
+   "words": [
+    "es-la-postura"
+   ],
+   "q": "Ergänze den Verbinder (Folge):",
+   "before": "Pietro viaja mucho;",
+   "after": ", prefiere leer en el celular.",
+   "de": "Pietro reist viel; daher liest er lieber auf dem Handy.",
+   "answers": [
+    "por lo tanto",
+    "por consiguiente",
+    "por eso",
+    "así que",
+    "por ello"
+   ],
+   "wrongs": {
+    "sin embargo": "«sin embargo» (dennoch) drückt einen Gegensatz aus, keine Folge.",
+    "puesto que": "«puesto que» nennt einen Grund (da), keine Folge.",
+    "a pesar de": "«a pesar de» heisst «trotz». Gemeint ist eine Folge: «por lo tanto»."
+   },
+   "explain": "«por lo tanto» und «por consiguiente» nennen eine Folge (daher, folglich)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-aunque",
+   "words": [
+    "es-convencer"
+   ],
+   "q": "Ergänze den subjuntivo von «ser» (offen oder egal):",
+   "before": "Aunque",
+   "after": "caro, lo voy a comprar.",
+   "de": "Auch wenn es teuer sein sollte, werde ich es kaufen.",
+   "answers": [
+    "sea"
+   ],
+   "wrongs": {
+    "es": "Mit dem Indikativ («aunque es caro») stellst du fest, dass es teuer ist. Hier ist es offen oder egal: «aunque sea caro».",
+    "será": "Nach «aunque» steht nie das futuro. Richtig ist der subjuntivo: «sea».",
+    "fuera": "Das wäre ausgedacht («aunque fuera caro, lo compraría»). Mit «voy a comprar» im Hauptsatz: «sea»."
+   },
+   "explain": "Der Preis spielt für die Entscheidung keine Rolle: «aunque sea caro» (subjuntivo)."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-aunque",
+   "words": [
+    "es-afirmar"
+   ],
+   "q": "Welcher Satz sagt: «Es regnet wirklich, ich gehe trotzdem hinaus»?",
+   "opts": [
+    "Aunque llueve, salgo.",
+    "Aunque llueva, saldré.",
+    "Aunque lloviera, saldría."
+   ],
+   "optsDe": [
+    "Obwohl es regnet, gehe ich hinaus.",
+    "Auch wenn es regnen sollte, werde ich hinausgehen.",
+    "Auch wenn es regnen würde, würde ich hinausgehen."
+   ],
+   "a": 0,
+   "explain": "Mit dem Indikativ («aunque llueve») stellst du eine Tatsache fest. «llueva» heisst: falls es regnen sollte; «lloviera»: ausgedacht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-conectores",
+   "words": [],
+   "q": "Bilde den Satz: «Während du ein Buch trägst, trage ich hundert auf dem Handy.»",
+   "tokens": [
+    "Mientras",
+    "que",
+    "tú",
+    "llevas",
+    "un",
+    "libro,",
+    "yo",
+    "llevo",
+    "cien",
+    "en",
+    "el",
+    "celular.",
+    "lleves"
+   ],
+   "answers": [
+    "Mientras que tú llevas un libro, yo llevo cien en el celular.",
+    "Yo llevo cien en el celular mientras que tú llevas un libro.",
+    "Mientras que tú llevas un libro yo llevo cien en el celular."
+   ],
+   "de": "Während du ein Buch trägst, trage ich hundert auf dem Handy.",
+   "explain": "«mientras que» stellt zwei Dinge gegenüber und steht mit dem Indikativ: «llevas», nicht «lleves»."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-defender",
+    "es-la-postura"
+   ],
+   "q": "Bilde den Satz: «Erstens möchte ich meinen Standpunkt verteidigen.»",
+   "tokens": [
+    "En",
+    "primer",
+    "lugar,",
+    "quiero",
+    "defender",
+    "mi",
+    "postura.",
+    "primero"
+   ],
+   "answers": [
+    "En primer lugar, quiero defender mi postura.",
+    "Quiero defender mi postura en primer lugar."
+   ],
+   "de": "Erstens möchte ich meinen Standpunkt verteidigen.",
+   "explain": "«en primer lugar» = erstens. «primero» ist das Ablenkwort, es passt nicht in diese feste Wendung."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-conectores",
+   "words": [
+    "es-cuestionar",
+    "es-el-dato"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich stelle die Daten infrage, denn viele sind alt.",
+   "answers": [
+    "Cuestiono los datos puesto que muchos son viejos.",
+    "Cuestiono los datos puesto que muchos son antiguos.",
+    "Cuestiono los datos ya que muchos son viejos.",
+    "Cuestiono los datos ya que muchos son antiguos.",
+    "Cuestiono los datos dado que muchos son viejos.",
+    "Cuestiono los datos dado que muchos son antiguos.",
+    "Cuestiono los datos porque muchos son viejos.",
+    "Cuestiono los datos porque muchos son antiguos.",
+    "Cuestiono esos datos puesto que muchos son viejos.",
+    "Cuestiono esos datos puesto que muchos son antiguos.",
+    "Cuestiono esos datos ya que muchos son viejos.",
+    "Cuestiono esos datos ya que muchos son antiguos.",
+    "Cuestiono esos datos dado que muchos son viejos.",
+    "Cuestiono esos datos dado que muchos son antiguos.",
+    "Cuestiono esos datos porque muchos son viejos.",
+    "Cuestiono esos datos porque muchos son antiguos.",
+    "Pongo en duda los datos puesto que muchos son viejos.",
+    "Pongo en duda los datos puesto que muchos son antiguos.",
+    "Pongo en duda los datos ya que muchos son viejos.",
+    "Pongo en duda los datos ya que muchos son antiguos.",
+    "Pongo en duda los datos dado que muchos son viejos.",
+    "Pongo en duda los datos dado que muchos son antiguos.",
+    "Pongo en duda los datos porque muchos son viejos.",
+    "Pongo en duda los datos porque muchos son antiguos.",
+    "Pongo en duda esos datos puesto que muchos son viejos.",
+    "Pongo en duda esos datos puesto que muchos son antiguos.",
+    "Pongo en duda esos datos ya que muchos son viejos.",
+    "Pongo en duda esos datos ya que muchos son antiguos.",
+    "Pongo en duda esos datos dado que muchos son viejos.",
+    "Pongo en duda esos datos dado que muchos son antiguos.",
+    "Pongo en duda esos datos porque muchos son viejos.",
+    "Pongo en duda esos datos porque muchos son antiguos."
+   ],
+   "explain": "«cuestionar» = infrage stellen; «puesto que» nennt den Grund mit Indikativ: «son viejos»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-el-punto-de-vista",
+    "es-la-prueba"
+   ],
+   "q": "Übersetze:",
+   "de": "Aus meiner Sicht hat Lucía recht, da sie gute Belege hat.",
+   "answers": [
+    "Desde mi punto de vista, Lucía tiene razón puesto que tiene buenas pruebas.",
+    "Desde mi punto de vista, Lucía tiene razón puesto que tiene buenos argumentos.",
+    "Desde mi punto de vista, Lucía tiene razón ya que tiene buenas pruebas.",
+    "Desde mi punto de vista, Lucía tiene razón ya que tiene buenos argumentos.",
+    "Desde mi punto de vista, Lucía tiene razón dado que tiene buenas pruebas.",
+    "Desde mi punto de vista, Lucía tiene razón dado que tiene buenos argumentos.",
+    "Desde mi punto de vista, Lucía tiene razón porque tiene buenas pruebas.",
+    "Desde mi punto de vista, Lucía tiene razón porque tiene buenos argumentos.",
+    "Según mi punto de vista, Lucía tiene razón puesto que tiene buenas pruebas.",
+    "Según mi punto de vista, Lucía tiene razón puesto que tiene buenos argumentos.",
+    "Según mi punto de vista, Lucía tiene razón ya que tiene buenas pruebas.",
+    "Según mi punto de vista, Lucía tiene razón ya que tiene buenos argumentos.",
+    "Según mi punto de vista, Lucía tiene razón dado que tiene buenas pruebas.",
+    "Según mi punto de vista, Lucía tiene razón dado que tiene buenos argumentos.",
+    "Según mi punto de vista, Lucía tiene razón porque tiene buenas pruebas.",
+    "Según mi punto de vista, Lucía tiene razón porque tiene buenos argumentos.",
+    "Para mí, Lucía tiene razón puesto que tiene buenas pruebas.",
+    "Para mí, Lucía tiene razón ya que tiene buenas pruebas.",
+    "Para mí, Lucía tiene razón dado que tiene buenas pruebas.",
+    "Para mí, Lucía tiene razón porque tiene buenas pruebas."
+   ],
+   "explain": "«desde mi punto de vista» = aus meiner Sicht; «puesto que» + Indikativ: «tiene»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-admitir"
+   ],
+   "q": "Übersetze:",
+   "de": "Admito que tienes razón en parte, pero no estoy convencido.",
+   "answers": [
+    "Ich gebe zu, dass du teilweise recht hast, aber ich bin nicht überzeugt.",
+    "Ich gebe zu, dass du teilweise recht hast, aber ich bin nicht überzeugt davon.",
+    "Ich gebe zu, dass du zum Teil recht hast, aber ich bin nicht überzeugt.",
+    "Ich gebe zu, dass du zum Teil recht hast, aber ich bin nicht überzeugt davon.",
+    "Ich muss zugeben, dass du teilweise recht hast, aber ich bin nicht überzeugt.",
+    "Ich muss zugeben, dass du teilweise recht hast, aber ich bin nicht überzeugt davon.",
+    "Ich muss zugeben, dass du zum Teil recht hast, aber ich bin nicht überzeugt.",
+    "Ich muss zugeben, dass du zum Teil recht hast, aber ich bin nicht überzeugt davon.",
+    "Ich räume ein, dass du teilweise recht hast, aber ich bin nicht überzeugt.",
+    "Ich räume ein, dass du teilweise recht hast, aber ich bin nicht überzeugt davon.",
+    "Ich räume ein, dass du zum Teil recht hast, aber ich bin nicht überzeugt.",
+    "Ich räume ein, dass du zum Teil recht hast, aber ich bin nicht überzeugt davon."
+   ],
+   "toDe": true,
+   "explain": "«admitir que» + Indikativ: «tienes». «en parte» = teilweise."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-conectores",
+   "words": [
+    "es-la-prueba"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Puesto que no hay pruebas, no estoy convencido.",
+   "opts": [
+    "Puesto que no hay pruebas, no estoy convencido.",
+    "Aunque no hay pruebas, estoy convencido.",
+    "Como hay pruebas, no estoy convencido.",
+    "Puesto que hay pruebas, estoy convencido."
+   ],
+   "optsDe": [
+    "Da es keine Beweise gibt, bin ich nicht überzeugt.",
+    "Obwohl es keine Beweise gibt, bin ich überzeugt.",
+    "Da es Beweise gibt, bin ich nicht überzeugt.",
+    "Da es Beweise gibt, bin ich überzeugt."
+   ],
+   "a": 0,
+   "explain": "«puesto que no hay pruebas» = da es keine Beweise gibt. Der Grund erklärt, warum ich nicht überzeugt bin."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-negar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Niego que sea la mejor solución.",
+   "opts": [
+    "Niego que sea la mejor solución.",
+    "Afirmo que es la mejor solución.",
+    "Dudo que sea la mejor solución.",
+    "Niego que fuera la mejor solución."
+   ],
+   "optsDe": [
+    "Ich bestreite, dass es die beste Lösung ist.",
+    "Ich behaupte, dass es die beste Lösung ist.",
+    "Ich bezweifle, dass es die beste Lösung ist.",
+    "Ich bestritt, dass es die beste Lösung war."
+   ],
+   "a": 0,
+   "explain": "«negar» heisst bestreiten, «afirmar» behaupten und «dudar» bezweifeln. «sea» ist der subjuntivo presente."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-admitir",
+    "es-el-punto-de-vista"
+   ],
+   "q": "Lucía fragt nach deiner Meinung. Was antwortest du?",
+   "context": [
+    {
+     "who": "Lucía",
+     "text": "Para mí, los libros en papel son mejores. ¿Estás de acuerdo?",
+     "de": "Für mich sind Papierbücher besser. Bist du einverstanden?"
+    }
+   ],
+   "opts": [
+    "Admito que tienes razón en parte, pero desde mi punto de vista las dos formas sirven.",
+    "No lo sé, ayer llovió mucho.",
+    "Prefiero el café sin azúcar."
+   ],
+   "optsDe": [
+    "Ich gebe zu, dass du teilweise recht hast, aber aus meiner Sicht taugen beide Formen.",
+    "Ich weiss es nicht, gestern hat es viel geregnet.",
+    "Ich mag Kaffee lieber ohne Zucker."
+   ],
+   "a": 0,
+   "explain": "Lucía fragt nach deiner Meinung. Die passende Antwort gibt zu, wo sie recht hat, und nennt deinen Standpunkt."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-argumentar",
+   "words": [
+    "es-negar"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Niego",
+    "que",
+    "es",
+    "un",
+    "buen",
+    "argumento."
+   ],
+   "a": 2,
+   "fix": "sea",
+   "de": "Ich bestreite, dass es ein gutes Argument ist.",
+   "explain": "Nach «negar que» steht der subjuntivo: «niego que sea». Mit «afirmar» wäre dagegen der Indikativ richtig."
+  }
+ ]
+}

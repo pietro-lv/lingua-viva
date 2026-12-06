@@ -1,0 +1,775 @@
+{
+ "id": "es-b2-06",
+ "lang": "es",
+ "level": "B2",
+ "nr": 6,
+ "title": "Sociedad",
+ "de": "Gesellschaft und Umwelt",
+ "minutes": 14,
+ "can": [
+  "Kann über Gesellschaft, Rechte und Pflichten sowie Umwelt in einer Gemeinschaft allgemein und neutral sprechen.",
+  "Kann das gerundio für Art und Weise, Gleichzeitigkeit und Grund verwenden.",
+  "Kann das participio als Adjektiv und in Zeitangaben («una vez aprobada …») einsetzen.",
+  "Kann Relativsätze mit subjuntivo für Gesuchtes und Nichtvorhandenes bilden."
+ ],
+ "goal": "Du kannst neutral über Gemeinschaft, Rechte, Pflichten und Umwelt sprechen und gerundio, participio und Relativsätze sicher einsetzen.",
+ "intro": "In Pietros Wohnhaus in Bogotá findet eine Nachbarschaftsversammlung statt. Señora Duarte, Señora López und Pietro besprechen einen Gemeinschaftsgarten auf dem leeren Grundstück nebenan.",
+ "dialog": [
+  {
+   "who": "Señora Duarte",
+   "text": "Buenas tardes, vecinos. Gracias por venir a la reunión de la comunidad. Hoy hablamos de la propuesta del huerto.",
+   "de": "Guten Tag, liebe Nachbarn. Danke, dass Sie zur Versammlung der Gemeinschaft gekommen sind. Heute sprechen wir über den Vorschlag mit dem Gemeinschaftsgarten."
+  },
+  {
+   "who": "Señora López",
+   "text": "Buscamos a alguien que sepa de plantas y que tenga tiempo los fines de semana.",
+   "de": "Wir suchen jemanden, der sich mit Pflanzen auskennt und am Wochenende Zeit hat."
+  },
+  {
+   "who": "Pietro",
+   "text": "En el pueblo donde crecí, casi todos tenían un huerto. Aprendí mirando a mi vecino. Me ofrezco como voluntario. ¿Necesitamos algún permiso?",
+   "de": "In dem Dorf, in dem ich aufgewachsen bin, hatten fast alle einen Gemüsegarten. Ich habe gelernt, indem ich meinem Nachbarn zuschaute. Ich melde mich freiwillig. Brauchen wir eine Genehmigung?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Sí. El terreno está abandonado y la ley exige un permiso del municipio. Una vez aprobada la propuesta, podemos empezar.",
+   "de": "Ja. Das Grundstück ist verlassen, und das Gesetz verlangt eine Genehmigung der Gemeinde. Sobald der Vorschlag angenommen ist, können wir anfangen."
+  },
+  {
+   "who": "Señora López",
+   "text": "En una sociedad sana, todos los ciudadanos tenemos derecho a un barrio limpio, pero también el deber de cuidarlo.",
+   "de": "In einer gesunden Gesellschaft haben wir Bürger alle ein Recht auf ein sauberes Viertel, aber auch die Pflicht, uns darum zu kümmern."
+  },
+  {
+   "who": "Pietro",
+   "text": "Podemos usar agua de lluvia. Así reducimos el consumo de agua, cuidando un recurso muy valioso.",
+   "de": "Wir können Regenwasser verwenden. So verringern wir den Wasserverbrauch und schonen dabei eine sehr wertvolle Ressource."
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Buena idea. Y podemos reutilizar las botellas de plástico como macetas. No hay nadie en este edificio que no tenga botellas viejas.",
+   "de": "Gute Idee. Und wir können die Plastikflaschen als Blumentöpfe wiederverwenden. Es gibt niemanden in diesem Haus, der keine alten Flaschen hat."
+  },
+  {
+   "who": "Señora López",
+   "text": "Yo tengo unas macetas rotas; arregladas, todavía sirven.",
+   "de": "Ich habe ein paar kaputte Blumentöpfe; repariert sind sie noch brauchbar."
+  },
+  {
+   "who": "Pietro",
+   "text": "También podríamos instalar una lámpara de energía solar. Es una energía renovable y no cuesta nada cada mes.",
+   "de": "Wir könnten auch eine Solarlampe installieren. Das ist eine erneuerbare Energie und kostet jeden Monat nichts."
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Me parece perfecto. Entonces votamos: ¿quién está a favor?",
+   "de": "Das gefällt mir sehr. Dann stimmen wir ab: Wer ist dafür?"
+  },
+  {
+   "who": "Señora López",
+   "text": "Todos, creo. Entonces anoto la fecha de la primera jornada: el sábado desde las ocho, trabajando todos juntos.",
+   "de": "Alle, glaube ich. Dann notiere ich das Datum des ersten Arbeitstags: Samstag ab acht Uhr, wir arbeiten alle zusammen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Yo llevo las herramientas. Estoy muy contento de formar parte de la comunidad.",
+   "de": "Perfekt. Ich bringe das Werkzeug mit. Ich bin sehr froh, Teil der Gemeinschaft zu sein."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-sociedad",
+   "text": "la sociedad",
+   "de": "die Gesellschaft",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las sociedades",
+   "note": "Das Adjektiv ist «social». Auch «la sociedad» im Sinn einer Firma: «sociedad anónima» (Aktiengesellschaft).",
+   "ex": "En una sociedad sana, todos cuidan el barrio.",
+   "exde": "In einer gesunden Gesellschaft kümmern sich alle um das Viertel.",
+   "emoji": "👥"
+  },
+  {
+   "id": "es-el-derecho",
+   "text": "el derecho",
+   "de": "das Recht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los derechos",
+   "note": "Auch das Studienfach Jura: «estudiar derecho». «tener derecho a» = Anspruch haben auf. Das Gegenstück ist «el deber».",
+   "ex": "Todos tenemos derecho a un ambiente sano.",
+   "exde": "Wir alle haben ein Recht auf eine gesunde Umwelt.",
+   "emoji": "⚖️"
+  },
+  {
+   "id": "es-el-deber",
+   "text": "el deber",
+   "de": "die Pflicht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los deberes",
+   "note": "Das Verb «deber» heisst müssen oder schulden. «los deberes» ist die Mehrzahl und heisst auch Hausaufgaben.",
+   "ex": "Cuidar el barrio es un deber de todos.",
+   "exde": "Sich um das Viertel zu kümmern, ist die Pflicht aller.",
+   "emoji": "📌"
+  },
+  {
+   "id": "es-el-ciudadano",
+   "text": "el ciudadano / la ciudadana",
+   "de": "der Bürger / die Bürgerin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los ciudadanos",
+   "note": "Weibliche Form: «la ciudadana». Kommt von «la ciudad» (Stadt). «la ciudadanía» = die Bürgerschaft.",
+   "ex": "Los ciudadanos pueden proponer ideas.",
+   "exde": "Die Bürger können Ideen vorschlagen.",
+   "emoji": "🏙️"
+  },
+  {
+   "id": "es-la-ley",
+   "text": "la ley",
+   "de": "das Gesetz",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las leyes",
+   "note": "Mehrzahl: «las leyes». «cumplir la ley» = das Gesetz befolgen. «según la ley» = laut Gesetz.",
+   "ex": "La ley protege los parques de la ciudad.",
+   "exde": "Das Gesetz schützt die Parks der Stadt.",
+   "emoji": "📖"
+  },
+  {
+   "id": "es-la-comunidad",
+   "text": "la comunidad",
+   "de": "die Gemeinschaft, die Gemeinde",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las comunidades",
+   "note": "Endung -dad: weiblich. «la comunidad de vecinos» = Hausgemeinschaft. Mehrzahl: «las comunidades».",
+   "ex": "Nuestra comunidad se reúne una vez al mes.",
+   "exde": "Unsere Gemeinschaft trifft sich einmal im Monat.",
+   "emoji": "🏘️"
+  },
+  {
+   "id": "es-el-voluntario",
+   "text": "el voluntario / la voluntaria",
+   "de": "der Freiwillige / die Freiwillige",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los voluntarios",
+   "note": "Weibliche Form: «la voluntaria». «ofrecerse como voluntario» = sich freiwillig melden. «el voluntariado» = Freiwilligenarbeit.",
+   "ex": "Buscamos voluntarios para limpiar el parque.",
+   "exde": "Wir suchen Freiwillige, um den Park zu reinigen.",
+   "emoji": "🙋"
+  },
+  {
+   "id": "es-el-consumo",
+   "text": "el consumo",
+   "de": "der Verbrauch, der Konsum",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Meist ohne Mehrzahl: «el consumo de agua / de energía». Das Verb: «consumir» (verbrauchen).",
+   "ex": "Queremos reducir el consumo de agua.",
+   "exde": "Wir wollen den Wasserverbrauch senken.",
+   "emoji": "🚰"
+  },
+  {
+   "id": "es-el-recurso",
+   "text": "el recurso",
+   "de": "die Ressource, das Mittel",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los recursos",
+   "note": "Meist in der Mehrzahl: «los recursos naturales» (Rohstoffe, Naturgüter), «los recursos económicos» (finanzielle Mittel).",
+   "ex": "El agua es un recurso natural muy valioso.",
+   "exde": "Wasser ist eine sehr wertvolle natürliche Ressource.",
+   "emoji": "🌍"
+  },
+  {
+   "id": "es-la-energia-renovable",
+   "text": "la energía renovable",
+   "de": "die erneuerbare Energie",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las energías renovables",
+   "note": "Meist in der Mehrzahl: «las energías renovables». Beispiele: «la energía solar», «la energía eólica» (Windenergie).",
+   "ex": "La energía solar es una energía renovable.",
+   "exde": "Solarenergie ist eine erneuerbare Energie.",
+   "emoji": "☀️"
+  },
+  {
+   "id": "es-el-huerto",
+   "text": "el huerto",
+   "de": "der Gemüsegarten",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los huertos",
+   "note": "«el huerto urbano» = Stadtgarten, «el huerto comunitario» = Gemeinschaftsgarten. Nicht mit «el jardín» (Ziergarten) verwechseln.",
+   "ex": "Plantamos tomates en el huerto.",
+   "exde": "Wir pflanzen Tomaten im Gemüsegarten.",
+   "emoji": "🥬",
+   "photoHint": "community vegetable garden"
+  },
+  {
+   "id": "es-reducir",
+   "text": "reducir",
+   "de": "verringern, senken",
+   "type": "Verb",
+   "note": "Unregelmässig: reduzco, reduces. Indefinido wie «traducir»: reduje, redujo, redujeron. Partizip: reducido.",
+   "ex": "Queremos reducir la basura.",
+   "exde": "Wir wollen den Müll verringern.",
+   "emoji": "📉"
+  },
+  {
+   "id": "es-reutilizar",
+   "text": "reutilizar",
+   "de": "wiederverwenden",
+   "type": "Verb",
+   "note": "Vor e wird z zu c: «reutilice». Mehr als «reciclar»: Man benutzt es unverändert ein zweites Mal.",
+   "ex": "Podemos reutilizar las botellas como macetas.",
+   "exde": "Wir können die Flaschen als Blumentöpfe wiederverwenden.",
+   "emoji": "♻️"
+  },
+  {
+   "id": "es-la-propuesta",
+   "text": "la propuesta",
+   "de": "der Vorschlag",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las propuestas",
+   "note": "Mehrzahl: «las propuestas». «hacer / aprobar una propuesta». Das Verb: «proponer» (wie «poner»).",
+   "ex": "La propuesta del huerto fue aprobada.",
+   "exde": "Der Vorschlag mit dem Gemeinschaftsgarten wurde angenommen.",
+   "emoji": "📝"
+  }
+ ],
+ "grammar": "<h2>Das gerundio: Art und Weise, Gleichzeitigkeit, Grund</h2><p>Das <b>gerundio</b> bildest du mit <b>-ando</b> (-ar) und <b>-iendo</b> (-er, -ir). Es ist unveränderlich und bezieht sich auf das <b>Subjekt</b> des Satzes. Unregelmässig sind: <b>leer → leyendo, oír → oyendo, ir → yendo</b> (i wird y zwischen Vokalen), <b>dormir → durmiendo, pedir → pidiendo, decir → diciendo, venir → viniendo</b> (Stammwechsel).</p><table><tr><th>Aufgabe</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Art und Weise</td><td>Aprendí <b>mirando</b> a mi vecino.</td><td>Ich lernte, indem ich meinem Nachbarn zusah.</td></tr><tr><td>gleichzeitig</td><td>Hablamos <b>trabajando</b>.</td><td>Wir reden bei der Arbeit.</td></tr><tr><td>Grund</td><td><b>Siendo</b> vecinos, nos ayudamos.</td><td>Da wir Nachbarn sind, helfen wir einander.</td></tr><tr><td>Bedingung</td><td><b>Trabajando</b> juntos, lo lograremos.</td><td>Wenn wir zusammenarbeiten, schaffen wir es.</td></tr><tr><td>mit Pronomen</td><td>Lo hacemos <b>reutilizándolas</b>.</td><td>Wir machen es, indem wir sie wiederverwenden.</td></tr></table><p>Pronomen hängen am gerundio und bekommen einen <b>Akzent</b> (<b>reutilizándolas</b>, <b>dándole</b>) oder stehen davor, wenn ein Hilfsverb da ist («las estamos reutilizando»). <b>Nach Präpositionen steht der Infinitiv</b>, nie das gerundio: «antes de empezar», «sin pensar», «al llegar». Vermeide das «gerundio de posterioridad» («Salió de casa, llegando a las ocho»): Es ist kein gutes Spanisch.</p><h2>Das participio als Adjektiv</h2><p>Das Partizip kann wie ein Adjektiv dienen und richtet sich dann nach Geschlecht und Zahl:</p><table><tr><th>Verwendung</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>nach «estar»: Ergebnis</td><td>Las macetas <b>están rotas</b>. La puerta <b>está cerrada</b>.</td><td>Die Töpfe sind kaputt. Die Tür ist geschlossen.</td></tr><tr><td>nach dem Substantiv</td><td>un terreno <b>abandonado</b>, las personas <b>interesadas</b></td><td>ein verlassenes Grundstück, die interessierten Personen</td></tr><tr><td>vorangestellt, Zeitangabe</td><td><b>Una vez aprobada</b> la propuesta, empezamos. <b>Terminada</b> la reunión, nos fuimos.</td><td>Sobald der Vorschlag angenommen ist, fangen wir an. Als die Versammlung zu Ende war, gingen wir.</td></tr><tr><td>Grund oder Bedingung</td><td><b>Arregladas</b>, todavía sirven.</td><td>Repariert sind sie noch brauchbar.</td></tr></table><p>Wichtig: Das Partizip passt sich immer an («la propuesta aprobada», «los terrenos abandonados»). Unregelmässige Partizipien: <b>roto, hecho, dicho, escrito, puesto, abierto, visto, vuelto</b>.</p><h2>Relativsätze mit subjuntivo</h2><p>Ein Relativsatz steht im <b>Indikativ</b>, wenn die Person oder Sache <b>bekannt und vorhanden</b> ist. Im <b>subjuntivo</b> steht er, wenn sie <b>unbekannt, gesucht oder nicht vorhanden</b> ist:</p><table><tr><th>Indikativ (bekannt, vorhanden)</th><th>subjuntivo (unbekannt, gesucht, nicht vorhanden)</th></tr><tr><td>Conozco a alguien que <b>sabe</b> de plantas.<br><i>Ich kenne jemanden, der sich mit Pflanzen auskennt.</i></td><td>Buscamos a alguien que <b>sepa</b> de plantas.<br><i>Wir suchen jemanden, der sich mit Pflanzen auskennt.</i></td></tr><tr><td>Hay un vecino que <b>tiene</b> herramientas.<br><i>Es gibt einen Nachbarn, der Werkzeug hat.</i></td><td>¿Hay algún vecino que <b>tenga</b> herramientas?<br><i>Gibt es einen Nachbarn, der Werkzeug hat?</i></td></tr><tr><td>Tengo un amigo que <b>puede</b> ayudarnos.<br><i>Ich habe einen Freund, der uns helfen kann.</i></td><td>No hay nadie que <b>pueda</b> ayudarnos.<br><i>Es gibt niemanden, der uns helfen kann.</i></td></tr></table><p>Typische Auslöser für den subjuntivo: <b>buscar, necesitar, querer</b> + unbekannte Person; <b>no hay nadie / nada que</b>; <b>¿hay alguien / algún … que?</b>; <b>cualquiera que</b>. Bei einer bestimmten, bekannten Person (mit «a» oder «el/la») steht dagegen der Indikativ.</p>",
+ "tags": {
+  "es-b2-gerundio": [
+   "gerundio",
+   "Art und Weise, Gleichzeitigkeit, Grund: aprendí mirando. Unregelmässig: leyendo, oyendo, durmiendo, pidiendo. Nach Präposition Infinitiv."
+  ],
+  "es-b2-participio-adj": [
+   "participio als Adjektiv",
+   "Richtet sich nach Geschlecht und Zahl: las macetas rotas; una vez aprobada la propuesta."
+  ],
+  "es-b2-relativo-subj": [
+   "Relativsatz mit subjuntivo",
+   "Unbekannt, gesucht oder nicht vorhanden = subjuntivo: busco a alguien que sepa; no hay nadie que tenga."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-huerto"
+   ],
+   "q": "Was ist «el huerto»?",
+   "opts": [
+    "der Gemüsegarten",
+    "der Ziergarten",
+    "der Wald",
+    "das Dach"
+   ],
+   "a": 0,
+   "explain": "«el huerto» ist ein Gemüse- oder Nutzgarten. «el jardín» ist der Ziergarten."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-sociedad",
+    "es-el-derecho",
+    "es-el-deber",
+    "es-la-ley",
+    "es-la-propuesta"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la sociedad",
+     "die Gesellschaft"
+    ],
+    [
+     "el derecho",
+     "das Recht"
+    ],
+    [
+     "el deber",
+     "die Pflicht"
+    ],
+    [
+     "la ley",
+     "das Gesetz"
+    ],
+    [
+     "la propuesta",
+     "der Vorschlag"
+    ]
+   ],
+   "explain": "la sociedad (die Gesellschaft), el derecho (das Recht), el deber (die Pflicht), la ley (das Gesetz), la propuesta (der Vorschlag)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-huerto",
+    "es-la-energia-renovable",
+    "es-el-consumo",
+    "es-el-voluntario"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el huerto",
+   "opts": [
+    "es-el-huerto",
+    "es-la-energia-renovable",
+    "es-el-consumo",
+    "es-el-voluntario"
+   ],
+   "a": 0,
+   "explain": "«el huerto» ist der Gemüsegarten. «la energía renovable» ist erneuerbare Energie (Sonne), «el consumo» der Verbrauch, «el voluntario» der Freiwillige."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-gerundio",
+   "words": [
+    "es-el-huerto"
+   ],
+   "q": "Ergänze das gerundio von «leer»:",
+   "before": "Pietro aprendió",
+   "after": "libros sobre huertos.",
+   "de": "Pietro hat gelernt, indem er Bücher über Gemüsegärten las.",
+   "answers": [
+    "leyendo"
+   ],
+   "wrongs": {
+    "leiendo": "Zwischen zwei Vokalen wird das «i» zu «y»: «leyendo».",
+    "leendo": "Die Endung heisst -iendo, hier mit y: «leyendo».",
+    "leer": "Für die Art und Weise brauchst du das gerundio: «leyendo»."
+   },
+   "explain": "leer → leyendo: Zwischen zwei Vokalen wird das -i- zu -y-."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-gerundio",
+   "words": [
+    "es-reutilizar"
+   ],
+   "q": "Ergänze das gerundio von «reutilizar»:",
+   "before": "Ahorramos dinero",
+   "after": "las botellas.",
+   "de": "Wir sparen Geld, indem wir die Flaschen wiederverwenden.",
+   "answers": [
+    "reutilizando"
+   ],
+   "wrongs": {
+    "reutilizar": "Für die Art und Weise («indem wir …») nimmst du das gerundio: «reutilizando».",
+    "reutilizamos": "Das ist eine konjugierte Form. Nach «dinero» brauchst du das gerundio: «reutilizando».",
+    "reutilizado": "Das ist das Partizip. Hier passt das gerundio: «reutilizando»."
+   },
+   "explain": "Regelmässig: reutilizar → reutilizando (-ar wird -ando)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-relativo-subj",
+   "words": [],
+   "q": "Ergänze den subjuntivo von «tener»:",
+   "before": "No hay nadie en este edificio que no",
+   "after": "botellas viejas.",
+   "de": "Es gibt niemanden in diesem Haus, der keine alten Flaschen hat.",
+   "answers": [
+    "tenga"
+   ],
+   "wrongs": {
+    "tiene": "Nach «no hay nadie que» steht der subjuntivo, nicht der Indikativ: «tenga».",
+    "tendrá": "Das futuro passt nicht. Im Relativsatz nach «no hay nadie que» steht «tenga».",
+    "tuviera": "Das wäre der subjuntivo imperfecto. Im Präsens gilt: «tenga»."
+   },
+   "explain": "Nach «no hay nadie que» steht der subjuntivo: tiene → «tenga»."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-participio-adj",
+   "words": [],
+   "q": "Welche Form ist richtig? «Las macetas están ___.»",
+   "opts": [
+    "rotas",
+    "rotos",
+    "rota",
+    "rompidas"
+   ],
+   "optsDe": [
+    "kaputt (weiblich, Mehrzahl)",
+    "kaputt (männlich, Mehrzahl)",
+    "kaputt (weiblich, Einzahl)",
+    "(gibt es nicht)"
+   ],
+   "a": 0,
+   "explain": "Das Partizip als Adjektiv richtet sich nach dem Substantiv: «las macetas» (weiblich, Mehrzahl) → «rotas». «romper» hat das unregelmässige Partizip «roto»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-participio-adj",
+   "words": [
+    "es-la-propuesta"
+   ],
+   "q": "Bilde den Satz: «Sobald der Vorschlag angenommen ist, können wir anfangen.»",
+   "tokens": [
+    "Una",
+    "vez",
+    "aprobada",
+    "la",
+    "propuesta,",
+    "podemos",
+    "empezar.",
+    "aprobado"
+   ],
+   "answers": [
+    "Una vez aprobada la propuesta, podemos empezar.",
+    "Podemos empezar una vez aprobada la propuesta."
+   ],
+   "de": "Sobald der Vorschlag angenommen ist, können wir anfangen.",
+   "explain": "«propuesta» ist weiblich: «aprobada». «aprobado» wäre männlich und passt nicht."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-gerundio",
+   "words": [
+    "es-reducir",
+    "es-el-consumo",
+    "es-el-recurso"
+   ],
+   "q": "Bilde den Satz: «Wir verringern den Wasserverbrauch und schonen dabei eine wertvolle Ressource.»",
+   "tokens": [
+    "Reducimos",
+    "el",
+    "consumo",
+    "de",
+    "agua",
+    "cuidando",
+    "un",
+    "recurso",
+    "valioso.",
+    "cuidar"
+   ],
+   "answers": [
+    "Reducimos el consumo de agua cuidando un recurso valioso.",
+    "Cuidando un recurso valioso, reducimos el consumo de agua."
+   ],
+   "de": "Wir verringern den Wasserverbrauch und schonen dabei eine wertvolle Ressource.",
+   "explain": "«cuidando» ist das gerundio und zeigt, wie man es macht oder was gleichzeitig geschieht."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-relativo-subj",
+   "words": [
+    "es-el-voluntario"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir suchen einen Freiwilligen, der am Wochenende Zeit hat.",
+   "answers": [
+    "Buscamos a un voluntario que tenga tiempo los fines de semana.",
+    "Buscamos a un voluntario que tenga tiempo el fin de semana.",
+    "Buscamos a un voluntario que tenga tiempo durante el fin de semana.",
+    "Buscamos un voluntario que tenga tiempo los fines de semana.",
+    "Buscamos un voluntario que tenga tiempo el fin de semana.",
+    "Buscamos un voluntario que tenga tiempo durante el fin de semana.",
+    "Estamos buscando a un voluntario que tenga tiempo los fines de semana.",
+    "Estamos buscando a un voluntario que tenga tiempo el fin de semana.",
+    "Estamos buscando a un voluntario que tenga tiempo durante el fin de semana.",
+    "Estamos buscando un voluntario que tenga tiempo los fines de semana.",
+    "Estamos buscando un voluntario que tenga tiempo el fin de semana.",
+    "Estamos buscando un voluntario que tenga tiempo durante el fin de semana."
+   ],
+   "wrongs": {
+    "buscamos un voluntario que tiene tiempo los fines de semana": "Der Freiwillige ist noch unbekannt: Im Relativsatz steht der subjuntivo («tenga»)."
+   },
+   "explain": "Der Freiwillige ist noch unbekannt: Im Relativsatz steht der subjuntivo («tenga»)."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-gerundio",
+   "words": [
+    "es-reducir"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir können den Wasserverbrauch senken, indem wir Regenwasser verwenden.",
+   "answers": [
+    "Podemos reducir el consumo de agua usando agua de lluvia.",
+    "Podemos reducir el consumo de agua usando el agua de lluvia.",
+    "Podemos reducir el consumo de agua utilizando agua de lluvia.",
+    "Podemos reducir el consumo de agua utilizando el agua de lluvia.",
+    "Usando agua de lluvia, podemos reducir el consumo de agua.",
+    "Usando el agua de lluvia, podemos reducir el consumo de agua.",
+    "Utilizando agua de lluvia, podemos reducir el consumo de agua.",
+    "Utilizando el agua de lluvia, podemos reducir el consumo de agua."
+   ],
+   "explain": "«usando» (gerundio) sagt, wie man den Verbrauch senkt: indem man Regenwasser verwendet."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-participio-adj",
+   "words": [
+    "es-el-ciudadano",
+    "es-la-comunidad",
+    "es-el-derecho",
+    "es-el-deber"
+   ],
+   "q": "Übersetze:",
+   "de": "Los ciudadanos de nuestra comunidad tienen derecho a un barrio limpio, pero también el deber de cuidarlo.",
+   "answers": [
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unserer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Gemeinde haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben das Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben ein Recht auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Viertel, aber auch die Pflicht, es zu schützen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, sich darum zu kümmern.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, darauf aufzupassen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu pflegen.",
+    "Die Bürger unsrer Nachbarschaft haben Anspruch auf ein sauberes Quartier, aber auch die Pflicht, es zu schützen."
+   ],
+   "toDe": true,
+   "explain": "«tener derecho a» = ein Recht haben auf; «el deber de» + Infinitiv = die Pflicht zu."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-relativo-subj",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Busco a alguien que sepa de plantas.",
+   "opts": [
+    "Busco a alguien que sepa de plantas.",
+    "Conozco a alguien que sabe de plantas.",
+    "Busco a la persona que sabe de plantas.",
+    "No busco a nadie que sepa de plantas."
+   ],
+   "optsDe": [
+    "Ich suche jemanden, der sich mit Pflanzen auskennt.",
+    "Ich kenne jemanden, der sich mit Pflanzen auskennt.",
+    "Ich suche die Person, die sich mit Pflanzen auskennt.",
+    "Ich suche niemanden, der sich mit Pflanzen auskennt."
+   ],
+   "a": 0,
+   "explain": "«alguien que sepa»: eine noch unbekannte Person, deshalb subjuntivo. «conozco a alguien que sabe» nennt eine bekannte Person."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-participio-adj",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Una vez terminada la reunión, empezamos a trabajar.",
+   "opts": [
+    "Una vez terminada la reunión, empezamos a trabajar.",
+    "Antes de terminar la reunión, empezamos a trabajar.",
+    "Después de la reunión, terminamos de trabajar.",
+    "Cuando empezó la reunión, terminamos de trabajar."
+   ],
+   "optsDe": [
+    "Sobald die Versammlung beendet ist, fangen wir an zu arbeiten.",
+    "Bevor die Versammlung zu Ende ist, fangen wir an zu arbeiten.",
+    "Nach der Versammlung hören wir auf zu arbeiten.",
+    "Als die Versammlung begann, hörten wir auf zu arbeiten."
+   ],
+   "a": 0,
+   "explain": "«una vez terminada» = sobald (sie) beendet ist. «terminada» richtet sich nach «la reunión»."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-relativo-subj",
+   "words": [
+    "es-el-voluntario",
+    "es-el-huerto"
+   ],
+   "q": "Señora Duarte sucht Helfer für den Gemeinschaftsgarten. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora Duarte",
+     "text": "¿Quién puede ayudarnos los sábados por la mañana?",
+     "de": "Wer kann uns samstagmorgens helfen?"
+    }
+   ],
+   "opts": [
+    "Me ofrezco como voluntario. Sé algo de huertos.",
+    "Los sábados llueve mucho en Zúrich.",
+    "Me gusta el consumo de agua."
+   ],
+   "optsDe": [
+    "Ich melde mich freiwillig. Ich verstehe etwas von Gemüsegärten.",
+    "Samstags regnet es viel in Zürich.",
+    "Ich mag den Wasserverbrauch."
+   ],
+   "a": 0,
+   "explain": "Señora Duarte fragt nach Hilfe. Du bietest dich an («me ofrezco como voluntario»)."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-relativo-subj",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Buscamos",
+    "a",
+    "alguien",
+    "que",
+    "sabe",
+    "de",
+    "plantas."
+   ],
+   "a": 4,
+   "fix": "sepa",
+   "de": "Wir suchen jemanden, der sich mit Pflanzen auskennt.",
+   "explain": "Die gesuchte Person ist noch unbekannt: Im Relativsatz steht der subjuntivo «sepa»."
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "id": "en-b2-05",
+ "lang": "en",
+ "level": "B2",
+ "nr": 5,
+ "title": "The press",
+ "de": "Medien, Berichte und Kritik",
+ "minutes": 15,
+ "can": [
+  "Kann mit Zeitverschiebung wiedergeben, was jemand gesagt oder gefragt hat.",
+  "Kann Verben wie «admit», «deny», «suggest», «promise» und «warn» mit dem richtigen Muster verwenden.",
+  "Kann Zeitungsberichte und Medienmeldungen verstehen und bewerten, ob eine Quelle zuverlässig ist.",
+  "Kann einen kurzen Bericht über ein Ereignis mit Aussagen von Beteiligten zusammenfassen."
+ ],
+ "goal": "Du kannst wiedergeben, was andere gesagt haben, und Berichte in den Medien kritisch einordnen.",
+ "intro": "Eine Zeitung in Chicago meldet, dass das Museum am See ein Jahr schliesst. Emma, Megan und Pietro suchen die Erklärung des Museums und stellen fest, was wirklich gesagt wurde.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, have you seen the newspaper? It says that the lakefront museum will close for a year!",
+   "de": "Pietro, hast du die Zeitung gesehen? Es steht drin, dass das Museum am See für ein Jahr schliesst!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Really? I was there on Sunday, and nobody told me anything. Who wrote the article?",
+   "de": "Wirklich? Ich war am Sonntag dort, und niemand hat mir etwas gesagt. Wer hat den Artikel geschrieben?"
+  },
+  {
+   "who": "Emma",
+   "text": "A reporter I don't know. She wrote that the director had announced the closing at a press conference.",
+   "de": "Eine Reporterin, die ich nicht kenne. Sie schrieb, dass die Direktorin die Schliessung bei einer Pressekonferenz bekannt gegeben habe."
+  },
+  {
+   "who": "Megan",
+   "text": "I read the coverage, too, and I saw a short broadcast on TV. But I'm not sure the newspaper is reliable. Last week it said that the museum was planning a new café.",
+   "de": "Ich habe die Berichterstattung auch gelesen und im Fernsehen eine kurze Sendung gesehen. Aber ich bin nicht sicher, ob die Zeitung zuverlässig ist. Letzte Woche stand drin, dass das Museum ein neues Café plane."
+  },
+  {
+   "who": "Pietro",
+   "text": "Maybe it's only a rumor. Let's look for the museum's own statement.",
+   "de": "Vielleicht ist es nur ein Gerücht. Suchen wir die eigene Erklärung des Museums."
+  },
+  {
+   "who": "Emma",
+   "text": "I just found it! The director said that the museum was not closing. She said they were only painting one hall, and it would be closed for two weeks.",
+   "de": "Ich habe sie gerade gefunden! Die Direktorin sagte, das Museum schliesse nicht. Sie sagte, man streiche nur einen Saal, und der werde zwei Wochen geschlossen sein."
+  },
+  {
+   "who": "Megan",
+   "text": "So the newspaper misled its readers! They should print a correction.",
+   "de": "Die Zeitung hat also ihre Leser in die Irre geführt! Sie sollten eine Berichtigung drucken."
+  },
+  {
+   "who": "Emma",
+   "text": "The editor has already admitted that they had misunderstood the director.",
+   "de": "Der Redakteur hat schon zugegeben, dass sie die Direktorin missverstanden hatten."
+  },
+  {
+   "who": "Megan",
+   "text": "At least he promised to publish a correction tomorrow. He also said he would inform every reader who wrote to the paper.",
+   "de": "Immerhin hat er versprochen, morgen eine Berichtigung zu veröffentlichen. Er sagte auch, er werde jeden Leser informieren, der an die Zeitung geschrieben hat."
+  },
+  {
+   "who": "Pietro",
+   "text": "The director suggested visiting the museum on Saturday to see the new hall.",
+   "de": "Die Direktorin hat vorgeschlagen, das Museum am Samstag zu besuchen und den neuen Saal anzusehen."
+  },
+  {
+   "who": "Emma",
+   "text": "And she denied that the museum had money problems. The first article had claimed that!",
+   "de": "Und sie bestritt, dass das Museum Geldprobleme hat. Das hatte der erste Artikel behauptet!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Then let's go on Saturday! And remember: always check the source before you quote anything.",
+   "de": "Dann gehen wir am Samstag! Und denk daran: Prüfe immer die Quelle, bevor du etwas zitierst."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-inform",
+   "text": "inform",
+   "de": "informieren, mitteilen",
+   "type": "Verb",
+   "note": "Aussprache: ‹in-FORM›. Man sagt «inform someone about/of something» oder «inform someone that …»: She informed us that the museum was open. Das Nomen ist «information» (nicht zählbar, kein «informations»).",
+   "ex": "The director will inform the press tomorrow.",
+   "exde": "Die Direktorin wird die Presse morgen informieren.",
+   "emoji": "ℹ️"
+  },
+  {
+   "id": "en-press",
+   "text": "the press",
+   "de": "die Presse",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pres›. Sammelwort für Zeitungen, Journalisten und Medien: the local press (die Lokalpresse), a press conference (eine Pressekonferenz). Meist mit «the», oft Einzahl: The press was there.",
+   "ex": "The press was waiting outside the museum.",
+   "exde": "Die Presse wartete vor dem Museum.",
+   "emoji": "📰"
+  },
+  {
+   "id": "en-editor",
+   "text": "editor",
+   "de": "der Redakteur, die Redakteurin; Herausgeber",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹E-di-ter›. Wer Texte in einer Zeitung auswählt und prüft. Auch Filmschnitt oder Textprogramm. Achtung: «editor-in-chief» ist der Chefredakteur. Der Verleger heisst «publisher».",
+   "ex": "The editor read the article before it was printed.",
+   "exde": "Der Redakteur las den Artikel, bevor er gedruckt wurde.",
+   "emoji": "🖊️"
+  },
+  {
+   "id": "en-reporter",
+   "text": "reporter",
+   "de": "der Reporter, die Reporterin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ri-POR-ter›. Wer für Zeitung, Radio oder Fernsehen berichtet. Ein «journalist» ist der allgemeine Beruf, ein «reporter» geht hinaus und berichtet. Auch das Verb «report» (berichten).",
+   "ex": "A reporter asked the director three questions.",
+   "exde": "Eine Reporterin stellte der Direktorin drei Fragen.",
+   "emoji": "🎤"
+  },
+  {
+   "id": "en-rumor",
+   "text": "rumor",
+   "de": "das Gerücht",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹RUU-mer›. Britisch schreibt man «rumour». Man sagt «there is a rumor that …» oder «spread a rumor». Ein Gerücht ist nicht bestätigt. «Rumor has it that …» heisst Man munkelt, dass …",
+   "ex": "There is a rumor that the museum will close.",
+   "exde": "Es gibt ein Gerücht, dass das Museum schliesst.",
+   "emoji": "🗨️"
+  },
+  {
+   "id": "en-reliable",
+   "text": "reliable",
+   "de": "zuverlässig, glaubwürdig",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ri-LAI-e-bel›. Für Menschen, Quellen oder Geräte: a reliable source (eine glaubwürdige Quelle), a reliable car. Das Gegenteil ist «unreliable». Das Nomen ist «reliability» (die Zuverlässigkeit).",
+   "ex": "The newspaper is not always reliable.",
+   "exde": "Die Zeitung ist nicht immer zuverlässig.",
+   "emoji": "🛡️"
+  },
+  {
+   "id": "en-statement",
+   "text": "statement",
+   "de": "die Erklärung, die Aussage",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹STEIT-ment›. Eine offizielle Aussage: issue a statement (eine Erklärung abgeben), a press statement. Auch Kontoauszug (bank statement). Nicht dasselbe wie «explanation».",
+   "ex": "The museum published a statement on its website.",
+   "exde": "Das Museum veröffentlichte eine Erklärung auf seiner Website.",
+   "emoji": "📄"
+  },
+  {
+   "id": "en-coverage",
+   "text": "coverage",
+   "de": "die Berichterstattung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KA-wer-idsch›. Nicht zählbar: press coverage, news coverage. Wie viel und wie berichtet wird: There was a lot of coverage. Auch Versicherungsschutz oder Netzabdeckung.",
+   "ex": "The coverage of the story was not fair.",
+   "exde": "Die Berichterstattung über die Geschichte war nicht fair.",
+   "emoji": "📺"
+  },
+  {
+   "id": "en-broadcast",
+   "text": "broadcast",
+   "de": "die Sendung; senden",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BROD-käst›. Eine Sendung im Radio oder Fernsehen: the evening broadcast. Das Verb hat dieselbe Form (broadcast, broadcast, broadcast): The station broadcast the news.",
+   "ex": "I saw a short broadcast on TV about it.",
+   "exde": "Ich habe im Fernsehen eine kurze Sendung darüber gesehen.",
+   "emoji": "📡"
+  },
+  {
+   "id": "en-quote",
+   "text": "quote",
+   "de": "zitieren; das Zitat",
+   "type": "Verb",
+   "note": "Aussprache: ‹kwout›. Wörtlich wiedergeben: quote someone (jemanden zitieren). «quotes» (Anführungszeichen) und «in quotes» (in Anführungszeichen). Auch ein Preisangebot (a quote).",
+   "ex": "The article quotes the director correctly.",
+   "exde": "Der Artikel zitiert die Direktorin richtig.",
+   "emoji": "💬"
+  },
+  {
+   "id": "en-mislead",
+   "text": "mislead",
+   "de": "irreführen, täuschen",
+   "type": "Verb",
+   "note": "Aussprache: ‹mis-LIID›. Formen: mislead, misled, misled. Man sagt «mislead someone» und «be misled». Das Adjektiv ist «misleading» (irreführend): a misleading headline.",
+   "ex": "The headline misled many readers.",
+   "exde": "Die Schlagzeile hat viele Leser in die Irre geführt.",
+   "emoji": "🙃"
+  },
+  {
+   "id": "en-correction",
+   "text": "correction",
+   "de": "die Berichtigung, die Korrektur",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ke-REK-schen›. Zeitungen drucken eine «correction», wenn sie einen Fehler gemacht haben. Das Verb ist «correct» (berichtigen). Auch im Unterricht: Fehler korrigieren.",
+   "ex": "The newspaper printed a correction the next day.",
+   "exde": "Die Zeitung druckte am nächsten Tag eine Berichtigung.",
+   "emoji": "✏️"
+  },
+  {
+   "id": "en-announce",
+   "text": "announce",
+   "de": "bekannt geben, ankündigen",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-NAUNSS›. Man sagt «announce that …» oder «announce + Nomen»: announce the winner. Das Nomen ist «announcement» (die Bekanntgabe, die Durchsage).",
+   "ex": "The director announced the plan at a press conference.",
+   "exde": "Die Direktorin gab den Plan bei einer Pressekonferenz bekannt.",
+   "emoji": "📢"
+  }
+ ],
+ "grammar": "<h2>Indirekte Rede: die Zeitverschiebung</h2>\n<p>Wenn du wiedergibst, was jemand <b>gesagt hat</b>, rutscht die Zeitform meist <b>eine Stufe zurück</b> (backshift). Das ist wichtig bei Berichten: «Die Direktorin sagte: ‹Das Museum schliesst nicht.›» wird zu «Die Direktorin sagte, das Museum schliesse nicht.»</p>\n<table><tr><th>Direkte Rede</th><th>Indirekte Rede</th><th>Beispiel</th></tr>\n<tr><td>present simple</td><td>past simple</td><td>«The museum <b>is</b> open.» → She said the museum <b>was</b> open.</td></tr>\n<tr><td>present continuous</td><td>past continuous</td><td>«We <b>are painting</b>.» → She said they <b>were painting</b>.</td></tr>\n<tr><td>past simple / present perfect</td><td>past perfect</td><td>«I <b>read</b> it.» → She said she <b>had read</b> it.</td></tr>\n<tr><td>will / can / may</td><td>would / could / might</td><td>«It <b>will</b> close.» → She said it <b>would</b> close.</td></tr>\n<tr><td>must</td><td>had to</td><td>«We <b>must</b> wait.» → She said they <b>had to</b> wait.</td></tr></table>\n<p>Auch Wörter für Zeit und Ort verschieben sich: <b>today</b> → that day, <b>yesterday</b> → the day before, <b>tomorrow</b> → the next day, <b>now</b> → then, <b>here</b> → there, <b>this</b> → that. Mit <b>said</b> kannst du «that» weglassen: «She said (that) …». Mit <b>told</b> brauchst du eine Person: «She <b>told us</b> that …», nie «She said us».</p>\n<p>Keine Verschiebung ist nötig, wenn der Satz noch gilt («She said the museum <b>opens</b> at nine») oder wenn das Einleitungsverb im Präsens steht («She says that …»).</p>\n<h2>Fragen und Aufforderungen</h2>\n<p>Bei Fragen in der indirekten Rede fällt das <b>do</b> weg, und die Wortstellung ist wie in einer Aussage. Ja/Nein-Fragen bekommen <b>if</b> oder <b>whether</b>.</p>\n<table><tr><th>Direkt</th><th>Indirekt</th></tr>\n<tr><td>«Is the museum closed?»</td><td>He asked <b>if</b> the museum <b>was</b> closed.</td></tr>\n<tr><td>«Where do you work?»</td><td>He asked <b>where I worked</b>. (nicht «where did I work»)</td></tr>\n<tr><td>«Close the door.»</td><td>He told me <b>to close</b> the door.</td></tr>\n<tr><td>«Don't be late.»</td><td>He told me <b>not to be</b> late.</td></tr></table>\n<h2>Reporting verbs: admit, deny, suggest und andere</h2>\n<p>Statt «said» gibt es viele genauere Verben. Sie verlangen verschiedene Muster:</p>\n<table><tr><th>Muster</th><th>Verben</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>+ <b>that</b>-Satz</td><td>admit, deny, claim, announce, explain, suggest</td><td>He <b>admitted that</b> he had made a mistake.</td><td>Er gab zu, dass er einen Fehler gemacht hatte.</td></tr>\n<tr><td>+ <b>-ing</b></td><td>admit, deny, suggest, recommend</td><td>She <b>suggested visiting</b> the museum.</td><td>Sie schlug vor, das Museum zu besuchen.</td></tr>\n<tr><td>+ <b>to</b> + Grundform</td><td>promise, refuse, offer, agree</td><td>He <b>promised to publish</b> a correction.</td><td>Er versprach, eine Berichtigung zu veröffentlichen.</td></tr>\n<tr><td>+ Person + <b>to</b></td><td>tell, ask, warn, advise, remind</td><td>She <b>warned us not to</b> believe the rumor.</td><td>Sie warnte uns, dem Gerücht nicht zu glauben.</td></tr></table>\n<p>Typischer Fehler: «She suggested <b>to visit</b>» (falsch). Nach <b>suggest</b>, <b>admit</b> und <b>deny</b> steht <b>-ing</b> oder ein <b>that</b>-Satz, nie «to». Mit <b>deny</b> oder <b>admit</b> in der Vergangenheit kannst du auch <b>having + Partizip</b> sagen: «He denied <b>having made</b> a mistake».</p>",
+ "tags": {
+  "en-b2-backshift": [
+   "Indirekte Rede: Zeitverschiebung",
+   "Eine Stufe zurück: is → was, will → would, past → past perfect. today → that day, yesterday → the day before, tomorrow → the next day. told + Person, said ohne Person."
+  ],
+  "en-b2-reported-questions": [
+   "Fragen und Befehle indirekt",
+   "Ja/Nein-Frage: asked if/whether. Wortstellung wie Aussage, kein do. Befehle: told/asked + Person + (not) to + Grundform."
+  ],
+  "en-b2-reporting-verbs": [
+   "admit, deny, suggest, promise",
+   "admit, deny, suggest + -ing oder that-Satz (nie to). promise, refuse, offer + to. warn, advise, remind + Person + to."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-announce"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "announce",
+   "opts": [
+    "en-quote",
+    "en-press",
+    "en-statement",
+    "en-announce"
+   ],
+   "a": 3,
+   "explain": "«announce» heisst bekannt geben, gesprochen ‹e-NAUNSS›. «statement» ist die Erklärung, «quote» das Zitat, «press» die Presse."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-backshift",
+   "words": [],
+   "q": "Megan sagt: «I read the article yesterday.» Wie gibst du das später in der indirekten Rede wieder?",
+   "opts": [
+    "Megan said that she read the article yesterday.",
+    "Megan said that she has read the article the day before.",
+    "Megan said that she had read the article the day before."
+   ],
+   "a": 2,
+   "explain": "Beim Wiedergeben rutscht das past simple zum past perfect (had read), und «yesterday» wird zu «the day before».",
+   "optsDe": [
+    "Megan sagte, sie habe den Artikel am Tag zuvor gelesen.",
+    "Megan sagte, sie habe den Artikel am Tag zuvor gelesen.",
+    "Megan sagte, sie habe den Artikel am Tag zuvor gelesen."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-reporter",
+    "en-rumor",
+    "en-reliable",
+    "en-statement",
+    "en-correction",
+    "en-mislead"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "reporter",
+     "der Reporter, die Reporterin"
+    ],
+    [
+     "rumor",
+     "das Gerücht"
+    ],
+    [
+     "reliable",
+     "zuverlässig"
+    ],
+    [
+     "statement",
+     "die Erklärung"
+    ],
+    [
+     "correction",
+     "die Berichtigung"
+    ],
+    [
+     "mislead",
+     "irreführen"
+    ]
+   ],
+   "explain": "reporter = Reporter, rumor = Gerücht, reliable = zuverlässig, statement = Erklärung, correction = Berichtigung, mislead = irreführen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-backshift",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "She said that the museum",
+   "after": "closing.",
+   "de": "Sie sagte, das Museum schliesse nicht.",
+   "answers": [
+    "wasn't",
+    "was not"
+   ],
+   "wrongs": {
+    "isn't": "Nach «said» (Vergangenheit) rutscht das Präsens zurück: wasn't closing.",
+    "won't be": "Das present continuous rutscht zum past continuous: wasn't closing.",
+    "didn't": "Hier braucht es das past continuous: wasn't closing."
+   },
+   "explain": "«is not closing» wird in der indirekten Rede zu «was not closing»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-backshift",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "The director said that the hall",
+   "after": "be closed for two weeks.",
+   "de": "Die Direktorin sagte, der Saal werde zwei Wochen geschlossen sein.",
+   "answers": [
+    "would"
+   ],
+   "wrongs": {
+    "will": "Nach «said» rutscht «will» zu «would».",
+    "can": "«can» passt nicht. Aus «will» wird in der indirekten Rede «would».",
+    "should": "«should» heisst sollte. Aus «will» wird «would»."
+   },
+   "explain": "«will» wird in der indirekten Rede zu «would»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-reporting-verbs",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "She suggested",
+   "after": "the museum on Saturday.",
+   "de": "Sie schlug vor, das Museum am Samstag zu besuchen.",
+   "answers": [
+    "visiting",
+    "going to"
+   ],
+   "wrongs": {
+    "to visit": "Nach «suggest» steht -ing, nie «to»: suggested visiting.",
+    "visit": "Nach «suggest» steht -ing: visiting.",
+    "that visiting": "Nach «suggest that» folgt ein ganzer Satz. Hier: suggested visiting."
+   },
+   "explain": "suggest + -ing (oder that-Satz), nie suggest + to."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-reported-questions",
+   "words": [],
+   "q": "Bilde den Satz: «Er fragte, ob das Museum geschlossen war.»",
+   "tokens": [
+    "He",
+    "asked",
+    "if",
+    "whether",
+    "the",
+    "museum",
+    "was",
+    "closed."
+   ],
+   "answers": [
+    "He asked if the museum was closed.",
+    "He asked whether the museum was closed."
+   ],
+   "de": "Er fragte, ob das Museum geschlossen war.",
+   "explain": "Ja/Nein-Fragen werden mit «if» oder «whether» angeschlossen, die Wortstellung ist wie in einer Aussage (the museum was)."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-reporting-verbs",
+   "words": [
+    "en-editor",
+    "en-correction"
+   ],
+   "q": "Bilde den Satz: «Der Redakteur versprach, eine Berichtigung zu veröffentlichen.»",
+   "tokens": [
+    "The",
+    "editor",
+    "promised",
+    "to",
+    "publish",
+    "a",
+    "correction.",
+    "publishing"
+   ],
+   "answers": [
+    "The editor promised to publish a correction."
+   ],
+   "de": "Der Redakteur versprach, eine Berichtigung zu veröffentlichen.",
+   "explain": "«promise» wird mit «to» + Grundform gebaut. «publishing» ist überzählig."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-backshift",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Sie sagte, dass sie den Artikel am Tag zuvor gelesen hatte.",
+   "answers": [
+    "She said that she had read the article the day before.",
+    "She said she had read the article the day before.",
+    "She said that she had read the article the previous day.",
+    "She said she had read the article the previous day.",
+    "She said that she'd read the article the day before.",
+    "She said she'd read the article the day before.",
+    "She said that she'd read the article the previous day.",
+    "She said she'd read the article the previous day."
+   ],
+   "wrongs": {
+    "she said that she read the article yesterday": "Wir üben hier die Zeitverschiebung: «had read» und «the day before» statt «yesterday».",
+    "she said that she has read the article the day before": "Nach «said» (Vergangenheit) rutscht das present perfect zum past perfect: had read."
+   },
+   "explain": "past simple → past perfect (had read), «yesterday» → «the day before»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-reporting-verbs",
+   "words": [
+    "en-deny"
+   ],
+   "q": "Übersetze:",
+   "de": "Er bestritt, einen Fehler gemacht zu haben.",
+   "answers": [
+    "He denied making a mistake.",
+    "He denied having made a mistake.",
+    "He denied that he had made a mistake.",
+    "He denied that he made a mistake."
+   ],
+   "wrongs": {
+    "he denied to make a mistake": "Nach «deny» steht -ing oder ein that-Satz, nie «to»: denied making.",
+    "he denied make a mistake": "Nach «deny» steht die -ing-Form: making."
+   },
+   "explain": "deny + -ing oder deny + that-Satz. Nach «deny» steht nie «to»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-mislead",
+    "en-correction"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "The newspaper misled its readers, so it printed a correction.",
+   "answers": [
+    "Die Zeitung hat ihre Leser in die Irre geführt, darum hat sie eine Berichtigung gedruckt.",
+    "Die Zeitung hat ihre Leser irregeführt, darum hat sie eine Berichtigung gedruckt.",
+    "Die Zeitung hat ihre Leser in die Irre geführt, deshalb hat sie eine Berichtigung gedruckt.",
+    "Die Zeitung hat ihre Leser irregeführt, deshalb hat sie eine Berichtigung gedruckt.",
+    "Die Zeitung hat ihre Leser in die Irre geführt, also hat sie eine Berichtigung gedruckt.",
+    "Die Zeitung hat ihre Leser irregeführt, also hat sie eine Berichtigung gedruckt."
+   ],
+   "toDe": true,
+   "explain": "«mislead» heisst irreführen (misled ist die Vergangenheit), «correction» die Berichtigung."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-backshift",
+   "words": [
+    "en-inform",
+    "en-press"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The director said that she would inform the press.",
+   "opts": [
+    "The director said that she will inform the press.",
+    "The director said that she had informed the press.",
+    "The director said that she would inform the press."
+   ],
+   "optsDe": [
+    "Die Direktorin sagt, dass sie die Presse informieren wird.",
+    "Die Direktorin sagte, sie habe die Presse informiert.",
+    "Die Direktorin sagte, sie werde die Presse informieren."
+   ],
+   "a": 2,
+   "explain": "Du hast «said … would inform» gehört: Zukunft in der indirekten Rede. «had informed» wäre schon passiert."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-press",
+    "en-coverage",
+    "en-reliable"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The press coverage was not reliable.",
+   "opts": [
+    "The press coverage was very reliable.",
+    "The press conference was not reliable.",
+    "The press coverage was not reliable."
+   ],
+   "optsDe": [
+    "Die Berichterstattung der Presse war sehr zuverlässig.",
+    "Die Pressekonferenz war nicht zuverlässig.",
+    "Die Berichterstattung der Presse war nicht zuverlässig."
+   ],
+   "a": 2,
+   "explain": "Du hast «coverage was not reliable» gehört. «very reliable» ist das Gegenteil, und «conference» ist eine andere Sache."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-backshift",
+   "words": [
+    "en-broadcast",
+    "en-announce"
+   ],
+   "q": "Emma fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Did you see the evening broadcast? What did the reporter say?",
+     "de": "Hast du die Abendsendung gesehen? Was hat die Reporterin gesagt?"
+    }
+   ],
+   "opts": [
+    "Yes, I did. She said that the director announces the date yesterday.",
+    "Yes, I did. She said that the director had announce the date.",
+    "Yes, I did. She said that the director had announced the date."
+   ],
+   "optsDe": [
+    "Ja. Sie sagte, die Direktorin habe das Datum bekannt gegeben.",
+    "Ja. Sie sagte, die Direktorin habe das Datum bekannt gegeben.",
+    "Ja. Sie sagte, die Direktorin habe das Datum bekannt gegeben."
+   ],
+   "a": 2,
+   "explain": "Das past perfect (had announced) zeigt, dass es vorher passiert ist. Bei «announces … yesterday» passt die Zeitform nicht, und bei «had announce» fehlt das Partizip."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-reporting-verbs",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "He",
+    "said",
+    "me",
+    "that",
+    "the",
+    "museum",
+    "was",
+    "closed."
+   ],
+   "a": 1,
+   "fix": "told",
+   "de": "Er sagte mir, dass das Museum geschlossen war.",
+   "explain": "«said» steht ohne Person (He said that …). Mit Person brauchst du «told»: He told me that …"
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-quote"
+   ],
+   "q": "Welches Wort passt? «Always check the source before you ___ anyone.»",
+   "opts": [
+    "announce",
+    "inform",
+    "quote"
+   ],
+   "a": 2,
+   "explain": "«quote» heisst zitieren, wörtlich wiedergeben. «announce» ist bekannt geben, «inform» informieren.",
+   "optsDe": [
+    "bekannt geben",
+    "informieren",
+    "zitieren"
+   ]
+  }
+ ]
+}

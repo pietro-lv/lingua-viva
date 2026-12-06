@@ -1,0 +1,601 @@
+{
+ "id": "en-b2-10",
+ "lang": "en",
+ "level": "B2",
+ "nr": 10,
+ "title": "B2 review",
+ "de": "Zusammenfassen, Reden und Schreiben",
+ "minutes": 15,
+ "can": [
+  "Kann alle Bedingungssätze (zero bis mixed) sowie «unless», «provided that» und «in case» sicher unterscheiden und verwenden.",
+  "Kann Passiv, «have something done» und indirekte Rede in zusammenhängenden Texten richtig einsetzen.",
+  "Kann einen kurzen Vortrag oder Text klar gliedern und mit Verbindungswörtern führen.",
+  "Kann Hauptpunkte hervorheben, zusammenfassen und einen Schluss formulieren."
+ ],
+ "goal": "Du kannst die wichtigsten B2-Strukturen wiederholen, einen kurzen Vortrag gliedern und die Hauptpunkte zusammenfassen.",
+ "intro": "Pietro soll vor dem Team in Chicago einen kurzen Vortrag halten und erzählen, was er bisher gelernt hat. Emma hilft ihm beim Üben von Gliederung, Betonung und Schluss.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Ready for your talk, Pietro? The whole team wants to hear about your time in Chicago so far.",
+   "de": "Bereit für deinen Vortrag, Pietro? Das ganze Team will etwas über deine bisherige Zeit in Chicago hören."
+  },
+  {
+   "who": "Pietro",
+   "text": "Ready, but nervous. Here is my outline: an introduction, three main points, and a conclusion.",
+   "de": "Bereit, aber nervös. Hier ist meine Gliederung: eine Einleitung, drei Hauptpunkte und ein Schluss."
+  },
+  {
+   "who": "Emma",
+   "text": "Good structure! Keep it simple. What is your first main point?",
+   "de": "Guter Aufbau! Halte es einfach. Was ist dein erster Hauptpunkt?"
+  },
+  {
+   "who": "Pietro",
+   "text": "The first aspect is language. If I hadn't practiced every day, I wouldn't understand the news now.",
+   "de": "Der erste Aspekt ist die Sprache. Hätte ich nicht jeden Tag geübt, würde ich die Nachrichten jetzt nicht verstehen."
+  },
+  {
+   "who": "Emma",
+   "text": "Great example! Emphasize it with a short story: it was Mrs. Miller who helped you most, wasn't it?",
+   "de": "Tolles Beispiel! Betone es mit einer kurzen Geschichte: Es war Mrs. Miller, die dir am meisten geholfen hat, oder?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes. My second point is work. Every report has to be written in clear paragraphs, and furthermore, every e-mail must be answered within a day.",
+   "de": "Ja. Mein zweiter Punkt ist die Arbeit. Jeder Bericht muss in klaren Absätzen geschrieben werden, und ausserdem muss jede E-Mail innerhalb eines Tages beantwortet werden."
+  },
+  {
+   "who": "Emma",
+   "text": "Overall, that is a fair point. Highlight one story from the project, so that people remember it.",
+   "de": "Insgesamt ist das ein berechtigter Punkt. Hebe eine Geschichte aus dem Projekt hervor, damit sich die Leute daran erinnern."
+  },
+  {
+   "who": "Pietro",
+   "text": "My third aspect is culture. Having visited the museums and the lake many times, I have fallen in love with the city, despite the cold winters.",
+   "de": "Mein dritter Aspekt ist die Kultur. Nachdem ich die Museen und den See oft besucht habe, habe ich mich trotz der kalten Winter in die Stadt verliebt."
+  },
+  {
+   "who": "Emma",
+   "text": "Lovely! And don't forget the ending. Start it with «In conclusion».",
+   "de": "Schön! Und vergiss den Schluss nicht. Beginne ihn mit «In conclusion»."
+  },
+  {
+   "who": "Pietro",
+   "text": "In conclusion, I have learned three things. To summarize: language needs daily practice, work needs clear communication, and culture needs curiosity.",
+   "de": "Abschliessend habe ich drei Dinge gelernt. Zusammengefasst: Sprache braucht tägliches Üben, Arbeit braucht klare Kommunikation, und Kultur braucht Neugier."
+  },
+  {
+   "who": "Emma",
+   "text": "Perfect. Keep it short, about five minutes. Briefly mention each point, and then conclude with a thank-you.",
+   "de": "Perfekt. Halte es kurz, etwa fünf Minuten. Erwähne jeden Punkt kurz und schliesse dann mit einem Dank."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thanks, Emma. If you hadn't helped me, I wouldn't be so well prepared!",
+   "de": "Danke, Emma. Wenn du mir nicht geholfen hättest, wäre ich nicht so gut vorbereitet!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-summarize",
+   "text": "summarize",
+   "de": "zusammenfassen",
+   "type": "Verb",
+   "note": "Aussprache: ‹SA-me-rais›. Britisch «summarise». Man sagt «summarize the main points». Das Nomen ist «summary» (die Zusammenfassung). «To summarize, …» ist ein guter Satzanfang am Ende eines Vortrags.",
+   "ex": "Let me summarize the main points.",
+   "exde": "Lassen Sie mich die Hauptpunkte zusammenfassen.",
+   "emoji": "📋"
+  },
+  {
+   "id": "en-conclude",
+   "text": "conclude",
+   "de": "schliessen, folgern, beenden",
+   "type": "Verb",
+   "note": "Aussprache: ‹ken-KLUUD›. Zwei Bedeutungen: etwas beenden (conclude a talk) und etwas schlussfolgern (conclude that …). Das Nomen ist «conclusion» (der Schluss, die Schlussfolgerung).",
+   "ex": "I will conclude with a thank-you.",
+   "exde": "Ich schliesse mit einem Dank.",
+   "emoji": "🔚"
+  },
+  {
+   "id": "en-emphasize",
+   "text": "emphasize",
+   "de": "betonen, hervorheben",
+   "type": "Verb",
+   "note": "Aussprache: ‹EM-fe-sais›. Britisch «emphasise». Man sagt «emphasize that …» oder «emphasize the need for …». Das Nomen ist «emphasis» (die Betonung).",
+   "ex": "I want to emphasize this point.",
+   "exde": "Ich möchte diesen Punkt betonen.",
+   "emoji": "❗"
+  },
+  {
+   "id": "en-outline",
+   "text": "outline",
+   "de": "die Gliederung, der Überblick; skizzieren",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹AUT-lain›. Der Grundplan eines Textes oder Vortrags: an outline of the talk. Als Verb: outline the plan (kurz darstellen). Auch die Umrisslinie.",
+   "ex": "Here is a short outline of my talk.",
+   "exde": "Hier ist eine kurze Gliederung meines Vortrags.",
+   "emoji": "🗂️"
+  },
+  {
+   "id": "en-highlight",
+   "text": "highlight",
+   "de": "hervorheben; der Höhepunkt",
+   "type": "Verb",
+   "note": "Aussprache: ‹HAI-lait›. Etwas besonders zeigen: highlight a word (mit Textmarker). Als Nomen: the highlight of the trip (der Höhepunkt). Der Textmarker heisst «highlighter».",
+   "ex": "Highlight one story so people remember it.",
+   "exde": "Hebe eine Geschichte hervor, damit sich die Leute daran erinnern.",
+   "emoji": "🖍️"
+  },
+  {
+   "id": "en-overall",
+   "text": "overall",
+   "de": "insgesamt, im Grossen und Ganzen",
+   "type": "Adverb",
+   "note": "Aussprache: ‹ou-wer-OL›. Fasst die Gesamtlage zusammen: Overall, it was a good talk. Auch als Adjektiv: the overall result (das Gesamtergebnis). Nicht mit «overalls» (Arbeitsanzug) verwechseln.",
+   "ex": "Overall, I am happy with the result.",
+   "exde": "Insgesamt bin ich mit dem Ergebnis zufrieden.",
+   "emoji": "🌐"
+  },
+  {
+   "id": "en-briefly",
+   "text": "briefly",
+   "de": "kurz, in Kürze",
+   "type": "Adverb",
+   "note": "Aussprache: ‹BRIIF-li›. «briefly» heisst kurz im Sinn von knapp: Briefly mention each point. Das Adjektiv ist «brief» (kurz): a brief talk. Für «kurz» von Zeit oder Länge sagt man «short».",
+   "ex": "Briefly mention each point, then conclude.",
+   "exde": "Erwähne jeden Punkt kurz, dann schliesse.",
+   "emoji": "⏱️"
+  },
+  {
+   "id": "en-furthermore",
+   "text": "furthermore",
+   "de": "ausserdem, darüber hinaus",
+   "type": "Adverb",
+   "note": "Aussprache: ‹FÖR-ther-mor›. Fügt einen weiteren Punkt hinzu, formeller als «also» und «and». Stehen meist am Satzanfang mit Komma. Ähnlich: moreover, in addition.",
+   "ex": "Furthermore, every e-mail has to be answered.",
+   "exde": "Ausserdem muss jede E-Mail beantwortet werden.",
+   "emoji": "➕"
+  },
+  {
+   "id": "en-aspect",
+   "text": "aspect",
+   "de": "der Aspekt, die Seite",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹Ä-spekt›. Eine Seite eines Themas: the first aspect, an important aspect of the job. Man sagt «in every aspect» (in jeder Hinsicht). Nicht mit «Respekt» verwechseln.",
+   "ex": "The first aspect is language.",
+   "exde": "Der erste Aspekt ist die Sprache.",
+   "emoji": "🔭"
+  },
+  {
+   "id": "en-paragraph",
+   "text": "paragraph",
+   "de": "der Absatz",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PÄ-re-gräf›. Ein Abschnitt in einem Text, mit einer Leitidee. Man beginnt eine neue Zeile für einen neuen Absatz. Auch: in the first paragraph (im ersten Absatz).",
+   "ex": "Write one idea in each paragraph.",
+   "exde": "Schreibe in jedem Absatz einen Gedanken.",
+   "emoji": "¶"
+  },
+  {
+   "id": "en-structure",
+   "text": "structure",
+   "de": "der Aufbau, die Struktur",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹STRAK-tscher›. Wie ein Text oder ein Vortrag aufgebaut ist: a clear structure. Auch ein Gebäude oder ein Gefüge. Das Verb ist «structure» (gliedern).",
+   "ex": "The talk has a clear structure.",
+   "exde": "Der Vortrag hat einen klaren Aufbau.",
+   "emoji": "🏗️"
+  },
+  {
+   "id": "en-main-point",
+   "text": "main point",
+   "de": "der Hauptpunkt",
+   "type": "Wendung",
+   "note": "Aussprache: ‹mein POINT›. Die zentrale Idee: What is the main point? Mehrzahl: main points. «the point» heisst oft auch der Sinn: I don't see the point (Ich sehe keinen Sinn).",
+   "ex": "My talk has three main points.",
+   "exde": "Mein Vortrag hat drei Hauptpunkte.",
+   "emoji": "🎯"
+  },
+  {
+   "id": "en-in-conclusion",
+   "text": "in conclusion",
+   "de": "abschliessend, zum Schluss",
+   "type": "Wendung",
+   "note": "Aussprache: ‹in ken-KLUU-schen›. Leitet den letzten Teil ein. Gleichbedeutend: to sum up, to conclude. «finally» und «in the end» sind nicht dasselbe: «in conclusion» fasst zusammen.",
+   "ex": "In conclusion, language needs daily practice.",
+   "exde": "Abschliessend: Sprache braucht tägliches Üben.",
+   "emoji": "🏁"
+  }
+ ],
+ "grammar": "<h2>Bedingungssätze im Überblick</h2>\n<p>Hier siehst du alle Bedingungssätze (<b>conditionals</b>) aus B1 und B2 auf einen Blick. Merke dir: Nach <b>if</b> steht nie «will» und nie «would».</p>\n<table><tr><th>Typ</th><th>if-Satz</th><th>Hauptsatz</th><th>Beispiel</th></tr>\n<tr><td><b>zero</b> (immer wahr)</td><td>present simple</td><td>present simple</td><td>If you heat ice, it melts.</td></tr>\n<tr><td><b>first</b> (möglich)</td><td>present simple</td><td>will + Grundform</td><td>If it rains, we'll stay home.</td></tr>\n<tr><td><b>second</b> (unwahrscheinlich)</td><td>past simple</td><td>would + Grundform</td><td>If I won, I would travel.</td></tr>\n<tr><td><b>third</b> (Vergangenheit)</td><td>past perfect</td><td>would have + Partizip</td><td>If I had known, I would have called.</td></tr>\n<tr><td><b>mixed</b></td><td>past perfect</td><td>would + Grundform</td><td>If I hadn't practiced, I wouldn't understand it now.</td></tr></table>\n<p>Dazu: <b>unless</b> (= wenn nicht), <b>provided that</b> (nur wenn), <b>in case</b> (für den Fall, dass) und <b>otherwise</b> (sonst). Und mit <b>wish / if only</b> sagst du, was anders sein sollte: «I wish I had practiced more.»</p>\n<h2>Passiv und indirekte Rede im Überblick</h2>\n<table><tr><th>Thema</th><th>Regel</th><th>Beispiel</th></tr>\n<tr><td><b>Passiv</b></td><td>be (in der Zeit) + Partizip</td><td>Every report <b>has to be written</b>. The roof <b>is being repaired</b>. It <b>has been built</b>.</td></tr>\n<tr><td><b>have something done</b></td><td>have + Gegenstand + Partizip</td><td>She <b>had her windows cleaned</b>.</td></tr>\n<tr><td><b>indirekte Rede</b></td><td>eine Zeitstufe zurück</td><td>«I am ready.» → He said he <b>was</b> ready. «I will help.» → She said she <b>would</b> help.</td></tr>\n<tr><td><b>reporting verbs</b></td><td>suggest / admit / deny + -ing; promise / refuse + to</td><td>He <b>denied making</b> a mistake. She <b>promised to call</b>.</td></tr></table>\n<p>Beim Passiv und in der indirekten Rede hilft eine Frage: <b>Wer handelt?</b> Wenn es egal oder unbekannt ist, nimm das Passiv. Wenn du wiedergibst, was jemand gesagt hat, rutscht die Zeitform zurück.</p>\n<h2>Texte und Vorträge gliedern</h2>\n<p>Ein guter Text oder Vortrag hat drei Teile: <b>Einleitung</b> (introduction), <b>Hauptteil</b> (main body) und <b>Schluss</b> (conclusion). Für jeden Hauptpunkt schreibst du einen eigenen <b>paragraph</b>. Verbindungswörter zeigen dem Hörer, wo er ist.</p>\n<table><tr><th>Teil</th><th>Ausdrücke</th><th>Deutsch</th></tr>\n<tr><td>Anfang</td><td><b>I'd like to talk about</b> … / <b>Let me start with</b> …</td><td>Ich möchte über … sprechen. / Lassen Sie mich mit … beginnen.</td></tr>\n<tr><td>Punkte reihen</td><td><b>First</b>, … <b>Second</b>, … <b>Furthermore</b>, … <b>Finally</b>, …</td><td>Erstens … zweitens … ausserdem … schliesslich …</td></tr>\n<tr><td>Gegensatz</td><td><b>However</b>, … <b>On the other hand</b>, …</td><td>Allerdings … Andererseits …</td></tr>\n<tr><td>Hervorheben</td><td>I want to <b>emphasize</b> that … / It is … that …</td><td>Ich möchte betonen, dass … / Es ist …, das …</td></tr>\n<tr><td>Schluss</td><td><b>In conclusion</b>, … / <b>To summarize</b>, … / <b>Overall</b>, …</td><td>Abschliessend … / Zusammengefasst … / Insgesamt …</td></tr></table>\n<p>Tipps: Nenne am Anfang kurz deine <b>Gliederung</b> («I will outline three points»). Fasse am Ende die <b>Hauptpunkte</b> kurz zusammen und beende den Vortrag mit einem Satz, den man sich merkt. Schreibe in formellen Texten ohne Kurzformen und ohne Umgangssprache.</p>",
+ "tags": {
+  "en-b2-review-conditionals": [
+   "Wiederholung Konditionale",
+   "zero: if + present, present. first: if + present, will. second: if + past, would. third: if + past perfect, would have + Partizip. mixed: past perfect + would. Nach if nie will/would."
+  ],
+  "en-b2-review-passive-reported": [
+   "Wiederholung Passiv und indirekte Rede",
+   "Passiv: be + Partizip (has to be written). Indirekte Rede: eine Zeitstufe zurück (is → was, will → would). admit/deny/suggest + -ing, promise + to."
+  ],
+  "en-b2-text-structure": [
+   "Texte und Vorträge gliedern",
+   "Einleitung, Hauptteil, Schluss. First / Furthermore / However / In conclusion / To summarize. Ein Absatz pro Hauptpunkt."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-highlight"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "highlight",
+   "opts": [
+    "en-briefly",
+    "en-paragraph",
+    "en-highlight",
+    "en-structure"
+   ],
+   "a": 2,
+   "explain": "«highlight» heisst hervorheben oder der Höhepunkt, gesprochen ‹HAI-lait›. «paragraph» ist der Absatz, «structure» der Aufbau, «briefly» kurz."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-review-conditionals",
+   "words": [],
+   "q": "Pietro übt jeden Tag und versteht darum jetzt die Nachrichten. Welcher Satz sagt: «Hätte er nicht geübt, würde er sie jetzt nicht verstehen»?",
+   "opts": [
+    "If he wouldn't have practiced, he wouldn't understand the news now.",
+    "If he hadn't practiced, he wouldn't understand the news now.",
+    "If he didn't practice, he wouldn't have understood the news now."
+   ],
+   "a": 1,
+   "explain": "Mixed conditional: Die Bedingung liegt in der Vergangenheit (hadn't practiced), die Folge gilt jetzt (wouldn't understand). Im if-Satz steht nie «would».",
+   "optsDe": [
+    "Hätte er nicht geübt, würde er die Nachrichten jetzt nicht verstehen.",
+    "Hätte er nicht geübt, würde er die Nachrichten jetzt nicht verstehen.",
+    "Wenn er nicht üben würde, hätte er die Nachrichten jetzt nicht verstanden."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-summarize",
+    "en-conclude",
+    "en-emphasize",
+    "en-outline",
+    "en-structure",
+    "en-paragraph"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "summarize",
+     "zusammenfassen"
+    ],
+    [
+     "conclude",
+     "schliessen, folgern"
+    ],
+    [
+     "emphasize",
+     "betonen"
+    ],
+    [
+     "outline",
+     "die Gliederung, der Überblick"
+    ],
+    [
+     "structure",
+     "der Aufbau, die Struktur"
+    ],
+    [
+     "paragraph",
+     "der Absatz"
+    ]
+   ],
+   "explain": "summarize = zusammenfassen, conclude = schliessen, emphasize = betonen, outline = Gliederung, structure = Aufbau, paragraph = Absatz."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-review-passive-reported",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Pietro said that he",
+   "after": "ready, but nervous.",
+   "de": "Pietro sagte, er sei bereit, aber nervös.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "is": "Nach «said» (Vergangenheit) rutscht das Präsens zurück: was.",
+    "were": "Zu «he» gehört «was», nicht «were».",
+    "be": "Hier braucht es eine Form von «be» in der Vergangenheit: was."
+   },
+   "explain": "Indirekte Rede: «I am ready» wird zu «he was ready»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-review-passive-reported",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Every e-mail must",
+   "after": "answered within a day.",
+   "de": "Jede E-Mail muss innerhalb eines Tages beantwortet werden.",
+   "answers": [
+    "be"
+   ],
+   "wrongs": {
+    "been": "Passiv mit Modalverb: must be + Partizip, nicht «been».",
+    "being": "Passiv mit Modalverb: must be + Partizip.",
+    "is": "Nach «must» steht die Grundform: must be answered."
+   },
+   "explain": "Passiv mit Modalverb: must be + Partizip."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-review-conditionals",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "If you",
+   "after": "helped me, I wouldn't be so well prepared.",
+   "de": "Wenn du mir nicht geholfen hättest, wäre ich nicht so gut vorbereitet.",
+   "answers": [
+    "hadn't",
+    "had not"
+   ],
+   "wrongs": {
+    "didn't": "Für die Vergangenheit brauchst du das past perfect: hadn't helped.",
+    "wouldn't have": "Im if-Satz steht nie «would»: hadn't helped.",
+    "haven't": "«haven't helped» ist present perfect. Im mixed conditional brauchst du das past perfect: hadn't helped."
+   },
+   "explain": "Mixed conditional: if + hadn't + Partizip (Vergangenheit), would + Grundform (jetzt)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-text-structure",
+   "words": [
+    "en-summarize"
+   ],
+   "q": "Bilde den Satz: «Zusammengefasst habe ich drei Dinge gelernt.»",
+   "tokens": [
+    "To",
+    "summarize,",
+    "I",
+    "have",
+    "learned",
+    "three",
+    "things.",
+    "summary"
+   ],
+   "answers": [
+    "To summarize, I have learned three things."
+   ],
+   "de": "Zusammengefasst habe ich drei Dinge gelernt.",
+   "explain": "«To summarize» leitet die Zusammenfassung ein. «summary» ist ein Nomen und überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-text-structure",
+   "words": [
+    "en-furthermore",
+    "en-paragraph"
+   ],
+   "q": "Bilde den Satz: «Ausserdem muss jeder Bericht in kurzen Absätzen geschrieben werden.»",
+   "tokens": [
+    "Furthermore,",
+    "every",
+    "report",
+    "has",
+    "to",
+    "be",
+    "written",
+    "in",
+    "short",
+    "paragraphs.",
+    "have"
+   ],
+   "answers": [
+    "Furthermore, every report has to be written in short paragraphs."
+   ],
+   "de": "Ausserdem muss jeder Bericht in kurzen Absätzen geschrieben werden.",
+   "explain": "Passiv mit «has to»: has to be written. «have» ist überzählig."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-review-conditionals",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Hätte ich nicht jeden Tag geübt, würde ich die Nachrichten jetzt nicht verstehen.",
+   "answers": [
+    "If I hadn't practiced every day, I wouldn't understand the news now.",
+    "If I hadn't practised every day, I wouldn't understand the news now.",
+    "If I had not practiced every day, I would not understand the news now.",
+    "If I had not practised every day, I would not understand the news now.",
+    "If I hadn't practiced every day, I wouldn't understand the news right now.",
+    "If I hadn't practised every day, I wouldn't understand the news right now.",
+    "I wouldn't understand the news now if I hadn't practiced every day.",
+    "I wouldn't understand the news now if I hadn't practised every day.",
+    "I would not understand the news now if I had not practiced every day."
+   ],
+   "wrongs": {
+    "if i wouldn't have practiced every day i wouldn't understand the news now": "Im if-Satz steht nie «would»: hadn't practiced.",
+    "if i hadn't practiced every day i wouldn't have understood the news now": "«now» zeigt: Die Folge gilt jetzt. Dann steht would + Grundform: wouldn't understand."
+   },
+   "explain": "Mixed conditional: if + had + Partizip, would + Grundform."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-review-passive-reported",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Er sagte, dass er den Bericht am Tag zuvor geschrieben hatte.",
+   "answers": [
+    "He said that he had written the report the day before.",
+    "He said he had written the report the day before.",
+    "He said that he had written the report the previous day.",
+    "He said he had written the report the previous day.",
+    "He said that he'd written the report the day before.",
+    "He said he'd written the report the day before.",
+    "He said that he'd written the report the previous day.",
+    "He said he'd written the report the previous day."
+   ],
+   "wrongs": {
+    "he said that he has written the report the day before": "Nach «said» (Vergangenheit) wird das present perfect zum past perfect: had written."
+   },
+   "explain": "Indirekte Rede: past perfect (had written) und «the day before» statt «yesterday»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-b2-text-structure",
+   "words": [
+    "en-overall",
+    "en-main-point"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Overall, the talk was clear, and the main points were well explained.",
+   "answers": [
+    "Insgesamt war der Vortrag klar, und die Hauptpunkte wurden gut erklärt.",
+    "Insgesamt war der Vortrag klar, und die Hauptpunkte waren gut erklärt.",
+    "Alles in allem war der Vortrag klar, und die Hauptpunkte wurden gut erklärt.",
+    "Alles in allem war der Vortrag klar, und die Hauptpunkte waren gut erklärt.",
+    "Insgesamt war die Präsentation klar, und die Hauptpunkte wurden gut erklärt.",
+    "Alles in allem war die Präsentation klar, und die Hauptpunkte wurden gut erklärt.",
+    "Insgesamt war der Vortrag klar, und die Hauptpunkte wurden gut erläutert.",
+    "Im Grossen und Ganzen war der Vortrag klar, und die Hauptpunkte wurden gut erklärt."
+   ],
+   "toDe": true,
+   "explain": "«overall» heisst insgesamt, «main points» die Hauptpunkte. «were explained» ist ein Passiv: wurden erklärt."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-text-structure",
+   "words": [
+    "en-briefly",
+    "en-outline",
+    "en-main-point"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Briefly, I will outline the three main points.",
+   "opts": [
+    "I will emphasize the three main points.",
+    "Briefly, I will outline the three main points.",
+    "Briefly, I outlined the three main points."
+   ],
+   "optsDe": [
+    "Ich werde die drei Hauptpunkte betonen.",
+    "Kurz gesagt werde ich die drei Hauptpunkte skizzieren.",
+    "Kurz gesagt habe ich die drei Hauptpunkte skizziert."
+   ],
+   "a": 1,
+   "explain": "Du hast «will outline» gehört: Zukunft, und «outline» heisst skizzieren. «outlined» wäre Vergangenheit, «emphasize» betonen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-in-conclusion"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "In conclusion, practice makes perfect.",
+   "opts": [
+    "In conclusion, practice takes time.",
+    "In conclusion, practice makes perfect.",
+    "In addition, practice makes perfect."
+   ],
+   "optsDe": [
+    "Abschliessend: Übung braucht Zeit.",
+    "Abschliessend: Übung macht den Meister.",
+    "Ausserdem macht Übung den Meister."
+   ],
+   "a": 1,
+   "explain": "Du hast «In conclusion» gehört: abschliessend. «In addition» heisst ausserdem, und «takes time» heisst braucht Zeit."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-text-structure",
+   "words": [
+    "en-conclude",
+    "en-summarize"
+   ],
+   "q": "Emma fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "How will you end your talk?",
+     "de": "Wie wirst du deinen Vortrag beenden?"
+    }
+   ],
+   "opts": [
+    "I will conclude with thanking and summary short.",
+    "I will conclude with a thank-you and a short summary.",
+    "I will conclude on a thank-you and a short summarize."
+   ],
+   "optsDe": [
+    "Ich schliesse mit einem Dank und einer kurzen Zusammenfassung.",
+    "Ich schliesse mit einem Dank und einer kurzen Zusammenfassung.",
+    "Ich schliesse mit einem Dank und einer kurzen Zusammenfassung."
+   ],
+   "a": 1,
+   "explain": "«conclude with» + Nomen. «summary» ist das Nomen (Zusammenfassung), «summarize» das Verb. Das Adjektiv steht vor dem Nomen: a short summary."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-review-passive-reported",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "She",
+    "said",
+    "that",
+    "she",
+    "will",
+    "help",
+    "me."
+   ],
+   "a": 4,
+   "fix": "would",
+   "de": "Sie sagte, dass sie mir helfen würde.",
+   "explain": "Nach «said» (Vergangenheit) wird «will» zu «would»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-aspect"
+   ],
+   "q": "Welches Wort passt? «The first ___ of the plan is the budget.»",
+   "opts": [
+    "outline",
+    "aspect",
+    "paragraph"
+   ],
+   "a": 1,
+   "explain": "«aspect» heisst Aspekt oder Seite eines Themas. «paragraph» ist der Absatz, «outline» die Gliederung.",
+   "optsDe": [
+    "Gliederung",
+    "Aspekt",
+    "Absatz"
+   ]
+  }
+ ]
+}

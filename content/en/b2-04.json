@@ -1,0 +1,605 @@
+{
+ "id": "en-b2-04",
+ "lang": "en",
+ "level": "B2",
+ "nr": 4,
+ "title": "Debates",
+ "de": "Diskutieren und argumentieren",
+ "minutes": 15,
+ "can": [
+  "Kann mit «although», «despite», «whereas» und «nevertheless» Gegensätze und Zugeständnisse genau ausdrücken.",
+  "Kann Gründe und Folgen mit «therefore», «consequently» und «because of» verbinden.",
+  "Kann in einer Diskussion einen Standpunkt vertreten, Einwände bringen und Zugeständnisse machen.",
+  "Kann Argumente beider Seiten gegeneinander abwägen und einen Kompromiss vorschlagen."
+ ],
+ "goal": "Du kannst in einer Diskussion Argumente bringen, Gegensätze ausdrücken und höflich widersprechen.",
+ "intro": "Im Büro in Chicago diskutieren Emma, Megan und Pietro, ob sie zwei Tage pro Woche von zu Hause arbeiten sollen. Jede und jeder bringt Argumente, und am Ende suchen sie einen Kompromiss.",
+ "dialog": [
+  {
+   "who": "Megan",
+   "text": "Our manager asked for our opinions on working from home two days a week. Let's think it through properly.",
+   "de": "Unsere Managerin hat uns nach unseren Meinungen zum Arbeiten von zu Hause an zwei Tagen pro Woche gefragt. Lasst uns das gründlich durchdenken."
+  },
+  {
+   "who": "Emma",
+   "text": "On the one hand, it saves commuting time. On the other hand, you lose the chance to chat with your colleagues.",
+   "de": "Einerseits spart man Arbeitsweg. Andererseits verliert man die Gelegenheit, mit den Kollegen zu plaudern."
+  },
+  {
+   "who": "Pietro",
+   "text": "Despite the long commute, I am more productive in the office. I claim that the best ideas come from short conversations at the coffee machine.",
+   "de": "Trotz des langen Arbeitswegs bin ich im Büro produktiver. Ich behaupte, dass die besten Ideen aus kurzen Gesprächen an der Kaffeemaschine kommen."
+  },
+  {
+   "who": "Megan",
+   "text": "I see your point of view, but is there any evidence for that? Whereas some studies show that people get more done at home, others show the opposite.",
+   "de": "Ich verstehe deinen Standpunkt, aber gibt es dafür Belege? Während einige Studien zeigen, dass man zu Hause mehr schafft, zeigen andere das Gegenteil."
+  },
+  {
+   "who": "Emma",
+   "text": "Exactly. I do not deny that offices help teams. Working from home has one drawback: it is harder to switch off. Nevertheless, I think the advantages are bigger. Flexible hours, for example.",
+   "de": "Genau. Ich bestreite nicht, dass Büros Teams helfen. Das Arbeiten von zu Hause hat einen Nachteil: Man kann schwerer abschalten. Trotzdem denke ich, dass die Vorteile grösser sind. Zum Beispiel flexible Arbeitszeiten."
+  },
+  {
+   "who": "Pietro",
+   "text": "I concede that I work well at home when I need quiet. In spite of that, I would miss the team too much.",
+   "de": "Ich räume ein, dass ich zu Hause gut arbeite, wenn ich Ruhe brauche. Trotzdem würde mir das Team zu sehr fehlen."
+  },
+  {
+   "who": "Megan",
+   "text": "That is a valid point. Therefore, why not combine both? Three days in the office, two days at home.",
+   "de": "Das ist ein berechtigter Punkt. Warum also nicht beides verbinden? Drei Tage im Büro, zwei Tage zu Hause."
+  },
+  {
+   "who": "Emma",
+   "text": "Fixed days would be easier to plan. Does anybody have an objection?",
+   "de": "Feste Tage wären einfacher zu planen. Hat jemand einen Einwand?"
+  },
+  {
+   "who": "Megan",
+   "text": "My only objection is that nobody should be forced. Fixed days help the team, whereas flexible days help each person.",
+   "de": "Mein einziger Einwand ist, dass niemand gezwungen werden sollte. Feste Tage helfen dem Team, während flexible Tage jedem Einzelnen helfen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Fair enough. We should consider the arguments from both sides before we write anything down.",
+   "de": "Das ist fair. Wir sollten die Argumente beider Seiten bedenken, bevor wir etwas aufschreiben."
+  },
+  {
+   "who": "Emma",
+   "text": "Agreed. Let's each write down three arguments, and then compare them tomorrow.",
+   "de": "Einverstanden. Schreiben wir alle jeweils drei Argumente auf und vergleichen sie morgen."
+  },
+  {
+   "who": "Megan",
+   "text": "Perfect. We will present both options to our manager and let her decide.",
+   "de": "Perfekt. Wir legen unserer Managerin beide Möglichkeiten vor und lassen sie entscheiden."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-argument",
+   "text": "argument",
+   "de": "das Argument; der Streit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹AR-gju-ment›. Zwei Bedeutungen: ein Argument (a strong argument) oder ein Streit (have an argument with someone). Beim Diskutieren sagt man «make an argument» oder «present an argument».",
+   "ex": "She presented three strong arguments.",
+   "exde": "Sie hat drei starke Argumente vorgebracht.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "en-point-of-view",
+   "text": "point of view",
+   "de": "der Standpunkt, die Sichtweise",
+   "type": "Wendung",
+   "note": "Aussprache: ‹point ew wju›. Auch «viewpoint». Man sagt «from my point of view» (aus meiner Sicht) und «I see your point of view» (ich verstehe deine Sichtweise). Kurz: «I see your point».",
+   "ex": "From my point of view, the plan is too expensive.",
+   "exde": "Aus meiner Sicht ist der Plan zu teuer.",
+   "emoji": "👁️"
+  },
+  {
+   "id": "en-claim",
+   "text": "claim",
+   "de": "behaupten; die Behauptung",
+   "type": "Verb",
+   "note": "Aussprache: ‹kleim›. Man sagt «claim that …». Wer etwas «claims», behauptet es, ohne dass es bewiesen ist. Auch als Nomen: a claim (eine Behauptung) und «make a claim».",
+   "ex": "He claims that the new plan is better.",
+   "exde": "Er behauptet, dass der neue Plan besser ist.",
+   "emoji": "📣"
+  },
+  {
+   "id": "en-deny",
+   "text": "deny",
+   "de": "leugnen, bestreiten",
+   "type": "Verb",
+   "note": "Aussprache: ‹di-NAI›. «deny + -ing» oder «deny that …»: He denies making a mistake. Das Gegenteil ist «admit» (zugeben). «I can't deny it» heisst Ich kann es nicht bestreiten.",
+   "ex": "She denies that she made a mistake.",
+   "exde": "Sie bestreitet, dass sie einen Fehler gemacht hat.",
+   "emoji": "🙅‍♂️"
+  },
+  {
+   "id": "en-evidence",
+   "text": "evidence",
+   "de": "der Beweis, die Belege",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹E-wi-dens›. Nicht zählbar: some evidence, no evidence, nie «evidences». «There is no evidence for it» heisst Es gibt keine Belege dafür. Ein einzelner Beweis heisst «a piece of evidence».",
+   "ex": "There is no evidence for that claim.",
+   "exde": "Für diese Behauptung gibt es keine Belege.",
+   "emoji": "🧾"
+  },
+  {
+   "id": "en-valid",
+   "text": "valid",
+   "de": "berechtigt, gültig",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹WÄ-lid›. a valid point (ein berechtigter Punkt), a valid ticket (eine gültige Fahrkarte). Das Gegenteil ist «invalid». Beim Diskutieren ein höfliches Lob: That's a valid point.",
+   "ex": "That is a valid point.",
+   "exde": "Das ist ein berechtigter Punkt.",
+   "emoji": "✔️"
+  },
+  {
+   "id": "en-advantage",
+   "text": "advantage",
+   "de": "der Vorteil",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ed-WÄN-tidsch›. Man sagt «an advantage of something» oder «the advantage of doing». «take advantage of» heisst etwas ausnutzen oder nutzen. Gegenteil: «disadvantage».",
+   "ex": "Flexible hours are a real advantage.",
+   "exde": "Flexible Arbeitszeiten sind ein echter Vorteil.",
+   "emoji": "👍"
+  },
+  {
+   "id": "en-drawback",
+   "text": "drawback",
+   "de": "der Nachteil, der Haken",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹DRO-bäk›. Ein Nachteil, der etwas Gutes trübt: The only drawback is the price. Etwas lockerer als «disadvantage».",
+   "ex": "The only drawback is the long commute.",
+   "exde": "Der einzige Nachteil ist der lange Arbeitsweg.",
+   "emoji": "👎"
+  },
+  {
+   "id": "en-consider",
+   "text": "consider",
+   "de": "bedenken, in Betracht ziehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ken-SI-der›. «consider + Nomen» oder «consider + -ing»: We are considering moving. Mit «consider» wägst du etwas sorgfältig ab. Das Nomen ist «consideration».",
+   "ex": "We should consider both sides before we decide.",
+   "exde": "Wir sollten beide Seiten bedenken, bevor wir entscheiden.",
+   "emoji": "💭"
+  },
+  {
+   "id": "en-concede",
+   "text": "concede",
+   "de": "zugestehen, einräumen",
+   "type": "Verb",
+   "note": "Aussprache: ‹ken-SIID›. Man gibt in einer Diskussion zu, dass der andere recht hat: I concede that you are right. Formeller als «admit». Das Nomen ist «concession».",
+   "ex": "I concede that I work well at home.",
+   "exde": "Ich räume ein, dass ich zu Hause gut arbeite.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "en-objection",
+   "text": "objection",
+   "de": "der Einwand",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹eb-DSCHEK-schen›. «have an objection» heisst einen Einwand haben, «object to» heisst etwas ablehnen: I object to this plan. Das Verb steht mit «to» + -ing.",
+   "ex": "Does anybody have an objection?",
+   "exde": "Hat jemand einen Einwand?",
+   "emoji": "✋"
+  },
+  {
+   "id": "en-flexible",
+   "text": "flexible",
+   "de": "flexibel",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹FLEK-ssi-bel›. flexible hours (flexible Arbeitszeiten), flexible plans. Das Gegenteil ist «fixed» oder «rigid». Das Nomen ist «flexibility».",
+   "ex": "Flexible working hours are popular.",
+   "exde": "Flexible Arbeitszeiten sind beliebt.",
+   "emoji": "🤸"
+  },
+  {
+   "id": "en-productive",
+   "text": "productive",
+   "de": "produktiv",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹pre-DAK-tiw›. Produktiv im Arbeiten: a productive meeting (eine ergiebige Besprechung). Das Nomen ist «productivity» (die Produktivität).",
+   "ex": "I am more productive in the morning.",
+   "exde": "Ich bin am Morgen produktiver.",
+   "emoji": "📈"
+  }
+ ],
+ "grammar": "<h2>Gegensatz und Zugeständnis</h2>\n<p>Mit diesen Wörtern sagst du «obwohl», «trotzdem» oder «während im Gegensatz dazu». Wichtig ist, was danach steht: ein ganzer Satz oder nur ein Nomen?</p>\n<table><tr><th>Wort</th><th>danach</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>although</b> / <b>even though</b></td><td>ganzer Satz</td><td><b>Although</b> it was raining, we went out.</td><td>Obwohl es regnete, gingen wir hinaus.</td></tr>\n<tr><td><b>despite</b> / <b>in spite of</b></td><td>Nomen oder -ing</td><td><b>Despite</b> the rain, we went out. <b>Despite being</b> tired, she worked.</td><td>Trotz des Regens gingen wir hinaus. Trotz ihrer Müdigkeit arbeitete sie.</td></tr>\n<tr><td><b>whereas</b> / <b>while</b></td><td>ganzer Satz (Gegensatz)</td><td>Emma likes flexible hours, <b>whereas</b> Pietro prefers fixed ones.</td><td>Emma mag flexible Zeiten, wohingegen Pietro feste bevorzugt.</td></tr>\n<tr><td><b>however</b> / <b>nevertheless</b> / <b>nonetheless</b></td><td>eigener Satz, danach Komma</td><td>It's cheap. <b>However</b>, it's slow.</td><td>Es ist günstig. Allerdings ist es langsam.</td></tr></table>\n<p>Typische Fehler: «Despite it was raining» (nach despite kein ganzer Satz; sag «Despite the rain» oder «Although it was raining») und «Although … but …» (nach although kommt kein «but»). <b>however</b> und <b>nevertheless</b> sind Satzverbinder und stehen nie wie «although» mitten im Satz ohne Satzzeichen davor: davor steht ein Punkt oder Semikolon (; however, …).</p>\n<h2>Folgerung und Grund</h2>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>therefore</b> / <b>consequently</b> / <b>as a result</b></td><td>deshalb, folglich</td><td>It's a valid point. <b>Therefore</b>, we will change the plan.</td><td>Das ist ein berechtigter Punkt. Deshalb ändern wir den Plan.</td></tr>\n<tr><td><b>so</b></td><td>also (locker, mitten im Satz)</td><td>It was late, <b>so</b> we left.</td><td>Es war spät, also gingen wir.</td></tr>\n<tr><td><b>because of</b> / <b>due to</b></td><td>wegen + Nomen</td><td>We stayed home <b>because of</b> the rain.</td><td>Wegen des Regens blieben wir zu Hause.</td></tr>\n<tr><td><b>because</b> / <b>since</b> / <b>as</b></td><td>weil + Satz</td><td>We stayed home <b>because</b> it was raining.</td><td>Wir blieben zu Hause, weil es regnete.</td></tr></table>\n<p>«therefore» und «consequently» sind formeller als «so» und passen gut in Schreiben und Besprechungen. Auch hier gilt: <b>because of</b> + Nomen, <b>because</b> + Satz.</p>\n<h2>Eine Diskussion gliedern</h2>\n<table><tr><th>Aufgabe</th><th>Ausdruck</th><th>Deutsch</th></tr>\n<tr><td>zwei Seiten zeigen</td><td><b>On the one hand</b> … <b>On the other hand</b> …</td><td>Einerseits … andererseits …</td></tr>\n<tr><td>Punkte reihen</td><td><b>First of all</b>, … <b>Moreover</b>, … <b>Finally</b>, …</td><td>Zuerst … Ausserdem … Schliesslich …</td></tr>\n<tr><td>zustimmen, aber widersprechen</td><td><b>I see your point</b>, but … / That's a <b>valid point</b>.</td><td>Ich verstehe deinen Punkt, aber … / Das ist ein berechtigter Punkt.</td></tr>\n<tr><td>etwas zugeben</td><td><b>I concede that</b> … / I don't <b>deny that</b> …</td><td>Ich räume ein, dass … / Ich bestreite nicht, dass …</td></tr>\n<tr><td>einen Einwand bringen</td><td>My only <b>objection</b> is that …</td><td>Mein einziger Einwand ist, dass …</td></tr></table>\n<p>Merke: <b>deny</b> wird mit <b>that</b> oder <b>-ing</b> gebaut («He denies making a mistake»). Mit <b>claim</b> sagst du, was jemand ohne Beweis behauptet: «He claims that …». Gute Argumente haben <b>evidence</b> (Belege).</p>",
+ "tags": {
+  "en-b2-contrast": [
+   "although, despite, whereas",
+   "although/whereas + ganzer Satz (nie mit but). despite/in spite of + Nomen oder -ing. however/nevertheless = eigener Satz mit Komma danach."
+  ],
+  "en-b2-result": [
+   "therefore, because of",
+   "therefore/consequently = deshalb (eigener Satz). because + Satz, because of + Nomen. so = locker, mitten im Satz."
+  ],
+  "en-b2-debate": [
+   "Diskussion führen",
+   "I see your point, but … / I concede that … / I don't deny that … / On the one hand … on the other hand … deny + that oder -ing, claim + that."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-drawback"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "drawback",
+   "opts": [
+    "en-claim",
+    "en-drawback",
+    "en-valid",
+    "en-advantage"
+   ],
+   "a": 1,
+   "explain": "«drawback» heisst Nachteil, gesprochen ‹DRO-bäk›. Das Gegenteil ist «advantage» (Vorteil). «claim» ist behaupten, «valid» berechtigt."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-contrast",
+   "words": [],
+   "q": "Welches Wort passt? «___ the long commute, Pietro prefers the office.»",
+   "opts": [
+    "However",
+    "Despite",
+    "Although"
+   ],
+   "a": 1,
+   "explain": "Nach «despite» folgt ein Nomen (the long commute). «Although» braucht einen ganzen Satz, «However» steht am Satzanfang eines neuen Satzes.",
+   "optsDe": [
+    "Allerdings",
+    "Trotz",
+    "Obwohl"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-argument",
+    "en-claim",
+    "en-deny",
+    "en-evidence",
+    "en-advantage",
+    "en-drawback"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "argument",
+     "das Argument"
+    ],
+    [
+     "claim",
+     "behaupten"
+    ],
+    [
+     "deny",
+     "leugnen, bestreiten"
+    ],
+    [
+     "evidence",
+     "der Beweis, die Belege"
+    ],
+    [
+     "advantage",
+     "der Vorteil"
+    ],
+    [
+     "drawback",
+     "der Nachteil"
+    ]
+   ],
+   "explain": "argument = Argument, claim = behaupten, deny = leugnen, evidence = Beweis, advantage = Vorteil, drawback = Nachteil."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-contrast",
+   "words": [
+    "en-flexible"
+   ],
+   "q": "Ergänze:",
+   "before": "Emma likes flexible hours,",
+   "after": "Pietro prefers fixed ones.",
+   "de": "Emma mag flexible Arbeitszeiten, wohingegen Pietro feste bevorzugt.",
+   "answers": [
+    "whereas",
+    "while"
+   ],
+   "wrongs": {
+    "however": "«however» beginnt einen neuen Satz (…. However, Pietro …). Mitten im Satz brauchst du eine Konjunktion: whereas.",
+    "despite": "«despite» braucht ein Nomen oder -ing. Für zwei Sätze im Gegensatz: whereas.",
+    "therefore": "«therefore» heisst deshalb. Hier ist ein Gegensatz gemeint: whereas."
+   },
+   "explain": "«whereas» und «while» stellen zwei Dinge gegenüber (im Gegensatz zu)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-contrast",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "He works well at home.",
+   "after": ", he misses his team.",
+   "de": "Er arbeitet zu Hause gut. Trotzdem fehlt ihm sein Team.",
+   "answers": [
+    "Nevertheless",
+    "Nonetheless",
+    "However"
+   ],
+   "wrongs": {
+    "although": "«although» leitet einen Nebensatz ein und passt nicht an den Anfang eines neuen Satzes mit Komma. Hier: nevertheless oder however.",
+    "despite": "«despite» braucht ein Nomen oder -ing, nicht einen ganzen Satz.",
+    "therefore": "«therefore» heisst deshalb. Hier ist ein Gegensatz gemeint: nevertheless."
+   },
+   "explain": "«Nevertheless», «nonetheless» und «however» verbinden zwei Sätze im Gegensatz und haben ein Komma danach."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-contrast",
+   "words": [
+    "en-productive"
+   ],
+   "q": "Ergänze:",
+   "before": "Despite",
+   "after": "tired, she was very productive today.",
+   "de": "Trotz ihrer Müdigkeit war sie heute sehr produktiv.",
+   "answers": [
+    "being",
+    "feeling"
+   ],
+   "wrongs": {
+    "she was": "Nach «despite» steht kein ganzer Satz, sondern -ing: being.",
+    "to be": "Nach «despite» steht -ing, nicht to: being.",
+    "is": "Nach «despite» steht -ing: being."
+   },
+   "explain": "despite + -ing: Despite being tired. Man kann auch sagen: Although she was tired."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-contrast",
+   "words": [
+    "en-advantage",
+    "en-drawback"
+   ],
+   "q": "Bilde den Satz: «Obwohl es Vorteile gibt, gibt es auch einen Nachteil.»",
+   "tokens": [
+    "Although",
+    "there",
+    "are",
+    "advantages,",
+    "there",
+    "is",
+    "also",
+    "a",
+    "drawback.",
+    "despite"
+   ],
+   "answers": [
+    "Although there are advantages, there is also a drawback."
+   ],
+   "de": "Obwohl es Vorteile gibt, gibt es auch einen Nachteil.",
+   "explain": "«Although» leitet einen ganzen Satz ein. «despite» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-debate",
+   "words": [
+    "en-point-of-view",
+    "en-objection"
+   ],
+   "q": "Bilde den Satz: «Ich verstehe deinen Standpunkt, aber ich habe einen Einwand.»",
+   "tokens": [
+    "I",
+    "see",
+    "your",
+    "point",
+    "of",
+    "view,",
+    "but",
+    "I",
+    "have",
+    "an",
+    "objection.",
+    "claim"
+   ],
+   "answers": [
+    "I see your point of view, but I have an objection."
+   ],
+   "de": "Ich verstehe deinen Standpunkt, aber ich habe einen Einwand.",
+   "explain": "«I see your point of view, but …» ist eine höfliche Art zu widersprechen."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-contrast",
+   "words": [
+    "en-deny"
+   ],
+   "q": "Übersetze:",
+   "de": "Obwohl er es bestreitet, hat er einen Fehler gemacht.",
+   "answers": [
+    "Although he denies it, he made a mistake.",
+    "Even though he denies it, he made a mistake.",
+    "Though he denies it, he made a mistake.",
+    "He made a mistake, although he denies it.",
+    "He made a mistake even though he denies it.",
+    "He made a mistake, even though he denies it.",
+    "He made a mistake although he denies it."
+   ],
+   "wrongs": {
+    "despite he denies it he made a mistake": "Nach «despite» steht kein ganzer Satz. Mit einem Satz: although.",
+    "although he denies it but he made a mistake": "Nach «although» folgt kein «but»: Although he denies it, he made a mistake."
+   },
+   "explain": "«although» + ganzer Satz, danach kein «but»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-debate",
+   "words": [
+    "en-valid",
+    "en-evidence",
+    "en-objection"
+   ],
+   "q": "Übersetze:",
+   "de": "Das ist ein berechtigter Einwand, aber es gibt keine Belege dafür.",
+   "answers": [
+    "That is a valid objection, but there is no evidence for it.",
+    "That's a valid objection, but there is no evidence for it.",
+    "That is a valid objection, but there is no evidence of it.",
+    "That is a valid objection, but there is no evidence to support it.",
+    "That is a valid objection. However, there is no evidence for it.",
+    "That is a valid objection, but there is no evidence for that."
+   ],
+   "wrongs": {
+    "that is a valid objection but there is no evidences for it": "«evidence» ist nicht zählbar: no evidence, nie «evidences»."
+   },
+   "explain": "«evidence» hat keine Mehrzahl. «a valid objection» ist ein berechtigter Einwand."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-claim",
+    "en-productive"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "She claims that the new plan is more productive.",
+   "answers": [
+    "Sie behauptet, dass der neue Plan produktiver ist.",
+    "Sie behauptet, der neue Plan sei produktiver.",
+    "Sie behauptet, dass der neue Plan produktiver sei.",
+    "Sie behauptet, der neue Plan ist produktiver."
+   ],
+   "toDe": true,
+   "explain": "«claim that» heisst behaupten, dass. «productive» heisst produktiv."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-contrast",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Despite the rain, we went to the park.",
+   "opts": [
+    "Despite the rain, we stayed at home.",
+    "Despite the rain, we went to the park.",
+    "Because of the rain, we went to the park."
+   ],
+   "optsDe": [
+    "Trotz des Regens blieben wir zu Hause.",
+    "Trotz des Regens gingen wir in den Park.",
+    "Wegen des Regens gingen wir in den Park."
+   ],
+   "a": 1,
+   "explain": "Du hast «Despite the rain» (trotz) und «went to the park» gehört. «Because of» wäre wegen, «stayed at home» wäre zu Hause bleiben."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-concede",
+    "en-valid",
+    "en-deny"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I concede that it is a valid point.",
+   "opts": [
+    "I believe that it is a valid point.",
+    "I concede that it is a valid point.",
+    "I deny that it is a valid point."
+   ],
+   "optsDe": [
+    "Ich glaube, dass das ein berechtigter Punkt ist.",
+    "Ich räume ein, dass das ein berechtigter Punkt ist.",
+    "Ich bestreite, dass das ein berechtigter Punkt ist."
+   ],
+   "a": 1,
+   "explain": "Du hast «concede» gehört: einräumen. «deny» wäre bestreiten, «believe» glauben."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-debate",
+   "words": [],
+   "q": "Megan sagt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "I think everyone should work from home. I cannot see any reason for an office.",
+     "de": "Ich finde, alle sollten von zu Hause arbeiten. Ich sehe keinen Grund für ein Büro."
+    }
+   ],
+   "opts": [
+    "I see your point. Although I think the team also needs time together.",
+    "I see your point. However, I think the team also needs time together.",
+    "I see your point. Despite, I think the team also needs time together."
+   ],
+   "optsDe": [
+    "Ich verstehe deinen Punkt. Allerdings braucht das Team auch Zeit miteinander.",
+    "Ich verstehe deinen Punkt. Allerdings braucht das Team auch Zeit miteinander.",
+    "Ich verstehe deinen Punkt. Allerdings braucht das Team auch Zeit miteinander."
+   ],
+   "a": 1,
+   "explain": "«However» beginnt einen neuen Satz mit Komma. «Despite» braucht ein Nomen, und «Although» leitet einen Nebensatz ein, aber hier fehlt der Hauptsatz."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-contrast",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Despite",
+    "it",
+    "was",
+    "raining,",
+    "we",
+    "went",
+    "out."
+   ],
+   "a": 0,
+   "fix": "Although",
+   "de": "Obwohl es regnete, gingen wir hinaus.",
+   "explain": "Nach «despite» steht kein ganzer Satz. Mit «it was raining» brauchst du «although»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-consider"
+   ],
+   "q": "Welches Wort passt? «We should ___ both sides before we decide.»",
+   "opts": [
+    "concede",
+    "consider",
+    "deny"
+   ],
+   "a": 1,
+   "explain": "«consider» heisst bedenken oder abwägen. «deny» ist bestreiten, «concede» einräumen.",
+   "optsDe": [
+    "zugestehen",
+    "bedenken, abwägen",
+    "bestreiten"
+   ]
+  }
+ ]
+}

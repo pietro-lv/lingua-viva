@@ -1,0 +1,633 @@
+{
+ "id": "es-b2-07",
+ "lang": "es",
+ "level": "B2",
+ "nr": 7,
+ "title": "El mundo laboral",
+ "de": "Arbeitswelt, Bewerbung und Verhandlung",
+ "minutes": 14,
+ "can": [
+  "Kann sich schriftlich und mündlich auf eine Stelle bewerben und formelle Bewerbungsbriefe schreiben.",
+  "Kann über Gehalt, Arbeitszeit und Vertrag verhandeln und dabei Bedingungen nennen.",
+  "Kann mit dem futuro perfecto ausdrücken, was bis zu einem künftigen Zeitpunkt erledigt sein wird.",
+  "Kann Zeitsätze mit «cuando», «en cuanto» und «antes de que» im subjuntivo bilden."
+ ],
+ "goal": "Du kannst dich bewerben, über Bedingungen verhandeln und formelle Briefe schreiben.",
+ "intro": "Pietro möchte in Bogotá von seiner Teilzeitstelle auf eine Vollzeitstelle wechseln. Er spricht mit Señora Ramírez über die freie Stelle, das Gehalt und die Bewerbung.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Señora Ramírez, ¿tiene unos minutos? Quisiera hablar de mi situación en la empresa.",
+   "de": "Señora Ramírez, haben Sie ein paar Minuten? Ich möchte über meine Situation in der Firma sprechen."
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Claro, Pietro. Pasa. Supongo que quieres hablar de las horas.",
+   "de": "Klar, Pietro. Komm herein. Ich nehme an, du willst über die Stunden sprechen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Así es. Hace medio año que trabajo de nueve a dos. Para fin de año habré terminado todos los informes pendientes y me gustaría trabajar a jornada completa.",
+   "de": "Genau. Seit einem halben Jahr arbeite ich von neun bis zwei. Bis Ende Jahr werde ich alle offenen Berichte fertiggestellt haben, und ich würde gern Vollzeit arbeiten."
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Justo ahora tenemos una vacante de tiempo completo y vamos a contratar a alguien pronto. Cuando termine el mes, publicaremos la oferta. Si quieres, preséntate como candidato.",
+   "de": "Gerade jetzt haben wir eine freie Vollzeitstelle und werden bald jemanden einstellen. Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot. Wenn du willst, bewirb dich als Kandidat."
+  },
+  {
+   "who": "Pietro",
+   "text": "Con mucho gusto. ¿Debo enviar una solicitud formal con una carta de presentación?",
+   "de": "Sehr gern. Muss ich eine formelle Bewerbung mit einem Bewerbungsschreiben schicken?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Sí, y adjunta tu currículum y una referencia. Puedes pedirle una a Marta.",
+   "de": "Ja, und leg deinen Lebenslauf und eine Referenz bei. Du kannst Marta um eine bitten."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Antes de que cierre el plazo, lo habré enviado todo. ¿Y el sueldo se puede negociar?",
+   "de": "Perfekt. Bevor die Frist abläuft, werde ich alles abgeschickt haben. Und kann man über das Gehalt verhandeln?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Se puede, con tal de que aceptes un contrato por doce meses. Cuando hayas entregado la solicitud, hablaremos del sueldo y del aumento anual.",
+   "de": "Das geht, sofern du einen Vertrag über zwölf Monate akzeptierst. Wenn du die Bewerbung eingereicht hast, sprechen wir über das Gehalt und die jährliche Erhöhung."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entendido. ¿Y cuánto aviso necesito si algún día quiero renunciar?",
+   "de": "Verstanden. Und wie viel Vorankündigung brauche ich, wenn ich eines Tages kündigen will?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Treinta días. Pero no pienses en eso: no queremos perder a un buen empleado. Cuando cumplas un año, también hablaremos de un ascenso.",
+   "de": "Dreissig Tage. Aber denk nicht daran: Wir wollen keinen guten Mitarbeiter verlieren. Wenn du ein Jahr vollendet hast, sprechen wir auch über eine Beförderung."
+  },
+  {
+   "who": "Pietro",
+   "text": "Muchas gracias. Esta tarde escribiré la carta formal. ¿Cómo la termino?",
+   "de": "Vielen Dank. Heute Nachmittag schreibe ich den formellen Brief. Wie schliesse ich ihn ab?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Con «Quedo a su disposición» y «Atentamente». Para el viernes ya la habrás enviado, ¿verdad?",
+   "de": "Mit «Quedo a su disposición» und «Atentamente». Bis Freitag wirst du ihn schon abgeschickt haben, nicht wahr?"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-solicitud",
+   "text": "la solicitud",
+   "de": "der Antrag, die Bewerbung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las solicitudes",
+   "note": "Endung -ud: weiblich. «presentar una solicitud» = einen Antrag oder eine Bewerbung einreichen. Das Verb: «solicitar».",
+   "ex": "Envié mi solicitud el lunes.",
+   "exde": "Ich habe meine Bewerbung am Montag geschickt.",
+   "emoji": "📨"
+  },
+  {
+   "id": "es-la-oferta",
+   "text": "la oferta",
+   "de": "das Angebot",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ofertas",
+   "note": "«una oferta de trabajo» = ein Stellenangebot. «en oferta» = im Angebot (im Laden). Das Verb: «ofrecer».",
+   "ex": "Vi una oferta de trabajo muy interesante.",
+   "exde": "Ich habe ein sehr interessantes Stellenangebot gesehen.",
+   "emoji": "🏷️"
+  },
+  {
+   "id": "es-negociar",
+   "text": "negociar",
+   "de": "verhandeln",
+   "type": "Verb",
+   "note": "Regelmässig. «negociar el sueldo / un contrato / el precio». Das Substantiv: «la negociación».",
+   "ex": "Quiero negociar el horario.",
+   "exde": "Ich möchte über die Arbeitszeit verhandeln.",
+   "emoji": "🤲"
+  },
+  {
+   "id": "es-el-sueldo",
+   "text": "el sueldo",
+   "de": "das Gehalt",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los sueldos",
+   "note": "Für die regelmässige monatliche Bezahlung. Verwandt: «el salario» (Lohn). «el sueldo mínimo» = der Mindestlohn.",
+   "ex": "El sueldo se paga a fin de mes.",
+   "exde": "Das Gehalt wird am Monatsende bezahlt.",
+   "emoji": "💵"
+  },
+  {
+   "id": "es-el-candidato",
+   "text": "el candidato / la candidata",
+   "de": "der Kandidat / die Kandidatin, der Bewerber",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los candidatos",
+   "note": "Weibliche Form: «la candidata». Bei einer Stelle: die Person, die sich bewirbt.",
+   "ex": "Hay tres candidatos para el puesto.",
+   "exde": "Es gibt drei Bewerber für die Stelle.",
+   "emoji": "👤"
+  },
+  {
+   "id": "es-la-vacante",
+   "text": "la vacante",
+   "de": "die freie Stelle",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las vacantes",
+   "note": "In Mexiko und Kolumbien üblich für eine offene Stelle. Als Adjektiv: «vacante» = unbesetzt.",
+   "ex": "Hay una vacante en el departamento de ventas.",
+   "exde": "In der Verkaufsabteilung gibt es eine freie Stelle.",
+   "emoji": "🪑"
+  },
+  {
+   "id": "es-contratar",
+   "text": "contratar",
+   "de": "einstellen, anstellen",
+   "type": "Verb",
+   "note": "Regelmässig. «contratar a alguien» (mit «a» vor Personen). Das Substantiv: «el contrato».",
+   "ex": "La empresa va a contratar a dos personas.",
+   "exde": "Die Firma wird zwei Personen einstellen.",
+   "emoji": "✍️"
+  },
+  {
+   "id": "es-renunciar",
+   "text": "renunciar",
+   "de": "kündigen, verzichten",
+   "type": "Verb",
+   "note": "«renunciar a un trabajo» oder «renunciar a algo». In Lateinamerika sagt der Arbeitnehmer so; wenn die Firma kündigt: «despedir».",
+   "ex": "Renunció porque se mudó a otra ciudad.",
+   "exde": "Er kündigte, weil er in eine andere Stadt zog.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "es-el-ascenso",
+   "text": "el ascenso",
+   "de": "die Beförderung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los ascensos",
+   "note": "Nicht mit «el ascensor» (Aufzug) verwechseln. «conseguir un ascenso». Das Verb: «ascender».",
+   "ex": "Después de dos años, consiguió un ascenso.",
+   "exde": "Nach zwei Jahren bekam er eine Beförderung.",
+   "emoji": "⬆️"
+  },
+  {
+   "id": "es-la-referencia",
+   "text": "la referencia",
+   "de": "die Referenz, der Verweis",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las referencias",
+   "note": "«pedir referencias» = Referenzen einholen. Auch Hinweis oder Verweis: «con referencia a su carta».",
+   "ex": "Mi antiguo jefe me dio una buena referencia.",
+   "exde": "Mein früherer Chef hat mir eine gute Referenz gegeben.",
+   "emoji": "📇"
+  },
+  {
+   "id": "es-la-jornada-completa",
+   "text": "la jornada completa",
+   "de": "die Vollzeitstelle, der volle Arbeitstag",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las jornadas completas",
+   "note": "«media jornada» = Teilzeit. In Mexiko auch «tiempo completo». «trabajar a jornada completa».",
+   "ex": "Busco un trabajo de jornada completa.",
+   "exde": "Ich suche eine Vollzeitstelle.",
+   "emoji": "⏱️"
+  },
+  {
+   "id": "es-el-aumento",
+   "text": "el aumento",
+   "de": "die Erhöhung, die Gehaltserhöhung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los aumentos",
+   "note": "«un aumento de sueldo» = eine Gehaltserhöhung. Das Verb: «aumentar» (erhöhen, steigen).",
+   "ex": "Pidió un aumento de sueldo.",
+   "exde": "Er bat um eine Gehaltserhöhung.",
+   "emoji": "➕"
+  },
+  {
+   "id": "es-la-carta-de-presentacion",
+   "text": "la carta de presentación",
+   "de": "das Bewerbungsschreiben",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cartas de presentación",
+   "note": "Dazu gehört der «currículum» (Lebenslauf). Man sagt auch «carta de motivación».",
+   "ex": "Escribí una carta de presentación formal.",
+   "exde": "Ich schrieb ein formelles Bewerbungsschreiben.",
+   "emoji": "✉️"
+  },
+  {
+   "id": "es-quedar-a-su-disposicion",
+   "text": "quedar a su disposición",
+   "de": "zur Verfügung stehen",
+   "type": "Wendung",
+   "note": "Schlussformel in formellen Briefen: «Quedo a su disposición para cualquier consulta.» Mit «usted»: su.",
+   "ex": "Quedo a su disposición para cualquier pregunta.",
+   "exde": "Ich stehe Ihnen für jede Frage zur Verfügung.",
+   "emoji": "🙌"
+  }
+ ],
+ "grammar": "<h2>Das futuro perfecto: «habré enviado»</h2><p>Das <b>futuro perfecto</b> bildest du mit dem <b>futuro von «haber»</b> und dem <b>Partizip</b>: <b>habré, habrás, habrá, habremos, habrán</b> + enviado / hecho / llegado. Es hat zwei Aufgaben:</p><table><tr><th>Aufgabe</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Handlung, die bis zu einem künftigen Zeitpunkt <b>abgeschlossen</b> ist</td><td>Para el viernes ya <b>habré enviado</b> la solicitud.</td><td>Bis Freitag werde ich die Bewerbung schon abgeschickt haben.</td></tr><tr><td>Vermutung über Vergangenes</td><td>Son las diez; el candidato ya <b>habrá llegado</b>.</td><td>Es ist zehn Uhr; der Kandidat wird schon angekommen sein.</td></tr><tr><td>Vermutung, Frage</td><td>¿Qué <b>habrá pasado</b>?</td><td>Was mag wohl passiert sein?</td></tr></table><p>Unregelmässige Partizipien wie «hecho», «dicho», «escrito» bleiben gleich: «habré escrito». Mit Pronomen stehen diese vor «habré»: «lo habré enviado todo». Im Alltag sagst du oft einfacher das «presente» oder das «futuro»; das futuro perfecto brauchst du, wenn die Reihenfolge der Handlungen wichtig ist.</p><h2>Zeitsätze mit subjuntivo: cuando, en cuanto, antes de que</h2><p>Nach <b>Zeitwörtern</b> steht der <b>subjuntivo</b>, wenn die Handlung noch <b>nicht geschehen</b> ist (Zukunft). Bei Gewohnheit oder Vergangenem steht der Indikativ:</p><table><tr><th>Zeit</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Zukunft: <b>subjuntivo</b></td><td><b>Cuando termine</b> el mes, publicaremos la oferta.</td><td>Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot.</td></tr><tr><td>Gewohnheit: Indikativ</td><td><b>Cuando termina</b> el mes, publicamos la oferta.</td><td>Wenn der Monat zu Ende ist, veröffentlichen wir jeweils das Angebot.</td></tr><tr><td>Vergangenheit: Indikativ</td><td><b>Cuando terminó</b> el mes, publicamos la oferta.</td><td>Als der Monat zu Ende war, veröffentlichten wir das Angebot.</td></tr><tr><td>vollendet, Zukunft</td><td><b>Cuando hayas entregado</b> la solicitud, hablaremos.</td><td>Wenn du die Bewerbung eingereicht hast, sprechen wir.</td></tr></table><p>So verhalten sich auch <b>en cuanto</b> (sobald), <b>hasta que</b> (bis), <b>después de que</b> (nachdem), <b>tan pronto como</b> (sobald), <b>mientras</b> (solange, bei Künftigem). <b>Antes de que</b> verlangt <b>immer</b> den subjuntivo: «Antes de que cierre el plazo, lo habré enviado.» Bei <b>gleichem Subjekt</b> nimmst du den Infinitiv: «antes de enviar», «después de enviar».</p><h2>Der formelle Brief und die Bewerbung</h2><table><tr><th>Teil</th><th>Spanisch</th><th>Deutsch</th></tr><tr><td>Anrede</td><td>Estimada señora Ramírez:</td><td>Sehr geehrte Frau Ramírez,</td></tr><tr><td>Einstieg</td><td>Me dirijo a usted para presentar mi solicitud para la vacante de asistente.</td><td>Ich wende mich an Sie, um mich auf die Stelle als Assistent zu bewerben.</td></tr><tr><td>Anlage</td><td>Adjunto le envío mi currículum y una referencia.</td><td>Im Anhang sende ich Ihnen meinen Lebenslauf und eine Referenz.</td></tr><tr><td>Bitte</td><td>Le agradezco de antemano su atención.</td><td>Ich danke Ihnen im Voraus für Ihre Aufmerksamkeit.</td></tr><tr><td>Schluss</td><td>Quedo a su disposición para cualquier consulta.</td><td>Ich stehe Ihnen für Fragen gern zur Verfügung.</td></tr><tr><td>Gruss</td><td>Atentamente, / Cordialmente, / Saludos cordiales,</td><td>Freundliche Grüsse</td></tr></table><p>In einem formellen Brief schreibst du <b>«usted»</b> (<b>le, su</b>), keine Abkürzungen und keine Umgangssprache. Unter Kollegen reichen «Hola, Marta:» und «Saludos». Auf die Anrede folgt in Lateinamerika meist ein <b>Doppelpunkt</b>.</p>",
+ "tags": {
+  "es-b2-futuro-perfecto": [
+   "futuro perfecto",
+   "habré/habrás/habrá/habremos/habrán + Partizip: abgeschlossen bis zu einem künftigen Zeitpunkt oder Vermutung über Vergangenes."
+  ],
+  "es-b2-cuando-subj": [
+   "Zeitsätze mit subjuntivo",
+   "cuando, en cuanto, hasta que, después de que + subjuntivo für Künftiges; antes de que immer subjuntivo; Gewohnheit/Vergangenheit = Indikativ."
+  ],
+  "es-b2-carta-formal": [
+   "formeller Brief",
+   "Estimada señora …: / Me dirijo a usted para … / Adjunto le envío … / Quedo a su disposición / Atentamente. Immer usted."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-ascenso"
+   ],
+   "q": "Was bedeutet «el ascenso»?",
+   "opts": [
+    "die Beförderung",
+    "der Aufzug",
+    "die Kündigung",
+    "das Gehalt"
+   ],
+   "a": 0,
+   "explain": "«el ascenso» ist die Beförderung. Der Aufzug heisst «el ascensor»: ähnlich geschrieben, aber ein anderes Wort."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-solicitud",
+    "es-negociar",
+    "es-el-sueldo",
+    "es-contratar",
+    "es-renunciar"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la solicitud",
+     "die Bewerbung"
+    ],
+    [
+     "negociar",
+     "verhandeln"
+    ],
+    [
+     "el sueldo",
+     "das Gehalt"
+    ],
+    [
+     "contratar",
+     "einstellen"
+    ],
+    [
+     "renunciar",
+     "kündigen"
+    ]
+   ],
+   "explain": "la solicitud (die Bewerbung, der Antrag), negociar (verhandeln), el sueldo (das Gehalt), contratar (einstellen), renunciar (selbst kündigen)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-carta-de-presentacion",
+    "es-la-oferta",
+    "es-la-vacante",
+    "es-el-aumento"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la carta de presentación",
+   "opts": [
+    "es-la-carta-de-presentacion",
+    "es-la-oferta",
+    "es-la-vacante",
+    "es-el-aumento"
+   ],
+   "a": 0,
+   "explain": "«la carta de presentación» ist das Bewerbungsschreiben. «la oferta» ist das Angebot, «la vacante» die freie Stelle, «el aumento» die Erhöhung."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-futuro-perfecto",
+   "words": [
+    "es-la-solicitud",
+    "es-la-jornada-completa"
+   ],
+   "q": "Ergänze das futuro perfecto von «haber» (yo):",
+   "before": "Para el viernes ya",
+   "after": "enviado la solicitud para la jornada completa.",
+   "de": "Bis Freitag habe ich die Bewerbung für die Vollzeitstelle schon abgeschickt.",
+   "answers": [
+    "habré"
+   ],
+   "wrongs": {
+    "he": "Das perfecto («he enviado») gehört zur Gegenwart. Für «bis Freitag … habe ich abgeschickt» brauchst du das futuro perfecto: «habré».",
+    "habría": "Das ist das condicional. Für eine sichere künftige Abfolge nimmst du das futuro: «habré».",
+    "había": "Das ist die Vorvergangenheit. Der Zeitpunkt liegt in der Zukunft: «habré»."
+   },
+   "explain": "Das futuro perfecto: habré + Partizip. Es zeigt, dass die Handlung bis zu einem künftigen Zeitpunkt abgeschlossen ist."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-futuro-perfecto",
+   "words": [
+    "es-el-candidato"
+   ],
+   "q": "Ergänze das futuro perfecto von «haber» (Vermutung, él):",
+   "before": "Son las diez; el candidato ya",
+   "after": "llegado.",
+   "de": "Es ist zehn Uhr; der Kandidat wird schon angekommen sein.",
+   "answers": [
+    "habrá"
+   ],
+   "wrongs": {
+    "ha": "«ha llegado» wäre eine Feststellung. Gemeint ist eine Vermutung: «habrá llegado».",
+    "habría": "Das condicional passt hier nicht. Die Vermutung steht im futuro perfecto: «habrá».",
+    "había": "Das pluscuamperfecto passt nicht zu einer Vermutung in der Gegenwart: «habrá»."
+   },
+   "explain": "Das futuro perfecto kann auch eine Vermutung über Vergangenes ausdrücken: «habrá llegado» = er wird wohl angekommen sein."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-cuando-subj",
+   "words": [],
+   "q": "Ergänze das perfecto de subjuntivo von «haber» (tú):",
+   "before": "Cuando",
+   "after": "entregado la solicitud, hablaremos del sueldo.",
+   "de": "Wenn du die Bewerbung eingereicht hast, sprechen wir über das Gehalt.",
+   "answers": [
+    "hayas"
+   ],
+   "wrongs": {
+    "has": "Nach «cuando» steht bei künftigen Handlungen der subjuntivo: «hayas entregado».",
+    "habrás": "Nach «cuando» steht nie das futuro. Richtig ist der subjuntivo: «hayas entregado».",
+    "hubieras": "Das wäre irreale Vergangenheit. Hier geht es um die Zukunft: «hayas»."
+   },
+   "explain": "Nach «cuando» steht für Künftiges der subjuntivo; für Vollendetes der perfecto de subjuntivo: «hayas entregado»."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-cuando-subj",
+   "words": [],
+   "q": "Wann steht nach «cuando» der subjuntivo?",
+   "opts": [
+    "Wenn die Handlung in der Zukunft liegt: «cuando llegue»",
+    "Wenn die Handlung eine Gewohnheit ist: «cuando llego»",
+    "Wenn die Handlung vergangen ist: «cuando llegue»"
+   ],
+   "a": 0,
+   "explain": "Für Künftiges, das noch nicht geschehen ist, steht der subjuntivo: «Cuando llegue, te llamo». Gewohnheit und Vergangenheit verlangen den Indikativ."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-futuro-perfecto",
+   "words": [
+    "es-la-solicitud"
+   ],
+   "q": "Bilde den Satz: «Bevor die Frist abläuft, werde ich alles abgeschickt haben.»",
+   "tokens": [
+    "Antes",
+    "de",
+    "que",
+    "cierre",
+    "el",
+    "plazo,",
+    "lo",
+    "habré",
+    "enviado",
+    "todo.",
+    "cierra"
+   ],
+   "answers": [
+    "Antes de que cierre el plazo, lo habré enviado todo.",
+    "Lo habré enviado todo antes de que cierre el plazo."
+   ],
+   "de": "Bevor die Frist abläuft, werde ich alles abgeschickt haben.",
+   "explain": "«antes de que» verlangt immer den subjuntivo: «cierre». Das futuro perfecto: «lo habré enviado»."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-carta-formal",
+   "words": [
+    "es-quedar-a-su-disposicion"
+   ],
+   "q": "Bilde den Satz: «Ich stehe Ihnen für jede Anfrage zur Verfügung.»",
+   "tokens": [
+    "Quedo",
+    "a",
+    "su",
+    "disposición",
+    "para",
+    "cualquier",
+    "consulta.",
+    "tu"
+   ],
+   "answers": [
+    "Quedo a su disposición para cualquier consulta."
+   ],
+   "de": "Ich stehe Ihnen für jede Anfrage zur Verfügung.",
+   "explain": "Im formellen Brief schreibst du «su» (usted), nicht «tu»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-carta-formal",
+   "words": [
+    "es-negociar",
+    "es-el-sueldo"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich möchte über das Gehalt verhandeln.",
+   "answers": [
+    "Quisiera negociar el sueldo.",
+    "Quisiera negociar el salario.",
+    "Me gustaría negociar el sueldo.",
+    "Me gustaría negociar el salario.",
+    "Quiero negociar el sueldo.",
+    "Quiero negociar el salario.",
+    "Querría negociar el sueldo.",
+    "Querría negociar el salario.",
+    "Quería negociar el sueldo.",
+    "Quería negociar el salario."
+   ],
+   "explain": "«quisiera» und «me gustaría» klingen höflich. «negociar el sueldo» = über das Gehalt verhandeln."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-cuando-subj",
+   "words": [
+    "es-la-oferta"
+   ],
+   "q": "Übersetze:",
+   "de": "Wenn die Frist abgelaufen ist, veröffentlichen wir das Angebot.",
+   "answers": [
+    "Cuando termine el plazo, publicaremos la oferta.",
+    "Cuando termine el plazo, vamos a publicar la oferta.",
+    "Cuando haya terminado el plazo, publicaremos la oferta.",
+    "Cuando haya terminado el plazo, vamos a publicar la oferta.",
+    "Cuando venza el plazo, publicaremos la oferta.",
+    "Cuando venza el plazo, vamos a publicar la oferta.",
+    "Cuando haya vencido el plazo, publicaremos la oferta.",
+    "Cuando haya vencido el plazo, vamos a publicar la oferta.",
+    "En cuanto termine el plazo, publicaremos la oferta.",
+    "En cuanto termine el plazo, vamos a publicar la oferta.",
+    "En cuanto haya terminado el plazo, publicaremos la oferta.",
+    "En cuanto haya terminado el plazo, vamos a publicar la oferta.",
+    "En cuanto venza el plazo, publicaremos la oferta.",
+    "En cuanto venza el plazo, vamos a publicar la oferta.",
+    "En cuanto haya vencido el plazo, publicaremos la oferta.",
+    "En cuanto haya vencido el plazo, vamos a publicar la oferta."
+   ],
+   "wrongs": {
+    "cuando termina el plazo publicaremos la oferta": "Für Künftiges steht nach «cuando» der subjuntivo: «termine»."
+   },
+   "explain": "Für Künftiges steht nach «cuando» und «en cuanto» der subjuntivo: «termine» oder «haya terminado»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-carta-formal",
+   "words": [
+    "es-la-carta-de-presentacion",
+    "es-la-referencia",
+    "es-la-solicitud"
+   ],
+   "q": "Übersetze:",
+   "de": "Presenté mi solicitud con una carta de presentación y una referencia.",
+   "answers": [
+    "Ich reichte meine Bewerbung mit einem Bewerbungsschreiben und einer Referenz ein.",
+    "Ich reichte meine Bewerbung mit einem Motivationsschreiben und einer Referenz ein.",
+    "Ich habe meine Bewerbung mit einem Bewerbungsschreiben und einer Referenz eingereicht.",
+    "Ich habe meine Bewerbung mit einem Motivationsschreiben und einer Referenz eingereicht.",
+    "Ich habe meine Bewerbung mit einem Bewerbungsschreiben und einer Referenz abgegeben.",
+    "Ich habe meine Bewerbung mit einem Motivationsschreiben und einer Referenz abgegeben."
+   ],
+   "toDe": true,
+   "explain": "«presentar una solicitud» = eine Bewerbung einreichen; «la carta de presentación» = das Bewerbungsschreiben."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-futuro-perfecto",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Para el viernes ya habré enviado la solicitud.",
+   "opts": [
+    "Para el viernes ya habré enviado la solicitud.",
+    "Para el viernes ya envié la solicitud.",
+    "Para el viernes ya habría enviado la solicitud.",
+    "El viernes envío la solicitud."
+   ],
+   "optsDe": [
+    "Bis Freitag werde ich die Bewerbung schon abgeschickt haben.",
+    "Bis Freitag habe ich die Bewerbung schon abgeschickt (ich schickte sie).",
+    "Bis Freitag hätte ich die Bewerbung schon abgeschickt.",
+    "Am Freitag schicke ich die Bewerbung ab."
+   ],
+   "a": 0,
+   "explain": "«habré enviado» ist das futuro perfecto: Bis zu einem künftigen Zeitpunkt wird die Handlung abgeschlossen sein."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-cuando-subj",
+   "words": [
+    "es-la-oferta"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Cuando termine el mes, publicaremos la oferta.",
+   "opts": [
+    "Cuando termine el mes, publicaremos la oferta.",
+    "Cuando termina el mes, publicamos la oferta.",
+    "Cuando terminó el mes, publicamos la oferta.",
+    "Antes de que termine el mes, publicaremos la oferta."
+   ],
+   "optsDe": [
+    "Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot.",
+    "Wenn der Monat zu Ende geht, veröffentlichen wir jeweils das Angebot.",
+    "Als der Monat zu Ende war, veröffentlichten wir das Angebot.",
+    "Bevor der Monat zu Ende ist, veröffentlichen wir das Angebot."
+   ],
+   "a": 0,
+   "explain": "«cuando termine» (subjuntivo) deutet auf die Zukunft; «antes de que» bedeutet bevor, nicht wenn."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-carta-formal",
+   "words": [
+    "es-el-candidato",
+    "es-la-vacante"
+   ],
+   "q": "Señora Ramírez bietet dir eine neue Möglichkeit an. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora Ramírez",
+     "text": "Hay una vacante de tiempo completo. ¿Te interesa presentarte como candidato?",
+     "de": "Es gibt eine freie Vollzeitstelle. Möchtest du dich als Kandidat bewerben?"
+    }
+   ],
+   "opts": [
+    "Sí, con mucho gusto. Enviaré la solicitud esta semana.",
+    "No, gracias, prefiero el té.",
+    "Sí, el ascensor está roto."
+   ],
+   "optsDe": [
+    "Ja, sehr gern. Ich schicke die Bewerbung diese Woche ab.",
+    "Nein, danke, ich trinke lieber Tee.",
+    "Ja, der Aufzug ist kaputt."
+   ],
+   "a": 0,
+   "explain": "Señora Ramírez fragt, ob du dich bewerben willst. Du sagst zu und nennst den nächsten Schritt."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-cuando-subj",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Cuando",
+    "terminará",
+    "el",
+    "mes,",
+    "publicaremos",
+    "la",
+    "oferta."
+   ],
+   "a": 1,
+   "fix": "termine",
+   "de": "Wenn der Monat zu Ende ist, veröffentlichen wir das Angebot.",
+   "explain": "Nach «cuando» steht für Künftiges der subjuntivo («termine»), nie das futuro («terminará»)."
+  }
+ ]
+}

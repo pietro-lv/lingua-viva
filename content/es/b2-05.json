@@ -1,0 +1,630 @@
+{
+ "id": "es-b2-05",
+ "lang": "es",
+ "level": "B2",
+ "nr": 5,
+ "title": "La prensa",
+ "de": "Medien, Berichte und Quellen",
+ "minutes": 14,
+ "can": [
+  "Kann wiedergeben, was andere in der Vergangenheit gesagt, gefragt oder gefordert haben, mit korrekter Zeitverschiebung.",
+  "Kann mit «se» Passiv und unpersönliche Sätze bilden und beide unterscheiden.",
+  "Kann Zeitungsartikel, Reportagen und Kolumnen unterscheiden und Quellen beurteilen.",
+  "Kann Nachrichten zusammenfassen und dabei Quellen angeben («según …», «al parecer …»)."
+ ],
+ "goal": "Du kannst wiedergeben, was andere gesagt haben, Quellen prüfen und über Medien sprechen.",
+ "intro": "Pietro und Carlos frühstücken in Bogotá und lesen die Zeitung. Eine Nachricht über einen angeblichen Wasserunterbruch verbreitet sich in den sozialen Netzwerken. Sie prüfen, was stimmt.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, mira la portada: dicen que mañana cortarán el agua en todo el barrio.",
+   "de": "Pietro, schau auf die Titelseite: Man sagt, dass morgen im ganzen Viertel das Wasser abgestellt wird."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Quién lo dice? Si no se cita ninguna fuente, puede ser un rumor.",
+   "de": "Wer sagt das? Wenn keine Quelle genannt wird, kann es ein Gerücht sein."
+  },
+  {
+   "who": "Carlos",
+   "text": "Mi vecina me dijo ayer que se lo había contado un reportero de la radio.",
+   "de": "Meine Nachbarin hat mir gestern gesagt, ein Radioreporter habe es ihr erzählt."
+  },
+  {
+   "who": "Pietro",
+   "text": "Eso es de segunda mano. En el reportaje de la página cuatro, el periodista escribe que la empresa no ha confirmado nada.",
+   "de": "Das ist aus zweiter Hand. In der Reportage auf Seite vier schreibt der Journalist, das Unternehmen habe nichts bestätigt."
+  },
+  {
+   "who": "Carlos",
+   "text": "En las redes todos comparten el mensaje. Se dice que es un comunicado oficial.",
+   "de": "In den sozialen Netzwerken teilen alle die Nachricht. Man sagt, es sei eine offizielle Mitteilung."
+  },
+  {
+   "who": "Pietro",
+   "text": "Voy a verificarlo. Mira: la empresa publicó hace una hora que el servicio sería normal.",
+   "de": "Ich überprüfe das. Schau: Das Unternehmen hat vor einer Stunde veröffentlicht, dass der Dienst normal sein würde."
+  },
+  {
+   "who": "Carlos",
+   "text": "O sea que el comunicado falso decía una cosa y el verdadero, otra. ¿Cómo lo sabes?",
+   "de": "Also sagte die falsche Mitteilung das eine und die echte etwas anderes. Woher weisst du das?"
+  },
+  {
+   "who": "Pietro",
+   "text": "El verdadero dice que no se cortaría el agua y que ya se había informado a los clientes. Es una fuente fiable.",
+   "de": "Die echte sagt, dass das Wasser nicht abgestellt würde und dass die Kunden schon informiert worden waren. Das ist eine verlässliche Quelle."
+  },
+  {
+   "who": "Carlos",
+   "text": "Menos mal. Entonces la cobertura de los medios serios es más cuidadosa que la de las redes.",
+   "de": "Zum Glück. Dann ist die Berichterstattung seriöser Medien sorgfältiger als die in den sozialen Netzwerken."
+  },
+  {
+   "who": "Pietro",
+   "text": "Normalmente sí: se comparan varias fuentes antes de publicar. Una columna de opinión, en cambio, expresa solo lo que piensa su autor.",
+   "de": "Normalerweise ja: Man vergleicht mehrere Quellen, bevor man veröffentlicht. Eine Meinungskolumne dagegen drückt nur aus, was ihr Autor denkt."
+  },
+  {
+   "who": "Carlos",
+   "text": "Entonces los lectores también tenemos una responsabilidad: se debe preguntar siempre de dónde viene la información.",
+   "de": "Dann haben auch wir Leser eine Verantwortung: Man sollte immer fragen, woher die Information stammt."
+  },
+  {
+   "who": "Pietro",
+   "text": "Exacto. Voy a decirle a la señora López que no se preocupe. Ayer me comentó que pensaba llenar todas las botellas.",
+   "de": "Genau. Ich sage Señora López, dass sie sich keine Sorgen machen soll. Gestern erzählte sie mir, sie wolle alle Flaschen füllen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-reportaje",
+   "text": "el reportaje",
+   "de": "die Reportage, der ausführliche Bericht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los reportajes",
+   "note": "Länger und gründlicher als «la noticia» (Meldung). «un reportaje fotográfico» = eine Fotoreportage.",
+   "ex": "El reportaje explica cómo funciona el agua en la ciudad.",
+   "exde": "Die Reportage erklärt, wie die Wasserversorgung in der Stadt funktioniert.",
+   "emoji": "📰"
+  },
+  {
+   "id": "es-la-fuente",
+   "text": "la fuente",
+   "de": "die Quelle",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las fuentes",
+   "note": "Auch Brunnen und Servierplatte. «una fuente fiable» = eine verlässliche Quelle; «según fuentes oficiales».",
+   "ex": "El periodista cita una fuente oficial.",
+   "exde": "Der Journalist zitiert eine offizielle Quelle.",
+   "emoji": "🔗"
+  },
+  {
+   "id": "es-el-lector",
+   "text": "el lector / la lectora",
+   "de": "der Leser / die Leserin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los lectores",
+   "note": "Weibliche Form: «la lectora». «la carta del lector» = Leserbrief. Betonung auf der letzten Silbe: lec-TOR.",
+   "ex": "Muchos lectores escriben al periódico.",
+   "exde": "Viele Leser schreiben an die Zeitung.",
+   "emoji": "👓"
+  },
+  {
+   "id": "es-la-columna",
+   "text": "la columna",
+   "de": "die Kolumne, die Säule",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las columnas",
+   "note": "In der Zeitung: Meinungsspalte eines festen Autors. Auch Säule: «una columna de piedra».",
+   "ex": "Leo su columna cada domingo.",
+   "exde": "Ich lese seine Kolumne jeden Sonntag.",
+   "emoji": "✍️"
+  },
+  {
+   "id": "es-el-rumor",
+   "text": "el rumor",
+   "de": "das Gerücht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los rumores",
+   "note": "Mehrzahl: «los rumores». «Corre el rumor de que …» = Es geht das Gerücht um, dass …",
+   "ex": "Corre el rumor de que cierran la tienda.",
+   "exde": "Es geht das Gerücht um, dass das Geschäft schliesst.",
+   "emoji": "🗯️"
+  },
+  {
+   "id": "es-la-noticia-falsa",
+   "text": "la noticia falsa",
+   "de": "die Falschmeldung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las noticias falsas",
+   "note": "In Lateinamerika oft «la noticia falsa» oder «la desinformación»; «el bulo» ist eher spanisch. Auch gebräuchlich: «las fake news».",
+   "ex": "Esa noticia falsa se compartió mil veces.",
+   "exde": "Diese Falschmeldung wurde tausendmal geteilt.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "es-verificar",
+   "text": "verificar",
+   "de": "überprüfen, bestätigen",
+   "type": "Verb",
+   "note": "Regelmässig. «verificar un dato / una fuente». Ähnlich: «comprobar» (o → ue).",
+   "ex": "Hay que verificar los datos antes de publicar.",
+   "exde": "Man muss die Daten vor der Veröffentlichung überprüfen.",
+   "emoji": "✅"
+  },
+  {
+   "id": "es-la-cobertura",
+   "text": "la cobertura",
+   "de": "die Berichterstattung, die Abdeckung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las coberturas",
+   "note": "Zwei Bedeutungen: Berichterstattung der Medien und Netzabdeckung («cobertura del celular»).",
+   "ex": "La cobertura del festival fue muy amplia.",
+   "exde": "Die Berichterstattung über das Festival war sehr umfangreich.",
+   "emoji": "📡"
+  },
+  {
+   "id": "es-el-comunicado",
+   "text": "el comunicado",
+   "de": "die Mitteilung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los comunicados",
+   "note": "«un comunicado oficial / de prensa». Das Verb dazu: «comunicar» (mitteilen).",
+   "ex": "La empresa publicó un comunicado.",
+   "exde": "Das Unternehmen veröffentlichte eine Mitteilung.",
+   "emoji": "📄"
+  },
+  {
+   "id": "es-la-portada",
+   "text": "la portada",
+   "de": "die Titelseite",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las portadas",
+   "note": "Auch das Cover eines Buches oder einer CD. «salir en portada» = auf der Titelseite stehen.",
+   "ex": "La noticia salió en la portada del periódico.",
+   "exde": "Die Nachricht stand auf der Titelseite der Zeitung.",
+   "emoji": "🗞️"
+  },
+  {
+   "id": "es-el-reportero",
+   "text": "el reportero / la reportera",
+   "de": "der Reporter / die Reporterin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los reporteros",
+   "note": "Arbeitet vor Ort; allgemeiner ist «el periodista». Weibliche Form: «la reportera».",
+   "ex": "El reportero habló con los vecinos.",
+   "exde": "Der Reporter sprach mit den Nachbarn.",
+   "emoji": "🎙️"
+  },
+  {
+   "id": "es-la-prensa",
+   "text": "la prensa",
+   "de": "die Presse",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Meist ohne Mehrzahl. «la prensa escrita» = gedruckte Presse; «la prensa seria» = seriöse Presse.",
+   "ex": "La prensa informó del cierre de la calle.",
+   "exde": "Die Presse berichtete von der Sperrung der Strasse.",
+   "emoji": "📚"
+  },
+  {
+   "id": "es-desmentir",
+   "text": "desmentir",
+   "de": "dementieren, widerlegen",
+   "type": "Verb",
+   "note": "Unregelmässig wie «sentir»: desmiento, desmientes, desmintió. Partizip: desmentido.",
+   "ex": "La empresa desmintió el rumor.",
+   "exde": "Das Unternehmen dementierte das Gerücht.",
+   "emoji": "🛑"
+  },
+  {
+   "id": "es-el-medio-de-comunicacion",
+   "text": "el medio de comunicación",
+   "de": "das Nachrichtenmedium",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los medios de comunicación",
+   "note": "Kurz: «los medios». Mehrzahl: «los medios de comunicación» (Zeitung, Radio, Fernsehen, Internet).",
+   "ex": "Los medios de comunicación informaron del evento.",
+   "exde": "Die Medien berichteten über die Veranstaltung.",
+   "emoji": "📻"
+  }
+ ],
+ "grammar": "<h2>Indirekte Rede mit Zeitverschiebung</h2><p>Aus B1 kennst du «dijo que» mit dem Zeitsprung zurück. Auf B2 wendest du ihn auf <b>alle Zeiten, Befehle und Fragen</b> an. Steht das Berichtsverb in der <b>Vergangenheit</b> («dijo, preguntó, comentó»), verschiebt sich alles um eine Stufe nach hinten:</p><table><tr><th>Direkt</th><th>Indirekt (Vergangenheit)</th><th>Deutsch</th></tr><tr><td>«No <b>sé</b> nada.» (presente)</td><td>Dijo que no <b>sabía</b> nada. (imperfecto)</td><td>Sie sagte, sie wisse nichts.</td></tr><tr><td>«<b>He leído</b> la noticia.» (perfecto)</td><td>Dijo que <b>había leído</b> la noticia. (pluscuamperfecto)</td><td>Sie sagte, sie habe die Nachricht gelesen.</td></tr><tr><td>«<b>Verificaré</b> la fuente.» (futuro)</td><td>Dijo que <b>verificaría</b> la fuente. (condicional)</td><td>Sie sagte, sie werde die Quelle überprüfen.</td></tr><tr><td>«<b>Verifica</b> la fuente.» (Befehl)</td><td>Me pidió que <b>verificara</b> la fuente. (subjuntivo imperfecto)</td><td>Sie bat mich, die Quelle zu überprüfen.</td></tr><tr><td>«¿<b>Has confirmado</b> los datos?»</td><td>Preguntó si <b>había confirmado</b> los datos.</td><td>Sie fragte, ob ich die Daten bestätigt hätte.</td></tr></table><p>Auch <b>Zeit- und Ortswörter</b> ändern sich: <b>hoy → ese día</b>, <b>ayer → el día anterior</b>, <b>mañana → al día siguiente</b>, <b>aquí → allí</b>, <b>este → ese</b>. Bei Fragewörtern bleibt das Wort: «Preguntó <b>dónde</b> vivía.» Steht das Berichtsverb im <b>Präsens</b> («dice que», «escribe que»), bleibt die Zeit unverändert: «El periodista escribe que la empresa no ha confirmado nada.» Wichtige Verben: <b>decir, comentar, contar, explicar, afirmar, preguntar si</b>, bei Aufforderungen <b>pedir que, decir que</b> + subjuntivo.</p><h2>«se» unpersönlich und «se» als Passiv</h2><p>Zwei Bauarten sehen ähnlich aus, haben aber verschiedene Regeln:</p><table><tr><th>Art</th><th>Regel</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td><b>se pasivo</b> (Sache)</td><td>Verb richtet sich nach der <b>Sache</b></td><td>Se <b>venden</b> periódicos. / Se <b>publicó</b> un comunicado.</td><td>Zeitungen werden verkauft. / Eine Mitteilung wurde veröffentlicht.</td></tr><tr><td><b>se impersonal</b> (Person)</td><td>Verb bleibt in der <b>Einzahl</b>, vor der Person steht «a»</td><td>Se <b>entrevistó a</b> los vecinos. / Se <b>busca a</b> una reportera.</td><td>Man befragte die Nachbarn. / Man sucht eine Reporterin.</td></tr><tr><td><b>se impersonal</b> (ohne Objekt)</td><td>Verb in der Einzahl</td><td>Se <b>dice</b> que va a llover. / Se <b>habla</b> mucho de eso.</td><td>Man sagt, dass es regnen wird. / Man spricht viel davon.</td></tr></table><p>Ein häufiger Fehler: «Se vende periódicos» (richtig: «<b>Se venden</b> periódicos»). Mit «se» lässt du den Handelnden offen, das ist in Nachrichten und Anleitungen üblich. Bei einem Verb mit Infinitiv richtet sich das Verb nach dem Objekt: «<b>Se deben</b> verificar los datos» (Mehrzahl), aber «<b>Se debe</b> verificar la fuente».</p><h2>Quellen nennen und Abstand halten</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Según</b> la empresa, el servicio es normal.</td><td>Laut dem Unternehmen ist der Dienst normal.</td></tr><tr><td><b>De acuerdo con</b> el comunicado, no habrá cortes.</td><td>Gemäss der Mitteilung wird es keine Unterbrüche geben.</td></tr><tr><td><b>Al parecer</b>, la noticia es falsa.</td><td>Offenbar ist die Nachricht falsch.</td></tr><tr><td><b>Supuestamente</b> lo dijo un reportero.</td><td>Angeblich hat es ein Reporter gesagt.</td></tr><tr><td><b>Corre el rumor de que</b> cierran la calle.</td><td>Es geht das Gerücht um, dass die Strasse gesperrt wird.</td></tr><tr><td>Según fuentes, el servicio <b>se restablecería</b> hoy.</td><td>Laut Quellen soll der Dienst heute wiederhergestellt werden.</td></tr></table><p>Das <b>condicional</b> in der letzten Zeile ist der <b>Zeitungsstil für Unbestätigtes</b>: Der Journalist gibt eine Information weiter, ohne dafür zu bürgen. Du liest es oft, schreibst es aber nur, wenn du eine Nachricht bewusst relativieren willst.</p>",
+ "tags": {
+  "es-b2-estilo-indirecto": [
+   "indirekte Rede mit Zeitverschiebung",
+   "dijo que + imperfecto / pluscuamperfecto / condicional; Befehl = pedir que + subjuntivo imperfecto; preguntar si; hoy → ese día, mañana → al día siguiente."
+  ],
+  "es-b2-se": [
+   "«se» unpersönlich und Passiv",
+   "Se venden periódicos (Verb nach der Sache); Se entrevistó a los vecinos (mit «a» Einzahl); Se dice que … (Einzahl)."
+  ],
+  "es-b2-fuentes": [
+   "Quellen und Medien",
+   "según, de acuerdo con, al parecer, supuestamente; Wortschatz der Presse: reportaje, columna, comunicado, cobertura."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-rumor"
+   ],
+   "q": "Welches Wort passt? «Nadie lo ha confirmado: es solo un ___.»",
+   "opts": [
+    "rumor",
+    "comunicado",
+    "reportaje",
+    "lector"
+   ],
+   "optsDe": [
+    "Gerücht",
+    "Mitteilung",
+    "Reportage",
+    "Leser"
+   ],
+   "a": 0,
+   "explain": "«un rumor» ist ein Gerücht, das niemand bestätigt hat. «un comunicado» wäre eine offizielle Mitteilung."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-reportaje",
+    "es-la-fuente",
+    "es-verificar",
+    "es-desmentir",
+    "es-la-portada"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el reportaje",
+     "die Reportage"
+    ],
+    [
+     "la fuente",
+     "die Quelle"
+    ],
+    [
+     "verificar",
+     "überprüfen"
+    ],
+    [
+     "desmentir",
+     "dementieren"
+    ],
+    [
+     "la portada",
+     "die Titelseite"
+    ]
+   ],
+   "explain": "el reportaje (die Reportage), la fuente (die Quelle), verificar (überprüfen), desmentir (dementieren), la portada (die Titelseite)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-comunicado",
+    "es-la-columna",
+    "es-el-lector",
+    "es-el-reportero"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el comunicado",
+   "opts": [
+    "es-el-comunicado",
+    "es-la-columna",
+    "es-el-lector",
+    "es-el-reportero"
+   ],
+   "a": 0,
+   "explain": "«el comunicado» ist die offizielle Mitteilung. «la columna» ist die Kolumne, «el lector» der Leser, «el reportero» der Reporter."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [
+    "es-la-fuente"
+   ],
+   "q": "Ergänze das Hilfsverb (pluscuamperfecto von «haber»):",
+   "before": "Mi vecina me dijo que se lo",
+   "after": "contado un reportero.",
+   "de": "Meine Nachbarin sagte mir, ein Reporter habe es ihr erzählt.",
+   "answers": [
+    "había"
+   ],
+   "wrongs": {
+    "ha": "Nach «dijo que» (Vergangenheit) wird aus «ha contado» das pluscuamperfecto: «había contado».",
+    "habría": "Das condicional passt nicht. Aus dem perfecto wird das pluscuamperfecto: «había».",
+    "hubiera": "Das ist der subjuntivo. Nach «dijo que» steht hier der Indikativ: «había»."
+   },
+   "explain": "Nach «dijo» (Vergangenheit) wird aus dem perfecto das pluscuamperfecto: ha contado → «había contado»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [],
+   "q": "Ergänze die Form von «saber» (imperfecto):",
+   "before": "Mi vecina dijo que no",
+   "after": "nada del rumor.",
+   "de": "Meine Nachbarin sagte, sie wisse nichts von dem Gerücht.",
+   "answers": [
+    "sabía"
+   ],
+   "wrongs": {
+    "sabe": "Nach «dijo que» (Vergangenheit) rutscht das presente ins imperfecto: «sabía».",
+    "supo": "Das indefinido nennt ein einmaliges Ereignis. Für den Wechsel von «sabe» nimmst du das imperfecto: «sabía».",
+    "sabrá": "Das futuro wäre «sabría» im condicional. Aus dem presente wird das imperfecto: «sabía»."
+   },
+   "explain": "Nach «dijo que» (Vergangenheit) wird aus dem presente das imperfecto: sabe → «sabía»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [
+    "es-verificar"
+   ],
+   "q": "Ergänze den subjuntivo imperfecto von «verificar»:",
+   "before": "Mi jefa me pidió que",
+   "after": "la fuente.",
+   "de": "Meine Chefin bat mich, die Quelle zu überprüfen.",
+   "answers": [
+    "verificara",
+    "verificase"
+   ],
+   "wrongs": {
+    "verifico": "Nach «pedir que» steht der subjuntivo, nicht der Indikativ: «verificara».",
+    "verifique": "Das ist der subjuntivo presente. Weil «pidió» in der Vergangenheit steht, brauchst du den imperfecto: «verificara».",
+    "verificar": "Nach «pedir que» folgt ein konjugiertes Verb im subjuntivo: «verificara»."
+   },
+   "explain": "Aus dem Befehl «verifica» wird nach «me pidió que» (Vergangenheit) der subjuntivo imperfecto: «verificara»."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-se",
+   "words": [],
+   "q": "Welche Regel gilt bei «se» + Sache («se venden libros»)?",
+   "opts": [
+    "Das Verb richtet sich nach der Sache: Einzahl oder Mehrzahl",
+    "Das Verb steht immer in der Einzahl",
+    "Das Verb steht immer in der Mehrzahl"
+   ],
+   "a": 0,
+   "explain": "Beim «se pasivo» ist die Sache das Subjekt: «se vende un libro», «se venden libros». «Se vende libros» ist ein häufiger Fehler."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-se",
+   "words": [],
+   "q": "Bilde den Satz: «Man sagt, dass das Unternehmen nichts bestätigt hat.»",
+   "tokens": [
+    "Se",
+    "dice",
+    "que",
+    "la",
+    "empresa",
+    "no",
+    "ha",
+    "confirmado",
+    "nada.",
+    "dicen"
+   ],
+   "answers": [
+    "Se dice que la empresa no ha confirmado nada.",
+    "Dicen que la empresa no ha confirmado nada."
+   ],
+   "de": "Man sagt, dass das Unternehmen nichts bestätigt hat.",
+   "explain": "«Se dice que» steht mit dem Verb in der Einzahl. Gleichwertig im Alltag: «Dicen que …»."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-fuentes",
+   "words": [
+    "es-la-cobertura",
+    "es-el-medio-de-comunicacion"
+   ],
+   "q": "Bilde den Satz: «Die Berichterstattung der Medien war umfassend.»",
+   "tokens": [
+    "La",
+    "cobertura",
+    "de",
+    "los",
+    "medios",
+    "de",
+    "comunicación",
+    "fue",
+    "amplia.",
+    "fueron"
+   ],
+   "answers": [
+    "La cobertura de los medios de comunicación fue amplia."
+   ],
+   "de": "Die Berichterstattung der Medien war umfassend.",
+   "explain": "«la cobertura» ist weiblich Einzahl: «fue amplia». «fueron» wäre die Mehrzahl und passt nicht."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [
+    "es-verificar",
+    "es-la-fuente"
+   ],
+   "q": "Übersetze:",
+   "de": "Er sagte, dass er die Quelle am nächsten Tag überprüfen würde.",
+   "answers": [
+    "Dijo que verificaría la fuente al día siguiente.",
+    "Dijo que verificaría la fuente el día siguiente.",
+    "Dijo que verificaría la fuente al otro día.",
+    "Dijo que comprobaría la fuente al día siguiente.",
+    "Dijo que comprobaría la fuente el día siguiente.",
+    "Dijo que comprobaría la fuente al otro día."
+   ],
+   "wrongs": {
+    "dijo que verificara la fuente al dia siguiente": "Nach «dijo que» steht hier das condicional («verificaría»), nicht der subjuntivo."
+   },
+   "explain": "Aus dem futuro («verificaré») wird das condicional («verificaría»); «mañana» wird zu «al día siguiente»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-se",
+   "words": [
+    "es-desmentir",
+    "es-el-rumor"
+   ],
+   "q": "Übersetze:",
+   "de": "Man sagt, dass das Unternehmen das Gerücht dementiert hat.",
+   "answers": [
+    "Se dice que la empresa ha desmentido el rumor.",
+    "Se dice que la empresa desmintió el rumor.",
+    "Dicen que la empresa ha desmentido el rumor.",
+    "Dicen que la empresa desmintió el rumor."
+   ],
+   "explain": "«Se dice que …» oder «Dicen que …»: das Verb steht in der Einzahl bzw. dritten Person."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [
+    "es-la-portada"
+   ],
+   "q": "Übersetze:",
+   "de": "Mi vecina me dijo que había leído la noticia en la portada.",
+   "answers": [
+    "Meine Nachbarin sagte mir, sie habe die Nachricht auf der Titelseite gelesen.",
+    "Meine Nachbarin sagte mir, dass sie die Nachricht auf der Titelseite gelesen hatte.",
+    "Meine Nachbarin sagte mir, dass sie die Nachricht auf der Titelseite gelesen habe.",
+    "Meine Nachbarin hat mir gesagt, sie habe die Nachricht auf der Titelseite gelesen.",
+    "Meine Nachbarin hat mir gesagt, dass sie die Nachricht auf der Titelseite gelesen hatte.",
+    "Meine Nachbarin sagte mir, sie habe die Meldung auf der Titelseite gelesen.",
+    "Meine Nachbarin sagte mir, dass sie die Meldung auf der Titelseite gelesen hatte.",
+    "Meine Nachbarin hat mir gesagt, dass sie die Meldung auf der Titelseite gelesen hatte."
+   ],
+   "toDe": true,
+   "explain": "«había leído» ist das pluscuamperfecto: Sie hatte die Nachricht schon vorher gelesen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Dijo que llegaría al día siguiente.",
+   "opts": [
+    "Dijo que llegaría al día siguiente.",
+    "Dice que llega mañana.",
+    "Dijo que llegó ayer.",
+    "Dijo que había llegado el día anterior."
+   ],
+   "optsDe": [
+    "Er sagte, er werde am nächsten Tag ankommen.",
+    "Er sagt, er kommt morgen an.",
+    "Er sagte, er sei gestern angekommen.",
+    "Er sagte, er sei am Vortag angekommen."
+   ],
+   "a": 0,
+   "explain": "«llegaría» ist das condicional (aus «llegaré»), «al día siguiente» heisst am nächsten Tag."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-fuentes",
+   "words": [
+    "es-la-prensa",
+    "es-la-noticia-falsa",
+    "es-desmentir"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "La prensa seria desmiente la noticia falsa.",
+   "opts": [
+    "La prensa seria desmiente la noticia falsa.",
+    "La prensa seria publica la noticia falsa.",
+    "La prensa seria verifica la noticia falsa.",
+    "La prensa seria comparte la noticia falsa."
+   ],
+   "optsDe": [
+    "Die seriöse Presse dementiert die Falschmeldung.",
+    "Die seriöse Presse veröffentlicht die Falschmeldung.",
+    "Die seriöse Presse überprüft die Falschmeldung.",
+    "Die seriöse Presse teilt die Falschmeldung."
+   ],
+   "a": 0,
+   "explain": "«desmentir» heisst dementieren. «publicar» (veröffentlichen) und «compartir» (teilen) sähen anders aus."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-fuentes",
+   "words": [
+    "es-la-fuente",
+    "es-verificar"
+   ],
+   "q": "Carlos erzählt dir ein Gerücht. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "Mi vecina me dijo que mañana cortarán el agua. ¿Lo has oído?",
+     "de": "Meine Nachbarin hat mir gesagt, dass morgen das Wasser abgestellt wird. Hast du das gehört?"
+    }
+   ],
+   "opts": [
+    "Todavía no. Antes de creerlo, hay que verificar la fuente.",
+    "Sí, el agua es muy importante para la vida.",
+    "No, no tengo ninguna columna."
+   ],
+   "optsDe": [
+    "Noch nicht. Bevor man es glaubt, muss man die Quelle überprüfen.",
+    "Ja, Wasser ist sehr wichtig für das Leben.",
+    "Nein, ich habe keine Kolumne."
+   ],
+   "a": 0,
+   "explain": "Carlos erzählt etwas aus zweiter Hand. Die vernünftige Antwort fragt nach der Quelle."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-estilo-indirecto",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "La",
+    "empresa",
+    "dijo",
+    "que",
+    "el",
+    "servicio",
+    "será",
+    "normal."
+   ],
+   "a": 6,
+   "fix": "sería",
+   "de": "Das Unternehmen sagte, dass der Dienst normal sein würde.",
+   "explain": "Nach «dijo que» (Vergangenheit) wird das futuro zum condicional: «será» → «sería»."
+  }
+ ]
+}

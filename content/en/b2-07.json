@@ -1,0 +1,593 @@
+{
+ "id": "en-b2-07",
+ "lang": "en",
+ "level": "B2",
+ "nr": 7,
+ "title": "The world of work",
+ "de": "Bewerbung und Verhandeln",
+ "minutes": 15,
+ "can": [
+  "Kann mit dem future continuous und dem future perfect Handlungen zu einem bestimmten Zeitpunkt in der Zukunft beschreiben.",
+  "Kann mit «must», «can't» und «might» Vermutungen über Gegenwart und Vergangenheit ausdrücken.",
+  "Kann eine Bewerbung und einen formellen Brief mit passender Anrede, Einleitung und Schlussformel verstehen und schreiben.",
+  "Kann in einem Gespräch über Stelle, Gehalt und Vertrag Fragen stellen und Bedingungen besprechen."
+ ],
+ "goal": "Du kannst über Bewerbungen und Verträge sprechen, Vermutungen äussern und einen formellen Brief aufbauen.",
+ "intro": "Megan hat im Büro in Chicago ein Stellenangebot einer Designfirma bekommen. Emma und Pietro gratulieren, raten, wo sie war, und geben Tipps für Vertrag und Brief.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Where is Megan? Her coat is here, but she is not at her desk. She must be in a meeting.",
+   "de": "Wo ist Megan? Ihr Mantel ist hier, aber sie sitzt nicht an ihrem Schreibtisch. Sie muss in einer Besprechung sein."
+  },
+  {
+   "who": "Pietro",
+   "text": "She can't be in the team meeting; it was canceled. She might have gone out for coffee.",
+   "de": "Sie kann nicht in der Teambesprechung sein, die wurde abgesagt. Vielleicht ist sie einen Kaffee holen gegangen."
+  },
+  {
+   "who": "Megan",
+   "text": "I'm back! Sorry, I had an important phone call. A design company has offered me a position!",
+   "de": "Ich bin zurück! Entschuldigung, ich hatte einen wichtigen Anruf. Eine Designfirma hat mir eine Stelle angeboten!"
+  },
+  {
+   "who": "Emma",
+   "text": "Congratulations! You must have been thrilled. Was it the application you sent in the spring?",
+   "de": "Gratulation! Du musst begeistert gewesen sein. War es die Bewerbung, die du im Frühling geschickt hast?"
+  },
+  {
+   "who": "Megan",
+   "text": "Yes. They had twenty candidates, and they chose me. They liked my qualifications and my cover letter.",
+   "de": "Ja. Sie hatten zwanzig Kandidaten und haben mich gewählt. Sie mochten meine Qualifikationen und mein Anschreiben."
+  },
+  {
+   "who": "Pietro",
+   "text": "That is a real promotion for you, isn't it? What about the salary and the benefits?",
+   "de": "Das ist für dich eine echte Beförderung, oder? Wie sieht es mit dem Gehalt und den Zusatzleistungen aus?"
+  },
+  {
+   "who": "Megan",
+   "text": "Next week I'll be negotiating the details with them. By Friday I will have received the written contract.",
+   "de": "Nächste Woche werde ich die Einzelheiten mit ihnen verhandeln. Bis Freitag werde ich den schriftlichen Vertrag erhalten haben."
+  },
+  {
+   "who": "Emma",
+   "text": "Read it carefully before you sign. And write a formal letter: start with «Dear Ms. Reed», say «I am writing to confirm …», and end with «Sincerely».",
+   "de": "Lies ihn sorgfältig, bevor du unterschreibst. Und schreib einen formellen Brief: Beginne mit «Dear Ms. Reed», sag «I am writing to confirm …» und schliesse mit «Sincerely»."
+  },
+  {
+   "who": "Pietro",
+   "text": "Don't forget the references. Your old boss can't have forgotten you; you worked together for years.",
+   "de": "Vergiss die Referenzen nicht. Dein alter Chef kann dich nicht vergessen haben, ihr habt jahrelang zusammengearbeitet."
+  },
+  {
+   "who": "Megan",
+   "text": "I'll have asked both of them by tomorrow. And when I resign, I'll tell my manager first.",
+   "de": "Ich werde beide bis morgen gefragt haben. Und wenn ich kündige, sage ich es zuerst meiner Chefin."
+  },
+  {
+   "who": "Emma",
+   "text": "Then your vacancy will be advertised, and this time next month somebody new will be sitting at your desk!",
+   "de": "Dann wird deine Stelle ausgeschrieben, und nächsten Monat um diese Zeit sitzt jemand Neues an deinem Schreibtisch!"
+  },
+  {
+   "who": "Megan",
+   "text": "Stop it, I haven't said yes yet! But thank you both. I will miss you.",
+   "de": "Hör auf, ich habe noch nicht ja gesagt! Aber danke euch beiden. Ihr werdet mir fehlen."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-application",
+   "text": "application",
+   "de": "die Bewerbung; der Antrag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ä-ple-KEI-schen›. Eine Bewerbung heisst «job application», die Bewerbung einreichen «send in an application». Das Verb ist «apply» (apply for a job). Auch eine App heisst kurz «application».",
+   "ex": "I sent my application in the spring.",
+   "exde": "Ich habe meine Bewerbung im Frühling geschickt.",
+   "emoji": "📝"
+  },
+  {
+   "id": "en-cover-letter",
+   "text": "cover letter",
+   "de": "das Anschreiben",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KA-wer LE-ter›. Der Brief, der zur Bewerbung gehört. Er erklärt, warum du die Stelle willst. Der Lebenslauf heisst «resume» (amerikanisch) oder «CV».",
+   "ex": "My cover letter is only one page long.",
+   "exde": "Mein Anschreiben ist nur eine Seite lang.",
+   "emoji": "✉️"
+  },
+  {
+   "id": "en-negotiate",
+   "text": "negotiate",
+   "de": "verhandeln",
+   "type": "Verb",
+   "note": "Aussprache: ‹ni-GOU-schi-eit›. Man sagt «negotiate with someone about something» oder «negotiate a contract». Das Nomen ist «negotiation». Ein guter Verhandler ist «a good negotiator».",
+   "ex": "We will negotiate the details next week.",
+   "exde": "Wir verhandeln die Einzelheiten nächste Woche.",
+   "emoji": "🪙"
+  },
+  {
+   "id": "en-contract",
+   "text": "contract",
+   "de": "der Vertrag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KON-träkt›. Als Nomen betont auf der ersten Silbe. Man sagt «sign a contract» (einen Vertrag unterschreiben) und «a job contract». Als Verb ‹ken-TRÄKT› heisst es sich zusammenziehen.",
+   "ex": "Read the contract carefully before you sign.",
+   "exde": "Lies den Vertrag sorgfältig, bevor du unterschreibst.",
+   "emoji": "📑"
+  },
+  {
+   "id": "en-salary",
+   "text": "salary",
+   "de": "das Gehalt",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SÄ-le-ri›. Das feste Gehalt pro Monat oder Jahr. Der Stundenlohn heisst «wage». Man sagt «a good salary» und «an annual salary» (ein Jahresgehalt).",
+   "ex": "The salary is fine, but I want more vacation days.",
+   "exde": "Das Gehalt ist in Ordnung, aber ich möchte mehr Urlaubstage.",
+   "emoji": "💰"
+  },
+  {
+   "id": "en-benefits",
+   "text": "benefits",
+   "de": "die Zusatzleistungen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BE-ni-fitss›. Immer Mehrzahl, wenn es um Extras vom Arbeitgeber geht: health insurance, vacation days. Auch «benefit» heisst Vorteil: the benefit of exercise.",
+   "ex": "The benefits include health insurance and extra vacation.",
+   "exde": "Die Zusatzleistungen umfassen eine Krankenversicherung und zusätzlichen Urlaub.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "en-qualification",
+   "text": "qualification",
+   "de": "die Qualifikation, der Abschluss",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kwo-li-fi-KEI-schen›. Ausbildung oder Fähigkeit für eine Stelle: She has the right qualifications. Meist in der Mehrzahl. Das Verb ist «qualify» (sich qualifizieren).",
+   "ex": "My qualifications fit the job well.",
+   "exde": "Meine Qualifikationen passen gut zur Stelle.",
+   "emoji": "🎓"
+  },
+  {
+   "id": "en-reference",
+   "text": "reference",
+   "de": "die Referenz, das Zeugnis",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹RE-fe-rens›. Eine Person oder ein Schreiben, die deine Arbeit empfehlen: Please send two references. Auch «with reference to» heisst «unter Bezugnahme auf».",
+   "ex": "I will ask my old boss for a reference.",
+   "exde": "Ich frage meinen alten Chef nach einer Referenz.",
+   "emoji": "📇"
+  },
+  {
+   "id": "en-candidate",
+   "text": "candidate",
+   "de": "der Kandidat, die Kandidatin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KÄN-di-deit›. Wer sich für eine Stelle bewirbt oder zur Wahl steht. Für Bewerber im Allgemeinen sagt man auch «applicant». Man sagt «a strong candidate» (ein starker Kandidat).",
+   "ex": "They had twenty candidates for the position.",
+   "exde": "Sie hatten zwanzig Kandidaten für die Stelle.",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "en-position",
+   "text": "position",
+   "de": "die Stelle, die Position",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pe-SI-schen›. Eine Stelle in einer Firma: apply for a position. Allgemeiner ist «job». Auch Lage oder Standpunkt (in a good position). Für eine offene Stelle sagt man «opening» oder «vacancy».",
+   "ex": "A design company offered me a position.",
+   "exde": "Eine Designfirma hat mir eine Stelle angeboten.",
+   "emoji": "💼"
+  },
+  {
+   "id": "en-resign",
+   "text": "resign",
+   "de": "kündigen, zurücktreten",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-SAIN›. Man kündigt selbst: I resigned last week. «quit» ist umgangssprachlicher. Das Nomen ist «resignation». Wer entlassen wird, «is fired» oder «is laid off».",
+   "ex": "I will tell my manager first when I resign.",
+   "exde": "Ich sage es zuerst meiner Chefin, wenn ich kündige.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "en-promotion",
+   "text": "promotion",
+   "de": "die Beförderung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pre-MOU-schen›. Eine bessere Stelle in derselben Firma: get a promotion. Das Verb ist «promote» (befördern). Auch Werbung oder Sonderangebot im Handel.",
+   "ex": "She got a promotion after two years.",
+   "exde": "Sie bekam nach zwei Jahren eine Beförderung.",
+   "emoji": "🏅"
+  },
+  {
+   "id": "en-vacancy",
+   "text": "vacancy",
+   "de": "die freie Stelle, das freie Zimmer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹WEI-ken-ssi›. Eine freie Stelle in der Firma: The company has a vacancy. An Hotels steht oft «No vacancy» (belegt) oder «Vacancy» (Zimmer frei). Mehrzahl: vacancies.",
+   "ex": "The vacancy will be advertised next week.",
+   "exde": "Die freie Stelle wird nächste Woche ausgeschrieben.",
+   "emoji": "🪑"
+  }
+ ],
+ "grammar": "<h2>Future continuous und future perfect</h2>\n<p>Zwei Zukunftsformen helfen dir, einen Zeitpunkt in der Zukunft genau zu beschreiben. Das <b>future continuous</b> zeigt, was dann <b>gerade läuft</b>. Das <b>future perfect</b> zeigt, was bis dann <b>schon erledigt</b> ist.</p>\n<table><tr><th>Form</th><th>Bau</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>future continuous</b></td><td>will be + -ing</td><td>Next week I <b>will be negotiating</b> the salary.</td><td>Nächste Woche werde ich gerade das Gehalt verhandeln.</td></tr>\n<tr><td></td><td></td><td>This time next month, somebody <b>will be sitting</b> at my desk.</td><td>Nächsten Monat um diese Zeit sitzt jemand an meinem Schreibtisch.</td></tr>\n<tr><td><b>future perfect</b></td><td>will have + Partizip</td><td>By Friday I <b>will have received</b> the contract.</td><td>Bis Freitag werde ich den Vertrag erhalten haben.</td></tr>\n<tr><td></td><td></td><td>By the time you arrive, we <b>will have finished</b>.</td><td>Bis du ankommst, sind wir fertig.</td></tr></table>\n<p>Typische Zeitangaben für das future perfect sind <b>by</b> (by Friday, by tomorrow) und <b>by the time</b>. Nach <b>by the time</b> steht das present simple («by the time you arrive»), nie «will». Das future continuous passt zu «this time next week» und zu «at 5 o'clock tomorrow». Verneinung: <b>won't have finished</b>, <b>won't be working</b>.</p>\n<h2>Vermutungen: must, can't, might</h2>\n<p>Mit Modalverben sagst du, wie sicher du etwas <b>vermutest</b>. Für die Gegenwart stehen sie mit der Grundform, für die Vergangenheit mit <b>have + Partizip</b>.</p>\n<table><tr><th>Sicherheit</th><th>Gegenwart</th><th>Vergangenheit</th><th>Deutsch</th></tr>\n<tr><td>ziemlich sicher: ja</td><td>She <b>must be</b> in a meeting.</td><td>You <b>must have been</b> thrilled.</td><td>Sie muss in einer Besprechung sein. / Du musst begeistert gewesen sein.</td></tr>\n<tr><td>möglich</td><td>She <b>might / may / could be</b> at lunch.</td><td>She <b>might have gone</b> out.</td><td>Sie ist vielleicht beim Essen. / Sie ist vielleicht hinausgegangen.</td></tr>\n<tr><td>ziemlich sicher: nein</td><td>He <b>can't be</b> in the meeting.</td><td>He <b>can't have forgotten</b> you.</td><td>Er kann nicht in der Besprechung sein. / Er kann dich nicht vergessen haben.</td></tr></table>\n<p>Falle: Das Gegenteil von «must» ist hier <b>can't</b>, nicht «mustn't»! «She mustn't be at home» gibt es als Vermutung nicht. Für «unmöglich» in der Vergangenheit sagt man auch <b>couldn't have</b>. Die Frage mit «must» ist selten: Man fragt eher «Can she be …?» oder «Is she …?».</p>\n<h2>Formelle Briefe und E-Mails</h2>\n<table><tr><th>Teil</th><th>Formell</th><th>Informell</th></tr>\n<tr><td>Anrede</td><td><b>Dear Ms. Reed,</b> / <b>Dear Sir or Madam,</b></td><td>Hi Megan, / Hello,</td></tr>\n<tr><td>Anlass</td><td><b>I am writing to</b> confirm … / <b>I would like to</b> apply for …</td><td>I just wanted to say …</td></tr>\n<tr><td>Anhang</td><td><b>Please find attached</b> my application.</td><td>I attached my application.</td></tr>\n<tr><td>Schluss</td><td><b>I look forward to hearing from you.</b></td><td>Talk soon!</td></tr>\n<tr><td>Gruss</td><td><b>Sincerely,</b> / Yours sincerely, (britisch)</td><td>Best, / Cheers,</td></tr></table>\n<p>In den USA schreibst du meist <b>Sincerely,</b> mit Komma und dann deinen vollen Namen. Britisch ist «Yours sincerely» (wenn du den Namen kennst) und «Yours faithfully» (bei «Dear Sir or Madam»). Formelle Briefe haben keine Kurzformen: «I am» statt «I'm», «I would» statt «I'd». Frauen ohne Angabe des Familienstands redest du mit <b>Ms.</b> an.</p>",
+ "tags": {
+  "en-b2-future-perfect": [
+   "future continuous und perfect",
+   "will be + -ing = dann gerade im Gange. will have + Partizip = bis dann erledigt. by / by the time + present simple."
+  ],
+  "en-b2-deduction": [
+   "must, can't, might (have)",
+   "must (be/have + Partizip) = sicher ja. can't = sicher nein (nie mustn't). might, may, could = möglich. Vergangenheit: have + Partizip."
+  ],
+  "en-b2-formal-letter": [
+   "Formelle Briefe",
+   "Dear Ms. Reed, / I am writing to … / Please find attached … / I look forward to hearing from you. / Sincerely, Keine Kurzformen."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-contract"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "contract",
+   "opts": [
+    "en-salary",
+    "en-contract",
+    "en-resign",
+    "en-vacancy"
+   ],
+   "a": 1,
+   "explain": "«contract» heisst Vertrag, gesprochen ‹KON-träkt›. «salary» ist das Gehalt, «resign» kündigen, «vacancy» die freie Stelle."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-deduction",
+   "words": [],
+   "q": "Emma sieht Megans Mantel am Stuhl, aber Megan ist nicht da. Welcher Satz drückt eine ziemlich sichere Vermutung aus?",
+   "opts": [
+    "She can't be in a meeting.",
+    "She must be in a meeting.",
+    "She might be in a meeting."
+   ],
+   "a": 1,
+   "explain": "«must be» heisst «sie muss … sein» (ziemlich sicher). «might be» ist nur möglich, «can't be» heisst «kann nicht sein».",
+   "optsDe": [
+    "Sie kann nicht in einer Besprechung sein.",
+    "Sie muss in einer Besprechung sein.",
+    "Sie ist vielleicht in einer Besprechung."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-application",
+    "en-negotiate",
+    "en-contract",
+    "en-salary",
+    "en-candidate",
+    "en-resign"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "application",
+     "die Bewerbung"
+    ],
+    [
+     "negotiate",
+     "verhandeln"
+    ],
+    [
+     "contract",
+     "der Vertrag"
+    ],
+    [
+     "salary",
+     "das Gehalt"
+    ],
+    [
+     "candidate",
+     "der Kandidat, die Kandidatin"
+    ],
+    [
+     "resign",
+     "kündigen"
+    ]
+   ],
+   "explain": "application = Bewerbung, negotiate = verhandeln, contract = Vertrag, salary = Gehalt, candidate = Kandidat, resign = kündigen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-future-perfect",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "By Friday I",
+   "after": "received the written contract.",
+   "de": "Bis Freitag werde ich den schriftlichen Vertrag erhalten haben.",
+   "answers": [
+    "will have"
+   ],
+   "wrongs": {
+    "will": "Für etwas, das bis dann erledigt ist: will have + Partizip.",
+    "will be": "«will be» + -ing zeigt etwas, das dann gerade läuft. Hier ist «bis Freitag erledigt» gemeint: will have received.",
+    "have": "Für die Zukunft brauchst du will have + Partizip."
+   },
+   "explain": "future perfect: will have + Partizip. «by Friday» zeigt: bis dahin abgeschlossen."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-future-perfect",
+   "words": [
+    "en-negotiate",
+    "en-salary",
+    "en-benefits"
+   ],
+   "q": "Ergänze:",
+   "before": "Next week I",
+   "after": "the salary and the benefits.",
+   "de": "Nächste Woche werde ich das Gehalt und die Zusatzleistungen verhandeln.",
+   "answers": [
+    "will be negotiating",
+    "will negotiate"
+   ],
+   "wrongs": {
+    "will negotiating": "Vor -ing fehlt «be»: will be negotiating.",
+    "will have negotiated": "«will have + Partizip» heisst «bis dann erledigt». Hier läuft die Handlung nächste Woche: will be negotiating."
+   },
+   "explain": "future continuous: will be + -ing zeigt, was zu einem Zeitpunkt gerade läuft (will be negotiating). Das einfache «will negotiate» ist ebenfalls möglich."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-deduction",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Your old boss",
+   "after": "forgotten you. You worked together for years.",
+   "de": "Dein alter Chef kann dich nicht vergessen haben. Ihr habt jahrelang zusammengearbeitet.",
+   "answers": [
+    "can't have",
+    "cannot have",
+    "couldn't have",
+    "could not have"
+   ],
+   "wrongs": {
+    "mustn't have": "Als Vermutung gibt es «mustn't have» nicht. Für «unmöglich» sagst du can't have.",
+    "must have": "«must have» heisst «hat bestimmt». Hier ist das Gegenteil gemeint: can't have.",
+    "can't": "Für die Vergangenheit brauchst du can't have + Partizip."
+   },
+   "explain": "«can't have» + Partizip heisst «kann nicht … haben». Das Gegenteil von «must have»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-deduction",
+   "words": [
+    "en-promotion"
+   ],
+   "q": "Bilde den Satz: «Du musst dich über die Beförderung sehr gefreut haben.»",
+   "tokens": [
+    "You",
+    "must",
+    "have",
+    "been",
+    "very",
+    "happy",
+    "about",
+    "the",
+    "promotion.",
+    "be"
+   ],
+   "answers": [
+    "You must have been very happy about the promotion."
+   ],
+   "de": "Du musst dich über die Beförderung sehr gefreut haben.",
+   "explain": "must have been + Adjektiv: eine sichere Vermutung über die Vergangenheit. «be» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-future-perfect",
+   "words": [],
+   "q": "Bilde den Satz: «Ich werde beide bis morgen gefragt haben.»",
+   "tokens": [
+    "I",
+    "will",
+    "have",
+    "asked",
+    "both",
+    "of",
+    "them",
+    "by",
+    "tomorrow.",
+    "be"
+   ],
+   "answers": [
+    "I will have asked both of them by tomorrow."
+   ],
+   "de": "Ich werde beide bis morgen gefragt haben.",
+   "explain": "will have + Partizip mit «by tomorrow»: bis morgen erledigt."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-deduction",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Er muss die E-Mail gelesen haben.",
+   "answers": [
+    "He must have read the e-mail.",
+    "He must have read the email.",
+    "He must have read the e-mail already.",
+    "He must have read the email already."
+   ],
+   "wrongs": {
+    "he must read the email": "Für die Vergangenheit brauchst du must have + Partizip: must have read.",
+    "he must has read the email": "Nach «must» steht «have», auch bei «he»: must have read."
+   },
+   "explain": "must have + Partizip = muss … haben (sichere Vermutung über Vergangenes)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-deduction",
+   "words": [
+    "en-position"
+   ],
+   "q": "Übersetze:",
+   "de": "Vielleicht hat sie die Stelle schon angenommen.",
+   "answers": [
+    "She might have accepted the position already.",
+    "She may have accepted the position already.",
+    "She could have accepted the position already.",
+    "She might already have accepted the position.",
+    "She may already have accepted the position.",
+    "She could already have accepted the position.",
+    "Maybe she has accepted the position already.",
+    "Maybe she already accepted the position.",
+    "Maybe she has already accepted the position.",
+    "Perhaps she has accepted the position already.",
+    "Perhaps she has already accepted the position."
+   ],
+   "wrongs": {
+    "she might accepted the position already": "Es fehlt «have»: might have accepted.",
+    "she might of accepted the position already": "Nicht «of», sondern have: might have accepted."
+   },
+   "explain": "«might / may / could have + Partizip» heisst «hat vielleicht». Auch «maybe» + present perfect geht."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-b2-formal-letter",
+   "words": [
+    "en-qualification",
+    "en-reference"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "My qualifications and two references are attached.",
+   "answers": [
+    "Meine Qualifikationen und zwei Referenzen sind angehängt.",
+    "Meine Qualifikationen und zwei Referenzen sind beigefügt.",
+    "Meine Qualifikationen und zwei Referenzen sind im Anhang.",
+    "Meine Qualifikationen und zwei Referenzen liegen bei.",
+    "Meine Qualifikationen und zwei Referenzen sind angefügt."
+   ],
+   "toDe": true,
+   "explain": "«qualification» heisst Qualifikation, «reference» Referenz, «attached» angehängt."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-future-perfect",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "By the time you arrive, we will have finished.",
+   "opts": [
+    "By the time you arrived, we had finished.",
+    "By the time you arrive, we will have finished.",
+    "By the time you arrive, we will be finishing."
+   ],
+   "optsDe": [
+    "Als du ankamst, waren wir fertig.",
+    "Bis du ankommst, sind wir fertig.",
+    "Wenn du ankommst, sind wir gerade dabei, fertig zu werden."
+   ],
+   "a": 1,
+   "explain": "Du hast «will have finished» gehört: bis dahin erledigt. «will be finishing» wäre gerade im Gange, «had finished» ist Vergangenheit."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-contract"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "She can't have received the contract yet.",
+   "opts": [
+    "She hasn't received the contract yet.",
+    "She can't have received the contract yet.",
+    "She must have received the contract already."
+   ],
+   "optsDe": [
+    "Sie hat den Vertrag noch nicht erhalten.",
+    "Sie kann den Vertrag noch nicht erhalten haben.",
+    "Sie muss den Vertrag schon erhalten haben."
+   ],
+   "a": 1,
+   "explain": "Du hast «can't have received» gehört: eine Vermutung, dass es nicht sein kann. «must have» wäre das Gegenteil, «hasn't» ein Fakt."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-formal-letter",
+   "words": [
+    "en-cover-letter"
+   ],
+   "q": "Megan fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "Is it OK to begin my cover letter with «Hi Ms. Reed!»?",
+     "de": "Ist es in Ordnung, mein Anschreiben mit «Hi Ms. Reed!» zu beginnen?"
+    }
+   ],
+   "opts": [
+    "No, use «Dear Megan,» instead.",
+    "No, that is too informal. Use «Dear Ms. Reed,» instead.",
+    "Yes, that is perfect for a formal letter."
+   ],
+   "optsDe": [
+    "Nein, nimm stattdessen «Dear Megan,».",
+    "Nein, das ist zu locker. Nimm stattdessen «Dear Ms. Reed,».",
+    "Ja, das ist perfekt für einen formellen Brief."
+   ],
+   "a": 1,
+   "explain": "Formelle Briefe beginnen mit «Dear» und dem Namen der Empfängerin. «Hi» ist zu locker, und «Dear Megan» wäre der falsche Name."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-deduction",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "She",
+    "must",
+    "has",
+    "left",
+    "the",
+    "office",
+    "already."
+   ],
+   "a": 2,
+   "fix": "have",
+   "de": "Sie muss das Büro schon verlassen haben.",
+   "explain": "Nach «must» steht «have» (nicht «has»), auch bei «she»: must have left."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-vacancy"
+   ],
+   "q": "Was ist «a vacancy» in einer Firma?",
+   "opts": [
+    "ein Vorstellungsgespräch",
+    "eine freie Stelle",
+    "eine Gehaltserhöhung"
+   ],
+   "a": 1,
+   "explain": "«vacancy» ist eine freie, offene Stelle. Die Gehaltserhöhung heisst «raise», das Vorstellungsgespräch «interview»."
+  }
+ ]
+}

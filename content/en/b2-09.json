@@ -1,0 +1,594 @@
+{
+ "id": "en-b2-09",
+ "lang": "en",
+ "level": "B2",
+ "nr": 9,
+ "title": "Idioms and register",
+ "de": "Redewendungen und Sprachebene",
+ "minutes": 15,
+ "can": [
+  "Kann viele gebräuchliche Phrasal Verbs verstehen und in Gesprächen richtig einsetzen, auch trennbare.",
+  "Kann gängige Redewendungen und Sprichwörter verstehen und selbst in passenden Situationen benutzen.",
+  "Kann Wortwahl und Ton an formelle und informelle Situationen anpassen.",
+  "Kann mit einer neuen Gruppe ein lockeres Gespräch beginnen und führen."
+ ],
+ "goal": "Du kannst Redewendungen und Phrasal Verbs verstehen und deine Sprache der Situation anpassen.",
+ "intro": "Bei einem Abend mit Emma lernt Pietro ihren Bruder Jake aus Seattle kennen. Dabei fallen viele Redewendungen, und Pietro lernt, wie sie sich von formeller Sprache unterscheiden.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, meet my brother Jake! Jake, this is Pietro, the Swiss colleague I told you about.",
+   "de": "Pietro, das ist mein Bruder Jake! Jake, das ist Pietro, der Schweizer Kollege, von dem ich dir erzählt habe."
+  },
+  {
+   "who": "Jake",
+   "text": "Great to meet you, Pietro! Don't just stand there. The best way to break the ice is a cold drink.",
+   "de": "Schön, dich kennenzulernen, Pietro! Steh nicht nur herum. Der beste Weg, das Eis zu brechen, ist ein kühles Getränk."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thanks! I'm a bit under the weather today, honestly, but I didn't want to miss out.",
+   "de": "Danke! Ich bin ehrlich gesagt heute nicht ganz auf der Höhe, aber ich wollte nichts verpassen."
+  },
+  {
+   "who": "Emma",
+   "text": "I'm glad you came. And we see Jake only once in a blue moon, so it's a special evening.",
+   "de": "Ich bin froh, dass du gekommen bist. Und Jake sehen wir nur alle Schaltjahre einmal, also ist es ein besonderer Abend."
+  },
+  {
+   "who": "Jake",
+   "text": "True. I live in Seattle, so I'm here only a few times a year. Does she still make fun of people who can't cook?",
+   "de": "Stimmt. Ich wohne in Seattle, darum bin ich nur ein paarmal im Jahr hier. Macht sie sich immer noch über Leute lustig, die nicht kochen können?"
+  },
+  {
+   "who": "Emma",
+   "text": "Only of you! Jake and I get along well, but he can't stand it when I'm right.",
+   "de": "Nur über dich! Jake und ich verstehen uns gut, aber er hält es nicht aus, wenn ich recht habe."
+  },
+  {
+   "who": "Pietro",
+   "text": "My sister and I are the same. Jake, how was your flight?",
+   "de": "Meiner Schwester und mir geht es genauso. Jake, wie war dein Flug?"
+  },
+  {
+   "who": "Jake",
+   "text": "Long. The airline ran out of coffee, and I almost cried. I really can't put up with that on a six-hour flight.",
+   "de": "Lang. Der Fluggesellschaft ging der Kaffee aus, und ich hätte fast geweint. Das kann ich auf einem Sechs-Stunden-Flug wirklich nicht ertragen."
+  },
+  {
+   "who": "Emma",
+   "text": "Okay, who has an idea for tonight? We need to come up with a plan.",
+   "de": "Gut, wer hat eine Idee für heute Abend? Wir müssen uns einen Plan einfallen lassen."
+  },
+  {
+   "who": "Jake",
+   "text": "Easy: pizza and a game. I still can't figure out the rules of that board game you gave me.",
+   "de": "Einfach: Pizza und ein Spiel. Ich komme immer noch nicht hinter die Regeln des Brettspiels, das du mir geschenkt hast."
+  },
+  {
+   "who": "Pietro",
+   "text": "Let me help. It's a piece of cake once you know the trick. As the saying goes, practice makes perfect.",
+   "de": "Lass mich helfen. Es ist ein Kinderspiel, wenn man den Trick kennt. Wie das Sprichwort sagt: Übung macht den Meister."
+  },
+  {
+   "who": "Emma",
+   "text": "Perfect. One round, and then we'll call it a day!",
+   "de": "Perfekt. Eine Runde, und dann machen wir Feierabend!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-miss-out",
+   "text": "miss out",
+   "de": "etwas verpassen, leer ausgehen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹miss AUT›. Man sagt «miss out on something»: I don't want to miss out on the party. «miss out» allein heisst: eine Chance verpassen. Nicht mit «miss» (vermissen, verpassen) allein verwechseln.",
+   "ex": "I didn't want to miss out on the evening.",
+   "exde": "Ich wollte den Abend nicht verpassen.",
+   "emoji": "🚪"
+  },
+  {
+   "id": "en-make-fun-of",
+   "text": "make fun of",
+   "de": "sich lustig machen über",
+   "type": "Wendung",
+   "note": "Aussprache: ‹meik FAN ow›. Man sagt «make fun of someone», oft nicht freundlich. Freundlich dagegen: «tease» (necken). Nach «of» steht die Person oder die Sache.",
+   "ex": "Please don't make fun of me.",
+   "exde": "Bitte mach dich nicht über mich lustig.",
+   "emoji": "😜"
+  },
+  {
+   "id": "en-saying",
+   "text": "saying",
+   "de": "das Sprichwort, die Redensart",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SEI-ing›. Ein bekannter Satz mit Lebensweisheit: as the saying goes (wie man so sagt). Ein ähnliches Wort ist «proverb» (Sprichwort), formeller. «Idiom» ist eine feste Wendung.",
+   "ex": "There is an old saying: practice makes perfect.",
+   "exde": "Es gibt ein altes Sprichwort: Übung macht den Meister.",
+   "emoji": "🪧"
+  },
+  {
+   "id": "en-get-along",
+   "text": "get along",
+   "de": "sich gut verstehen, auskommen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹get e-LONG›. Man sagt «get along with someone»: I get along with my boss. Gleichbedeutend: «get on» (britisch). Nicht trennbar, «with» bleibt bei der Person.",
+   "ex": "Emma and Jake get along very well.",
+   "exde": "Emma und Jake verstehen sich sehr gut.",
+   "emoji": "🧑‍🤝‍🧑"
+  },
+  {
+   "id": "en-put-up-with",
+   "text": "put up with",
+   "de": "ertragen, sich abfinden mit",
+   "type": "Wendung",
+   "note": "Aussprache: ‹put AP wiss›. Etwas Unangenehmes aushalten: I can't put up with the noise. Drei Wörter in fester Reihenfolge, nicht trennbar. Gleich bedeutend: «tolerate».",
+   "ex": "I won't put up with that any longer.",
+   "exde": "Ich werde das nicht länger ertragen.",
+   "emoji": "😑"
+  },
+  {
+   "id": "en-come-up-with",
+   "text": "come up with",
+   "de": "sich etwas einfallen lassen, finden",
+   "type": "Wendung",
+   "note": "Aussprache: ‹kam AP wiss›. Eine Idee, einen Plan oder eine Lösung finden: come up with an idea. Nicht trennbar. Die Vergangenheit ist «came up with».",
+   "ex": "We need to come up with a plan.",
+   "exde": "Wir müssen uns einen Plan einfallen lassen.",
+   "emoji": "💡"
+  },
+  {
+   "id": "en-figure-out",
+   "text": "figure out",
+   "de": "herausfinden, dahinterkommen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹FI-gjer AUT›. Etwas verstehen oder lösen: figure out a problem. Trennbar: figure it out, figure the rules out. Mit Pronomen steht das Pronomen in der Mitte.",
+   "ex": "I can't figure out the rules of the game.",
+   "exde": "Ich komme nicht hinter die Regeln des Spiels.",
+   "emoji": "🕵️"
+  },
+  {
+   "id": "en-run-out-of",
+   "text": "run out of",
+   "de": "etwas ist ausgegangen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹ran AUT ow›. Nichts mehr haben: run out of milk. Formen: run out of, ran out of, run out of. Auch ohne Objekt: Time is running out (die Zeit wird knapp).",
+   "ex": "The airline ran out of coffee.",
+   "exde": "Der Fluggesellschaft ging der Kaffee aus.",
+   "emoji": "🫙"
+  },
+  {
+   "id": "en-break-the-ice",
+   "text": "break the ice",
+   "de": "das Eis brechen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹breik thi AIS›. Eine ungezwungene Stimmung schaffen, wenn sich Leute nicht kennen. «icebreaker» ist ein Spiel oder eine Frage für den Anfang eines Treffens.",
+   "ex": "A cold drink can break the ice.",
+   "exde": "Ein kühles Getränk kann das Eis brechen.",
+   "emoji": "🧊"
+  },
+  {
+   "id": "en-piece-of-cake",
+   "text": "piece of cake",
+   "de": "ein Kinderspiel",
+   "type": "Wendung",
+   "note": "Aussprache: ‹piis ow KEIK›. Etwas ist sehr einfach: The test was a piece of cake. Wörtlich «ein Stück Kuchen», darum sagt man bildlich: leicht wie Kuchenessen.",
+   "ex": "Once you know the rules, it is a piece of cake.",
+   "exde": "Wenn du die Regeln kennst, ist es ein Kinderspiel.",
+   "emoji": "🍰"
+  },
+  {
+   "id": "en-under-the-weather",
+   "text": "under the weather",
+   "de": "nicht ganz auf der Höhe",
+   "type": "Wendung",
+   "note": "Aussprache: ‹AN-der the WE-ther›. Leicht krank oder müde. Höflich, um nicht zu viel zu sagen: I'm a bit under the weather. Hat nichts mit dem Wetter zu tun.",
+   "ex": "I am a bit under the weather today.",
+   "exde": "Heute bin ich nicht ganz auf der Höhe.",
+   "emoji": "🤒"
+  },
+  {
+   "id": "en-once-in-a-blue-moon",
+   "text": "once in a blue moon",
+   "de": "sehr selten",
+   "type": "Wendung",
+   "note": "Aussprache: ‹wanss in e BLUU muun›. Ein blauer Mond ist ein seltenes Ereignis. Wie «sehr selten» im Deutschen. Gegenteil: «all the time» (ständig).",
+   "ex": "We see Jake only once in a blue moon.",
+   "exde": "Wir sehen Jake nur alle Schaltjahre einmal.",
+   "emoji": "🌙"
+  },
+  {
+   "id": "en-call-it-a-day",
+   "text": "call it a day",
+   "de": "Feierabend machen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹kol it e DEI›. Mit der Arbeit aufhören, für heute reicht es. Auch: «Let's call it a night» (für heute Abend reicht es). Nicht trennbar.",
+   "ex": "It is late. Let's call it a day.",
+   "exde": "Es ist spät. Machen wir Feierabend.",
+   "emoji": "🌇"
+  }
+ ],
+ "grammar": "<h2>Phrasal verbs: trennbar oder nicht?</h2>\n<p>Ein <b>phrasal verb</b> besteht aus einem Verb und einem Wörtchen (<b>up, out, off, with</b> …) und hat oft eine ganz neue Bedeutung. Manche kannst du <b>trennen</b>, andere nicht.</p>\n<table><tr><th>Art</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>trennbar</b></td><td>I can't <b>figure out</b> the rules. = I can't <b>figure</b> the rules <b>out</b>. = I can't <b>figure it out</b>.</td><td>Ich komme nicht hinter die Regeln.</td></tr>\n<tr><td><b>nicht trennbar</b></td><td>We need to <b>come up with</b> a plan. (nie: come a plan up with)</td><td>Wir müssen uns einen Plan einfallen lassen.</td></tr>\n<tr><td><b>drei Wörter</b> (nicht trennbar)</td><td>I can't <b>put up with</b> it. / We <b>ran out of</b> coffee.</td><td>Ich ertrage es nicht. / Uns ging der Kaffee aus.</td></tr></table>\n<p>Die Regel: Bei trennbaren Verben steht ein <b>Pronomen</b> immer <b>in der Mitte</b>: «figure it out», nicht «figure out it». Das Nomen darf in der Mitte oder hinten stehen. Phrasal verbs mit <b>drei Wörtern</b> (put up with, come up with, run out of, look forward to) kannst du nicht trennen. Lerne sie immer im ganzen Satz, denn die Bedeutung ist nicht aus den Teilen zu erraten.</p>\n<h2>Idioms: feste Wendungen</h2>\n<p>Idioms sind Wendungen, deren Gesamtbedeutung nicht aus den einzelnen Wörtern folgt. Übersetze sie <b>nie wörtlich</b>.</p>\n<table><tr><th>Idiom</th><th>Bedeutung</th><th>Beispiel</th></tr>\n<tr><td><b>break the ice</b></td><td>Anfangsstimmung lockern</td><td>A joke can break the ice.</td></tr>\n<tr><td><b>a piece of cake</b></td><td>ganz leicht</td><td>The test was a piece of cake.</td></tr>\n<tr><td><b>under the weather</b></td><td>nicht ganz gesund</td><td>I'm a bit under the weather.</td></tr>\n<tr><td><b>once in a blue moon</b></td><td>sehr selten</td><td>We meet once in a blue moon.</td></tr>\n<tr><td><b>call it a day</b></td><td>Feierabend machen</td><td>It's late. Let's call it a day.</td></tr>\n<tr><td><b>miss out (on)</b></td><td>etwas verpassen</td><td>I don't want to miss out on it.</td></tr>\n<tr><td><b>make fun of</b></td><td>sich lustig machen über</td><td>Don't make fun of me!</td></tr></table>\n<p>Ein <b>saying</b> (Sprichwort) ist ein ganzer Satz: <b>Practice makes perfect.</b> (Übung macht den Meister.) <b>The early bird catches the worm.</b> (Der frühe Vogel fängt den Wurm.) Mit «as the saying goes» leitest du ein Sprichwort ein.</p>\n<h2>Register: formell oder informell?</h2>\n<p>Mit wem du sprichst, bestimmt die Wortwahl. Im Gespräch unter Freunden sind <b>phrasal verbs</b> und Kurzformen üblich. In Briefen, E-Mails an Firmen und Reden brauchst du oft die <b>formellen</b> Wörter mit lateinischem Ursprung.</p>\n<table><tr><th>informell</th><th>neutral</th><th>formell</th></tr>\n<tr><td>get</td><td>receive</td><td>obtain</td></tr>\n<tr><td>ask for</td><td>request</td><td>require</td></tr>\n<tr><td>tell</td><td>let know</td><td>inform</td></tr>\n<tr><td>start</td><td>begin</td><td>commence</td></tr>\n<tr><td>buy</td><td>get</td><td>purchase</td></tr>\n<tr><td>help</td><td>support</td><td>assist</td></tr>\n<tr><td>Can you send me the info?</td><td>Could you send me the information?</td><td>I would be grateful if you could send me the information.</td></tr></table>\n<p>Merke: In formellen Texten stehen <b>keine Kurzformen</b> («I am», «do not»), wenig phrasal verbs und höfliche Formeln wie «I would appreciate it if …» oder «Could you possibly …?». Im Chat und mit Freunden sind Kurzformen, Slang und Redewendungen normal. Falsch ist nicht eine der beiden Formen, sondern die falsche Form für die Situation.</p>",
+ "tags": {
+  "en-b2-phrasal-verbs": [
+   "Phrasal verbs",
+   "Trennbar: figure it out (Pronomen in der Mitte). Nicht trennbar: come up with, put up with, run out of, get along with. Drei Wörter immer zusammen lernen."
+  ],
+  "en-b2-idioms": [
+   "Redewendungen",
+   "Idioms nie wörtlich übersetzen: break the ice, a piece of cake, under the weather, once in a blue moon, call it a day. Sprichwort = saying."
+  ],
+  "en-b2-register": [
+   "formell und informell",
+   "Informell: phrasal verbs, Kurzformen. Formell: ganze Formen, Wörter wie obtain, require, inform, assist; I would be grateful if …"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-piece-of-cake"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "piece of cake",
+   "opts": [
+    "en-under-the-weather",
+    "en-once-in-a-blue-moon",
+    "en-break-the-ice",
+    "en-piece-of-cake"
+   ],
+   "a": 3,
+   "explain": "«a piece of cake» heisst ein Kinderspiel. Wörtlich «ein Stück Kuchen», gemeint ist: ganz leicht."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-register",
+   "words": [],
+   "q": "Du schreibst an eine Firma. Welcher Satz klingt formell?",
+   "opts": [
+    "I would be grateful if you could send me the information.",
+    "Can you send me the info?",
+    "Send me the info asap!"
+   ],
+   "a": 0,
+   "explain": "In einem formellen Brief nimmst du «I would be grateful if you could …» und ganze Wörter wie «information». Kurzformen und «info» sind informell.",
+   "optsDe": [
+    "Ich wäre Ihnen dankbar, wenn Sie mir die Informationen schicken könnten.",
+    "Kannst du mir die Infos schicken?",
+    "Schick mir die Infos so schnell wie möglich!"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-break-the-ice",
+    "en-piece-of-cake",
+    "en-under-the-weather",
+    "en-once-in-a-blue-moon",
+    "en-call-it-a-day",
+    "en-make-fun-of"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "break the ice",
+     "das Eis brechen"
+    ],
+    [
+     "a piece of cake",
+     "ein Kinderspiel"
+    ],
+    [
+     "under the weather",
+     "nicht ganz auf der Höhe"
+    ],
+    [
+     "once in a blue moon",
+     "sehr selten"
+    ],
+    [
+     "call it a day",
+     "Feierabend machen"
+    ],
+    [
+     "make fun of",
+     "sich lustig machen über"
+    ]
+   ],
+   "explain": "Idioms übersetzt du nicht wörtlich: break the ice = das Eis brechen, a piece of cake = ein Kinderspiel, under the weather = nicht fit, once in a blue moon = sehr selten, call it a day = Feierabend machen, make fun of = sich lustig machen über."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [
+    "en-run-out-of"
+   ],
+   "q": "Ergänze:",
+   "before": "The airline",
+   "after": "coffee on the plane.",
+   "de": "Der Fluggesellschaft ging der Kaffee im Flugzeug aus.",
+   "answers": [
+    "ran out of"
+   ],
+   "wrongs": {
+    "run out of": "Die Geschichte spielt in der Vergangenheit: ran out of.",
+    "ran out": "Es fehlt «of»: ran out of coffee.",
+    "ran of": "Es fehlt «out»: ran out of."
+   },
+   "explain": "«run out of» ist ein phrasal verb mit drei Wörtern. Vergangenheit: ran out of."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [
+    "en-come-up-with"
+   ],
+   "q": "Ergänze:",
+   "before": "We need to",
+   "after": "a plan for tonight.",
+   "de": "Wir müssen uns einen Plan für heute Abend einfallen lassen.",
+   "answers": [
+    "come up with"
+   ],
+   "wrongs": {
+    "come up": "Es fehlt «with»: come up with a plan.",
+    "come with": "«come up with» braucht auch «up».",
+    "think up with": "Der feste Ausdruck heisst «come up with»."
+   },
+   "explain": "«come up with» heisst sich etwas einfallen lassen. Es ist nicht trennbar."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [
+    "en-figure-out"
+   ],
+   "q": "Ergänze:",
+   "before": "I still can't figure",
+   "after": "out.",
+   "de": "Ich komme immer noch nicht dahinter.",
+   "answers": [
+    "it",
+    "that"
+   ],
+   "wrongs": {
+    "out": "«out» steht schon im Satz. Das Pronomen kommt dazwischen: figure it out.",
+    "them": "Hier fehlt ein Pronomen, das zu einer einzelnen Sache passt: it (oder that)."
+   },
+   "explain": "Bei trennbaren phrasal verbs steht ein Pronomen in der Mitte: figure it out."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-once-in-a-blue-moon"
+   ],
+   "q": "Bilde den Satz: «Wir sehen Jake nur sehr selten.»",
+   "tokens": [
+    "We",
+    "see",
+    "Jake",
+    "only",
+    "once",
+    "in",
+    "a",
+    "blue",
+    "moon.",
+    "twice"
+   ],
+   "answers": [
+    "We see Jake only once in a blue moon."
+   ],
+   "de": "Wir sehen Jake nur sehr selten.",
+   "explain": "«once in a blue moon» heisst sehr selten. «twice» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-call-it-a-day"
+   ],
+   "q": "Bilde den Satz: «Lass uns Feierabend machen.»",
+   "tokens": [
+    "Let's",
+    "call",
+    "it",
+    "a",
+    "day.",
+    "the"
+   ],
+   "answers": [
+    "Let's call it a day."
+   ],
+   "de": "Lass uns Feierabend machen.",
+   "explain": "«call it a day» ist ein fester Ausdruck. «the» ist überzählig."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [
+    "en-put-up-with"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich kann das nicht länger ertragen.",
+   "answers": [
+    "I can't put up with this any longer.",
+    "I can't put up with it any longer.",
+    "I can't put up with that any longer.",
+    "I can't put up with this anymore.",
+    "I can't put up with it anymore.",
+    "I can't put up with that anymore.",
+    "I cannot put up with this any longer.",
+    "I cannot put up with it any longer.",
+    "I cannot put up with that any longer."
+   ],
+   "wrongs": {
+    "i can't put up this any longer": "«put up with» ist ein fester Ausdruck: put up with this.",
+    "i can't put with up this any longer": "Die Reihenfolge ist put up with."
+   },
+   "explain": "«put up with» heisst ertragen. Es folgt das, was man erträgt."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-make-fun-of"
+   ],
+   "q": "Übersetze:",
+   "de": "Mach dich nicht über mich lustig!",
+   "answers": [
+    "Don't make fun of me!",
+    "Do not make fun of me!",
+    "Stop making fun of me!",
+    "Please don't make fun of me!"
+   ],
+   "wrongs": {
+    "don't make fun me": "Es fehlt «of»: make fun of me.",
+    "don't make a fun of me": "«fun» ist nicht zählbar, kein «a»: make fun of me."
+   },
+   "explain": "«make fun of» + Person: sich über jemanden lustig machen."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-saying"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "As the saying goes, practice makes perfect.",
+   "answers": [
+    "Wie das Sprichwort sagt: Übung macht den Meister.",
+    "Wie man so schön sagt: Übung macht den Meister.",
+    "Wie es so schön heisst: Übung macht den Meister.",
+    "Wie das Sprichwort sagt, macht Übung den Meister.",
+    "Wie es heisst: Übung macht den Meister.",
+    "Wie es so schön heisst, macht Übung den Meister.",
+    "Wie man so sagt: Übung macht den Meister."
+   ],
+   "toDe": true,
+   "explain": "«as the saying goes» leitet ein Sprichwort ein. «Practice makes perfect» entspricht «Übung macht den Meister»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-piece-of-cake"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "That exam was a piece of cake.",
+   "opts": [
+    "That exam was a piece of cake.",
+    "That exam was a piece of work.",
+    "That exam was really hard."
+   ],
+   "optsDe": [
+    "Die Prüfung war ein Kinderspiel.",
+    "Die Prüfung war ein Stück Arbeit.",
+    "Die Prüfung war wirklich schwer."
+   ],
+   "a": 0,
+   "explain": "Du hast «a piece of cake» gehört: ganz leicht. «a piece of work» ist eine Menge Arbeit, «really hard» ist schwer."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-once-in-a-blue-moon"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We only meet once in a blue moon.",
+   "opts": [
+    "We only meet once in a blue moon.",
+    "We meet every month.",
+    "We meet every day."
+   ],
+   "optsDe": [
+    "Wir treffen uns nur sehr selten.",
+    "Wir treffen uns jeden Monat.",
+    "Wir treffen uns jeden Tag."
+   ],
+   "a": 0,
+   "explain": "«once in a blue moon» bedeutet sehr selten, nicht jeden Monat."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [
+    "en-get-along"
+   ],
+   "q": "Jake fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Jake",
+     "text": "Do you get along with everybody at work?",
+     "de": "Verstehst du dich mit allen bei der Arbeit gut?"
+    }
+   ],
+   "opts": [
+    "Yes, I get along with everybody. Emma and Megan are great.",
+    "Yes, I get along everybody. Emma and Megan are great.",
+    "Yes, I get along with to everybody. Emma and Megan are great."
+   ],
+   "optsDe": [
+    "Ja, ich verstehe mich mit allen. Emma und Megan sind toll.",
+    "Ja, ich verstehe mich mit allen. Emma und Megan sind toll.",
+    "Ja, ich verstehe mich mit allen. Emma und Megan sind toll."
+   ],
+   "a": 0,
+   "explain": "«get along with someone» braucht «with» vor der Person."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-phrasal-verbs",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "He",
+    "ran",
+    "out",
+    "off",
+    "coffee",
+    "on",
+    "the",
+    "plane."
+   ],
+   "a": 3,
+   "fix": "of",
+   "de": "Ihm ging im Flugzeug der Kaffee aus.",
+   "explain": "Es heisst «run out of», nicht «run out off»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b2-idioms",
+   "words": [
+    "en-miss-out"
+   ],
+   "q": "Was heisst «I didn't want to miss out»?",
+   "opts": [
+    "Ich wollte nichts verpassen.",
+    "Ich wollte nicht ausgehen.",
+    "Ich wollte nicht verlieren."
+   ],
+   "a": 0,
+   "explain": "«miss out» heisst etwas verpassen oder leer ausgehen. «go out» wäre ausgehen."
+  }
+ ]
+}

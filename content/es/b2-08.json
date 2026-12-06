@@ -1,0 +1,667 @@
+{
+ "id": "es-b2-08",
+ "lang": "es",
+ "level": "B2",
+ "nr": 8,
+ "title": "Cultura y arte",
+ "de": "Literatur, Film und Kunst",
+ "minutes": 14,
+ "can": [
+  "Kann über Bücher, Filme, Ausstellungen und Musik sprechen und eigene Eindrücke begründen.",
+  "Kann Vermutungen mit verschiedenen Graden an Sicherheit ausdrücken.",
+  "Kann «lo» + Adjektiv für Wertungen und Eindrücke verwenden.",
+  "Kann Perífrasis wie «acabar de», «llevar + gerundio» und «soler» sicher einsetzen."
+ ],
+ "goal": "Du kannst über Bücher, Filme und Ausstellungen sprechen, Vermutungen äussern und Perífrasis richtig einsetzen.",
+ "intro": "Carlos nimmt Pietro in Bogotá zu einer Ausstellung mit Wandbildern mit. Danach sprechen die beiden über einen neuen Roman und einen Film, den Pietro gesehen hat.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, ¿te gustó la exposición de murales? Acabo de leer una reseña muy buena en el periódico.",
+   "de": "Pietro, hat dir die Ausstellung mit den Wandbildern gefallen? Ich habe gerade eine sehr gute Rezension in der Zeitung gelesen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Muchísimo. Lo mejor es lo grandes que son. Debe de haber costado mucho trabajo pintarlos.",
+   "de": "Sehr. Das Beste ist, wie gross sie sind. Es muss viel Arbeit gekostet haben, sie zu malen."
+  },
+  {
+   "who": "Carlos",
+   "text": "Seguramente el artista trabajó meses. Suele pintar de noche, cuando hay menos gente en la calle.",
+   "de": "Der Künstler hat bestimmt monatelang gearbeitet. Er malt gewöhnlich nachts, wenn weniger Leute auf der Strasse sind."
+  },
+  {
+   "who": "Pietro",
+   "text": "A lo mejor es el mismo artista que pintó el mural cerca de mi casa. Es el más bonito de todos.",
+   "de": "Vielleicht ist es derselbe Künstler, der das Wandbild bei mir in der Nähe gemalt hat. Es ist das schönste von allen."
+  },
+  {
+   "who": "Carlos",
+   "text": "Puede que sí. Cambiando de tema: ¿has leído la nueva novela de Marcela Rueda? Llevo dos semanas leyéndola.",
+   "de": "Kann sein. Themenwechsel: Hast du den neuen Roman von Marcela Rueda gelesen? Ich lese ihn schon seit zwei Wochen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Todavía no. ¿De qué trata? ¿Cuál es la trama?",
+   "de": "Noch nicht. Wovon handelt er? Wie ist die Handlung?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Cuenta la historia de una familia que vuelve a su pueblo después de veinte años. Lo más interesante es que la escritora nunca dice quién tiene razón.",
+   "de": "Er erzählt die Geschichte einer Familie, die nach zwanzig Jahren in ihr Dorf zurückkehrt. Das Interessanteste ist, dass die Autorin nie sagt, wer recht hat."
+  },
+  {
+   "who": "Pietro",
+   "text": "Me interesa. ¿Y el cine colombiano? Anoche fui al estreno de una película. El guion me pareció flojo, pero la banda sonora era preciosa.",
+   "de": "Das interessiert mich. Und das kolumbianische Kino? Gestern Abend war ich bei der Premiere eines Films. Das Drehbuch fand ich schwach, aber der Soundtrack war wunderschön."
+  },
+  {
+   "who": "Carlos",
+   "text": "El elenco es muy bueno, ¿no? Dicen que el cineasta filmó casi todo en la calle, con actores poco conocidos.",
+   "de": "Die Besetzung ist sehr gut, nicht? Man sagt, der Regisseur habe fast alles auf der Strasse gedreht, mit wenig bekannten Schauspielern."
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, y el público aplaudió al final. Voy a reseñarla para mi clase de español; acabo de empezar el texto.",
+   "de": "Ja, und das Publikum applaudierte am Schluss. Ich werde ihn für meinen Spanischkurs rezensieren; ich habe gerade mit dem Text angefangen."
+  },
+  {
+   "who": "Carlos",
+   "text": "Cuando la termines, léemela. Yo suelo leer reseñas antes de ir al cine, aunque a veces la crítica no se parece a lo que uno siente.",
+   "de": "Wenn du sie fertig hast, lies sie mir vor. Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe, auch wenn die Kritik manchmal nicht dem entspricht, was man selbst empfindet."
+  },
+  {
+   "who": "Pietro",
+   "text": "Con gusto. Hoy descubrí que me gusta más lo visual que lo escrito: una obra de arte se entiende sin palabras. ¿Vamos otra vez el domingo?",
+   "de": "Gern. Heute habe ich entdeckt, dass mir das Visuelle besser gefällt als das Geschriebene: Ein Kunstwerk versteht man ohne Worte. Gehen wir am Sonntag noch einmal?"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-novela",
+   "text": "la novela",
+   "de": "der Roman",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las novelas",
+   "note": "Auch «la telenovela» (Fernsehserie, in Lateinamerika sehr beliebt). «novela corta» = Novelle. Der Autor: «el novelista».",
+   "ex": "Estoy leyendo una novela muy larga.",
+   "exde": "Ich lese gerade einen sehr langen Roman.",
+   "emoji": "📕"
+  },
+  {
+   "id": "es-el-cineasta",
+   "text": "el cineasta / la cineasta",
+   "de": "der Filmemacher / die Filmemacherin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los cineastas",
+   "note": "Endet auf -a, aber ohne Geschlechterwechsel im Wort: «el cineasta», «la cineasta». Ähnlich: «el director de cine».",
+   "ex": "La cineasta ganó un premio con su primera película.",
+   "exde": "Die Filmemacherin gewann mit ihrem ersten Film einen Preis.",
+   "emoji": "🎬"
+  },
+  {
+   "id": "es-la-exposicion",
+   "text": "la exposición",
+   "de": "die Ausstellung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las exposiciones",
+   "note": "Endung -ción: weiblich. «visitar una exposición», «inaugurar una exposición» (eröffnen).",
+   "ex": "La exposición está abierta hasta el domingo.",
+   "exde": "Die Ausstellung ist bis Sonntag geöffnet.",
+   "emoji": "🖼️"
+  },
+  {
+   "id": "es-resenar",
+   "text": "reseñar",
+   "de": "rezensieren, besprechen",
+   "type": "Verb",
+   "note": "Regelmässig. Man «reseña» ein Buch, einen Film oder ein Konzert. Das Substantiv: «la reseña».",
+   "ex": "Quiero reseñar la película para mi clase.",
+   "exde": "Ich möchte den Film für meinen Kurs rezensieren.",
+   "emoji": "🧐"
+  },
+  {
+   "id": "es-el-escritor",
+   "text": "el escritor / la escritora",
+   "de": "der Schriftsteller / die Schriftstellerin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los escritores",
+   "note": "Weibliche Form: «la escritora». Gleichbedeutend, aber allgemeiner: «el autor / la autora». Das Verb: «escribir».",
+   "ex": "La escritora presentó su libro en la feria.",
+   "exde": "Die Schriftstellerin stellte ihr Buch auf der Messe vor.",
+   "emoji": "✒️"
+  },
+  {
+   "id": "es-la-obra",
+   "text": "la obra",
+   "de": "das Werk, das Stück",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las obras",
+   "note": "«una obra de teatro» = ein Theaterstück, «una obra de arte» = ein Kunstwerk. Auch die Baustelle: «en obras».",
+   "ex": "Vimos una obra de teatro muy divertida.",
+   "exde": "Wir haben ein sehr lustiges Theaterstück gesehen.",
+   "emoji": "🎭"
+  },
+  {
+   "id": "es-el-estreno",
+   "text": "el estreno",
+   "de": "die Premiere, die Erstaufführung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los estrenos",
+   "note": "Das Verb «estrenar» heisst zum ersten Mal benutzen oder aufführen: «estrenar una película», «estrenar zapatos».",
+   "ex": "El estreno de la película fue el viernes.",
+   "exde": "Die Premiere des Films war am Freitag.",
+   "emoji": "🍿"
+  },
+  {
+   "id": "es-el-guion",
+   "text": "el guion",
+   "de": "das Drehbuch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los guiones",
+   "note": "Seit 2010 ohne Akzent geschrieben. Mehrzahl: «los guiones». Der Autor: «el guionista».",
+   "ex": "El guion cuenta una historia verdadera.",
+   "exde": "Das Drehbuch erzählt eine wahre Geschichte.",
+   "emoji": "🗒️"
+  },
+  {
+   "id": "es-el-mural",
+   "text": "el mural",
+   "de": "das Wandgemälde",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los murales",
+   "note": "Besonders in Mexiko berühmt. Mehrzahl: «los murales». «pintar un mural».",
+   "ex": "Hay un mural enorme en esa calle.",
+   "exde": "In dieser Strasse gibt es ein riesiges Wandgemälde.",
+   "emoji": "🎨",
+   "photoHint": "large street mural"
+  },
+  {
+   "id": "es-la-trama",
+   "text": "la trama",
+   "de": "die Handlung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tramas",
+   "note": "Für Roman, Film und Serie: «la trama de la novela». Üblicher als «el argumento» für die Handlung.",
+   "ex": "La trama es sencilla, pero emocionante.",
+   "exde": "Die Handlung ist einfach, aber spannend.",
+   "emoji": "🧵"
+  },
+  {
+   "id": "es-la-banda-sonora",
+   "text": "la banda sonora",
+   "de": "der Soundtrack, die Filmmusik",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las bandas sonoras",
+   "note": "Auch «la música de la película». «la banda» allein ist die Band oder Kapelle.",
+   "ex": "La banda sonora me emocionó.",
+   "exde": "Die Filmmusik hat mich berührt.",
+   "emoji": "🎼"
+  },
+  {
+   "id": "es-el-elenco",
+   "text": "el elenco",
+   "de": "die Besetzung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los elencos",
+   "note": "In Lateinamerika die Schauspielerinnen und Schauspieler eines Films oder Stücks. In Spanien eher «el reparto».",
+   "ex": "El elenco de la película es excelente.",
+   "exde": "Die Besetzung des Films ist hervorragend.",
+   "emoji": "🎞️"
+  },
+  {
+   "id": "es-la-resena",
+   "text": "la reseña",
+   "de": "die Rezension",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las reseñas",
+   "note": "«escribir una reseña», «una reseña del libro». Das Verb dazu: «reseñar».",
+   "ex": "Leí una reseña muy buena del libro.",
+   "exde": "Ich habe eine sehr gute Rezension des Buchs gelesen.",
+   "emoji": "⭐"
+  },
+  {
+   "id": "es-el-publico",
+   "text": "el público",
+   "de": "das Publikum",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Auch Adjektiv: «público» = öffentlich. «abierto al público» = für die Öffentlichkeit geöffnet.",
+   "ex": "El público aplaudió al final.",
+   "exde": "Das Publikum applaudierte am Ende.",
+   "emoji": "👏"
+  }
+ ],
+ "grammar": "<h2>Vermutungen ausdrücken</h2><p>Je nachdem, wie sicher du bist, wählst du eine andere Wendung. Einige verlangen den <b>subjuntivo</b>, andere den <b>Indikativ</b>:</p><table><tr><th>Sicherheit</th><th>Wendung</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>ziemlich sicher</td><td><b>seguramente</b> + Indikativ</td><td><b>Seguramente</b> el artista <b>trabajó</b> meses.</td><td>Der Künstler hat bestimmt monatelang gearbeitet.</td></tr><tr><td>wahrscheinlich</td><td><b>probablemente</b>, <b>debe de</b> + Infinitiv</td><td><b>Debe de</b> ser caro.</td><td>Das muss teuer sein.</td></tr><tr><td>möglich</td><td><b>a lo mejor</b> + Indikativ</td><td><b>A lo mejor</b> es el mismo artista.</td><td>Vielleicht ist es derselbe Künstler.</td></tr><tr><td>möglich</td><td><b>quizá, tal vez</b> + subjuntivo</td><td><b>Quizá sea</b> el mismo artista.</td><td>Vielleicht ist es derselbe Künstler.</td></tr><tr><td>möglich</td><td><b>puede que, es posible que</b> + subjuntivo</td><td><b>Puede que</b> <b>tenga</b> razón.</td><td>Es kann sein, dass er recht hat.</td></tr><tr><td>Vergangenes vermuten</td><td><b>debe de haber</b> + Partizip, futuro perfecto</td><td><b>Debe de haber costado</b> mucho trabajo.</td><td>Es muss viel Arbeit gekostet haben.</td></tr></table><p>Wichtig: <b>deber de</b> + Infinitiv ist eine <b>Vermutung</b> («Debe de estar en casa»: Er ist wohl zu Hause), <b>deber</b> + Infinitiv eine <b>Pflicht</b> («Debe estar en casa a las diez»: Er muss um zehn zu Hause sein). Im Alltag lässt man «de» oft weg. <b>A lo mejor</b> steht mit dem <b>Indikativ</b>; <b>quizá / tal vez</b> mit subjuntivo, wenn du unsicher bist (mit Indikativ klingt es sicherer). Das <b>condicional</b> vermutet Vergangenes: «Serían las diez cuando llegó».</p><h2>«lo» + Adjektiv: das Schöne, das Interessanteste</h2><p>Mit dem sächlichen Artikel <b>lo</b> + Adjektiv machst du aus einer Eigenschaft einen Begriff: das Gute, das Schwierige. Das Adjektiv bleibt in der männlichen Einzahl.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Lo mejor</b> es lo grandes que son.</td><td>Das Beste ist, wie gross sie sind.</td></tr><tr><td><b>Lo más interesante</b> es que la autora nunca dice quién tiene razón.</td><td>Das Interessanteste ist, dass die Autorin nie sagt, wer recht hat.</td></tr><tr><td>Me gusta más <b>lo visual</b> que <b>lo escrito</b>.</td><td>Das Visuelle gefällt mir besser als das Geschriebene.</td></tr><tr><td>No sabes <b>lo difícil que</b> fue.</td><td>Du weisst nicht, wie schwierig es war.</td></tr><tr><td><b>Lo que</b> más me gustó fue la música.</td><td>Was mir am besten gefiel, war die Musik.</td></tr></table><p>Die Form «lo + Adjektiv + que» drückt <b>Staunen oder Mass</b> aus («lo rápido que corre»: wie schnell er läuft). Das Adjektiv richtet sich dabei nach dem Bezugswort: «lo grandes que son» (die Wandbilder sind männlich Mehrzahl).</p><h2>Perífrasis: acabar de, llevar + gerundio, soler</h2><table><tr><th>Form</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td><b>acabar de</b> + Infinitiv</td><td>soeben etwas getan haben</td><td><b>Acabo de</b> leer una reseña.</td><td>Ich habe gerade eine Rezension gelesen.</td></tr><tr><td><b>llevar</b> + Zeit + <b>gerundio</b></td><td>seit einer bestimmten Zeit etwas tun</td><td><b>Llevo</b> dos semanas <b>leyendo</b> la novela.</td><td>Ich lese den Roman seit zwei Wochen.</td></tr><tr><td><b>soler</b> + Infinitiv</td><td>gewöhnlich etwas tun</td><td><b>Suelo</b> leer reseñas antes de ir al cine.</td><td>Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe.</td></tr></table><p><b>Soler</b> hat den Stammwechsel o → ue (suelo, sueles, suele, solemos, suelen) und gibt es meist nur im presente und imperfecto («solía ir»). <b>Acabar de</b> im imperfecto heisst «gerade vorher»: «Acababa de llegar cuando llamó.» <b>Llevar</b> + gerundio entspricht dem deutschen Präsens mit «seit»: Auch «Hace dos semanas que leo» ist möglich.</p>",
+ "tags": {
+  "es-b2-suposicion": [
+   "Vermutungen",
+   "a lo mejor + Indikativ; quizá, tal vez, puede que + subjuntivo; debe de (Vermutung) ≠ debe (Pflicht); debe de haber + Partizip."
+  ],
+  "es-b2-lo-adjetivo": [
+   "lo + Adjektiv",
+   "lo mejor, lo más interesante, lo visual: Adjektiv bleibt männlich Einzahl; lo + Adjektiv + que = wie … (Mass)."
+  ],
+  "es-b2-perifrasis": [
+   "Perífrasis",
+   "acabar de + Infinitiv (soeben), llevar + Zeit + gerundio (seit), soler + Infinitiv (gewöhnlich; suelo)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-guion"
+   ],
+   "q": "Was ist «el guion» bei einem Film?",
+   "opts": [
+    "das Drehbuch",
+    "die Besetzung",
+    "die Premiere",
+    "der Soundtrack"
+   ],
+   "a": 0,
+   "explain": "«el guion» ist das Drehbuch. «el elenco» ist die Besetzung, «el estreno» die Premiere, «la banda sonora» der Soundtrack."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-novela",
+    "es-la-exposicion",
+    "es-el-estreno",
+    "es-la-trama",
+    "es-el-elenco"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la novela",
+     "der Roman"
+    ],
+    [
+     "la exposición",
+     "die Ausstellung"
+    ],
+    [
+     "el estreno",
+     "die Premiere"
+    ],
+    [
+     "la trama",
+     "die Handlung"
+    ],
+    [
+     "el elenco",
+     "die Besetzung"
+    ]
+   ],
+   "explain": "la novela (der Roman), la exposición (die Ausstellung), el estreno (die Premiere), la trama (die Handlung), el elenco (die Besetzung)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-mural",
+    "es-la-banda-sonora",
+    "es-el-cineasta",
+    "es-la-resena"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el mural",
+   "opts": [
+    "es-el-mural",
+    "es-la-banda-sonora",
+    "es-el-cineasta",
+    "es-la-resena"
+   ],
+   "a": 0,
+   "explain": "«el mural» ist das Wandgemälde. «la banda sonora» ist der Soundtrack, «el cineasta» der Filmemacher, «la reseña» die Rezension."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-perifrasis",
+   "words": [
+    "es-la-resena"
+   ],
+   "q": "Ergänze die Präposition:",
+   "before": "Acabo",
+   "after": "leer una reseña muy buena en el periódico.",
+   "de": "Ich habe gerade eine sehr gute Rezension in der Zeitung gelesen.",
+   "answers": [
+    "de"
+   ],
+   "wrongs": {
+    "a": "«acabar a» gibt es nicht. Für «gerade eben» heisst es «acabar de».",
+    "con": "«acabar con» heisst beenden oder zerstören («acabar con el problema»). Für «gerade eben»: «acabar de».",
+    "por": "«acabar por» heisst schliesslich etwas tun. Für «gerade eben»: «acabar de»."
+   },
+   "explain": "«acabar de» + Infinitiv heisst: etwas gerade eben getan haben."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-perifrasis",
+   "words": [
+    "es-la-novela"
+   ],
+   "q": "Ergänze das gerundio von «leer»:",
+   "before": "Llevo dos semanas",
+   "after": "esta novela.",
+   "de": "Ich lese diesen Roman seit zwei Wochen.",
+   "answers": [
+    "leyendo"
+   ],
+   "wrongs": {
+    "leer": "Nach «llevar + Zeit» steht das gerundio: «leyendo».",
+    "leído": "«llevo leído» gibt es mit Mengen («llevo leídas cien páginas»). Hier mit Zeit: gerundio «leyendo».",
+    "leiendo": "Zwischen zwei Vokalen wird das «i» zu «y»: «leyendo»."
+   },
+   "explain": "«llevar» + Zeitangabe + gerundio: seit zwei Wochen lesend. leer → leyendo."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-perifrasis",
+   "words": [],
+   "q": "Ergänze «soler» (yo):",
+   "before": "Yo",
+   "after": "leer reseñas antes de ir al cine.",
+   "de": "Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe.",
+   "answers": [
+    "suelo"
+   ],
+   "wrongs": {
+    "solo": "«soler» hat den Stammwechsel o → ue: «suelo». («solo» bedeutet allein oder nur.)",
+    "soleo": "Der Stamm wechselt von o zu ue: «suelo».",
+    "suele": "Das ist die Form für «él / ella / usted». Für «yo»: «suelo»."
+   },
+   "explain": "«soler» hat den Stammwechsel o → ue: yo suelo."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-suposicion",
+   "words": [],
+   "q": "Welcher Satz drückt die grösste Sicherheit aus?",
+   "opts": [
+    "Seguramente es el mismo artista.",
+    "Quizá sea el mismo artista.",
+    "A lo mejor es el mismo artista."
+   ],
+   "optsDe": [
+    "Es ist bestimmt derselbe Künstler.",
+    "Vielleicht ist es derselbe Künstler.",
+    "Möglicherweise ist es derselbe Künstler."
+   ],
+   "a": 0,
+   "explain": "«seguramente» heisst bestimmt, «quizá» und «a lo mejor» drücken nur eine Möglichkeit aus."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-lo-adjetivo",
+   "words": [
+    "es-el-escritor"
+   ],
+   "q": "Bilde den Satz: «Das Interessanteste ist, dass die Autorin nie sagt, wer recht hat.»",
+   "tokens": [
+    "Lo",
+    "más",
+    "interesante",
+    "es",
+    "que",
+    "la",
+    "escritora",
+    "nunca",
+    "dice",
+    "quién",
+    "tiene",
+    "razón.",
+    "interesantes"
+   ],
+   "answers": [
+    "Lo más interesante es que la escritora nunca dice quién tiene razón."
+   ],
+   "de": "Das Interessanteste ist, dass die Autorin nie sagt, wer recht hat.",
+   "explain": "«lo más interesante»: «lo» + Adjektiv bleibt in der männlichen Einzahl, nicht «interesantes»."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-lo-adjetivo",
+   "words": [
+    "es-el-guion",
+    "es-la-banda-sonora"
+   ],
+   "q": "Bilde den Satz: «Das Drehbuch fand ich schwach, aber der Soundtrack war wunderschön.»",
+   "tokens": [
+    "El",
+    "guion",
+    "me",
+    "pareció",
+    "flojo,",
+    "pero",
+    "la",
+    "banda",
+    "sonora",
+    "era",
+    "preciosa.",
+    "preciosas"
+   ],
+   "answers": [
+    "El guion me pareció flojo, pero la banda sonora era preciosa."
+   ],
+   "de": "Das Drehbuch fand ich schwach, aber der Soundtrack war wunderschön.",
+   "explain": "«la banda sonora» ist weiblich Einzahl: «era preciosa». «me pareció» = ich fand."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-perifrasis",
+   "words": [
+    "es-resenar"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe gerade den Film rezensiert.",
+   "answers": [
+    "Acabo de reseñar la película.",
+    "Acabo de reseñar el filme.",
+    "Acabo de reseñar el film.",
+    "Acabo de escribir una reseña de la película.",
+    "Acabo de escribir una reseña de el filme."
+   ],
+   "explain": "«acabar de» + Infinitiv: «acabo de reseñar» = ich habe gerade rezensiert."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-perifrasis",
+   "words": [
+    "es-la-novela"
+   ],
+   "q": "Übersetze:",
+   "de": "Sie liest diesen Roman seit einem Monat.",
+   "answers": [
+    "Ella Lleva un mes leyendo esta novela.",
+    "Ella Lleva un mes leyendo la novela.",
+    "Ella Lleva ya un mes leyendo esta novela.",
+    "Ella Lleva ya un mes leyendo la novela.",
+    "Lleva un mes leyendo esta novela.",
+    "Lleva un mes leyendo la novela.",
+    "Lleva ya un mes leyendo esta novela.",
+    "Lleva ya un mes leyendo la novela.",
+    "Hace un mes que ella lee esta novela.",
+    "Hace un mes que ella lee la novela.",
+    "Hace un mes que lee esta novela.",
+    "Hace un mes que lee la novela."
+   ],
+   "explain": "«llevar» + Zeitangabe + gerundio: «lleva un mes leyendo». Auch möglich: «hace un mes que lee»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-suposicion",
+   "words": [
+    "es-el-mural"
+   ],
+   "q": "Übersetze:",
+   "de": "Debe de haber costado mucho trabajo pintar ese mural.",
+   "answers": [
+    "Es muss viel Arbeit gekostet haben, dieses Wandbild zu malen.",
+    "Es muss viel Arbeit gekostet haben, dieses Wandbild zu bemalen.",
+    "Es muss viel Arbeit gekostet haben, dieses Wandgemälde zu malen.",
+    "Es muss viel Arbeit gekostet haben, dieses Wandgemälde zu bemalen.",
+    "Es muss viel Arbeit gekostet haben, das Wandbild zu malen.",
+    "Es muss viel Arbeit gekostet haben, das Wandbild zu bemalen.",
+    "Es muss sehr viel Arbeit gekostet haben, dieses Wandbild zu malen.",
+    "Es muss sehr viel Arbeit gekostet haben, dieses Wandbild zu bemalen.",
+    "Es muss sehr viel Arbeit gekostet haben, dieses Wandgemälde zu malen.",
+    "Es muss sehr viel Arbeit gekostet haben, dieses Wandgemälde zu bemalen.",
+    "Es muss sehr viel Arbeit gekostet haben, das Wandbild zu malen.",
+    "Es muss sehr viel Arbeit gekostet haben, das Wandbild zu bemalen.",
+    "Es dürfte viel Arbeit gekostet haben, dieses Wandbild zu malen.",
+    "Es dürfte viel Arbeit gekostet haben, dieses Wandbild zu bemalen.",
+    "Es dürfte viel Arbeit gekostet haben, dieses Wandgemälde zu malen.",
+    "Es dürfte viel Arbeit gekostet haben, dieses Wandgemälde zu bemalen.",
+    "Es dürfte viel Arbeit gekostet haben, das Wandbild zu malen.",
+    "Es dürfte viel Arbeit gekostet haben, das Wandbild zu bemalen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, dieses Wandbild zu malen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, dieses Wandbild zu bemalen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, dieses Wandgemälde zu malen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, dieses Wandgemälde zu bemalen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, das Wandbild zu malen.",
+    "Es dürfte sehr viel Arbeit gekostet haben, das Wandbild zu bemalen.",
+    "Dieses Wandbild zu malen, muss viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu malen, muss sehr viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu malen, dürfte viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu malen, dürfte sehr viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu bemalen, muss viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu bemalen, muss sehr viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu bemalen, dürfte viel Arbeit gekostet haben.",
+    "Dieses Wandbild zu bemalen, dürfte sehr viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu malen, muss viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu malen, muss sehr viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu malen, dürfte viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu malen, dürfte sehr viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu bemalen, muss viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu bemalen, muss sehr viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu bemalen, dürfte viel Arbeit gekostet haben.",
+    "Dieses Wandgemälde zu bemalen, dürfte sehr viel Arbeit gekostet haben."
+   ],
+   "toDe": true,
+   "explain": "«debe de haber costado» ist eine Vermutung über Vergangenes: Es muss gekostet haben."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-perifrasis",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Suelo leer reseñas antes de ir al cine.",
+   "opts": [
+    "Suelo leer reseñas antes de ir al cine.",
+    "Acabo de leer una reseña antes de ir al cine.",
+    "Llevo un año leyendo reseñas antes de ir al cine.",
+    "Voy a leer reseñas antes de ir al cine."
+   ],
+   "optsDe": [
+    "Ich lese gewöhnlich Rezensionen, bevor ich ins Kino gehe.",
+    "Ich habe gerade eine Rezension gelesen, bevor ich ins Kino ging.",
+    "Ich lese seit einem Jahr Rezensionen, bevor ich ins Kino gehe.",
+    "Ich werde Rezensionen lesen, bevor ich ins Kino gehe."
+   ],
+   "a": 0,
+   "explain": "«suelo + Infinitiv» heisst gewöhnlich, regelmässig. Die anderen Perífrasis haben eine andere Bedeutung."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-suposicion",
+   "words": [
+    "es-el-mural"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Quizá sea el mismo artista que pintó el mural.",
+   "opts": [
+    "Quizá sea el mismo artista que pintó el mural.",
+    "Quizá sea el mismo artista que pinta el mural.",
+    "Seguro que es el mismo artista que pintó el mural.",
+    "No es el mismo artista que pintó el mural."
+   ],
+   "optsDe": [
+    "Vielleicht ist es derselbe Künstler, der das Wandbild gemalt hat.",
+    "Vielleicht ist es derselbe Künstler, der das Wandbild malt.",
+    "Sicher ist es derselbe Künstler, der das Wandbild gemalt hat.",
+    "Es ist nicht derselbe Künstler, der das Wandbild gemalt hat."
+   ],
+   "a": 0,
+   "explain": "«quizá sea» drückt eine Möglichkeit aus. «pintó» (indefinido) ist abgeschlossen, «pinta» (presente) nicht."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-lo-adjetivo",
+   "words": [
+    "es-la-obra",
+    "es-el-publico"
+   ],
+   "q": "Carlos fragt nach dem Theaterabend. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Qué tal la obra de teatro de anoche? ¿Cómo reaccionó el público?",
+     "de": "Wie war das Theaterstück gestern Abend? Wie hat das Publikum reagiert?"
+    }
+   ],
+   "opts": [
+    "Fue muy buena y el público aplaudió de pie.",
+    "Sí, suelo leer reseñas los domingos.",
+    "Acabo de comprar leche."
+   ],
+   "optsDe": [
+    "Es war sehr gut, und das Publikum applaudierte im Stehen.",
+    "Ja, ich lese sonntags gewöhnlich Rezensionen.",
+    "Ich habe gerade Milch gekauft."
+   ],
+   "a": 0,
+   "explain": "Carlos fragt nach dem Stück und dem Publikum. Die Antwort beschreibt beides."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-suposicion",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Puede",
+    "que",
+    "es",
+    "el",
+    "mismo",
+    "artista."
+   ],
+   "a": 2,
+   "fix": "sea",
+   "de": "Es kann sein, dass es derselbe Künstler ist.",
+   "explain": "«puede que» steht immer mit dem subjuntivo: «puede que sea», nie «puede que es»."
+  }
+ ]
+}

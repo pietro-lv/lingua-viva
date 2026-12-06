@@ -112,7 +112,7 @@
    "text": "excuse",
    "de": "die Ausrede, die Entschuldigung",
    "type": "Substantiv",
-   "note": "Aussprache als Nomen: ‹ik-SKJUUSS›. Als Verb ‹ik-SKJUUS› (entschuldigen). «no excuse» heisst keine Ausrede: There is no excuse for that. Für eine echte Entschuldigung sagt man «apology».",
+   "note": "Aussprache als Nomen: ‹ik-SKJUUSS›. Als Verb ‹ik-SKJUUS› mit weichem s (entschuldigen). «no excuse» heisst keine Ausrede: There is no excuse for that. Für eine echte Entschuldigung sagt man «apology».",
    "ex": "I have no excuse for waiting so long.",
    "exde": "Ich habe keine Ausrede dafür, dass ich so lange gewartet habe.",
    "emoji": "🙅"
@@ -234,12 +234,12 @@
    "q": "Welches Bild passt?",
    "say": "sold out",
    "opts": [
+    "en-pity",
     "en-deserve",
     "en-sold-out",
-    "en-rush",
-    "en-pity"
+    "en-rush"
    ],
-   "a": 1,
+   "a": 2,
    "explain": "«sold out» heisst ausverkauft, gesprochen ‹ssould AUT›. «deserve» ist verdienen, «rush» die Eile, «pity» das Bedauern."
   },
   {
@@ -249,11 +249,11 @@
    "words": [],
    "q": "Pietro sagt: «I wish I had booked earlier.» Was stimmt?",
    "opts": [
-    "Er hat nicht früher gebucht und bedauert das.",
     "Er hat früher gebucht und ist zufrieden.",
-    "Er wird morgen früher buchen."
+    "Er wird morgen früher buchen.",
+    "Er hat nicht früher gebucht und bedauert das."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«wish + past perfect» (had booked) drückt Bedauern über die Vergangenheit aus: Es ist nicht so gewesen, und er wünscht es sich anders."
   },
   {
@@ -474,16 +474,16 @@
    "q": "Hör zu. Was hörst du?",
    "say": "I wish I had listened to her.",
    "opts": [
-    "I wish I had listened to her.",
     "I wish I listened to her.",
-    "I wish I would listen to her."
+    "I wish I would listen to her.",
+    "I wish I had listened to her."
    ],
    "optsDe": [
-    "Ich wünschte, ich hätte auf sie gehört.",
     "Ich wünschte, ich würde auf sie hören (jetzt).",
-    "Ich wünschte, ich würde auf sie hören (in Zukunft)."
+    "Ich wünschte, ich würde auf sie hören (in Zukunft).",
+    "Ich wünschte, ich hätte auf sie gehört."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Du hast «had listened» gehört: Bedauern über die Vergangenheit. «listened» allein wäre ein Wunsch für jetzt."
   },
   {
@@ -496,16 +496,16 @@
    "q": "Hör zu. Was hörst du?",
    "say": "You shouldn't have ignored the advice.",
    "opts": [
-    "You shouldn't have ignored the advice.",
     "You shouldn't ignore the advice.",
-    "You shouldn't have asked for advice."
+    "You shouldn't have asked for advice.",
+    "You shouldn't have ignored the advice."
    ],
    "optsDe": [
-    "Du hättest den Rat nicht ignorieren sollen.",
     "Du solltest den Rat nicht ignorieren.",
-    "Du hättest nicht um Rat fragen sollen."
+    "Du hättest nicht um Rat fragen sollen.",
+    "Du hättest den Rat nicht ignorieren sollen."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "Du hast «shouldn't have ignored» gehört: ein Vorwurf über die Vergangenheit. Ohne «have» wäre es ein Rat für jetzt."
   },
   {
@@ -525,16 +525,16 @@
     }
    ],
    "opts": [
-    "Please don't blame yourself. We can still go together.",
     "Please don't blame you. We can still go together.",
-    "Please don't blame yourself. We could still have gone together."
+    "Please don't blame yourself. We could still have gone together.",
+    "Please don't blame yourself. We can still go together."
    ],
    "optsDe": [
     "Machen Sie sich bitte keine Vorwürfe. Wir können immer noch zusammen hinfahren.",
-    "Machen Sie sich bitte keine Vorwürfe. Wir können immer noch zusammen hinfahren.",
-    "Machen Sie sich bitte keine Vorwürfe. Wir hätten immer noch zusammen hinfahren können."
+    "Machen Sie sich bitte keine Vorwürfe. Wir hätten immer noch zusammen hinfahren können.",
+    "Machen Sie sich bitte keine Vorwürfe. Wir können immer noch zusammen hinfahren."
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«blame yourself» ist die feste Form (nicht «blame you»). Und «can still go» steht für die Zukunft: Es ist noch möglich. «could have gone» wäre Vergangenheit."
   },
   {
@@ -565,16 +565,16 @@
    ],
    "q": "Welches Wort ist das Gegenteil von «foolish»?",
    "opts": [
-    "sensible",
     "sold out",
-    "tired"
+    "tired",
+    "sensible"
    ],
-   "a": 0,
+   "a": 2,
    "explain": "«foolish» heisst töricht, «sensible» vernünftig (nicht sensibel!). «sold out» ist ausverkauft.",
    "optsDe": [
-    "vernünftig",
     "ausverkauft",
-    "müde"
+    "müde",
+    "vernünftig"
    ]
   }
  ]

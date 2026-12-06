@@ -1,0 +1,599 @@
+{
+ "id": "en-b2-08",
+ "lang": "en",
+ "level": "B2",
+ "nr": 8,
+ "title": "Culture and art",
+ "de": "Literatur, Film und Kunst",
+ "minutes": 15,
+ "can": [
+  "Kann mit nicht definierenden Relativsätzen Zusatzinformationen zu Personen, Orten und Dingen geben.",
+  "Kann Partizipialsätze («Having seen …», «Made of …») verstehen und in Texten verwenden.",
+  "Kann mit «It was … that …» und «What … is …» einzelne Satzteile hervorheben.",
+  "Kann über Filme, Bücher und Ausstellungen sprechen und eine Kritik verstehen."
+ ],
+ "goal": "Du kannst über Kunst, Filme und Bücher differenziert sprechen und Zusatzinformationen elegant in einen Satz einbauen.",
+ "intro": "Emma führt Pietro durch eine Ausstellung am See. Sie sprechen über eine berühmte Skulptur, einen Film vom Freitag und den Roman, auf dem er beruht.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Welcome to the exhibition, Pietro! The curator, who is a friend of my brother Jake, gave me two tickets.",
+   "de": "Willkommen in der Ausstellung, Pietro! Der Kurator, der ein Freund meines Bruders Jake ist, hat mir zwei Karten gegeben."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thank you! The gallery is huge. Where is the sculpture you told me about?",
+   "de": "Danke! Die Galerie ist riesig. Wo ist die Skulptur, von der du mir erzählt hast?"
+  },
+  {
+   "who": "Emma",
+   "text": "In room four, which is on the second floor. Look, there it is: the masterpiece of the show. Made of bronze, it weighs more than a ton!",
+   "de": "In Raum vier, der im zweiten Stock liegt. Schau, da ist sie: das Meisterwerk der Schau. Aus Bronze gemacht, wiegt sie mehr als eine Tonne!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Wow. Seen from here, it looks like a bird. By the way, what did you think of the film we saw on Friday?",
+   "de": "Wow. Von hier aus gesehen, sieht sie aus wie ein Vogel. Übrigens, was hast du von dem Film gehalten, den wir am Freitag gesehen haben?"
+  },
+  {
+   "who": "Emma",
+   "text": "I loved it. It was the soundtrack that I liked most. The filmmaker, whose first movie won several prizes, chose every piece of music himself.",
+   "de": "Ich fand ihn toll. Es war der Soundtrack, der mir am besten gefiel. Der Filmemacher, dessen erster Film mehrere Preise gewann, hat jedes Musikstück selbst ausgesucht."
+  },
+  {
+   "who": "Pietro",
+   "text": "For me, it was the plot that was confusing, but the performances were wonderful.",
+   "de": "Für mich war es die Handlung, die verwirrend war, aber die Leistungen waren wunderbar."
+  },
+  {
+   "who": "Emma",
+   "text": "The critics were not so happy. I read the review in the local paper, which gave it only two stars. But the audience clapped at the end.",
+   "de": "Die Kritiker waren nicht so glücklich. Ich habe die Kritik in der Lokalzeitung gelesen, die ihm nur zwei Sterne gab. Aber das Publikum hat am Ende geklatscht."
+  },
+  {
+   "who": "Pietro",
+   "text": "Critics don't always agree with the audience. In the end, it is the audience that decides, isn't it?",
+   "de": "Kritiker sind sich mit dem Publikum nicht immer einig. Am Ende ist es das Publikum, das entscheidet, oder?"
+  },
+  {
+   "who": "Emma",
+   "text": "Maybe. Have you read the novel the film is based on? It was written by a local author, whose books are very popular here.",
+   "de": "Vielleicht. Hast du den Roman gelesen, auf dem der Film beruht? Er wurde von einem Autor aus der Gegend geschrieben, dessen Bücher hier sehr beliebt sind."
+  },
+  {
+   "who": "Pietro",
+   "text": "No, but I would like to. Having seen the film, I already know the story, but I am curious about the differences.",
+   "de": "Nein, aber ich möchte ihn gern lesen. Nachdem ich den Film gesehen habe, kenne ich die Geschichte schon, aber ich bin gespannt auf die Unterschiede."
+  },
+  {
+   "who": "Emma",
+   "text": "Then let's buy it at the museum shop, which sells all the books of the exhibition. What I would love, though, is a quiet coffee first.",
+   "de": "Dann kaufen wir ihn im Museumsshop, der alle Bücher zur Ausstellung verkauft. Was ich aber gern hätte, ist zuerst ein ruhiger Kaffee."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good idea. Having walked around for two hours, my feet need a rest!",
+   "de": "Gute Idee. Nachdem ich zwei Stunden herumgelaufen bin, brauchen meine Füsse eine Pause!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-novel",
+   "text": "novel",
+   "de": "der Roman",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹NO-wel›. Ein langes erfundenes Buch. Ein Kurzroman heisst «novella», eine Geschichte «story». Als Adjektiv heisst «novel» neuartig: a novel idea. Nicht mit «Novelle» verwechseln.",
+   "ex": "I would like to read the novel the film is based on.",
+   "exde": "Ich möchte den Roman lesen, auf dem der Film beruht.",
+   "emoji": "📖"
+  },
+  {
+   "id": "en-filmmaker",
+   "text": "filmmaker",
+   "de": "der Filmemacher, die Filmemacherin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹FILM-mei-ker›. Wer Filme macht, besonders die Regie. «director» ist genauer der Regisseur. Ein Dokumentarfilmer ist «a documentary filmmaker».",
+   "ex": "The filmmaker chose every piece of music himself.",
+   "exde": "Der Filmemacher wählte jedes Musikstück selbst aus.",
+   "emoji": "🎥"
+  },
+  {
+   "id": "en-exhibition",
+   "text": "exhibition",
+   "de": "die Ausstellung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ek-si-BI-schen›. Man sagt «an exhibition of paintings» oder «see an exhibition». Amerikanisch sagt man oft auch «exhibit» (ein Ausstellungsstück) oder «show». Das Verb ist «exhibit».",
+   "ex": "The exhibition opened last week.",
+   "exde": "Die Ausstellung wurde letzte Woche eröffnet.",
+   "emoji": "🖼️"
+  },
+  {
+   "id": "en-review",
+   "text": "review",
+   "de": "die Kritik, die Rezension",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ri-WJUU›. Ein Text, der ein Buch, einen Film oder ein Restaurant beurteilt: read a review, write a review. Auch das Verb: review a film. Auch Überprüfung oder Wiederholung.",
+   "ex": "The review in the paper gave it two stars.",
+   "exde": "Die Kritik in der Zeitung gab ihm zwei Sterne.",
+   "emoji": "⭐"
+  },
+  {
+   "id": "en-gallery",
+   "text": "gallery",
+   "de": "die Galerie, das Kunstmuseum",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹GÄ-le-ri›. Ein Raum oder Haus, in dem man Kunst zeigt, oft zum Verkaufen. «art gallery» ist der Kunstsaal. Ein grosses Museum nennt man «museum».",
+   "ex": "The gallery has three floors.",
+   "exde": "Die Galerie hat drei Stockwerke.",
+   "emoji": "🏛️",
+   "photoHint": "art gallery interior with paintings"
+  },
+  {
+   "id": "en-sculpture",
+   "text": "sculpture",
+   "de": "die Skulptur, die Plastik",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SKALP-tscher›. Ein Kunstwerk, das aus Stein, Metall oder Holz geformt wird. Der Bildhauer heisst «sculptor». Eine Statue ist «statue».",
+   "ex": "The sculpture is made of bronze.",
+   "exde": "Die Skulptur besteht aus Bronze.",
+   "emoji": "🗿",
+   "photoHint": "bronze sculpture in a museum"
+  },
+  {
+   "id": "en-masterpiece",
+   "text": "masterpiece",
+   "de": "das Meisterwerk",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MÄ-ster-piis›. Das beste Werk eines Künstlers oder ein sehr grosses Werk: a literary masterpiece. Als Zusammensetzung ohne Strich.",
+   "ex": "Many people call it the masterpiece of the show.",
+   "exde": "Viele nennen es das Meisterwerk der Schau.",
+   "emoji": "🌟"
+  },
+  {
+   "id": "en-plot",
+   "text": "plot",
+   "de": "die Handlung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹plot›. Was in einem Film oder Buch passiert: a complicated plot (eine verwickelte Handlung). Auch Verschwörung oder Grundstück. Als Verb heisst «plot» planen oder einzeichnen.",
+   "ex": "The plot was a little confusing.",
+   "exde": "Die Handlung war ein wenig verwirrend.",
+   "emoji": "🧵"
+  },
+  {
+   "id": "en-soundtrack",
+   "text": "soundtrack",
+   "de": "der Soundtrack, die Filmmusik",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SAUND-träk›. Die Musik zu einem Film oder Spiel. Auch die CD mit dieser Musik. Das Wort «score» meint die komponierte Filmmusik.",
+   "ex": "The soundtrack was my favorite part.",
+   "exde": "Der Soundtrack war mein liebster Teil.",
+   "emoji": "🎵"
+  },
+  {
+   "id": "en-audience",
+   "text": "audience",
+   "de": "das Publikum",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹O-di-ens›. Alle Zuschauer oder Zuhörer: The audience clapped. Meist als Einzahl, in den USA mit Einzahlverb. Auch: a large audience (ein grosses Publikum).",
+   "ex": "The audience clapped at the end.",
+   "exde": "Das Publikum klatschte am Ende.",
+   "emoji": "👏"
+  },
+  {
+   "id": "en-critic",
+   "text": "critic",
+   "de": "der Kritiker, die Kritikerin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KRI-tik›. Wer Bücher, Filme oder Kunst beurteilt: a film critic. Das Adjektiv ist «critical», das Verb «criticize» (kritisieren). «Critic» ist nicht automatisch negativ.",
+   "ex": "The critics were not so happy.",
+   "exde": "Die Kritiker waren nicht so glücklich.",
+   "emoji": "🧐"
+  },
+  {
+   "id": "en-curator",
+   "text": "curator",
+   "de": "der Kurator, die Kuratorin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kju-REI-ter›. Wer in einem Museum die Sammlung und Ausstellungen betreut. Nicht mit «Küster» verwechseln. Man sagt «the curator of the exhibition».",
+   "ex": "The curator showed us the new sculpture.",
+   "exde": "Der Kurator zeigte uns die neue Skulptur.",
+   "emoji": "🧑‍🏫"
+  },
+  {
+   "id": "en-performance",
+   "text": "performance",
+   "de": "die Aufführung, die Leistung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹per-FOR-mens›. Zwei Bedeutungen: Aufführung im Theater oder Konzert, und die Leistung eines Schauspielers oder einer Firma. Das Verb ist «perform».",
+   "ex": "The performance of the main actor was wonderful.",
+   "exde": "Die Leistung des Hauptdarstellers war wunderbar.",
+   "emoji": "🎭"
+  }
+ ],
+ "grammar": "<h2>Nicht definierende Relativsätze</h2>\n<p>Im B1-Kurs hast du Relativsätze kennengelernt, die sagen, <b>welche</b> Person oder Sache gemeint ist. Ein <b>nicht definierender</b> Relativsatz gibt nur <b>zusätzliche Information</b>. Du könntest ihn weglassen, der Satz bleibt verständlich. Er steht zwischen <b>Kommas</b>.</p>\n<table><tr><th>Wort</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>who</b></td><td>The curator, <b>who</b> is a friend of Jake, gave me tickets.</td><td>Der Kurator, der ein Freund von Jake ist, gab mir Karten.</td></tr>\n<tr><td><b>which</b></td><td>Room four, <b>which</b> is on the second floor, has the sculpture.</td><td>Raum vier, der im zweiten Stock liegt, hat die Skulptur.</td></tr>\n<tr><td><b>whose</b></td><td>The filmmaker, <b>whose</b> first movie won prizes, chose the music.</td><td>Der Filmemacher, dessen erster Film Preise gewann, wählte die Musik.</td></tr>\n<tr><td><b>where</b></td><td>We went to the gallery, <b>where</b> the exhibition is.</td><td>Wir gingen in die Galerie, wo die Ausstellung ist.</td></tr>\n<tr><td>Präposition + <b>which / whom</b></td><td>It is the novel <b>on which</b> the film is based.</td><td>Es ist der Roman, auf dem der Film beruht.</td></tr></table>\n<p>Drei Regeln: <b>1.</b> In einem nicht definierenden Relativsatz darfst du <b>nie «that»</b> benutzen. <b>2.</b> Du darfst das Pronomen <b>nie weglassen</b> (anders als bei «the film we saw»). <b>3.</b> Ein <b>which</b>-Satz kann sich auch auf einen ganzen Satz beziehen: «The audience clapped, <b>which</b> surprised the critics.» (Das Publikum klatschte, was die Kritiker überraschte.)</p>\n<h2>Participle clauses: verkürzte Nebensätze</h2>\n<p>Ein Partizip kann einen Nebensatz ersetzen. Das klingt knapp und stilvoll, besonders in geschriebenen Texten. Wichtig: Das <b>Subjekt</b> von Partizip und Hauptsatz ist <b>dasselbe</b>.</p>\n<table><tr><th>Form</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>-ing</b></td><td>gleichzeitig, aktiv</td><td><b>Walking</b> through the gallery, I saw a sculpture.</td><td>Als ich durch die Galerie ging, sah ich eine Skulptur.</td></tr>\n<tr><td><b>-ed</b> (Partizip)</td><td>passiv</td><td><b>Made</b> of bronze, it weighs a ton. / <b>Seen</b> from here, it looks like a bird.</td><td>Aus Bronze gemacht, wiegt sie eine Tonne. / Von hier gesehen, sieht sie aus wie ein Vogel.</td></tr>\n<tr><td><b>having + Partizip</b></td><td>vorher passiert</td><td><b>Having seen</b> the film, I know the story.</td><td>Nachdem ich den Film gesehen habe, kenne ich die Geschichte.</td></tr></table>\n<p>Falle: «Walking through the gallery, the sculpture caught my eye» ist falsch, denn die Skulptur ging nicht durch die Galerie. Nach dem Komma muss die Person stehen, die geht: «Walking through the gallery, <b>I</b> saw the sculpture.» Mit <b>Having + Partizip</b> zeigst du, dass die erste Handlung <b>abgeschlossen</b> war, bevor die zweite begann.</p>\n<h2>Cleft sentences: etwas hervorheben</h2>\n<p>Mit einem <b>Spaltsatz</b> betonst du einen Teil des Satzes. Das Wichtige steht in der Mitte.</p>\n<table><tr><th>Muster</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>It was / is</b> … <b>that / who</b> …</td><td><b>It was</b> the soundtrack <b>that</b> I liked most.</td><td>Es war der Soundtrack, der mir am besten gefiel.</td></tr>\n<tr><td><b>What</b> … <b>is / was</b> …</td><td><b>What</b> I would love <b>is</b> a quiet coffee.</td><td>Was ich gern hätte, ist ein ruhiger Kaffee.</td></tr>\n<tr><td><b>All</b> … <b>is / was</b> …</td><td><b>All</b> I wanted <b>was</b> a rest.</td><td>Alles, was ich wollte, war eine Pause.</td></tr>\n<tr><td><b>It was</b> … <b>that</b> (Ort, Zeit)</td><td><b>It was</b> on Friday <b>that</b> we saw the film.</td><td>Am Freitag war es, dass wir den Film sahen.</td></tr></table>\n<p>Nach <b>It was … that</b> steht der normale Rest des Satzes (mit Subjekt und Verb). Bei Personen kannst du auch <b>who</b> verwenden: «It was the audience <b>who</b> decided.» Sprich beim Betonen das hervorgehobene Wort lauter aus.</p>",
+ "tags": {
+  "en-b2-non-defining": [
+   "Nicht definierende Relativsätze",
+   "Zusatzinformation zwischen Kommas. Nie «that» und das Pronomen nie weglassen. who (Person), which (Sache), whose, where. Preposition + which/whom."
+  ],
+  "en-b2-participle": [
+   "Participle clauses",
+   "-ing = gleichzeitig, aktiv. -ed = passiv. Having + Partizip = vorher. Das Subjekt von Partizip und Hauptsatz muss dasselbe sein."
+  ],
+  "en-b2-cleft": [
+   "Cleft sentences",
+   "It was … that … hebt ein Satzglied hervor. What … is … und All … was … Der Rest bleibt ein normaler Satz."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-sculpture"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "sculpture",
+   "opts": [
+    "en-sculpture",
+    "en-soundtrack",
+    "en-audience",
+    "en-novel"
+   ],
+   "a": 0,
+   "explain": "«sculpture» heisst Skulptur, gesprochen ‹SKALP-tscher›. «novel» ist der Roman, «soundtrack» die Filmmusik, «audience» das Publikum."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-non-defining",
+   "words": [],
+   "q": "Welcher Satz ist richtig? Du gibst eine Zusatzinformation über den Kurator.",
+   "opts": [
+    "The curator, that is a friend of Jake, gave me tickets.",
+    "The curator, which is a friend of Jake, gave me tickets.",
+    "The curator, who is a friend of Jake, gave me tickets."
+   ],
+   "a": 2,
+   "explain": "Für eine Person im nicht definierenden Relativsatz (zwischen Kommas) brauchst du «who». «that» ist dort nicht erlaubt, «which» ist für Sachen.",
+   "optsDe": [
+    "Der Kurator, der ein Freund von Jake ist, hat mir Karten gegeben.",
+    "Der Kurator, der ein Freund von Jake ist, hat mir Karten gegeben.",
+    "Der Kurator, der ein Freund von Jake ist, hat mir Karten gegeben."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-novel",
+    "en-filmmaker",
+    "en-exhibition",
+    "en-review",
+    "en-critic",
+    "en-audience"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "novel",
+     "der Roman"
+    ],
+    [
+     "filmmaker",
+     "der Filmemacher"
+    ],
+    [
+     "exhibition",
+     "die Ausstellung"
+    ],
+    [
+     "review",
+     "die Kritik, die Rezension"
+    ],
+    [
+     "critic",
+     "der Kritiker"
+    ],
+    [
+     "audience",
+     "das Publikum"
+    ]
+   ],
+   "explain": "novel = Roman, filmmaker = Filmemacher, exhibition = Ausstellung, review = Kritik, critic = Kritiker, audience = Publikum."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-non-defining",
+   "words": [
+    "en-sculpture",
+    "en-gallery"
+   ],
+   "q": "Ergänze:",
+   "before": "Room four,",
+   "after": "is on the second floor, has the sculpture.",
+   "de": "Raum vier, der im zweiten Stock liegt, zeigt die Skulptur.",
+   "answers": [
+    "which"
+   ],
+   "wrongs": {
+    "that": "Nach einem Komma (nicht definierend) darfst du «that» nicht benutzen: which.",
+    "who": "«who» ist für Personen. Ein Raum ist eine Sache: which.",
+    "where": "«where» passt hier nicht, denn «is on the second floor» braucht ein Subjekt: which."
+   },
+   "explain": "«which» für Sachen in einem nicht definierenden Relativsatz, nach einem Komma."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-non-defining",
+   "words": [
+    "en-filmmaker"
+   ],
+   "q": "Ergänze:",
+   "before": "The filmmaker,",
+   "after": "first movie won several prizes, chose the music.",
+   "de": "Der Filmemacher, dessen erster Film mehrere Preise gewann, wählte die Musik aus.",
+   "answers": [
+    "whose"
+   ],
+   "wrongs": {
+    "who": "«who» ersetzt die Person selbst. Hier gehört der Film zum Filmemacher: whose.",
+    "which": "«which» ist für Sachen. Hier ist «dessen» gemeint: whose.",
+    "who's": "«who's» heisst «who is». Für «dessen» brauchst du whose."
+   },
+   "explain": "«whose» heisst «dessen/deren» und zeigt Besitz oder Zugehörigkeit."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-participle",
+   "words": [
+    "en-novel"
+   ],
+   "q": "Ergänze:",
+   "before": "Pietro,",
+   "after": "seen the film, wants to read the novel.",
+   "de": "Pietro, der den Film gesehen hat, will den Roman lesen.",
+   "answers": [
+    "having"
+   ],
+   "wrongs": {
+    "have": "Das Partizip braucht die -ing-Form: having seen.",
+    "seeing": "«seeing» wäre gleichzeitig. Der Film wurde schon vorher gesehen: having seen.",
+    "having been": "«having been seen» wäre passiv. Pietro hat den Film selbst gesehen: having seen."
+   },
+   "explain": "«Having + Partizip» zeigt, dass die erste Handlung schon abgeschlossen war."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-cleft",
+   "words": [
+    "en-soundtrack"
+   ],
+   "q": "Bilde den Satz: «Es war der Soundtrack, der mir am besten gefiel.»",
+   "tokens": [
+    "It",
+    "was",
+    "the",
+    "soundtrack",
+    "that",
+    "I",
+    "liked",
+    "most.",
+    "what"
+   ],
+   "answers": [
+    "It was the soundtrack that I liked most."
+   ],
+   "de": "Es war der Soundtrack, der mir am besten gefiel.",
+   "explain": "«It was … that …» hebt den Soundtrack hervor. «what» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-cleft",
+   "words": [],
+   "q": "Bilde den Satz: «Was ich gern hätte, ist ein ruhiger Kaffee.»",
+   "tokens": [
+    "What",
+    "I",
+    "would",
+    "like",
+    "is",
+    "a",
+    "quiet",
+    "coffee.",
+    "it"
+   ],
+   "answers": [
+    "What I would like is a quiet coffee."
+   ],
+   "de": "Was ich gern hätte, ist ein ruhiger Kaffee.",
+   "explain": "«What … is …» hebt das Gewünschte hervor."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-non-defining",
+   "words": [
+    "en-curator"
+   ],
+   "q": "Übersetze:",
+   "de": "Der Kurator, der ein Freund von Jake ist, hat uns Karten gegeben.",
+   "answers": [
+    "The curator, who is a friend of Jake's, gave us tickets.",
+    "The curator, who is a friend of Jake, gave us tickets.",
+    "The curator, who's a friend of Jake's, gave us tickets.",
+    "The curator, who's a friend of Jake, gave us tickets."
+   ],
+   "explain": "Zusatzinformation über eine Person: nicht definierender Relativsatz mit «who» zwischen Kommas."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-participle",
+   "words": [
+    "en-sculpture"
+   ],
+   "q": "Übersetze:",
+   "de": "Aus Bronze gemacht, wiegt die Skulptur mehr als eine Tonne.",
+   "answers": [
+    "Made of bronze, the sculpture weighs more than a ton.",
+    "Made from bronze, the sculpture weighs more than a ton.",
+    "Made of bronze, the sculpture weighs over a ton.",
+    "Made from bronze, the sculpture weighs over a ton."
+   ],
+   "wrongs": {
+    "making of bronze the sculpture weighs more than a ton": "Das Partizip ist passiv (die Skulptur wird gemacht): made of bronze."
+   },
+   "explain": "Passives Partizip am Satzanfang: «Made of bronze, …»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-critic",
+    "en-audience"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "The critics were unhappy, but the audience clapped at the end.",
+   "answers": [
+    "Die Kritiker waren unzufrieden, aber das Publikum klatschte am Ende.",
+    "Die Kritiker waren unzufrieden, aber das Publikum applaudierte am Ende.",
+    "Die Kritiker waren nicht zufrieden, aber das Publikum klatschte am Ende.",
+    "Die Kritiker waren nicht zufrieden, aber das Publikum applaudierte am Ende.",
+    "Die Kritiker waren unglücklich, aber das Publikum klatschte am Ende.",
+    "Die Kritiker waren unglücklich, aber das Publikum applaudierte am Ende.",
+    "Die Kritiker waren unzufrieden, aber das Publikum hat am Ende geklatscht.",
+    "Die Kritiker waren unzufrieden, aber das Publikum hat am Ende applaudiert."
+   ],
+   "toDe": true,
+   "explain": "«critic» = Kritiker, «audience» = Publikum, «clap» = klatschen."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-cleft",
+   "words": [
+    "en-performance",
+    "en-plot"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "It was the performance that impressed me.",
+   "opts": [
+    "It was the plot that impressed me.",
+    "What impressed me was the soundtrack.",
+    "It was the performance that impressed me."
+   ],
+   "optsDe": [
+    "Es war die Handlung, die mich beeindruckt hat.",
+    "Was mich beeindruckt hat, war der Soundtrack.",
+    "Es war die Leistung, die mich beeindruckt hat."
+   ],
+   "a": 2,
+   "explain": "Du hast «It was the performance that» gehört: Die Leistung wird hervorgehoben. «plot» ist die Handlung, «soundtrack» die Filmmusik."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-novel"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Having read the novel, she wanted to see the film.",
+   "opts": [
+    "Having seen the film, she wanted to read the novel.",
+    "She read the novel after she saw the film.",
+    "Having read the novel, she wanted to see the film."
+   ],
+   "optsDe": [
+    "Nachdem sie den Film gesehen hatte, wollte sie den Roman lesen.",
+    "Sie las den Roman, nachdem sie den Film gesehen hatte.",
+    "Nachdem sie den Roman gelesen hatte, wollte sie den Film sehen."
+   ],
+   "a": 2,
+   "explain": "«Having read the novel» kam zuerst. Danach wollte sie den Film sehen."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-cleft",
+   "words": [
+    "en-plot",
+    "en-soundtrack"
+   ],
+   "q": "Emma fragt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "What did you think of the film? Did you like the plot?",
+     "de": "Was hast du von dem Film gehalten? Hat dir die Handlung gefallen?"
+    }
+   ],
+   "opts": [
+    "It was the plot what confused me, but I loved the soundtrack.",
+    "It was plot that confused me, but I loved the soundtrack.",
+    "It was the plot that confused me, but I loved the soundtrack."
+   ],
+   "optsDe": [
+    "Es war die Handlung, die mich verwirrte, aber den Soundtrack habe ich geliebt.",
+    "Es war die Handlung, die mich verwirrte, aber den Soundtrack habe ich geliebt.",
+    "Es war die Handlung, die mich verwirrte, aber den Soundtrack habe ich geliebt."
+   ],
+   "a": 2,
+   "explain": "Nach «It was the plot» folgt «that». «what» passt nicht, und «the» darf bei «the plot» nicht fehlen."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-non-defining",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "The",
+    "curator,",
+    "that",
+    "is",
+    "a",
+    "friend",
+    "of",
+    "Jake,",
+    "gave",
+    "us",
+    "tickets."
+   ],
+   "a": 2,
+   "fix": "who",
+   "de": "Der Kurator, der ein Freund von Jake ist, hat uns Karten gegeben.",
+   "explain": "Zwischen Kommas darf «that» nicht stehen. Für eine Person brauchst du «who»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-masterpiece"
+   ],
+   "q": "Welches Wort passt? «Many people call this sculpture the ___ of the exhibition.»",
+   "opts": [
+    "soundtrack",
+    "review",
+    "masterpiece"
+   ],
+   "a": 2,
+   "explain": "«masterpiece» ist das Meisterwerk. «soundtrack» ist die Filmmusik, «review» die Kritik.",
+   "optsDe": [
+    "Filmmusik",
+    "Kritik",
+    "Meisterwerk"
+   ]
+  }
+ ]
+}

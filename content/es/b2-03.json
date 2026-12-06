@@ -1,0 +1,622 @@
+{
+ "id": "es-b2-03",
+ "lang": "es",
+ "level": "B2",
+ "nr": 3,
+ "title": "Emociones",
+ "de": "Gefühle ausdrücken",
+ "minutes": 14,
+ "can": [
+  "Kann Gefühle wie Freude, Ärger, Angst und Bedauern differenziert ausdrücken und dabei den subjuntivo richtig verwenden.",
+  "Kann mit dem perfecto de subjuntivo Gefühle über bereits Geschehenes ausdrücken («me alegra que hayas venido»).",
+  "Kann in einem persönlichen Gespräch Anteilnahme zeigen, trösten und Dank ausdrücken.",
+  "Kann Gefühle in Erzählungen und Briefen verstehen."
+ ],
+ "goal": "Du kannst Gefühle genau benennen und mit dem subjuntivo (auch dem perfecto de subjuntivo) über das Verhalten anderer sprechen.",
+ "intro": "Pietro besucht Ana in Ciudad de México. Sie haben sich lange nicht gesehen und erzählen sich Neuigkeiten, die sie freuen, überraschen oder beunruhigen.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "¡Pietro! Me alegra mucho que hayas venido a visitarme.",
+   "de": "Pietro! Es freut mich sehr, dass du gekommen bist, um mich zu besuchen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Me da mucho gusto verte, Ana. Me sorprende que la ciudad haya cambiado tanto.",
+   "de": "Es freut mich sehr, dich zu sehen, Ana. Es überrascht mich, dass sich die Stadt so sehr verändert hat."
+  },
+  {
+   "who": "Ana",
+   "text": "Yo tengo una noticia: me dieron una beca para estudiar un año en Buenos Aires. Estoy muy contenta, pero también tengo un poco de miedo.",
+   "de": "Ich habe eine Neuigkeit: Man hat mir ein Stipendium gegeben, um ein Jahr in Buenos Aires zu studieren. Ich bin sehr glücklich, aber ich habe auch ein wenig Angst."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué alegría! Me alegro de que lo hayas conseguido. ¿Y qué es lo que te da miedo?",
+   "de": "Was für eine Freude! Ich freue mich, dass du es geschafft hast. Und was macht dir Angst?"
+  },
+  {
+   "who": "Ana",
+   "text": "Temo que la distancia sea difícil para mi familia. Siento que mi madre se ponga triste.",
+   "de": "Ich fürchte, dass die Distanz für meine Familie schwer sein wird. Es tut mir leid, dass meine Mutter traurig werden wird."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es normal. Yo sentí lo mismo cuando salí de Suiza. Me daba vergüenza decirle a mi hermana que tenía miedo.",
+   "de": "Das ist normal. Ich habe dasselbe gefühlt, als ich die Schweiz verliess. Es war mir peinlich, meiner Schwester zu sagen, dass ich Angst hatte."
+  },
+  {
+   "who": "Ana",
+   "text": "¿Y qué te dijo ella?",
+   "de": "Und was hat sie dir gesagt?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Que estaba orgullosa de mí. ¡Qué alivio! Ahora viene a verme en diciembre, y me emociona que vaya a conocer Bogotá.",
+   "de": "Dass sie stolz auf mich war. Was für eine Erleichterung! Jetzt kommt sie im Dezember zu Besuch, und es begeistert mich, dass sie Bogotá kennenlernen wird."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Qué bonito! Me da un poco de envidia que tengas una hermana tan cercana. Lo que sí me molesta es que todo el mundo me pregunte si no me arrepentiré de irme.",
+   "de": "Wie schön! Ich beneide dich ein bisschen um eine so nahe Schwester. Was mich dagegen stört, ist, dass mich alle fragen, ob ich es nicht bereuen werde zu gehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "No te enojes con ellos: solo quieren cuidarte. Yo tengo la esperanza de que todo te salga muy bien.",
+   "de": "Sei nicht böse auf sie: Sie wollen nur auf dich aufpassen. Ich hoffe, dass dir alles sehr gut gelingt."
+  },
+  {
+   "who": "Ana",
+   "text": "Gracias por escucharme. Te agradezco que me hables con tanta sinceridad.",
+   "de": "Danke fürs Zuhören. Ich danke dir, dass du so aufrichtig mit mir sprichst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es una pena que te vayas, pero me siento muy orgulloso de ti. ¡Ojalá te vaya muy bien!",
+   "de": "Es ist schade, dass du gehst, aber ich bin sehr stolz auf dich. Hoffentlich geht es dir gut!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-sorprender",
+   "text": "sorprender",
+   "de": "überraschen",
+   "type": "Verb",
+   "note": "Wird wie «gustar» gebaut: «Me sorprende que …» (Es überrascht mich, dass …). Verwandt: «la sorpresa», «sorprendido» (überrascht).",
+   "ex": "Me sorprende que no hayas llamado.",
+   "exde": "Es überrascht mich, dass du nicht angerufen hast.",
+   "emoji": "😮"
+  },
+  {
+   "id": "es-la-tristeza",
+   "text": "la tristeza",
+   "de": "die Traurigkeit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tristezas",
+   "note": "Endung -eza: weiblich. Das Adjektiv ist «triste».",
+   "ex": "Sentí una gran tristeza al despedirme.",
+   "exde": "Ich empfand grosse Traurigkeit beim Abschied.",
+   "emoji": "😢"
+  },
+  {
+   "id": "es-la-verguenza",
+   "text": "la vergüenza",
+   "de": "die Scham, die Verlegenheit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las vergüenzas",
+   "note": "Das «ü» spricht man: ver-GÜEN-za. «Me da vergüenza» = Es ist mir peinlich. In Mexiko auch «me da pena».",
+   "ex": "Me da vergüenza hablar en público.",
+   "exde": "Es ist mir peinlich, vor Leuten zu sprechen.",
+   "emoji": "😳"
+  },
+  {
+   "id": "es-el-orgullo",
+   "text": "el orgullo",
+   "de": "der Stolz",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Das Adjektiv ist «orgulloso». «estar orgulloso de» = stolz sein auf. «ser orgulloso» heisst eher hochmütig.",
+   "ex": "Mi madre siente mucho orgullo por mí.",
+   "exde": "Meine Mutter ist sehr stolz auf mich.",
+   "emoji": "🏅"
+  },
+  {
+   "id": "es-enojarse",
+   "text": "enojarse",
+   "de": "sich ärgern, wütend werden",
+   "type": "Verb",
+   "note": "In Lateinamerika (vor allem Mexiko) sagt man «enojarse», in Spanien eher «enfadarse». Mit «con»: «enojarse con alguien». Adjektiv: «enojado».",
+   "ex": "No te enojes conmigo, por favor.",
+   "exde": "Sei bitte nicht böse auf mich.",
+   "emoji": "😠"
+  },
+  {
+   "id": "es-la-decepcion",
+   "text": "la decepción",
+   "de": "die Enttäuschung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las decepciones",
+   "note": "Endung -ción: weiblich. Das Verb ist «decepcionar» (enttäuschen), das Adjektiv «decepcionado».",
+   "ex": "Fue una decepción perder el concierto.",
+   "exde": "Es war eine Enttäuschung, das Konzert zu verpassen.",
+   "emoji": "🥀"
+  },
+  {
+   "id": "es-el-alivio",
+   "text": "el alivio",
+   "de": "die Erleichterung",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "«¡Qué alivio!» = Was für eine Erleichterung! Das Adjektiv ist «aliviado» (erleichtert).",
+   "ex": "¡Qué alivio que haya terminado el examen!",
+   "exde": "Was für eine Erleichterung, dass die Prüfung vorbei ist!",
+   "emoji": "😌"
+  },
+  {
+   "id": "es-la-envidia",
+   "text": "la envidia",
+   "de": "der Neid",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "«Me da envidia» = Ich beneide dich. Es gibt auch die «envidia sana»: ein Neid ohne Bosheit, fast Bewunderung.",
+   "ex": "Me da envidia que viajes tanto.",
+   "exde": "Ich beneide dich darum, dass du so viel reist.",
+   "emoji": "😒"
+  },
+  {
+   "id": "es-la-esperanza",
+   "text": "la esperanza",
+   "de": "die Hoffnung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las esperanzas",
+   "note": "Das Verb «esperar» heisst hoffen, warten und erwarten. «tener la esperanza de que» + subjuntivo.",
+   "ex": "Tengo la esperanza de que todo salga bien.",
+   "exde": "Ich habe die Hoffnung, dass alles gut ausgeht.",
+   "emoji": "🌱"
+  },
+  {
+   "id": "es-agradecer",
+   "text": "agradecer",
+   "de": "danken, dankbar sein",
+   "type": "Verb",
+   "note": "Unregelmässig in der ersten Person: agradezco. Man dankt für etwas: «Te agradezco la ayuda» (ohne «por»). «Agradezco que» + subjuntivo.",
+   "ex": "Te agradezco que me hayas ayudado.",
+   "exde": "Ich danke dir, dass du mir geholfen hast.",
+   "emoji": "🙏"
+  },
+  {
+   "id": "es-el-miedo",
+   "text": "el miedo",
+   "de": "die Angst",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los miedos",
+   "note": "«tener miedo de» + Infinitiv, «tener miedo de que» + subjuntivo. «dar miedo» = Angst machen: «Me da miedo volar».",
+   "ex": "Me da miedo volar.",
+   "exde": "Fliegen macht mir Angst.",
+   "emoji": "😨"
+  },
+  {
+   "id": "es-molestar",
+   "text": "molestar",
+   "de": "stören, ärgern",
+   "type": "Verb",
+   "note": "Wird wie «gustar» gebaut: «Me molesta el ruido.» Auf Schildern: «No molestar» (Bitte nicht stören).",
+   "ex": "Me molesta que lleguen tan tarde.",
+   "exde": "Es stört mich, dass sie so spät kommen.",
+   "emoji": "😤"
+  },
+  {
+   "id": "es-temer",
+   "text": "temer",
+   "de": "fürchten, befürchten",
+   "type": "Verb",
+   "note": "Regelmässig. «Temo que» + subjuntivo = Ich fürchte, dass … Gehobener als «tener miedo de que».",
+   "ex": "Temo que no tengamos tiempo.",
+   "exde": "Ich fürchte, dass wir keine Zeit haben werden.",
+   "emoji": "😟"
+  },
+  {
+   "id": "es-sentirse",
+   "text": "sentirse",
+   "de": "sich fühlen",
+   "type": "Verb",
+   "note": "Reflexiv, Stammwechsel e → ie: me siento, te sientes. Mit Adjektiv: «me siento bien / solo / orgulloso». Ohne «se»: «sentir» = fühlen, bedauern.",
+   "ex": "Me siento muy orgulloso de ti.",
+   "exde": "Ich bin sehr stolz auf dich.",
+   "emoji": "🙂"
+  }
+ ],
+ "grammar": "<h2>Gefühle und der subjuntivo</h2><p>Wenn du ein <b>Gefühl über das Verhalten oder die Lage eines anderen</b> ausdrückst, steht im Nebensatz mit <b>que</b> der <b>subjuntivo</b>: Das Gefühl ist deine Bewertung, nicht eine Tatsache, die du berichtest.</p><table><tr><th>Gefühl</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Freude</td><td>Me <b>alegra que vengas</b>. / Me <b>alegro de que</b> vengas.</td><td>Es freut mich, dass du kommst.</td></tr><tr><td>Überraschung</td><td>Me <b>sorprende que</b> seas tan joven.</td><td>Es überrascht mich, dass du so jung bist.</td></tr><tr><td>Ärger</td><td>Me <b>molesta que</b> lleguen tarde.</td><td>Es stört mich, dass sie spät kommen.</td></tr><tr><td>Angst</td><td><b>Temo que</b> no tengamos tiempo.</td><td>Ich fürchte, dass wir keine Zeit haben.</td></tr><tr><td>Bedauern</td><td><b>Siento que</b> estés triste. / <b>Es una pena que</b> te vayas.</td><td>Es tut mir leid, dass du traurig bist. / Schade, dass du gehst.</td></tr><tr><td>Dank</td><td><b>Agradezco que</b> me ayudes.</td><td>Ich danke dir, dass du mir hilfst.</td></tr></table><p><b>Gleiches Subjekt</b> heisst: kein «que», sondern der <b>Infinitiv</b>: «Me alegro <b>de poder</b> viajar.» (Ich freue mich, reisen zu können.) Vergleiche: «Me alegro <b>de que puedas</b> viajar.» Bei <b>Vergangenem</b> im Hauptsatz rutscht der Nebensatz in den imperfecto: «Me alegró que vinieras.» (Es freute mich, dass du kamst.) Vorsicht: «Siento que» + <b>Indikativ</b> heisst «ich habe das Gefühl, dass» («Siento que me miran»).</p><h2>Der perfecto de subjuntivo: «haya venido»</h2><p>Bezieht sich das Gefühl auf etwas, das <b>schon geschehen ist</b>, nimmst du den <b>perfecto de subjuntivo</b>: <b>haya</b> + Partizip.</p><table><tr><th>Person</th><th>haber</th><th>Beispiel</th></tr><tr><td>yo</td><td><b>haya</b></td><td>que yo haya llegado</td></tr><tr><td>tú</td><td><b>hayas</b></td><td>que hayas venido</td></tr><tr><td>él / ella / usted</td><td><b>haya</b></td><td>que haya cambiado</td></tr><tr><td>nosotros</td><td><b>hayamos</b></td><td>que hayamos hablado</td></tr><tr><td>ustedes / ellos</td><td><b>hayan</b></td><td>que hayan ayudado</td></tr></table><table><tr><th>Zeit des Gefühls</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>jetzt / künftig</td><td>Me alegra que <b>vengas</b>.</td><td>Es freut mich, dass du kommst.</td></tr><tr><td>schon geschehen</td><td>Me alegra que <b>hayas venido</b>.</td><td>Es freut mich, dass du gekommen bist.</td></tr><tr><td>früher gefühlt, früher geschehen</td><td>Me alegró que <b>hubieras venido</b>.</td><td>Es freute mich, dass du gekommen warst.</td></tr></table><p>Ein Fehler wäre «me alegra que has venido»: Nach dem Gefühlsausdruck steht nie der Indikativ. Auch «ojalá hayas descansado» (Hoffentlich hast du dich erholt) und «espero que hayan llegado bien» gehören hierher.</p><h2>Gefühle benennen: dar, ponerse, sentirse</h2><p>Viele Gefühlswörter hängen an <b>dar</b> und dem Pronomen für die Person: «Me <b>da</b> vergüenza», «Le <b>da</b> miedo», «Nos <b>da</b> envidia». Danach folgt ein Infinitiv (gleiches Subjekt) oder «que» + subjuntivo. Für den <b>Wechsel eines Gefühls</b> brauchst du <b>ponerse</b>, für den <b>Zustand</b> <b>sentirse</b> oder <b>estar</b>:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>Mi madre <b>se pone triste</b> cuando me voy.</td><td>Meine Mutter wird traurig, wenn ich gehe.</td></tr><tr><td><b>Me siento</b> muy orgulloso de ti.</td><td>Ich bin sehr stolz auf dich.</td></tr><tr><td><b>Estoy</b> aliviada porque ya terminó.</td><td>Ich bin erleichtert, weil es vorbei ist.</td></tr><tr><td>Me da <b>vergüenza</b> hablar en público.</td><td>Es ist mir peinlich, in der Öffentlichkeit zu sprechen.</td></tr></table>",
+ "tags": {
+  "es-b2-subj-emocion": [
+   "subjuntivo nach Gefühlen",
+   "me alegra que, me molesta que, temo que, siento que, es una pena que + subjuntivo. Gleiches Subjekt: Infinitiv (me alegro de poder)."
+  ],
+  "es-b2-perfecto-subj": [
+   "perfecto de subjuntivo",
+   "haya/hayas/haya/hayamos/hayan + Partizip für schon Geschehenes: me alegra que hayas venido."
+  ],
+  "es-b2-gefuehle-verben": [
+   "Gefühle mit dar, ponerse, sentirse",
+   "me da vergüenza/miedo/envidia; ponerse triste (Wechsel); sentirse / estar orgulloso (Zustand)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-decepcion"
+   ],
+   "q": "Was bedeutet «la decepción»?",
+   "opts": [
+    "die Enttäuschung",
+    "die Überraschung",
+    "die Erleichterung",
+    "die Scham"
+   ],
+   "a": 0,
+   "explain": "«la decepción» ist die Enttäuschung. «la sorpresa» ist die Überraschung, «el alivio» die Erleichterung, «la vergüenza» die Scham."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-sorprender",
+    "es-enojarse",
+    "es-el-alivio",
+    "es-la-envidia",
+    "es-agradecer"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "sorprender",
+     "überraschen"
+    ],
+    [
+     "enojarse",
+     "sich ärgern"
+    ],
+    [
+     "el alivio",
+     "die Erleichterung"
+    ],
+    [
+     "la envidia",
+     "der Neid"
+    ],
+    [
+     "agradecer",
+     "danken"
+    ]
+   ],
+   "explain": "sorprender (überraschen), enojarse (sich ärgern), el alivio (die Erleichterung), la envidia (der Neid), agradecer (danken)."
+  },
+  {
+   "id": "t3",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-miedo",
+    "es-el-orgullo",
+    "es-la-esperanza",
+    "es-la-tristeza"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el miedo",
+   "opts": [
+    "es-el-miedo",
+    "es-el-orgullo",
+    "es-la-esperanza",
+    "es-la-tristeza"
+   ],
+   "a": 0,
+   "explain": "«el miedo» ist die Angst. «el orgullo» ist der Stolz, «la esperanza» die Hoffnung, «la tristeza» die Traurigkeit."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b2-perfecto-subj",
+   "words": [
+    "es-sorprender"
+   ],
+   "q": "Ergänze den perfecto de subjuntivo von «haber» (tú):",
+   "before": "Me alegra que",
+   "after": "venido a visitarme.",
+   "de": "Es freut mich, dass du gekommen bist, um mich zu besuchen.",
+   "answers": [
+    "hayas"
+   ],
+   "wrongs": {
+    "has": "Nach «me alegra que» steht der subjuntivo, nicht der Indikativ: «hayas venido».",
+    "habías": "Nach einem Gefühlsausdruck steht der subjuntivo: «hayas venido».",
+    "hubieras": "Das wäre die Vorvergangenheit. Für eine Freude im Jetzt über Geschehenes: «hayas venido»."
+   },
+   "explain": "Das Gefühl bezieht sich auf etwas Geschehenes: haya + Partizip, für «tú»: hayas venido."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-molestar"
+   ],
+   "q": "Ergänze den subjuntivo von «llegar» (ustedes):",
+   "before": "Me molesta que ustedes",
+   "after": "tan tarde.",
+   "de": "Es stört mich, dass ihr so spät ankommt.",
+   "answers": [
+    "lleguen"
+   ],
+   "wrongs": {
+    "llegan": "Nach «me molesta que» steht der subjuntivo, nicht der Indikativ: «lleguen».",
+    "llegaron": "Nach «me molesta que» im Präsens steht der subjuntivo presente: «lleguen».",
+    "llegarán": "Auch das futuro passt nicht. Nach «me molesta que» steht «lleguen»."
+   },
+   "explain": "Nach Gefühlsausdrücken steht der subjuntivo: ellos llegan → «lleguen» (g wird gu vor e)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b2-gefuehle-verben",
+   "words": [
+    "es-sentirse",
+    "es-el-orgullo"
+   ],
+   "q": "Ergänze «sentirse» (yo):",
+   "before": "Me",
+   "after": "muy orgulloso de ti, Ana.",
+   "de": "Ich bin sehr stolz auf dich, Ana.",
+   "answers": [
+    "siento"
+   ],
+   "wrongs": {
+    "sinto": "Der Stamm wechselt von e zu ie: «me siento».",
+    "sientes": "Das ist die Form für «tú». Für «yo»: «me siento».",
+    "soy": "«Ser orgulloso» heisst eher hochmütig. Stolz auf jemanden sein: «me siento orgulloso» oder «estoy orgulloso»."
+   },
+   "explain": "Reflexiv mit Stammwechsel e → ie: me siento."
+  },
+  {
+   "id": "t7",
+   "type": "mc",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-temer"
+   ],
+   "q": "Pietro freut sich, dass Pietro selbst reisen kann (gleiches Subjekt). Wie sagt man das richtig?",
+   "opts": [
+    "Infinitiv: «Me alegro de poder viajar»",
+    "que + subjuntivo: «Me alegro de que pueda viajar»",
+    "que + Indikativ: «Me alegro de que puedo viajar»"
+   ],
+   "a": 0,
+   "explain": "Bleibt das Subjekt gleich, steht der Infinitiv: «Me alegro de poder viajar». Mit «que» brauchst du ein anderes Subjekt, und dann den subjuntivo."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b2-perfecto-subj",
+   "words": [
+    "es-sorprender"
+   ],
+   "q": "Bilde den Satz: «Es überrascht mich, dass du nicht früher angerufen hast.»",
+   "tokens": [
+    "Me",
+    "sorprende",
+    "que",
+    "no",
+    "hayas",
+    "llamado",
+    "antes.",
+    "has"
+   ],
+   "answers": [
+    "Me sorprende que no hayas llamado antes."
+   ],
+   "de": "Es überrascht mich, dass du nicht früher angerufen hast.",
+   "explain": "«sorprender» verlangt den subjuntivo; für Geschehenes: «hayas llamado». «has» ist das Ablenkwort."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-temer"
+   ],
+   "q": "Bilde den Satz: «Ich fürchte, dass die Distanz für meine Familie schwer sein wird.»",
+   "tokens": [
+    "Temo",
+    "que",
+    "la",
+    "distancia",
+    "sea",
+    "difícil",
+    "para",
+    "mi",
+    "familia.",
+    "es"
+   ],
+   "answers": [
+    "Temo que la distancia sea difícil para mi familia."
+   ],
+   "de": "Ich fürchte, dass die Distanz für meine Familie schwer sein wird.",
+   "explain": "«temer que» verlangt den subjuntivo: «sea», nicht «es»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b2-perfecto-subj",
+   "words": [
+    "es-alegrarse-de"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich freue mich, dass du angerufen hast.",
+   "answers": [
+    "Me alegra que hayas llamado.",
+    "Me alegro de que hayas llamado.",
+    "Me da gusto que hayas llamado.",
+    "Qué bueno que hayas llamado.",
+    "Estoy contento de que hayas llamado.",
+    "Estoy contenta de que hayas llamado.",
+    "Estoy feliz de que hayas llamado."
+   ],
+   "wrongs": {
+    "me alegra que has llamado": "Nach «me alegra que» steht der subjuntivo: «hayas llamado»."
+   },
+   "explain": "«me alegra que» steht mit subjuntivo; für Geschehenes: «hayas llamado»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b2-gefuehle-verben",
+   "words": [
+    "es-la-verguenza"
+   ],
+   "q": "Übersetze:",
+   "de": "Es ist mir peinlich, vor so vielen Leuten zu sprechen.",
+   "answers": [
+    "Me da vergüenza hablar delante de tanta gente.",
+    "Me da vergüenza hablar delante de mucha gente.",
+    "Me da vergüenza hablar ante tanta gente.",
+    "Me da vergüenza hablar ante mucha gente.",
+    "Me da vergüenza hablar frente a tanta gente.",
+    "Me da vergüenza hablar frente a mucha gente.",
+    "Me da pena hablar delante de tanta gente.",
+    "Me da pena hablar delante de mucha gente.",
+    "Me da pena hablar ante tanta gente.",
+    "Me da pena hablar ante mucha gente.",
+    "Me da pena hablar frente a tanta gente.",
+    "Me da pena hablar frente a mucha gente.",
+    "Siento vergüenza al hablar delante de tanta gente.",
+    "Siento vergüenza al hablar delante de mucha gente.",
+    "Siento vergüenza al hablar ante tanta gente.",
+    "Siento vergüenza al hablar ante mucha gente.",
+    "Siento vergüenza al hablar frente a tanta gente.",
+    "Siento vergüenza al hablar frente a mucha gente."
+   ],
+   "explain": "«me da vergüenza» + Infinitiv (gleiches Subjekt). In Mexiko sagt man auch «me da pena»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-agradecer"
+   ],
+   "q": "Übersetze:",
+   "de": "Agradezco que me hayas ayudado.",
+   "answers": [
+    "Ich danke dir, dass du mir geholfen hast.",
+    "Ich bin dir dankbar, dass du mir geholfen hast.",
+    "Danke, dass du mir geholfen hast.",
+    "Ich danke Ihnen, dass Sie mir geholfen haben."
+   ],
+   "toDe": true,
+   "explain": "«agradecer que» + subjuntivo. «hayas ayudado»: du hast schon geholfen."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "es-b2-perfecto-subj",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Me alegra que hayas venido.",
+   "opts": [
+    "Me alegra que hayas venido.",
+    "Me alegra que vengas.",
+    "Me alegro de venir.",
+    "Me alegró que vinieras."
+   ],
+   "optsDe": [
+    "Es freut mich, dass du gekommen bist.",
+    "Es freut mich, dass du kommst.",
+    "Ich freue mich zu kommen.",
+    "Es freute mich, dass du kamst."
+   ],
+   "a": 0,
+   "explain": "«hayas venido» ist der perfecto de subjuntivo: Du bist schon gekommen. «vengas» wäre noch offen."
+  },
+  {
+   "id": "t14",
+   "type": "listen",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-temer"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Temo que no tengamos tiempo.",
+   "opts": [
+    "Temo que no tengamos tiempo.",
+    "Espero que tengamos tiempo.",
+    "Siento que no tengamos tiempo.",
+    "No temo tener tiempo."
+   ],
+   "optsDe": [
+    "Ich fürchte, dass wir keine Zeit haben werden.",
+    "Ich hoffe, dass wir Zeit haben.",
+    "Es tut mir leid, dass wir keine Zeit haben.",
+    "Ich fürchte nicht, Zeit zu haben."
+   ],
+   "a": 0,
+   "explain": "«temer» heisst fürchten. «esperar» (hoffen) und «sentir» (bedauern) klingen ähnlich, bedeuten aber etwas anderes."
+  },
+  {
+   "id": "t15",
+   "type": "reply",
+   "tag": "es-b2-subj-emocion",
+   "words": [
+    "es-el-miedo",
+    "es-la-esperanza"
+   ],
+   "q": "Ana erzählt von ihrem Stipendium und ihrer Angst. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "Me dieron la beca, pero tengo un poco de miedo.",
+     "de": "Ich habe das Stipendium bekommen, aber ich habe ein wenig Angst."
+    }
+   ],
+   "opts": [
+    "Me alegra que la hayas conseguido. Es normal tener miedo.",
+    "Me molesta que tengas miedo, no hay motivo.",
+    "Ayer comí tacos con mi hermana."
+   ],
+   "optsDe": [
+    "Es freut mich, dass du es bekommen hast. Es ist normal, Angst zu haben.",
+    "Es stört mich, dass du Angst hast, es gibt keinen Grund.",
+    "Gestern habe ich mit meiner Schwester Tacos gegessen."
+   ],
+   "a": 0,
+   "explain": "Ana freut sich und hat zugleich Angst. Die freundliche Antwort teilt die Freude («me alegra que …») und beruhigt."
+  },
+  {
+   "id": "t16",
+   "type": "error",
+   "tag": "es-b2-perfecto-subj",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Me",
+    "alegra",
+    "que",
+    "has",
+    "venido",
+    "a",
+    "visitarme."
+   ],
+   "a": 3,
+   "fix": "hayas",
+   "de": "Es freut mich, dass du gekommen bist, um mich zu besuchen.",
+   "explain": "Nach «me alegra que» steht der subjuntivo: «hayas venido», nicht «has venido»."
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "id": "en-b2-06",
+ "lang": "en",
+ "level": "B2",
+ "nr": 6,
+ "title": "Society",
+ "de": "Gesellschaft und Umwelt",
+ "minutes": 15,
+ "can": [
+  "Kann das Passiv in allen Zeiten verstehen und bilden, auch mit Modalverben.",
+  "Kann mit «have/get something done» ausdrücken, dass jemand anderes etwas für ihn erledigt.",
+  "Kann über Themen wie Umwelt, Nachbarschaft und Gemeinschaft in einem sachlichen Gespräch sprechen.",
+  "Kann Aushänge und kurze Berichte zu Regeln und Vorhaben der Stadt verstehen."
+ ],
+ "goal": "Du kannst über Vorgänge in der Nachbarschaft sprechen und das Passiv sowie «have something done» sicher einsetzen.",
+ "intro": "Bei Mrs. Miller wird gerade das Dach repariert. Pietro erfährt, was sich in der Nachbarschaft verändert hat, vom Gemeinschaftsgarten bis zum Recycling.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Good morning, Pietro! Do you hear the noise? Our roof is being repaired this week.",
+   "de": "Guten Morgen, Pietro! Hören Sie den Lärm? Unser Dach wird diese Woche repariert."
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I wondered what was going on. Was it damaged by the storm?",
+   "de": "Ja, ich habe mich gefragt, was los ist. Wurde es vom Sturm beschädigt?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Last winter. Frank and I had it inspected twice before the authorities allowed us to start.",
+   "de": "Letzten Winter. Frank und ich haben es zweimal prüfen lassen, bevor die Behörden uns erlaubt haben anzufangen."
+  },
+  {
+   "who": "Pietro",
+   "text": "In Switzerland, we have strict regulations for old houses, too. Do you do the work yourselves?",
+   "de": "In der Schweiz gibt es auch strenge Vorschriften für alte Häuser. Machen Sie die Arbeit selbst?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Oh no, we are too old for that! We have the work done by a local company. Frank had his old bicycle repaired there, too.",
+   "de": "Oh nein, dafür sind wir zu alt! Wir lassen die Arbeit von einer Firma vor Ort machen. Frank hat dort auch sein altes Fahrrad reparieren lassen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Is the neighborhood changing a lot? I heard that many things have been renovated recently.",
+   "de": "Verändert sich die Nachbarschaft stark? Ich habe gehört, dass in letzter Zeit vieles renoviert worden ist."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Yes. The park was renovated last spring, and a community garden has been built next to the library. It was started by volunteers, and every resident can help.",
+   "de": "Ja. Der Park wurde letzten Frühling renoviert, und neben der Bibliothek ist ein Gemeinschaftsgarten gebaut worden. Er wurde von Freiwilligen gegründet, und jeder Bewohner kann mithelfen."
+  },
+  {
+   "who": "Pietro",
+   "text": "That sounds like a good way to build a community. I would love to volunteer on Saturday.",
+   "de": "Das klingt nach einer guten Art, eine Gemeinschaft aufzubauen. Ich würde am Samstag gern mithelfen."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Wonderful! Recycling is taken seriously, too. Garbage that is not sorted correctly is not collected, and residents can be given a fine.",
+   "de": "Wunderbar! Auch das Recycling wird ernst genommen. Abfall, der nicht richtig sortiert ist, wird nicht abgeholt, und die Bewohner können eine Busse bekommen."
+  },
+  {
+   "who": "Pietro",
+   "text": "At home, garbage bags are taxed, so people throw away less, and less goes to the landfill.",
+   "de": "Zu Hause sind die Abfallsäcke gebührenpflichtig, darum wirft man weniger weg, und weniger kommt auf die Deponie."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Interesting! Sustainable living is everybody's responsibility, and a good citizen thinks about the next generation. Bikes are banned on the sidewalk here for the same reason: safety.",
+   "de": "Interessant! Nachhaltig zu leben ist die Verantwortung von allen, und ein guter Bürger denkt an die nächste Generation. Fahrräder sind hier auf dem Gehweg aus demselben Grund verboten: der Sicherheit."
+  },
+  {
+   "who": "Pietro",
+   "text": "I will be there on Saturday. After all, a society is only as good as the people who take part.",
+   "de": "Ich werde am Samstag da sein. Schliesslich ist eine Gesellschaft nur so gut wie die Menschen, die mitmachen."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-society",
+   "text": "society",
+   "de": "die Gesellschaft",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹se-SAI-e-ti›. Alle Menschen eines Landes oder einer Gemeinschaft: modern society (die moderne Gesellschaft). Auch ein Verein: a music society. Nicht mit «company» (Firma) verwechseln.",
+   "ex": "Society changes when people take part.",
+   "exde": "Die Gesellschaft verändert sich, wenn Menschen mitmachen.",
+   "emoji": "👥"
+  },
+  {
+   "id": "en-citizen",
+   "text": "citizen",
+   "de": "der Bürger, die Bürgerin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SI-ti-sen›. Wer zu einer Stadt oder einem Land gehört: a Swiss citizen. «senior citizen» ist eine höfliche Bezeichnung für ältere Menschen. Das Nomen ist «citizenship» (die Staatsbürgerschaft).",
+   "ex": "A good citizen thinks about the next generation.",
+   "exde": "Ein guter Bürger denkt an die nächste Generation.",
+   "emoji": "🪪"
+  },
+  {
+   "id": "en-community",
+   "text": "community",
+   "de": "die Gemeinschaft, die Gemeinde",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ke-MJUU-ne-ti›. Menschen, die zusammen wohnen oder etwas gemeinsam haben: the local community, a community garden (ein Gemeinschaftsgarten). Mehrzahl: communities.",
+   "ex": "A community garden brings neighbors together.",
+   "exde": "Ein Gemeinschaftsgarten bringt Nachbarn zusammen.",
+   "emoji": "🏘️"
+  },
+  {
+   "id": "en-regulation",
+   "text": "regulation",
+   "de": "die Vorschrift, die Regelung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹re-gju-LEI-schen›. Offizielle Regel, oft im Plural: safety regulations (Sicherheitsvorschriften), building regulations. Strenger und offizieller als «rule».",
+   "ex": "There are strict regulations for old buildings.",
+   "exde": "Für alte Gebäude gibt es strenge Vorschriften.",
+   "emoji": "📜"
+  },
+  {
+   "id": "en-fine",
+   "text": "fine",
+   "de": "die Busse, das Bussgeld; mit Busse belegen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fain›. «a fine» ist eine Geldstrafe: a parking fine (ein Strafzettel). Nicht mit dem Adjektiv «fine» (gut, in Ordnung) verwechseln: I'm fine. Verb: be fined (eine Busse bekommen).",
+   "ex": "You can get a fine if you park here.",
+   "exde": "Du kannst eine Busse bekommen, wenn du hier parkst.",
+   "emoji": "💸"
+  },
+  {
+   "id": "en-sustainable",
+   "text": "sustainable",
+   "de": "nachhaltig",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹se-STEI-ne-bel›. Etwas, das man dauerhaft machen kann, ohne die Umwelt zu schaden: sustainable energy, sustainable living. Das Nomen ist «sustainability» (die Nachhaltigkeit).",
+   "ex": "Sustainable living starts with small steps.",
+   "exde": "Nachhaltiges Leben beginnt mit kleinen Schritten.",
+   "emoji": "🌱"
+  },
+  {
+   "id": "en-landfill",
+   "text": "landfill",
+   "de": "die Mülldeponie",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LÄND-fil›. Ein Ort, an dem Abfall vergraben wird: Less waste goes to the landfill. Die allgemeine Bezeichnung für den Abfall selbst ist «garbage» (amerikanisch) oder «trash».",
+   "ex": "Less waste goes to the landfill if we recycle.",
+   "exde": "Weniger Abfall kommt auf die Deponie, wenn wir recyceln.",
+   "emoji": "🗑️",
+   "photoHint": "landfill site with birds"
+  },
+  {
+   "id": "en-resident",
+   "text": "resident",
+   "de": "der Einwohner, der Bewohner",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹RE-si-dent›. Wer an einem Ort wohnt: local residents (die Anwohner). Das Nomen für den Wohnort ist «residence», für Aufenthaltsgenehmigung «residency».",
+   "ex": "Every resident can help in the garden.",
+   "exde": "Jeder Bewohner kann im Garten mithelfen.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "en-volunteer",
+   "text": "volunteer",
+   "de": "der Freiwillige; sich freiwillig melden",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹wo-len-TIR›, betont auf der letzten Silbe. Auch als Verb: She volunteers at the library (sie arbeitet freiwillig). «volunteer work» ist ehrenamtliche Arbeit.",
+   "ex": "About twenty volunteers look after the garden.",
+   "exde": "Etwa zwanzig Freiwillige kümmern sich um den Garten.",
+   "emoji": "🙋"
+  },
+  {
+   "id": "en-renovate",
+   "text": "renovate",
+   "de": "renovieren, sanieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹RE-ne-weit›. Ein altes Gebäude oder Zimmer erneuern: The hall is being renovated. Das Nomen ist «renovation». Für kleine Arbeiten wie Streichen sagt man «redecorate».",
+   "ex": "The old library will be renovated next year.",
+   "exde": "Die alte Bibliothek wird nächstes Jahr saniert.",
+   "emoji": "🔨"
+  },
+  {
+   "id": "en-responsibility",
+   "text": "responsibility",
+   "de": "die Verantwortung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ri-spon-se-BI-le-ti›. Man sagt «take responsibility for something» (Verantwortung übernehmen) und «be responsible for» (verantwortlich sein für). Mehrzahl: responsibilities (Aufgaben).",
+   "ex": "Keeping the street clean is everyone's responsibility.",
+   "exde": "Die Strasse sauber zu halten, ist die Verantwortung von allen.",
+   "emoji": "⚖️"
+  },
+  {
+   "id": "en-authorities",
+   "text": "the authorities",
+   "de": "die Behörden",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹the o-THO-re-tiis›. Immer in der Mehrzahl, wenn man die Behörden meint: The authorities allowed the work. Eine einzelne «authority» kann auch Autorität oder Sachverstand heissen.",
+   "ex": "The authorities have to check the plans first.",
+   "exde": "Die Behörden müssen die Pläne zuerst prüfen.",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "en-ban",
+   "text": "ban",
+   "de": "verbieten; das Verbot",
+   "type": "Verb",
+   "note": "Aussprache: ‹bän›. Etwas offiziell verbieten: Bikes are banned on the sidewalk (ein Verbot für alle). Als Nomen: a ban on smoking. Stärker und offizieller als «not allowed».",
+   "ex": "Smoking is banned in the museum.",
+   "exde": "Im Museum ist das Rauchen verboten.",
+   "emoji": "🚭"
+  }
+ ],
+ "grammar": "<h2>Das Passiv in allen Zeiten</h2>\n<p>Im Passiv steht die Handlung im Mittelpunkt, nicht die Person, die sie ausführt. Du bildest es mit <b>be</b> in der passenden Zeit + <b>Partizip</b>. Die Person nennst du nur, wenn sie wichtig ist, mit <b>by</b>.</p>\n<table><tr><th>Zeit</th><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>present simple</td><td>is / are + Partizip</td><td>The garden <b>is looked</b> after by volunteers.</td><td>Der Garten wird von Freiwilligen gepflegt.</td></tr>\n<tr><td>present continuous</td><td>is / are <b>being</b> + Partizip</td><td>The roof <b>is being repaired</b>.</td><td>Das Dach wird gerade repariert.</td></tr>\n<tr><td>past simple</td><td>was / were + Partizip</td><td>The park <b>was renovated</b> last spring.</td><td>Der Park wurde letzten Frühling renoviert.</td></tr>\n<tr><td>past continuous</td><td>was / were <b>being</b> + Partizip</td><td>The street <b>was being cleaned</b>.</td><td>Die Strasse wurde gerade gereinigt.</td></tr>\n<tr><td>present perfect</td><td>has / have <b>been</b> + Partizip</td><td>A garden <b>has been built</b>.</td><td>Ein Garten ist gebaut worden.</td></tr>\n<tr><td>past perfect</td><td>had <b>been</b> + Partizip</td><td>It <b>had been inspected</b> twice.</td><td>Es war zweimal geprüft worden.</td></tr>\n<tr><td>will / Modalverb</td><td>will / must / can <b>be</b> + Partizip</td><td>The hall <b>will be renovated</b>. A fine <b>can be given</b>.</td><td>Der Saal wird renoviert werden. Eine Busse kann verhängt werden.</td></tr></table>\n<p>Typische Fehler: «The roof is repair» (Partizip fehlt) und «has been» wird mit «is been» verwechselt. Beim present perfect passive immer <b>been</b>: has <b>been</b> built. «is being» (gerade jetzt) und «has been» (schon fertig) bedeuten Verschiedenes.</p>\n<h2>have something done: etwas machen lassen</h2>\n<p>Wenn jemand anderes etwas für dich erledigt (meist gegen Bezahlung), sagst du <b>have + Gegenstand + Partizip</b>. Die Zeitform steckt in <b>have</b>. Das Partizip ändert sich nicht.</p>\n<table><tr><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>Gegenwart</td><td>I <b>have my hair cut</b> every month.</td><td>Ich lasse mir jeden Monat die Haare schneiden.</td></tr>\n<tr><td>Vergangenheit</td><td>We <b>had the roof inspected</b>.</td><td>Wir haben das Dach prüfen lassen.</td></tr>\n<tr><td>continuous</td><td>We <b>are having</b> the windows <b>cleaned</b>.</td><td>Wir lassen gerade die Fenster putzen.</td></tr>\n<tr><td>Zukunft</td><td>I <b>will have</b> it <b>checked</b>.</td><td>Ich lasse es prüfen.</td></tr>\n<tr><td>informell</td><td>She <b>got</b> her car <b>washed</b>.</td><td>Sie hat ihr Auto waschen lassen.</td></tr></table>\n<p>Vergleiche: «I <b>cut</b> my hair» heisst, du hast es selbst geschnitten. «I <b>had my hair cut</b>» heisst, ein Friseur hat es gemacht. Falle: «I had cleaned my windows» ist past perfect (Ich hatte geputzt), nicht «lassen».</p>\n<h2>Wann nimmt man das Passiv?</h2>\n<p>Du verwendest das Passiv, wenn der Handelnde <b>unbekannt</b> oder <b>unwichtig</b> ist («My bike was stolen»), in <b>formellen</b> Texten und Berichten («Garbage that is not sorted is not collected») und wenn du das Wichtige an den Anfang stellst. Neutral klingen auch Wendungen mit <b>it</b> und <b>said / believed</b>.</p>\n<table><tr><th>Muster</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td>It is said / believed that …</td><td><b>It is said that</b> the garden is the best in town.</td><td>Man sagt, dass der Garten der beste der Stadt ist.</td></tr>\n<tr><td>… is said / known to + Grundform</td><td>The garden <b>is known to</b> be popular.</td><td>Der Garten gilt als beliebt.</td></tr></table>\n<p>Verben mit «by»: Nur wenn der Handelnde wichtig ist, hängst du ihn mit <b>by</b> an: «It was started <b>by volunteers</b>».</p>",
+ "tags": {
+  "en-b2-passive-tenses": [
+   "Passiv in allen Zeiten",
+   "be in der richtigen Zeit + Partizip. is being + Partizip = gerade jetzt, has been + Partizip = schon geschehen. will be + Partizip. Handelnder mit by."
+  ],
+  "en-b2-have-done": [
+   "have something done",
+   "have + Gegenstand + Partizip = machen lassen. Die Zeit steckt in have (had, is having, will have). Nicht mit past perfect verwechseln."
+  ],
+  "en-b2-passive-use": [
+   "Passiv gebrauchen",
+   "Passiv, wenn Handelnder unbekannt/unwichtig oder formell. It is said that … / He is said to be … Mit by nur, wenn der Handelnde wichtig ist."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-volunteer"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "volunteer",
+   "opts": [
+    "en-authorities",
+    "en-landfill",
+    "en-renovate",
+    "en-volunteer"
+   ],
+   "a": 3,
+   "explain": "«volunteer» heisst Freiwilliger oder sich freiwillig melden, gesprochen ‹wo-len-TIR›. «landfill» ist die Deponie, «renovate» renovieren, «authorities» die Behörden."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b2-passive-tenses",
+   "words": [],
+   "q": "Die Handwerker arbeiten gerade am Dach. Welcher Satz passt?",
+   "opts": [
+    "The roof is being repaired.",
+    "The roof is repaired.",
+    "The roof is being repair."
+   ],
+   "a": 0,
+   "explain": "«is being repaired» ist das present continuous passive: Es geschieht gerade jetzt. «is repaired» beschreibt einen Zustand oder eine Gewohnheit.",
+   "optsDe": [
+    "Das Dach wird gerade repariert.",
+    "Das Dach ist repariert.",
+    "Das Dach wird gerade repariert."
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-society",
+    "en-citizen",
+    "en-community",
+    "en-regulation",
+    "en-fine",
+    "en-responsibility"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "society",
+     "die Gesellschaft"
+    ],
+    [
+     "citizen",
+     "der Bürger, die Bürgerin"
+    ],
+    [
+     "community",
+     "die Gemeinschaft"
+    ],
+    [
+     "regulation",
+     "die Vorschrift"
+    ],
+    [
+     "fine",
+     "die Busse"
+    ],
+    [
+     "responsibility",
+     "die Verantwortung"
+    ]
+   ],
+   "explain": "society = Gesellschaft, citizen = Bürger, community = Gemeinschaft, regulation = Vorschrift, fine = Busse, responsibility = Verantwortung."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b2-passive-tenses",
+   "words": [
+    "en-renovate"
+   ],
+   "q": "Ergänze:",
+   "before": "The park",
+   "after": "renovated last spring.",
+   "de": "Der Park wurde letzten Frühling renoviert.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "is": "«last spring» zeigt die Vergangenheit: was renovated.",
+    "has been": "Mit einer festen Zeitangabe («last spring») brauchst du das past simple: was renovated.",
+    "were": "«park» ist Einzahl: was."
+   },
+   "explain": "past simple passive: was / were + Partizip. Zu «park» gehört «was»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b2-passive-tenses",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "A community garden",
+   "after": "built next to the library.",
+   "de": "Neben der Bibliothek ist ein Gemeinschaftsgarten gebaut worden.",
+   "answers": [
+    "has been"
+   ],
+   "wrongs": {
+    "has": "Im present perfect passive steht «been» vor dem Partizip: has been built.",
+    "have been": "«garden» ist Einzahl: has been built.",
+    "was been": "«was been» gibt es nicht. Present perfect passive: has been built.",
+    "is been": "«is been» gibt es nicht. Present perfect passive: has been built."
+   },
+   "explain": "present perfect passive: has / have + been + Partizip."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b2-have-done",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "We",
+   "after": "the roof inspected twice.",
+   "de": "Wir haben das Dach zweimal prüfen lassen.",
+   "answers": [
+    "had",
+    "have had",
+    "got"
+   ],
+   "wrongs": {
+    "inspected": "Hier fehlt das Verb «have»: We had the roof inspected.",
+    "made": "«make» passt nicht. Für «machen lassen» brauchst du «have»: had the roof inspected.",
+    "have": "«have» allein passt nicht zur abgeschlossenen Handlung. Mit «twice» in der Vergangenheit: had."
+   },
+   "explain": "have + Gegenstand + Partizip heisst «machen lassen». In der Vergangenheit: had the roof inspected."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b2-passive-tenses",
+   "words": [],
+   "q": "Bilde den Satz: «Das Dach wird diese Woche repariert.»",
+   "tokens": [
+    "The",
+    "roof",
+    "is",
+    "being",
+    "repaired",
+    "this",
+    "week.",
+    "been"
+   ],
+   "answers": [
+    "The roof is being repaired this week."
+   ],
+   "de": "Das Dach wird diese Woche repariert.",
+   "explain": "present continuous passive: is being + Partizip. «been» ist überzählig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b2-have-done",
+   "words": [],
+   "q": "Bilde den Satz: «Frank hat sein altes Fahrrad reparieren lassen.»",
+   "tokens": [
+    "Frank",
+    "had",
+    "his",
+    "old",
+    "bicycle",
+    "repaired.",
+    "repair"
+   ],
+   "answers": [
+    "Frank had his old bicycle repaired."
+   ],
+   "de": "Frank hat sein altes Fahrrad reparieren lassen.",
+   "explain": "had + Gegenstand + Partizip: Frank hat es nicht selbst repariert."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b2-passive-tenses",
+   "words": [
+    "en-renovate"
+   ],
+   "q": "Übersetze:",
+   "de": "Der Saal wird nächste Woche renoviert werden.",
+   "answers": [
+    "The hall will be renovated next week.",
+    "The hall is going to be renovated next week.",
+    "The hall is being renovated next week."
+   ],
+   "wrongs": {
+    "the hall will renovated next week": "Im Passiv brauchst du «be»: will be renovated.",
+    "the hall will be renovate next week": "Nach «will be» steht das Partizip: renovated."
+   },
+   "explain": "Passiv mit will: will be + Partizip."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b2-have-done",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Wir haben unsere Fenster putzen lassen.",
+   "answers": [
+    "We had our windows cleaned.",
+    "We have had our windows cleaned.",
+    "We've had our windows cleaned.",
+    "We got our windows cleaned.",
+    "We had our windows washed.",
+    "We have had our windows washed."
+   ],
+   "wrongs": {
+    "we cleaned our windows": "Das hiesse «Wir haben sie selbst geputzt». Mit «lassen» brauchst du had … cleaned.",
+    "we had cleaned our windows": "«had cleaned» ist past perfect (wir hatten geputzt). Für «putzen lassen»: had our windows cleaned."
+   },
+   "explain": "have/get + Gegenstand + Partizip: «We had our windows cleaned.»"
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-b2-passive-tenses",
+   "words": [
+    "en-resident",
+    "en-regulation",
+    "en-fine",
+    "en-ignore"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Residents who ignore the regulations can be given a fine.",
+   "answers": [
+    "Anwohner, die die Vorschriften ignorieren, können eine Busse bekommen.",
+    "Anwohner, die die Vorschriften missachten, können eine Busse bekommen.",
+    "Bewohner, die die Vorschriften ignorieren, können eine Busse bekommen.",
+    "Bewohner, die die Vorschriften missachten, können eine Busse bekommen.",
+    "Anwohner, die die Vorschriften ignorieren, können mit einer Busse belegt werden.",
+    "Bewohner, die die Vorschriften ignorieren, können mit einer Busse belegt werden.",
+    "Anwohner, die die Vorschriften missachten, können mit einer Busse belegt werden.",
+    "Bewohner, die die Vorschriften missachten, können mit einer Busse belegt werden.",
+    "Anwohner, die die Regeln ignorieren, können eine Busse bekommen.",
+    "Bewohner, die die Regeln ignorieren, können eine Busse bekommen.",
+    "Einwohner, die die Vorschriften ignorieren, können eine Busse bekommen."
+   ],
+   "toDe": true,
+   "explain": "«can be given a fine» ist ein Passiv mit Modalverb: eine Busse bekommen können."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b2-passive-tenses",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The old library is being renovated.",
+   "opts": [
+    "The old library is being renovated.",
+    "The old library was renovated.",
+    "The old library has been renovated."
+   ],
+   "optsDe": [
+    "Die alte Bibliothek wird gerade renoviert.",
+    "Die alte Bibliothek wurde renoviert.",
+    "Die alte Bibliothek ist renoviert worden."
+   ],
+   "a": 0,
+   "explain": "Du hast «is being renovated» gehört: Es geschieht jetzt. «was renovated» liegt in der Vergangenheit, «has been renovated» ist schon fertig."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-ban"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Bikes are banned on the sidewalk.",
+   "opts": [
+    "Bikes are banned on the sidewalk.",
+    "Bikes were banned on the sidewalk.",
+    "Bikes are allowed on the sidewalk."
+   ],
+   "optsDe": [
+    "Fahrräder sind auf dem Gehweg verboten.",
+    "Fahrräder waren auf dem Gehweg verboten.",
+    "Fahrräder sind auf dem Gehweg erlaubt."
+   ],
+   "a": 0,
+   "explain": "Du hast «are banned» gehört: verboten, und zwar jetzt. «were» wäre Vergangenheit, «allowed» das Gegenteil."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b2-passive-tenses",
+   "words": [
+    "en-authorities",
+    "en-sustainable"
+   ],
+   "q": "Mrs. Miller sagt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "The authorities say that the city wants to become more sustainable. Do you think that is realistic?",
+     "de": "Die Behörden sagen, die Stadt wolle nachhaltiger werden. Glauben Sie, dass das realistisch ist?"
+    }
+   ],
+   "opts": [
+    "It will take time, but many small steps are being taken.",
+    "It will take time, but many small steps take.",
+    "It will take time, but many small steps are been taken."
+   ],
+   "optsDe": [
+    "Es wird dauern, aber es werden viele kleine Schritte unternommen.",
+    "Es wird dauern, aber es werden viele kleine Schritte unternommen.",
+    "Es wird dauern, aber es werden viele kleine Schritte unternommen."
+   ],
+   "a": 0,
+   "explain": "«are being taken» ist das present continuous passive: Die Schritte werden gerade unternommen. «are been» gibt es nicht."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b2-passive-tenses",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "The",
+    "roof",
+    "was",
+    "repair",
+    "last",
+    "week."
+   ],
+   "a": 3,
+   "fix": "repaired",
+   "de": "Das Dach wurde letzte Woche repariert.",
+   "explain": "Im Passiv steht nach «was» das Partizip: was repaired."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-landfill"
+   ],
+   "q": "Welches Wort passt? «Waste that is not recycled ends up in a ___.»",
+   "opts": [
+    "landfill",
+    "community",
+    "regulation"
+   ],
+   "a": 0,
+   "explain": "«landfill» ist die Mülldeponie. «community» ist die Gemeinschaft, «regulation» die Vorschrift.",
+   "optsDe": [
+    "Mülldeponie",
+    "Gemeinschaft",
+    "Vorschrift"
+   ]
+  }
+ ]
+}

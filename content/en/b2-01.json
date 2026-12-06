@@ -234,12 +234,12 @@
    "q": "Welches Bild passt?",
    "say": "cancel",
    "opts": [
-    "en-backup",
-    "en-scenario",
     "en-cancel",
-    "en-risk"
+    "en-risk",
+    "en-backup",
+    "en-scenario"
    ],
-   "a": 2,
+   "a": 0,
    "explain": "«cancel» heisst absagen oder stornieren, gesprochen ‹KÄN-sel›. «backup» ist der Ersatz, «scenario» der denkbare Fall, «risk» das Risiko."
   },
   {
@@ -249,11 +249,11 @@
    "words": [],
    "q": "Welcher Satz ist richtig? Es geht um etwas, das in der Vergangenheit nicht passiert ist.",
    "opts": [
+    "If we booked the hall, we would have stayed dry.",
     "If we had booked the hall, we would have stayed dry.",
-    "If we would have booked the hall, we would have stayed dry.",
-    "If we booked the hall, we would have stayed dry."
+    "If we would have booked the hall, we would have stayed dry."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "Das third conditional braucht im if-Satz das past perfect (had booked). «would have» steht nur im Hauptsatz.",
    "optsDe": [
     "Hätten wir den Saal gebucht, wären wir trocken geblieben.",
@@ -494,16 +494,16 @@
    "q": "Hör zu. Was hörst du?",
    "say": "If it rained, we would stay inside.",
    "opts": [
+    "If it had rained, we would have stayed inside.",
     "If it rained, we would stay inside.",
-    "If it rains, we will stay inside.",
-    "If it had rained, we would have stayed inside."
+    "If it rains, we will stay inside."
    ],
    "optsDe": [
+    "Wenn es geregnet hätte, wären wir drinnen geblieben.",
     "Wenn es regnen würde, blieben wir drinnen.",
-    "Wenn es regnet, bleiben wir drinnen.",
-    "Wenn es geregnet hätte, wären wir drinnen geblieben."
+    "Wenn es regnet, bleiben wir drinnen."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "Du hast «rained» und «would stay» gehört: second conditional (unwahrscheinlich). «rains … will» wäre das first conditional, «had rained … would have stayed» das third."
   },
   {
@@ -516,16 +516,16 @@
    "q": "Hör zu. Was hörst du?",
    "say": "Book the hall today, otherwise it will be gone.",
    "opts": [
+    "Book the hall today, unless it will be gone.",
     "Book the hall today, otherwise it will be gone.",
-    "Book the hall today, otherwise it would be gone.",
-    "Book the hall today, unless it will be gone."
+    "Book the hall today, otherwise it would be gone."
    ],
    "optsDe": [
+    "Buche den Saal heute, es sei denn, er ist weg.",
     "Buche den Saal heute, sonst ist er weg.",
-    "Buche den Saal heute, sonst wäre er weg.",
-    "Buche den Saal heute, es sei denn, er ist weg."
+    "Buche den Saal heute, sonst wäre er weg."
    ],
-   "a": 0,
+   "a": 1,
    "explain": "Du hast «otherwise it will be gone» gehört: sonst ist er weg. «unless» würde bedeuten «es sei denn»."
   },
   {
@@ -546,17 +546,17 @@
     }
    ],
    "opts": [
+    "Then we ask about the garden tent, unless it is big enough.",
     "Then we would ask about the garden tent, provided that it is big enough.",
-    "Then we would asked about the garden tent, provided that it will be big enough.",
-    "Then we ask about the garden tent, unless it is big enough."
+    "Then we would asked about the garden tent, provided that it will be big enough."
    ],
    "optsDe": [
+    "Dann fragen wir wegen des Gartenzelts, es sei denn, es ist gross genug.",
     "Dann würden wir wegen des Gartenzelts fragen, vorausgesetzt, es ist gross genug.",
-    "Dann würden wir wegen des Gartenzelts fragen, vorausgesetzt, es ist gross genug.",
-    "Dann fragen wir wegen des Gartenzelts, es sei denn, es ist gross genug."
+    "Dann würden wir wegen des Gartenzelts fragen, vorausgesetzt, es ist gross genug."
    ],
-   "a": 0,
-   "explain": "Die erste Antwort ist richtig: would + Grundform (ask) und provided that + present simple (is). Bei der zweiten fehlt die Grundform und nach «provided that» steht kein will. «unless» würde den Sinn umdrehen."
+   "a": 1,
+   "explain": "Richtig ist: would + Grundform (ask) und provided that + present simple (is). Bei «would asked» fehlt die Grundform, und nach «provided that» steht kein will. «unless» würde den Sinn umdrehen."
   },
   {
    "id": "t15",
@@ -589,16 +589,16 @@
    ],
    "q": "Welches Wort passt? «Don't ___ that everybody knows the plan.»",
    "opts": [
+    "risk",
     "assume",
-    "cancel",
-    "risk"
+    "cancel"
    ],
-   "a": 0,
+   "a": 1,
    "explain": "«assume» heisst annehmen: Geh nicht davon aus, dass alle den Plan kennen. «cancel» heisst absagen, «risk» riskieren.",
    "optsDe": [
+    "riskieren",
     "annehmen",
-    "absagen",
-    "riskieren"
+    "absagen"
    ]
   }
  ]

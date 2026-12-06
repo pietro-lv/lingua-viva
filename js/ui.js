@@ -6,6 +6,7 @@ let view = 'home', P = null, R = null, dictQ = '', dictF = 'alle', dialog = null
 const main = $('#main');
 
 function navHTML(){
+ for (const [k, b] of [['es', $('#langEs')], ['en', $('#langEn')]]) if (b) { b.setAttribute('aria-pressed', LANG() === k); b.disabled = !COURSE[k] || !COURSE[k].lessons.length; }
  const top = {verbs:'practice', dict:'practice', review:'practice', grammar:'practice', talk:'practice', coach:'more', credits:'more', lesson:'courses'}[view] || view;
  $('#tabs').innerHTML = NAV.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${top === v ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');
  $('#side').innerHTML = SIDE.map(([v, t, i]) => `<button data-act="go" data-v="${v}" ${view === v || (v === 'courses' && view === 'lesson') ? 'aria-current="page"' : ''}>${svg(i)}${t}</button>`).join('');

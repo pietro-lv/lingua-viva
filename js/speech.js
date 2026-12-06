@@ -4,16 +4,16 @@ const Speech = {
  pick(){
   if (!this.ok) return;
   try {
-   const vs = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang));
-   const pref = COURSE.es.voice;
+   const lg = LANG(), vs = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith(lg));
+   const pref = CUR().ttsLangs || [LANGS[lg].tts];
    vs.sort((a, b) => { const ia = pref.indexOf(a.lang.replace('_','-')), ib = pref.indexOf(b.lang.replace('_','-')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || (b.localService - a.localService); });
    this.list = vs;
-   const chosen = S.settings.voice && vs.find(v => v.voiceURI === S.settings.voice);
+   const want = (S.settings.voices || {})[lg] || (lg === 'es' ? S.settings.voice : ''), chosen = want && vs.find(v => v.voiceURI === want);
    this.voice = chosen || vs[0] || null;
   } catch (e) {}
  },
  say(text, onend){
-  if (S.settings.voiceMode !== 'tts' && Rec.play('es', text, onend, () => this.tts(text, onend))) return;
+  if (S.settings.voiceMode !== 'tts' && Rec.play(LANG(), text, onend, () => this.tts(text, onend))) return;
   this.tts(text, onend);
  },
  tts(text, onend){
@@ -21,13 +21,13 @@ const Speech = {
   try {
    speechSynthesis.cancel();
    const u = new SpeechSynthesisUtterance(text);
-   u.lang = this.voice ? this.voice.lang : 'es-MX'; if (this.voice) u.voice = this.voice;
+   u.lang = this.voice ? this.voice.lang : LANGS[LANG()].tts; if (this.voice) u.voice = this.voice;
    u.rate = S.settings.rate; if (onend) u.onend = onend;
    speechSynthesis.speak(u);
   } catch (e) { toast('Sprachausgabe nicht möglich.'); }
  }
 };
-if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => { Speech.pick(); if (view === 'more') render(true); }; } catch (e) {} }
+if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => { Speech.pick(); if (typeof view !== 'undefined' && view === 'more') render(true); }; } catch (e) {} }
 
 /* ================= Tonaufnahmen (vorgefertigt, männliche Stimme, offline) =================
    Index pro Sprache: assets/audio/<lang>/index.json (Text → Datei), erzeugt mit tools/make_audio.py.
@@ -58,19 +58,19 @@ const Rec = {
    Eigener, dauerhafter Speicher «lv-media», der bei App-Updates erhalten bleibt (der Service Worker löscht ihn nicht).
    Nach dem Start lädt die App fehlende Dateien im Hintergrund nach, damit alles im Flugmodus da ist. */
 const Media = {
- CACHE:'lv-media', total:0, done:0, running:false, err:0,
+ CACHE:'lv-media', total:0, done:0, running:false, err:0, halt:false,
  list(){
   const l = PHOTOS.map(p => `assets/photos/${p.id}.webp`);
   for (const [lang, m] of Object.entries(Rec.idx)) for (const f of new Set(Object.values(m))) l.push(`assets/audio/${lang}/${f}`);
   return l;
  },
  async sync(){
-  if (this.running || !('caches' in window) || !navigator.onLine) return;
+  if (this.running || this.halt || !('caches' in window) || !navigator.onLine) return;
   this.running = true; this.err = 0;
   try {
    const c = await caches.open(this.CACHE), all = this.list(), have = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*?\/assets\//, 'assets/')));
    const miss = all.filter(u => !have.has(u)); this.total = all.length; this.done = all.length - miss.length; this.upd();
-   for (let i = 0; i < miss.length; i += 6) {
+   for (let i = 0; i < miss.length && !this.halt; i += 6) {
     await Promise.all(miss.slice(i, i + 6).map(async u => { try { const r = await fetch(u, {cache:'no-cache'}); if (r.ok) { await c.put(u, r); this.done++; } else this.err++; } catch (e) { this.err++; } }));
     this.upd();
    }

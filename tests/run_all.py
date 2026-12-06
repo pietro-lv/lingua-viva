@@ -2,7 +2,7 @@
 Gibt am Ende eine Übersicht aus und endet mit Fehlercode, wenn ein Test nicht besteht."""
 import os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-T = [('Inhalte', ['python3', 'tests/content_test.py']), ('Konjugation', ['node', 'tests/conj_test.js']),
+T = [('Dateiliste', ['python3', 'tools/build_files.py', '--check']), ('Inhalte', ['python3', 'tests/content_test.py']), ('Konjugation', ['node', 'tests/conj_test.js']),
      ('Durchlauf', ['python3', 'tests/walkthrough.py']), ('Offline', ['python3', 'tests/offline.py'])]
 if '--skip-update' not in sys.argv: T.append(('Update', ['python3', 'tests/update.py']))
 res = []

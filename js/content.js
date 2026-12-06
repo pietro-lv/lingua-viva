@@ -25,6 +25,7 @@ async function getJSON(u){ const r = await fetch(u); if (!r.ok) throw new Error(
 async function loadContent(){
  try { FILES = (await getJSON('files.json')).files || []; } catch (e) { FILES = []; }
  for (const lang of Object.keys(LANGS)) {
+  if (FILES.length && !FILES.includes(`content/${lang}/course.json`)) continue;
   let c;
   try { c = await getJSON(`content/${lang}/course.json`); } catch (e) { continue; }
   const have = u => !FILES.length || FILES.includes(u);

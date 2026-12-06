@@ -14,7 +14,7 @@ MARK = {'seen': True, 'last': 4, 'interval': 7, 'ease': 2.4, 'reps': 4, 'lapses'
 
 
 def copy_tree(src, dst):
-    for item in ['index.html', 'sw.js', 'manifest.webmanifest', 'icons', 'assets', 'js', 'content', 'css']:
+    for item in ['index.html', 'sw.js', 'files.json', 'manifest.webmanifest', 'icons', 'assets', 'js', 'content', 'css']:
         s = os.path.join(src, item)
         if os.path.isdir(s): shutil.copytree(s, os.path.join(dst, item), dirs_exist_ok=True)
         elif os.path.exists(s): shutil.copy(s, os.path.join(dst, item))
@@ -50,7 +50,12 @@ async def main():
             await pg.click('text=Jetzt aktualisieren', timeout=8000)
         except Exception:
             print('FEHLER: Hinweis «Neue Version bereit» nicht erschienen'); ok = False
+        # Die alte Version lädt im Hintergrund Medien; Chrome aktiviert die neue Version erst, wenn diese Anfragen fertig sind.
+        try: await pg.wait_for_function("!document.querySelector('.dlg') && document.readyState === 'complete'", timeout=180000)
+        except Exception: pass
         await pg.wait_for_timeout(3000)
+        dlg = await pg.evaluate("(() => { const d = document.querySelector('.dlg'); return d ? d.innerText : ''; })()")
+        if dlg: print('Dialog nach dem Update:', dlg.replace('\n', ' | ')); ok = False; await pg.evaluate("document.querySelectorAll('.dlg').forEach(d => d.remove())")
         await pg.click('nav.tabs >> text=Mehr'); after = await app_version(pg); print('nachher:', after)
         if after == before: print('FEHLER: Versionsnummer unverändert'); ok = False
         st2 = await pg.evaluate(IDB_GET)

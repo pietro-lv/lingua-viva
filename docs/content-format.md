@@ -26,6 +26,7 @@ Verbindliche Regeln für alle Inhalte (siehe auch CLAUDE.md):
  "can": ["Kann sich mit Namen, Herkunft und Wohnort vorstellen.", "..."],   // 3–4 Kann-Beschreibungen nach GER, deutsch
  "goal": "Du kannst ...",     // ein Satz, Du-Form
  "intro": "Pietro ist in Bogotá und ...",   // 1–2 Sätze Situation, deutsch
+ "photo": "intro",            // optional: Foto-Kennung für das Titelbild der Lektion, sonst Themensymbol
  "dialog": [ {"who": "Carlos", "text": "¡Hola! Me llamo Carlos.", "de": "Hallo! Ich heisse Carlos."} ],   // 6–10 Zeilen
  "words": [ ... ],            // 12–14 Einträge, siehe unten
  "grammar": "<h2>...</h2><p>...</p><table>...</table>",   // HTML, 2–3 Abschnitte
@@ -51,7 +52,7 @@ Verbindliche Regeln für alle Inhalte (siehe auch CLAUDE.md):
 - `emoji`: ein passendes Emoji als Bild-Ersatz (Pflicht).
 - `photoHint`: kurze englische Suchbeschreibung für ein Foto auf Wikimedia Commons, nur bei gut fotografierbaren Dingen, Orten, Szenen (keine erkennbaren Personen in privaten Situationen); bei abstrakten Wörtern weglassen.
 - `photo`: Kennung des gewählten Fotos in `assets/photos/` (wird beim Auswählen der Fotos gesetzt, nicht beim Schreiben). Gleiche Gegenstände in Spanisch und Englisch teilen sich ein Foto.
-- `pic`: optional, Kennung einer eigenen Zeichnung aus `src/pics.js` (nur Lektion 1).
+- `pic`: optional, Kennung einer eigenen Zeichnung aus `js/pics.js` (nur Lektion 1). Bildreihenfolge in der App: Foto (`photo`), Zeichnung (`pic`), Emoji (`emoji`).
 
 ### Übungen (`tasks`)
 

@@ -125,3 +125,11 @@ h2{font-size:21px}
 .tr{display:block;font-size:14px;line-height:1.35;color:var(--mute);font-weight:400;margin-top:2px}.opt .tr{font-size:14px}
 select.search{appearance:none;-webkit-appearance:none}
 .dl{display:flex;align-items:center;gap:12px;width:100%;text-align:left}
+/* Block 2: Emoji als Bildersatz, Lektionsbild aus dem Themensymbol, Fehlersuche, Grammatik zum Aufklappen */
+.emo{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:linear-gradient(135deg,#f6efe4,#ece2d3);font-size:clamp(28px,9vw,64px);line-height:1}
+.thumb .emo{font-size:28px}.picopt .emo{font-size:clamp(40px,12vw,72px)}
+.uhero{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:var(--u)}.uhero svg{width:auto!important;height:78%!important}
+.tok button.sel{border-color:var(--acc);background:var(--acc2)}.tok button.good{border-color:var(--ok);background:var(--okb)}.tok button.bad{border-color:var(--warn);background:var(--warnb)}
+details.gram summary{cursor:pointer;list-style:none;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}details.gram summary::-webkit-details-marker{display:none}
+details.gram summary::after{content:'›';margin-left:auto;font-size:22px;transition:transform .2s}details.gram[open] summary::after{transform:rotate(90deg)}
+.fb .xp{display:block;margin-top:6px}

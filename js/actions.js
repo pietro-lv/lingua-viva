@@ -10,11 +10,12 @@ const act = {
  dquit(){ D = null; render(); },
  lv(b){ lvSel = b.dataset.l; render(true); },
  car(b){ const c = $('#car'); if (c) c.scrollBy({left:(+b.dataset.d) * c.clientWidth * 0.8, behavior:'smooth'}); },
- soonUnit(){ toast('Diese Einheit ist in Vorbereitung. Die Lektionen für A1 entstehen in Block 0.5.'); },
+ soonUnit(){ toast('Diese Einheit ist in Vorbereitung und folgt mit einem der nächsten Updates.'); },
+ lang(b){ const l = b.dataset.l; if (!COURSE[l] || l === LANG()) return; S.settings.lang = l; R = null; D = null; P = null; save(); Speech.pick(); if (['lesson', 'verbs'].includes(view)) view = 'home'; render(); },
 
  start(b){ startLesson(b.dataset.id); },
  say(b){ Speech.say(b.dataset.say); },
- playDialog(){ const ls = P.l.dialog.map(d => d.es); let i = 0; const step = () => { if (i < ls.length) Speech.say(ls[i++], () => setTimeout(step, 350)); }; step(); },
+ playDialog(){ const ls = P.l.dialog.map(d => d.text); let i = 0; const step = () => { if (i < ls.length) Speech.say(ls[i++], () => setTimeout(step, 350)); }; step(); },
  next(){ P.i = Math.min(P.i + 1, P.steps.length - 1); P.sel = null; P.inp = ''; P.tok = []; P.showText = false; P.m = {l:null, done:[], err:0, sh:null}; P.t = P.t || Date.now(); render(); },
  quit(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Lektion verlassen?</h3><p class="note">Bereits gelöste Übungen bleiben in deiner Statistik.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Weiterlernen</button><button class="btn sp" data-act="quitYes">Verlassen</button></div></div></div>`; render(); },
  quitYes(){ dialog = null; P = null; view = 'courses'; render(); },
@@ -35,13 +36,13 @@ const act = {
  check(){
   const t = P.l.tasks[+P.steps[P.i].slice(4)]; if (!t || P.res[t.id]) return;
   let r;
-  if (t.type === 'mc' || t.type === 'listen' || t.type === 'pic') { if (P.sel === null) return; r = P.sel === t.a ? {kind:'ok'} : {kind:'wrong', a:t.type === 'pic' ? WORDS[t.opts[t.a]].es : t.opts[t.a]}; }
+  if (PICKS.includes(t.type)) { if (P.sel === null) return; r = P.sel === t.a ? {kind:'ok'} : {kind:'wrong', a:t.type === 'pic' ? WORDS[t.opts[t.a]].text : t.type === 'error' ? fixed(t) : t.opts[t.a]}; }
   else if (t.type === 'order') r = check(P.tok.map(i => t.tokens[i]).join(' '), t.answers, t.wrongs);
   else { const v = ($('#ans') || {}).value ?? P.inp; P.inp = v; r = t.type === 'gap' ? check(v, t.answers, t.wrongs) : check(v, t.answers, t.wrongs); if (r.kind === 'empty') return; r.input = v; }
   if (t.type === 'order' && r.kind === 'typo') r = {kind:'wrong', a:t.answers[0]};
   record(t, r); render();
  },
- reveal(){ R.show = true; render(); if (WORDS[R.q[R.i]]) Speech.say(WORDS[R.q[R.i]].es); },
+ reveal(){ R.show = true; render(); if (WORDS[R.q[R.i]]) Speech.say(WORDS[R.q[R.i]].text); },
  grade(b){
   const id = R.q[R.i], g = +b.dataset.g, lg = LG();
   if (!R.free) { lg.cards[id] = SRS.next(lg.cards[id] || {}, g); if (g < 3) R.q.push(id); }
@@ -78,13 +79,13 @@ const act = {
   const v = validate(txt);
   if (v.err) { toast(v.err); return; }
   act._pending = v;
-  const es = v.data.langs.es, n = Object.values(es.cards).filter(c => c.seen).length, ls = Object.keys(es.lessons).length;
+  const sum = k => { const x = v.data.langs[k]; return `${LANGS[k].name}: ${Object.keys(x.lessons).length} Lektionen, ${Object.values(x.cards).filter(c => c.seen).length} Wörter geübt`; };
   const older = v.created && S.meta.saved && v.created < S.meta.saved;
-  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung gefunden</h3><p>Erstellt: ${fmtDate(v.created)}<br>Spanisch: ${ls} Lektionen, ${n} Wörter geübt</p>${older ? '<p class="fb warn" style="margin-top:0">Diese Sicherung ist älter als dein aktueller Stand. Neuere Fortschritte gehen verloren.</p>' : ''}<p class="note">Dein aktueller Stand wird vorher intern gesichert.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importYes">Ersetzen</button></div></div></div>`;
+  dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung gefunden</h3><p>Erstellt: ${fmtDate(v.created)}<br>${sum('es')}<br>${sum('en')}</p>${older ? '<p class="fb warn" style="margin-top:0">Diese Sicherung ist älter als dein aktueller Stand. Neuere Fortschritte gehen verloren.</p>' : ''}<p class="note">Dein aktueller Stand wird vorher intern gesichert.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importYes">Ersetzen</button></div></div></div>`;
   render();
  },
  async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
- swUpdate(){ dialog = null; if (act._sw) act._sw.postMessage('skipWaiting'); },
+ swUpdate(){ dialog = null; Media.halt = true; render(true); if (act._sw) act._sw.postMessage('skipWaiting'); },
  sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
  voiceMode(b){ S.settings.voiceMode = b.dataset.o; save(); render(true); },
  photos(b){ S.settings.photos = b.dataset.o === '1'; save(); render(true); },
@@ -98,22 +99,30 @@ document.addEventListener('click', e => {
  if (a === 'closeDlg') { if (b.classList.contains('dlg') && e.target !== b) return; dialog = null; render(); return; }
  if (act[a]) { e.preventDefault(); act[a](b); }
 });
-document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voice = e.target.value; save(); Speech.pick(); Speech.tts('Hola, ¿cómo estás? Mucho gusto.'); render(true); } });
+document.addEventListener('change', e => { if (e.target.id === 'vsel') { vb.v = e.target.value; render(true); } if (e.target.id === 'vvoice') { S.settings.voices = {...(S.settings.voices || {}), [LANG()]:e.target.value}; if (LANG() === 'es') S.settings.voice = e.target.value; save(); Speech.pick(); Speech.tts(TEST_SAY[LANG()]); render(true); } });
 document.addEventListener('input', e => { if (e.target.id === 'dq') { dictQ = e.target.value; const l = $('#dlist'); if (l) l.innerHTML = dictList(); } });
 
-/* Alle Texte, die die App vorlesen kann (für die Erzeugung der Tonaufnahmen mit tools/make_audio.py). */
+/* Alle Texte, die die App vorlesen kann, je Sprache (für die Erzeugung der Tonaufnahmen mit tools/make_audio.py). */
+const TEST_SAY = {es:'Hola, ¿cómo estás? Mucho gusto.', en:'Hi, how are you? Nice to meet you.'};
 function speakables(){
- const es = new Set(['Hola, ¿cómo estás? Mucho gusto.']);
- for (const l of COURSE.es.lessons) {
-  for (const d of l.dialog || []) es.add(d.es);
-  for (const w of l.words || []) { es.add(w.es); es.add(w.ex); }
-  for (const t of l.tasks || []) { if (t.say) es.add(t.say); if (t.type === 'translate' && t.toDe && t.de) es.add(t.de); }
+ const out = {};
+ for (const lang of Object.keys(LANGS)) {
+  const set = new Set([TEST_SAY[lang]]);
+  for (const l of (COURSE[lang] || {lessons:[]}).lessons) {
+   for (const d of l.dialog || []) set.add(d.text);
+   for (const w of l.words || []) { set.add(w.text); set.add(w.ex); }
+   for (const t of l.tasks || []) {
+    if (t.say) set.add(t.say);
+    if (t.type === 'translate' && t.toDe && t.de) set.add(t.de);
+    for (const c of t.context || []) set.add(c.text);
+   }
+  }
+  if (lang === 'es') {
+   for (const t of TENSES) set.add(t[5]);
+   for (const v of VERBS) { set.add(v.i); const r = CONJ(v); for (const t of TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && set.add(x)); } }
+  }
+  out[lang] = [...set].filter(Boolean);
  }
- for (const t of TENSES) es.add(t[5]);
- for (const v of VERBS) {
-  es.add(v.i); const r = CONJ(v);
-  for (const t of TENSES) { const f = r[t[0]]; if (Array.isArray(f)) f.forEach(x => x && es.add(x)); }
- }
- return {es:[...es].filter(Boolean)};
+ return out;
 }
-window.LV_TEST = {CONJ, VB, check, DE_CONJ, speakables, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};
+window.LV_TEST = {ready:false, cur:() => P && /^task/.test(P.steps[P.i]) ? P.l.tasks[+P.steps[P.i].slice(4)] : null, step:() => P ? P.steps[P.i] : view, ids:lang => ((COURSE[lang] || {}).lessons || []).map(l => l.id), canon, CONJ, VB, check, DE_CONJ, speakables, COURSE, WORDS, mediaTotal:() => Media.list().length, audioUrl:(l, t) => Rec.url(l, t)};

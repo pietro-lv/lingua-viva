@@ -13,6 +13,7 @@
  ],
  "goal": "Du kannst Leute begrüssen, fragen, wie es ihnen geht, und dich verabschieden. Du weisst, wann du «tú» und wann «usted» sagst.",
  "intro": "Ana trifft Pietro an einem Morgen in Ciudad de México. Sie kennen sich noch nicht.",
+ "photo": "intro",
  "dialog": [
   {
    "who": "Ana",

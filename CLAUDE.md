@@ -25,7 +25,7 @@ Grundlage ist `docs/master-prompt.md`. Das Gesamtkonzept liegt als Dokument auf 
 - Stimme: Pietro wünscht eine männliche, warme, menschlich klingende Stimme (6.12.2026). Umsetzung: Stimmenauswahl in den Einstellungen (alle installierten iOS-Stimmen der Lernsprache, männliche bevorzugt, Auswahl wird gespeichert), Anleitung zum Laden einer erweiterten/Premium-Stimme in iOS.
 - Konjugationstrainer für alle Zeitformen ist Pflicht (Spanisch vorhanden, Englisch folgt mit dem Englischkurs).
 
-## Aufbau (Version 0.2.3)
+## Aufbau (Version 0.2.4)
 
 - `index.html`: die ganze App in einer Datei (Oberfläche, Inhalte Lektion 1, Speicher, Wiederholungsalgorithmus nach SM-2-Prinzip, Antwortprüfung, Sprachausgabe). Enthält eine Kopie von `src/pics.js` und `src/verbs.js` (inklusive deutscher Übersetzung aller Verbformen, `DEV` und `DE_CONJ`) (zum Testen getrennt abgelegt). Bei Änderungen an `src/` die Kopie in `index.html` nachführen oder, besser, beim nächsten Umbau die Module als eigene Dateien laden.
 - `sw.js`: Service Worker, Cache-first. Bei jeder neuen Version `VERSION` erhöhen und neue Dateien in `FILES` eintragen. Beim Installieren immer mit `cache: 'reload'` laden (GitHub Pages schickt `max-age=600`; ohne das übernahm 0.2.2 die alten Dateien, behoben in 0.2.3).

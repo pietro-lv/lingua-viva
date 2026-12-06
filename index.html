@@ -561,7 +561,7 @@ const Store = {
 };
 
 /* ================= Fortschritt (progress) ================= */
-const SCHEMA = 1, APP = '0.2.3';
+const SCHEMA = 1, APP = '0.2.4';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
 const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:''}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
@@ -651,6 +651,8 @@ const Speech = {
 };
 if (Speech.ok) { Speech.pick(); try { speechSynthesis.onvoiceschanged = () => { Speech.pick(); if (view === 'more') render(true); }; } catch (e) {} }
 
+const vq = v => /premium/i.test(v.voiceURI) ? 'Premium' : /enhanced/i.test(v.voiceURI) ? 'erweitert' : /compact/i.test(v.voiceURI) ? 'einfach' : 'Standard';
+
 /* ================= Töne bei richtig und falsch ================= */
 /* Kurze, weiche Töne direkt im Browser erzeugt (keine Tondateien, funktioniert offline). Auf dem iPhone stumm, wenn der Lautlos-Schalter aktiv ist. */
 const Sound = {
@@ -717,7 +719,7 @@ function home(){
  <div class="carousel">${UNITS.filter(u => u.lv === 'A1').map(unitCard).join('')}</div>
  <button class="card dl" data-act="go" data-v="verbs"><span class="say">${svg('conj')}</span><div class="sp"><b>Konjugation</b><div class="mute">${VERBS.length} Verben in allen Zeitformen</div></div></button>
  <div class="card"><div class="row"><div class="sp"><b>Datensicherung</b><div class="note">Letzte Sicherung: ${fmtDate(S.meta.lastBackup)}</div></div><button class="btn sec" data-act="go" data-v="more">${backupOld ? 'Jetzt sichern' : 'Öffnen'}</button></div></div>
- <p class="note">Prototyp 0.2.3 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
+ <p class="note">Prototyp 0.2.4 · Englisch folgt in Block 0.5. Die Lernhilfen sind regelbasiert, keine KI.</p>`;
 }
 
 /* ---------- Kurse ---------- */
@@ -837,10 +839,10 @@ function more(){
  const v = Speech.voice;
  return `<h1>Einstellungen</h1>
  <div class="card"><h3>Sprachausgabe</h3>
-  ${Speech.ok ? ((Speech.list || []).length ? `<label class="note" for="vvoice">Stimme</label><select id="vvoice" class="search" aria-label="Stimme wählen"><option value="">Automatisch${v && !S.settings.voice ? ' (' + esc(v.name) + ')' : ''}</option>${Speech.list.map(x => `<option value="${esc(x.voiceURI)}" ${S.settings.voice === x.voiceURI ? 'selected' : ''}>${esc(x.name)} · ${esc(x.lang)}</option>`).join('')}</select>` : '<p class="note">Keine spanische Stimme gefunden.</p>') : '<p class="note">Dieses Gerät bietet keine Sprachausgabe.</p>'}
+  ${Speech.ok ? ((Speech.list || []).length ? `<label class="note" for="vvoice">Stimme</label><select id="vvoice" class="search" aria-label="Stimme wählen"><option value="">Automatisch${v && !S.settings.voice ? ' (' + esc(v.name) + ')' : ''}</option>${Speech.list.map(x => `<option value="${esc(x.voiceURI)}" ${S.settings.voice === x.voiceURI ? 'selected' : ''}>${esc(x.name)} · ${esc(x.lang)} · ${esc(vq(x))}</option>`).join('')}</select>` : '<p class="note">Keine spanische Stimme gefunden.</p>') : '<p class="note">Dieses Gerät bietet keine Sprachausgabe.</p>'}
   <div class="seg" style="margin-bottom:12px">${[[0.7,'Langsam'],[0.85,'Normal'],[1,'Schnell']].map(([r, t]) => `<button data-act="rate" data-r="${r}" aria-pressed="${S.settings.rate === r}">${t}</button>`).join('')}</div>
   <button class="btn sec" data-act="say" data-say="Hola, ¿cómo estás? Mucho gusto.">Stimme testen</button>
-  <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch, eine Stimme laden, am besten in der Qualität «Erweitert» oder «Premium». Männliche Stimmen erkennst du am Namen, zum Beispiel «Juan» aus Mexiko. Danach die App neu starten und hier die Stimme wählen.</p></div>
+  <p class="note" style="margin-top:12px">Für Offline-Betrieb und bessere Qualität: iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Spanisch (in neueren iOS-Versionen: Bedienungshilfen › Lesen & Sprechen › Stimmen), eine Stimme laden, am besten in der Qualität «Erweitert» oder «Premium». Männliche Stimmen erkennst du am Namen, zum Beispiel «Juan» aus Mexiko. Danach die App neu starten und hier die Stimme wählen.</p></div>
  <div class="card"><h3>Töne</h3><p class="note">Ein kurzer Ton bei richtigen und falschen Antworten. Ist der Lautlos-Schalter am iPhone aktiv, bleibt es still.</p><div class="row"><div class="seg sp">${[[true,'Ein'],[false,'Aus']].map(([o, t]) => `<button data-act="sound" data-o="${o ? 1 : 0}" aria-pressed="${S.settings.sound === o}">${t}</button>`).join('')}</div><button class="btn sec" data-act="soundTest">Testen</button></div></div>
  <div class="card"><h3>Tagesziel</h3><div class="seg">${[10,20,30].map(g => `<button data-act="goal" data-g="${g}" aria-pressed="${S.settings.goal === g}">${g} Aufgaben</button>`).join('')}</div></div>
  <div class="card"><h3>Datensicherung</h3>

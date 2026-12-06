@@ -1,0 +1,610 @@
+{
+ "id": "en-b1-07",
+ "lang": "en",
+ "level": "B1",
+ "nr": 7,
+ "title": "Rules and instructions",
+ "de": "Regeln, Pflichten, Anweisungen",
+ "minutes": 14,
+ "can": [
+  "Kann mit «must», «have to» und «mustn't» Pflichten und Verbote ausdrücken und «don't have to» davon unterscheiden.",
+  "Kann mit «can» und «be allowed to» fragen und sagen, was erlaubt ist.",
+  "Kann einfache Regeln, Schilder und Anweisungen verstehen und selbst Anweisungen in der richtigen Reihenfolge geben."
+ ],
+ "goal": "Du kannst über Regeln und Pflichten sprechen, nach Erlaubnis fragen und einfache Anweisungen verstehen.",
+ "intro": "Pietro möchte in Chicago ins Fitnessstudio gehen, das Emma ihm empfohlen hat. Am Empfang erklärt ihm ein Mitarbeiter, was er tun muss und welche Regeln gelten.",
+ "dialog": [
+  {
+   "who": "Receptionist",
+   "text": "Welcome! Are you here to become a member?",
+   "de": "Willkommen! Sind Sie hier, um Mitglied zu werden?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes. Emma told me about this gym. What do I have to do?",
+   "de": "Ja. Emma hat mir von diesem Fitnessstudio erzählt. Was muss ich tun?"
+  },
+  {
+   "who": "Receptionist",
+   "text": "First, you have to show an ID and sign this form. Then you pay the monthly fee.",
+   "de": "Zuerst müssen Sie einen Ausweis zeigen und dieses Formular unterschreiben. Dann bezahlen Sie die Monatsgebühr."
+  },
+  {
+   "who": "Pietro",
+   "text": "Do I have to sign up for a whole year?",
+   "de": "Muss ich mich für ein ganzes Jahr anmelden?"
+  },
+  {
+   "who": "Receptionist",
+   "text": "No, you don't have to. You can pay month by month.",
+   "de": "Nein, das müssen Sie nicht. Sie können Monat für Monat bezahlen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Great. Are there any rules I should know about?",
+   "de": "Gut. Gibt es Regeln, die ich kennen sollte?"
+  },
+  {
+   "who": "Receptionist",
+   "text": "Yes. You must wear sneakers, and you mustn't use your phone in the weight room. Photos are forbidden.",
+   "de": "Ja. Sie müssen Turnschuhe tragen, und Sie dürfen im Kraftraum Ihr Handy nicht benutzen. Fotos sind verboten."
+  },
+  {
+   "who": "Pietro",
+   "text": "OK. Am I allowed to bring a friend? Emma wants to come with me.",
+   "de": "In Ordnung. Darf ich einen Freund mitbringen? Emma möchte mitkommen."
+  },
+  {
+   "who": "Receptionist",
+   "text": "Members can bring a guest once a week. Guests have to sign in at the front desk.",
+   "de": "Mitglieder können einmal pro Woche einen Gast mitbringen. Gäste müssen sich am Empfang eintragen."
+  },
+  {
+   "who": "Pietro",
+   "text": "And can I leave my bag in a locker?",
+   "de": "Und kann ich meine Tasche in einem Spind lassen?"
+  },
+  {
+   "who": "Receptionist",
+   "text": "Yes, but you can't leave it overnight. And you have to bring your own towel. Please follow the instructions on the signs, for your safety.",
+   "de": "Ja, aber Sie dürfen sie nicht über Nacht lassen. Und Sie müssen Ihr eigenes Handtuch mitbringen. Bitte befolgen Sie zu Ihrer Sicherheit die Anweisungen auf den Schildern."
+  },
+  {
+   "who": "Pietro",
+   "text": "Understood. Thank you very much!",
+   "de": "Verstanden. Vielen Dank!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-rule",
+   "text": "rule",
+   "de": "die Regel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹rul›. «follow the rules» heisst die Regeln befolgen, «break a rule» eine Regel brechen. Auch die Spielregel und die Hausordnung heissen «rules».",
+   "ex": "There are only three rules in this gym.",
+   "exde": "In diesem Fitnessstudio gibt es nur drei Regeln.",
+   "emoji": "📏"
+  },
+  {
+   "id": "en-allowed",
+   "text": "allowed",
+   "de": "erlaubt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹e-LAUD›. «be allowed to» + Grundform heisst dürfen: I'm allowed to bring a guest. Die Verneinung ist «aren't allowed to» (dürfen nicht). Das Verb heisst «allow».",
+   "ex": "Are we allowed to bring a guest?",
+   "exde": "Dürfen wir einen Gast mitbringen?",
+   "emoji": "✅"
+  },
+  {
+   "id": "en-forbidden",
+   "text": "forbidden",
+   "de": "verboten",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹fer-BI-den›. «forbidden» heisst streng verboten: Photos are forbidden. Im Alltag sagt man meist «not allowed» oder «you can't». Das Verb heisst «forbid», forbade, forbidden.",
+   "ex": "Photos are forbidden here.",
+   "exde": "Fotos sind hier verboten.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "en-instruction",
+   "text": "instruction",
+   "de": "die Anweisung, die Anleitung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹in-STRAK-schen›. Meist in der Mehrzahl: instructions (Gebrauchsanweisung). «follow the instructions» heisst die Anweisungen befolgen. Nicht mit «Instruktion» im Sinne von Unterricht verwechseln.",
+   "ex": "Please follow the instructions on the sign.",
+   "exde": "Bitte befolgen Sie die Anweisungen auf dem Schild.",
+   "emoji": "📋"
+  },
+  {
+   "id": "en-follow",
+   "text": "follow",
+   "de": "folgen, befolgen",
+   "type": "Verb",
+   "note": "Aussprache: ‹FO-lou›. «follow someone» heisst jemandem folgen, «follow the rules» heisst Regeln befolgen. Im Internet ist «follow» auch jemandem folgen (Social Media).",
+   "ex": "You have to follow the rules.",
+   "exde": "Du musst dich an die Regeln halten.",
+   "emoji": "🚶"
+  },
+  {
+   "id": "en-fee",
+   "text": "fee",
+   "de": "die Gebühr",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fii›. Eine Gebühr für eine Mitgliedschaft oder einen Dienst: a monthly fee (eine Monatsgebühr). Für Dinge im Laden sagt man «price».",
+   "ex": "The monthly fee is fifty dollars.",
+   "exde": "Die Monatsgebühr beträgt fünfzig Dollar.",
+   "emoji": "💵"
+  },
+  {
+   "id": "en-locker",
+   "text": "locker",
+   "de": "der Spind, das Schliessfach",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LO-ker›. Ein kleiner abschliessbarer Schrank im Fitnessstudio, in der Schule oder am Bahnhof. In einem «locker» lässt du deine Tasche.",
+   "ex": "You can leave your bag in a locker.",
+   "exde": "Du kannst deine Tasche in einem Spind lassen.",
+   "emoji": "🔐",
+   "photoHint": "row of metal lockers"
+  },
+  {
+   "id": "en-member",
+   "text": "member",
+   "de": "das Mitglied",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MEM-ber›. «become a member» heisst Mitglied werden. Die Mitgliedschaft heisst «membership». Ein «member of the team» ist ein Teammitglied.",
+   "ex": "Are you here to become a member?",
+   "exde": "Sind Sie hier, um Mitglied zu werden?",
+   "emoji": "🪪"
+  },
+  {
+   "id": "en-sign",
+   "text": "sign",
+   "de": "unterschreiben; das Schild",
+   "type": "Verb",
+   "note": "Aussprache: ‹sain›, das g spricht man nicht. Zwei Bedeutungen: unterschreiben (sign a form) und das Schild (a sign on the wall). Die Unterschrift heisst «signature».",
+   "ex": "You have to sign this form.",
+   "exde": "Sie müssen dieses Formular unterschreiben.",
+   "emoji": "✍️"
+  },
+  {
+   "id": "en-towel",
+   "text": "towel",
+   "de": "das Handtuch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TAU-el›. «bring your own towel» heisst dein eigenes Handtuch mitbringen. Ein Badetuch ist «bath towel» oder «beach towel».",
+   "ex": "You have to bring your own towel.",
+   "exde": "Sie müssen Ihr eigenes Handtuch mitbringen.",
+   "emoji": "🧖",
+   "photoHint": "white towels folded"
+  },
+  {
+   "id": "en-gym",
+   "text": "gym",
+   "de": "das Fitnessstudio",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dschim›. «gym» ist eine Kurzform von «gymnasium» (Turnhalle). In den USA geht man «to the gym», um Sport zu treiben. Kein Gymnasium im Sinne der Schule!",
+   "ex": "Emma goes to the gym on Tuesdays.",
+   "exde": "Emma geht dienstags ins Fitnessstudio.",
+   "emoji": "🏋️",
+   "photoHint": "gym with weight machines"
+  },
+  {
+   "id": "en-safety",
+   "text": "safety",
+   "de": "die Sicherheit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SEIF-ti›. Die Sicherheit vor Unfällen: for your safety (zu Ihrer Sicherheit). Für Sicherheit im Sinne von Schutz vor Verbrechen sagt man auch «security». Das Adjektiv ist «safe».",
+   "ex": "Please follow the signs for your safety.",
+   "exde": "Bitte beachten Sie zu Ihrer Sicherheit die Schilder.",
+   "emoji": "🦺"
+  },
+  {
+   "id": "en-wear",
+   "text": "wear",
+   "de": "tragen (Kleidung)",
+   "type": "Verb",
+   "note": "Aussprache: ‹wär›. Formen: wear, wore, worn. «wear» steht für Kleidung am Körper: wear sneakers, wear a coat. Tragen im Sinne von Schleppen heisst «carry».",
+   "ex": "You must wear sneakers in the gym.",
+   "exde": "Im Fitnessstudio müssen Sie Turnschuhe tragen.",
+   "emoji": "👟"
+  }
+ ],
+ "grammar": "<h2>must, have to und die Verneinungen</h2>\n<p>Für eine <b>Pflicht</b> brauchst du <b>must</b> oder <b>have to</b>. Im Alltag ist der Unterschied klein: <b>have to</b> kommt von aussen (eine Regel, ein Chef), <b>must</b> ist strenger oder kommt vom Sprecher selbst und steht oft auf Schildern. Die Verneinungen aber bedeuten etwas ganz anderes.</p>\n<table><tr><th>Form</th><th>Bedeutung</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>must</b> / <b>have to</b></td><td>Pflicht</td><td>You <b>must</b> wear sneakers. / I <b>have to</b> sign this.</td><td>Du musst Turnschuhe tragen. / Ich muss das unterschreiben.</td></tr>\n<tr><td><b>mustn't</b></td><td>verboten (nicht dürfen)</td><td>You <b>mustn't</b> use your phone.</td><td>Du darfst dein Handy nicht benutzen.</td></tr>\n<tr><td><b>don't have to</b></td><td>nicht nötig (nicht müssen)</td><td>You <b>don't have to</b> pay for a year.</td><td>Du musst nicht für ein Jahr bezahlen.</td></tr></table>\n<p>Das ist die wichtigste Falle: «You mustn't come» heisst «Du darfst nicht kommen», aber «You don't have to come» heisst «Du musst nicht kommen». Die Frage heisst <b>Do I have to …?</b>. Bei «have to» richtest du dich nach der Person: <b>he/she has to</b>. In der Vergangenheit gibt es nur <b>had to</b>: «I had to show my ID». «must» hat keine eigene Vergangenheit. Nach «must» steht die Grundform ohne «to».</p>\n<h2>Erlaubnis: can, be allowed to, forbidden</h2>\n<table><tr><th>Ausdruck</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>can</b> / <b>may</b></td><td>Members can bring a guest.</td><td>Mitglieder können einen Gast mitbringen.</td></tr>\n<tr><td><b>be allowed to</b></td><td>Am I <b>allowed to</b> bring a friend?</td><td>Darf ich einen Freund mitbringen?</td></tr>\n<tr><td><b>aren't allowed to</b> / <b>can't</b></td><td>You <b>aren't allowed to</b> take photos.</td><td>Du darfst keine Fotos machen.</td></tr>\n<tr><td><b>forbidden</b> / <b>not permitted</b></td><td>Photos are <b>forbidden</b>.</td><td>Fotos sind verboten.</td></tr></table>\n<p>Mit <b>be allowed to</b> kannst du alle Zeiten bilden: «We were allowed to …», «Will we be allowed to …?». <b>forbidden</b> klingt streng, im Alltag sagst du meist <b>not allowed</b> oder <b>can't</b>.</p>\n<h2>Anweisungen verstehen und geben</h2>\n<p>Anweisungen sind oft <b>Imperative</b> (Befehlsform) mit <b>please</b>. Mit Ordnungswörtern machst du die Reihenfolge klar.</p>\n<table><tr><th>Wort</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>First, …</b></td><td>First, show your ID.</td><td>Zuerst zeigen Sie Ihren Ausweis.</td></tr>\n<tr><td><b>Then / After that, …</b></td><td>Then sign this form.</td><td>Dann unterschreiben Sie dieses Formular.</td></tr>\n<tr><td><b>Finally, …</b></td><td>Finally, pay the fee.</td><td>Zuletzt bezahlen Sie die Gebühr.</td></tr>\n<tr><td><b>Do not …</b> / <b>No …</b></td><td>Do not leave bags here. / No smoking.</td><td>Lassen Sie hier keine Taschen liegen. / Rauchen verboten.</td></tr></table>\n<p>Auf Schildern liest du <b>No</b> + Tätigkeit (No phones) oder <b>Do not</b> + Verb. «You need to» und «You have to» sind im Gespräch üblich, um eine Anweisung höflich zu geben.</p>",
+ "tags": {
+  "en-b1-must-have-to": [
+   "must und have to",
+   "must / have to = Pflicht. mustn't = verboten, don't have to = nicht nötig. Nach must kein «to». he/she has to. Vergangenheit: had to."
+  ],
+  "en-b1-allowed": [
+   "be allowed to",
+   "Am I allowed to …? = Darf ich …? aren't allowed to / can't = dürfen nicht, forbidden = verboten. Nach «allowed» steht «to»."
+  ],
+  "en-b1-instructions": [
+   "Anweisungen",
+   "Imperativ mit please, First / Then / Finally für die Reihenfolge, Do not + Verb oder No + Tätigkeit auf Schildern."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-towel"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "towel",
+   "opts": [
+    "en-towel",
+    "en-shirt",
+    "en-shoes",
+    "en-coat"
+   ],
+   "a": 0,
+   "explain": "«towel» ist das Handtuch, gesprochen ‹TAU-el›. «shirt» ist das Hemd, «shoes» sind die Schuhe, «coat» ist der Mantel."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-rule"
+   ],
+   "q": "Auf einem Schild steht: «You mustn't use your phone.» Was heisst das?",
+   "opts": [
+    "Du darfst dein Handy nicht benutzen.",
+    "Du musst dein Handy nicht benutzen.",
+    "Du kannst dein Handy nicht benutzen."
+   ],
+   "a": 0,
+   "explain": "«mustn't» heisst: nicht dürfen, es ist verboten. «Du musst nicht» wäre «don't have to»."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-rule",
+    "en-allowed",
+    "en-forbidden",
+    "en-fee",
+    "en-member",
+    "en-safety"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "rule",
+     "die Regel"
+    ],
+    [
+     "allowed",
+     "erlaubt"
+    ],
+    [
+     "forbidden",
+     "verboten"
+    ],
+    [
+     "fee",
+     "die Gebühr"
+    ],
+    [
+     "member",
+     "das Mitglied"
+    ],
+    [
+     "safety",
+     "die Sicherheit"
+    ]
+   ],
+   "explain": "rule = Regel, allowed = erlaubt, forbidden = verboten, fee = Gebühr, member = Mitglied, safety = Sicherheit."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-wear",
+    "en-gym"
+   ],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "wear sneakers in the gym.",
+   "de": "Du musst im Fitnessstudio Turnschuhe tragen.",
+   "answers": [
+    "must",
+    "have to",
+    "need to"
+   ],
+   "wrongs": {
+    "mustn't": "«mustn't» heisst «nicht dürfen». Hier ist eine Pflicht gemeint: must oder have to.",
+    "don't have to": "«don't have to» heisst «nicht müssen». Hier ist es eine Pflicht: must oder have to.",
+    "can": "«can» heisst «kann» oder «darf». Für eine Pflicht brauchst du «must» oder «have to».",
+    "must to": "Nach «must» steht kein «to»: must wear."
+   },
+   "explain": "Eine Pflicht sagst du mit «must», «have to» oder «need to». Nach «must» folgt die Grundform ohne «to»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-fee"
+   ],
+   "q": "Ergänze:",
+   "before": "You",
+   "after": "pay for the whole year. You can pay every month.",
+   "de": "Du musst nicht für das ganze Jahr bezahlen. Du kannst monatlich bezahlen.",
+   "answers": [
+    "don't have to",
+    "do not have to",
+    "don't need to",
+    "do not need to"
+   ],
+   "wrongs": {
+    "mustn't": "«mustn't» heisst «nicht dürfen» (verboten). Hier ist es nicht nötig: don't have to.",
+    "must not": "«must not» heisst «nicht dürfen». Hier ist es nicht nötig: don't have to.",
+    "can't": "«can't» heisst «kann nicht» oder «darf nicht». Hier ist «muss nicht» gemeint: don't have to.",
+    "haven't to": "Mit «have to» verneinst du mit «do»: don't have to."
+   },
+   "explain": "«don't have to» heisst «nicht müssen» (es ist nicht nötig), «mustn't» heisst «nicht dürfen» (verboten)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-allowed",
+   "words": [
+    "en-allowed",
+    "en-locker"
+   ],
+   "q": "Ergänze:",
+   "before": "Are we",
+   "after": "to leave our bags in the locker?",
+   "de": "Dürfen wir unsere Taschen im Spind lassen?",
+   "answers": [
+    "allowed"
+   ],
+   "wrongs": {
+    "allow": "Nach «Are we» steht das Partizip: allowed (be allowed to).",
+    "allowing": "«allowing» passt hier nicht. Die feste Form heisst «be allowed to»: Are we allowed to …?",
+    "can": "«Are we can» gibt es nicht. «can» steht allein: Can we leave …? Mit «Are we» brauchst du «allowed to»."
+   },
+   "explain": "«Be allowed to» + Grundform heisst dürfen. Die Frage: Are we allowed to …?"
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-must-have-to",
+   "words": [],
+   "q": "Bilde den Satz: «Du darfst hier dein Handy nicht benutzen.»",
+   "tokens": [
+    "You",
+    "mustn't",
+    "use",
+    "your",
+    "phone",
+    "here.",
+    "don't"
+   ],
+   "answers": [
+    "You mustn't use your phone here."
+   ],
+   "de": "Du darfst hier dein Handy nicht benutzen.",
+   "explain": "«mustn't» + Grundform ohne «to» heisst nicht dürfen."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-sign"
+   ],
+   "q": "Bilde die Frage: «Muss ich dieses Formular unterschreiben?»",
+   "tokens": [
+    "Do",
+    "I",
+    "have",
+    "to",
+    "sign",
+    "this",
+    "form?",
+    "must"
+   ],
+   "answers": [
+    "Do I have to sign this form?"
+   ],
+   "de": "Muss ich dieses Formular unterschreiben?",
+   "explain": "Die Frage mit «have to» bildest du mit «do»: Do I have to …? Mit «must» wäre es «Must I sign …?», aber das klingt altmodisch."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-towel"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich muss mein eigenes Handtuch mitbringen.",
+   "answers": [
+    "I have to bring my own towel.",
+    "I must bring my own towel.",
+    "I need to bring my own towel.",
+    "I've got to bring my own towel."
+   ],
+   "wrongs": {
+    "i must to bring my own towel": "Nach «must» steht kein «to»: I must bring …",
+    "i have bring my own towel": "Dir fehlt «to»: I have to bring …",
+    "i has to bring my own towel": "Zu «I» gehört «have to», nicht «has to»."
+   },
+   "explain": "Eine Pflicht: «have to», «must» oder «need to». «have to» braucht «to», «must» nicht."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-allowed",
+   "words": [
+    "en-forbidden"
+   ],
+   "q": "Übersetze:",
+   "de": "Hier darf man keine Fotos machen.",
+   "answers": [
+    "You aren't allowed to take photos here.",
+    "You aren't allowed to take pictures here.",
+    "You are not allowed to take photos here.",
+    "You are not allowed to take pictures here.",
+    "You can't take photos here.",
+    "You can't take pictures here.",
+    "You cannot take photos here.",
+    "You cannot take pictures here.",
+    "You mustn't take photos here.",
+    "You mustn't take pictures here.",
+    "You're not allowed to take photos here.",
+    "You're not allowed to take pictures here.",
+    "Photos are forbidden here.",
+    "Pictures are forbidden here.",
+    "Taking photos is forbidden here.",
+    "Taking pictures is forbidden here.",
+    "It is forbidden to take photos here.",
+    "It is forbidden to take pictures here.",
+    "It's forbidden to take photos here.",
+    "It's forbidden to take pictures here."
+   ],
+   "wrongs": {
+    "you don't have to take photos here": "«don't have to» heisst «nicht müssen». Für «nicht dürfen» brauchst du «mustn't», «can't» oder «aren't allowed to».",
+    "you aren't allowed take photos here": "Nach «allowed» fehlt «to»: aren't allowed to take.",
+    "you mustn't to take photos here": "Nach «mustn't» steht kein «to»."
+   },
+   "explain": "«nicht dürfen» sagst du mit «aren't allowed to», «can't», «mustn't» oder «It's forbidden to»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-follow",
+    "en-instruction",
+    "en-sign"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Please follow the instructions on the sign.",
+   "answers": [
+    "Bitte befolgen Sie die Anweisungen auf dem Schild.",
+    "Bitte beachten Sie die Anweisungen auf dem Schild.",
+    "Bitte folgen Sie den Anweisungen auf dem Schild.",
+    "Bitte befolge die Anweisungen auf dem Schild.",
+    "Bitte beachte die Anweisungen auf dem Schild.",
+    "Bitte folge den Anweisungen auf dem Schild."
+   ],
+   "toDe": true,
+   "explain": "«follow» heisst hier befolgen, «instructions» die Anweisungen, «sign» das Schild."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-must-have-to",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "You don't have to pay today.",
+   "opts": [
+    "You don't have to pay today.",
+    "You mustn't pay today.",
+    "You can't pay today."
+   ],
+   "optsDe": [
+    "Du musst heute nicht bezahlen.",
+    "Du darfst heute nicht bezahlen.",
+    "Du kannst heute nicht bezahlen."
+   ],
+   "a": 0,
+   "explain": "Du hast «don't have to» gehört: nicht nötig. «mustn't» wäre verboten, «can't» nicht möglich."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-member",
+    "en-gym"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Members can use the gym every day.",
+   "opts": [
+    "Members can use the gym every day.",
+    "Members must use the gym every day.",
+    "Guests can use the gym every day."
+   ],
+   "optsDe": [
+    "Mitglieder können das Fitnessstudio jeden Tag nutzen.",
+    "Mitglieder müssen das Fitnessstudio jeden Tag nutzen.",
+    "Gäste können das Fitnessstudio jeden Tag nutzen."
+   ],
+   "a": 0,
+   "explain": "Du hast «Members can use» gehört: erlaubt, nicht Pflicht («must»). Und es sind die Mitglieder, nicht die Gäste."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-fee"
+   ],
+   "q": "Die Mitarbeiterin sagt etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Receptionist",
+     "text": "You have to pay the fee today. Is that OK?",
+     "de": "Sie müssen die Gebühr heute bezahlen. Ist das in Ordnung?"
+    }
+   ],
+   "opts": [
+    "That's fine. Do I have to pay in cash?",
+    "That's fine. Must I to pay in cash?",
+    "That's fine. Am I have to pay in cash?"
+   ],
+   "optsDe": [
+    "Das ist in Ordnung. Muss ich bar bezahlen?",
+    "Das ist in Ordnung. Muss ich bar bezahlen?",
+    "Das ist in Ordnung. Muss ich bar bezahlen?"
+   ],
+   "a": 0,
+   "explain": "Die Frage mit «have to» bildest du mit «do»: Do I have to …? «Must I to» und «Am I have to» sind falsch."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-must-have-to",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "She",
+    "have",
+    "to",
+    "show",
+    "her",
+    "ID."
+   ],
+   "a": 1,
+   "fix": "has",
+   "de": "Sie muss ihren Ausweis zeigen.",
+   "explain": "Zu «she» gehört «has to», nicht «have to»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-must-have-to",
+   "words": [
+    "en-instruction"
+   ],
+   "q": "Emma sagt: «You don't have to come.» Was heisst das?",
+   "opts": [
+    "Du musst nicht kommen.",
+    "Du darfst nicht kommen.",
+    "Du kannst nicht kommen."
+   ],
+   "a": 0,
+   "explain": "«don't have to» heisst: es ist nicht nötig. Es ist erlaubt, aber keine Pflicht. «Du darfst nicht» wäre «mustn't»."
+  }
+ ]
+}

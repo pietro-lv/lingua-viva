@@ -76,7 +76,8 @@
    "ex": "Me levanto a las seis.",
    "exde": "Ich stehe um sechs Uhr auf.",
    "emoji": "⏰",
-   "photoHint": "alarm clock on bedside table in the morning"
+   "photoHint": "alarm clock on bedside table in the morning",
+   "photo": "alarm-clock"
   },
   {
    "id": "es-ducharse",
@@ -87,7 +88,8 @@
    "ex": "Me ducho a las seis y cuarto.",
    "exde": "Ich dusche um Viertel nach sechs.",
    "emoji": "🚿",
-   "photoHint": "shower head with running water"
+   "photoHint": "shower head with running water",
+   "photo": "shower"
   },
   {
    "id": "es-desayunar",
@@ -98,7 +100,8 @@
    "ex": "Desayuno a las siete.",
    "exde": "Ich frühstücke um sieben Uhr.",
    "emoji": "🍳",
-   "photoHint": "breakfast with eggs, fruit and coffee on a table"
+   "photoHint": "breakfast with eggs, fruit and coffee on a table",
+   "photo": "breakfast"
   },
   {
    "id": "es-trabajar",
@@ -119,7 +122,8 @@
    "ex": "Comemos a la una.",
    "exde": "Wir essen um ein Uhr zu Mittag.",
    "emoji": "🍽️",
-   "photoHint": "lunch plate with rice, beans and chicken"
+   "photoHint": "lunch plate with rice, beans and chicken",
+   "photo": "lunch"
   },
   {
    "id": "es-cenar",
@@ -130,7 +134,8 @@
    "ex": "¿A qué hora cenas?",
    "exde": "Um wie viel Uhr isst du zu Abend?",
    "emoji": "🍲",
-   "photoHint": "dinner table set in the evening"
+   "photoHint": "dinner table set in the evening",
+   "photo": "dinner"
   },
   {
    "id": "es-duermo",
@@ -141,7 +146,8 @@
    "ex": "Los sábados duermo hasta tarde.",
    "exde": "Samstags schlafe ich lange.",
    "emoji": "😴",
-   "photoHint": "made bed with pillows and blanket"
+   "photoHint": "made bed with pillows and blanket",
+   "photo": "bed"
   },
   {
    "id": "es-estudiar",
@@ -152,7 +158,8 @@
    "ex": "Luego estudio español.",
    "exde": "Dann lerne ich Spanisch.",
    "emoji": "📚",
-   "photoHint": "open books and notebook on a desk"
+   "photoHint": "open books and notebook on a desk",
+   "photo": "study-desk"
   },
   {
    "id": "es-tomar-el-autobus",
@@ -163,7 +170,8 @@
    "ex": "Tomo el autobús a las siete.",
    "exde": "Ich nehme den Bus um sieben Uhr.",
    "emoji": "🚌",
-   "photoHint": "city bus at a bus stop in Latin America"
+   "photoHint": "city bus at a bus stop in Latin America",
+   "photo": "bus"
   },
   {
    "id": "es-el-trabajo",
@@ -188,7 +196,8 @@
    "ex": "Como en casa.",
    "exde": "Ich esse zu Hause.",
    "emoji": "🏠",
-   "photoHint": "colorful houses in a street in Bogotá"
+   "photoHint": "colorful houses in a street in Bogotá",
+   "photo": "house"
   },
   {
    "id": "es-la-oficina",
@@ -201,7 +210,8 @@
    "ex": "Trabajo en una oficina.",
    "exde": "Ich arbeite in einem Büro.",
    "emoji": "🏢",
-   "photoHint": "office with desks and computers"
+   "photoHint": "office with desks and computers",
+   "photo": "office"
   },
   {
    "id": "es-primero",

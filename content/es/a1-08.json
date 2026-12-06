@@ -78,7 +78,8 @@
    "ex": "Quiero agua, por favor.",
    "exde": "Ich möchte Wasser, bitte.",
    "emoji": "💧",
-   "photoHint": "glass of water"
+   "photoHint": "glass of water",
+   "photo": "water"
   },
   {
    "id": "es-el-cafe",
@@ -91,7 +92,8 @@
    "ex": "Carlos siempre toma café en la mañana.",
    "exde": "Carlos trinkt am Morgen immer Kaffee.",
    "emoji": "☕",
-   "photoHint": "cup of coffee"
+   "photoHint": "cup of coffee",
+   "photo": "coffee"
   },
   {
    "id": "es-el-jugo",
@@ -104,7 +106,8 @@
    "ex": "¿Quieres un jugo?",
    "exde": "Möchtest du einen Saft?",
    "emoji": "🧃",
-   "photoHint": "glass of fresh orange juice"
+   "photoHint": "glass of fresh orange juice",
+   "photo": "orange-juice"
   },
   {
    "id": "es-la-leche",
@@ -116,7 +119,8 @@
    "ex": "¿Quieres el café con leche o sin leche?",
    "exde": "Möchtest du den Kaffee mit Milch oder ohne Milch?",
    "emoji": "🥛",
-   "photoHint": "glass of milk"
+   "photoHint": "glass of milk",
+   "photo": "milk"
   },
   {
    "id": "es-el-pan",
@@ -129,7 +133,8 @@
    "ex": "¿Hay pan en casa?",
    "exde": "Gibt es zu Hause Brot?",
    "emoji": "🍞",
-   "photoHint": "loaf of bread"
+   "photoHint": "loaf of bread",
+   "photo": "bread"
   },
   {
    "id": "es-el-arroz",
@@ -141,7 +146,8 @@
    "ex": "Hoy hay arroz con pollo.",
    "exde": "Heute gibt es Reis mit Poulet.",
    "emoji": "🍚",
-   "photoHint": "bowl of cooked white rice"
+   "photoHint": "bowl of cooked white rice",
+   "photo": "rice"
   },
   {
    "id": "es-los-frijoles",
@@ -153,7 +159,8 @@
    "ex": "Ana come tortillas con frijoles.",
    "exde": "Ana isst Tortillas mit Bohnen.",
    "emoji": "🫘",
-   "photoHint": "bowl of cooked black beans"
+   "photoHint": "bowl of cooked black beans",
+   "photo": "black-beans"
   },
   {
    "id": "es-el-pollo",
@@ -166,7 +173,8 @@
    "ex": "Lucía quiere arroz con pollo.",
    "exde": "Lucía möchte Reis mit Poulet.",
    "emoji": "🍗",
-   "photoHint": "roast chicken on a plate"
+   "photoHint": "roast chicken on a plate",
+   "photo": "roast-chicken"
   },
   {
    "id": "es-la-tortilla",
@@ -179,7 +187,8 @@
    "ex": "Quiero unas tortillas, por favor.",
    "exde": "Ich möchte ein paar Tortillas, bitte.",
    "emoji": "🫓",
-   "photoHint": "stack of corn tortillas"
+   "photoHint": "stack of corn tortillas",
+   "photo": "tortillas"
   },
   {
    "id": "es-el-desayuno",
@@ -192,7 +201,8 @@
    "ex": "En el desayuno tomo café con leche.",
    "exde": "Zum Frühstück trinke ich Milchkaffee.",
    "emoji": "🍳",
-   "photoHint": "breakfast table with coffee and bread"
+   "photoHint": "breakfast table with coffee and bread",
+   "photo": "breakfast"
   },
   {
    "id": "es-la-comida",
@@ -205,7 +215,8 @@
    "ex": "La comida mexicana es muy rica.",
    "exde": "Das mexikanische Essen ist sehr lecker.",
    "emoji": "🍽️",
-   "photoHint": "plate with rice, beans and meat"
+   "photoHint": "plate with rice, beans and meat",
+   "photo": "lunch"
   },
   {
    "id": "es-la-cena",
@@ -218,7 +229,8 @@
    "ex": "La cena es a las ocho.",
    "exde": "Das Abendessen ist um acht Uhr.",
    "emoji": "🍲",
-   "photoHint": "dinner table set for an evening meal"
+   "photoHint": "dinner table set for an evening meal",
+   "photo": "dinner"
   },
   {
    "id": "es-rico",

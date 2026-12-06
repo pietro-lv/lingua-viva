@@ -76,7 +76,8 @@
    "ex": "Emma likes this store.",
    "exde": "Emma mag diesen Laden.",
    "emoji": "🏬",
-   "photoHint": "clothing store interior with racks"
+   "photoHint": "clothing store interior with racks",
+   "photo": "clothing-shop"
   },
   {
    "id": "en-shirt",
@@ -87,7 +88,8 @@
    "ex": "I'd like a white shirt.",
    "exde": "Ich hätte gern ein weisses Hemd.",
    "emoji": "👕",
-   "photoHint": "folded shirts on store shelf"
+   "photoHint": "folded shirts on store shelf",
+   "photo": "shirts"
   },
   {
    "id": "en-pants",
@@ -98,7 +100,8 @@
    "ex": "These pants are $40.",
    "exde": "Diese Hose kostet 40 Dollar.",
    "emoji": "👖",
-   "photoHint": "folded pants on store shelf"
+   "photoHint": "folded pants on store shelf",
+   "photo": "trousers"
   },
   {
    "id": "en-shoes",
@@ -109,7 +112,8 @@
    "ex": "How much are the shoes?",
    "exde": "Wie viel kosten die Schuhe?",
    "emoji": "👞",
-   "photoHint": "pair of leather shoes"
+   "photoHint": "pair of leather shoes",
+   "photo": "shoes"
   },
   {
    "id": "en-jacket",
@@ -120,7 +124,8 @@
    "ex": "I'd like a black jacket.",
    "exde": "Ich hätte gern eine schwarze Jacke.",
    "emoji": "🧥",
-   "photoHint": "jacket on a hanger"
+   "photoHint": "jacket on a hanger",
+   "photo": "en-jacket"
   },
   {
    "id": "en-red",
@@ -131,7 +136,8 @@
    "ex": "Emma likes red shoes.",
    "exde": "Emma mag rote Schuhe.",
    "emoji": "🔴",
-   "photoHint": "red umbrella"
+   "photoHint": "red umbrella",
+   "photo": "en-red"
   },
   {
    "id": "en-blue",
@@ -142,7 +148,8 @@
    "ex": "Jake has a blue jacket.",
    "exde": "Jake hat eine blaue Jacke.",
    "emoji": "🔵",
-   "photoHint": "blue door"
+   "photoHint": "blue door",
+   "photo": "en-blue"
   },
   {
    "id": "en-black",
@@ -153,7 +160,8 @@
    "ex": "My cell phone is black.",
    "exde": "Mein Handy ist schwarz.",
    "emoji": "⚫",
-   "photoHint": "black umbrella"
+   "photoHint": "black umbrella",
+   "photo": "en-black"
   },
   {
    "id": "en-white",
@@ -164,7 +172,8 @@
    "ex": "The shirt is white.",
    "exde": "Das Hemd ist weiss.",
    "emoji": "⚪",
-   "photoHint": "stack of white towels"
+   "photoHint": "stack of white towels",
+   "photo": "en-white"
   },
   {
    "id": "en-big",
@@ -205,7 +214,8 @@
    "ex": "The T-shirts are cheap. They're $10.",
    "exde": "Die T-Shirts sind günstig. Sie kosten 10 Dollar.",
    "emoji": "🏷️",
-   "photoHint": "sale price tags on clothes rack"
+   "photoHint": "sale price tags on clothes rack",
+   "photo": "en-cheap"
   },
   {
    "id": "en-size",

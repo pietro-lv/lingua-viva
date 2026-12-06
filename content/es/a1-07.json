@@ -100,7 +100,8 @@
    "ex": "Los sábados juego al fútbol en el parque.",
    "exde": "Samstags spiele ich im Park Fussball.",
    "emoji": "⚽",
-   "photoHint": "soccer ball on grass field"
+   "photoHint": "soccer ball on grass field",
+   "photo": "soccer-ball"
   },
   {
    "id": "es-nadar",
@@ -111,7 +112,8 @@
    "ex": "Ana nada los martes.",
    "exde": "Ana schwimmt dienstags.",
    "emoji": "🏊",
-   "photoHint": "outdoor swimming pool lanes"
+   "photoHint": "outdoor swimming pool lanes",
+   "photo": "swimming-pool"
   },
   {
    "id": "es-leer",
@@ -122,7 +124,8 @@
    "ex": "Lucía lee mucho.",
    "exde": "Lucía liest viel.",
    "emoji": "📖",
-   "photoHint": "open book on a wooden table"
+   "photoHint": "open book on a wooden table",
+   "photo": "open-book"
   },
   {
    "id": "es-escuchar-musica",
@@ -133,7 +136,8 @@
    "ex": "Siempre escucho música en el autobús.",
    "exde": "Im Bus höre ich immer Musik.",
    "emoji": "🎧",
-   "photoHint": "headphones on a desk"
+   "photoHint": "headphones on a desk",
+   "photo": "headphones"
   },
   {
    "id": "es-ver-peliculas",
@@ -156,7 +160,8 @@
    "ex": "A veces voy al cine con Ana.",
    "exde": "Manchmal gehe ich mit Ana ins Kino.",
    "emoji": "🍿",
-   "photoHint": "cinema auditorium with empty red seats"
+   "photoHint": "cinema auditorium with empty red seats",
+   "photo": "cinema"
   },
   {
    "id": "es-la-playa",
@@ -169,7 +174,8 @@
    "ex": "Lucía va a la playa los domingos.",
    "exde": "Lucía geht sonntags an den Strand.",
    "emoji": "🏖️",
-   "photoHint": "sandy beach with ocean waves"
+   "photoHint": "sandy beach with ocean waves",
+   "photo": "beach"
   },
   {
    "id": "es-bailar",
@@ -190,7 +196,8 @@
    "ex": "Mi padre cocina muy bien.",
    "exde": "Mein Vater kocht sehr gut.",
    "emoji": "🍳",
-   "photoHint": "cooking pot on a kitchen stove"
+   "photoHint": "cooking pot on a kitchen stove",
+   "photo": "cooking"
   },
   {
    "id": "es-caminar",
@@ -201,7 +208,8 @@
    "ex": "Me gusta caminar en el parque.",
    "exde": "Ich gehe gern im Park spazieren.",
    "emoji": "🚶",
-   "photoHint": "footpath through a city park"
+   "photoHint": "footpath through a city park",
+   "photo": "walking"
   },
   {
    "id": "es-el-parque",
@@ -214,7 +222,8 @@
    "ex": "Carlos juega al fútbol en el parque.",
    "exde": "Carlos spielt im Park Fussball.",
    "emoji": "🌳",
-   "photoHint": "green city park with trees and benches"
+   "photoHint": "green city park with trees and benches",
+   "photo": "park"
   },
   {
    "id": "es-a-veces",

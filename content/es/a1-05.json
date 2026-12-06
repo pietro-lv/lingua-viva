@@ -78,7 +78,8 @@
    "ex": "¿Qué hora es? Son las tres.",
    "exde": "Wie spät ist es? Es ist drei Uhr.",
    "emoji": "🕒",
-   "photoHint": "analog wall clock"
+   "photoHint": "analog wall clock",
+   "photo": "clock"
   },
   {
    "id": "es-el-lunes",
@@ -195,7 +196,8 @@
    "ex": "Tengo clase a las nueve de la mañana.",
    "exde": "Ich habe um neun Uhr morgens Kurs.",
    "emoji": "🌄",
-   "photoHint": "sunrise over a city"
+   "photoHint": "sunrise over a city",
+   "photo": "morning"
   },
   {
    "id": "es-la-tarde",
@@ -208,7 +210,8 @@
    "ex": "Son las cinco de la tarde.",
    "exde": "Es ist fünf Uhr nachmittags.",
    "emoji": "🌇",
-   "photoHint": "city street in afternoon sunlight"
+   "photoHint": "city street in afternoon sunlight",
+   "photo": "afternoon"
   },
   {
    "id": "es-la-noche",
@@ -221,7 +224,8 @@
    "ex": "La fiesta es a las nueve de la noche.",
    "exde": "Das Fest ist um neun Uhr abends.",
    "emoji": "🌙",
-   "photoHint": "city skyline at night with lights"
+   "photoHint": "city skyline at night with lights",
+   "photo": "night"
   },
   {
    "id": "es-el-fin-de-semana",

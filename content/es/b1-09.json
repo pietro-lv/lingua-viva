@@ -1,0 +1,626 @@
+{
+ "id": "es-b1-09",
+ "lang": "es",
+ "level": "B1",
+ "nr": 9,
+ "title": "Medios y noticias",
+ "de": "Medien und Nachrichten",
+ "minutes": 14,
+ "can": [
+  "Kann einfache Nachrichten und Schlagzeilen verstehen und über Medien sprechen.",
+  "Kann Passivsätze mit «ser» und mit «se» bilden.",
+  "Kann wiedergeben, was jemand gesagt oder gefragt hat («dijo que …», «preguntó si …»).",
+  "Kann sagen, wie er sich informiert (Zeitung, App, soziale Netzwerke)."
+ ],
+ "goal": "Du kannst über Nachrichten und Medien sprechen, Passivsätze bilden und wiedergeben, was andere gesagt haben.",
+ "intro": "Pietro frühstückt bei Ana in Ciudad de México. Sie lesen zusammen eine Zeitungsmeldung über die U-Bahn und erzählen sich, was andere dazu gesagt haben.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "Pietro, mira. Esta noticia fue publicada ayer en el periódico.",
+   "de": "Pietro, schau. Diese Nachricht wurde gestern in der Zeitung veröffentlicht."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Qué dice el titular?",
+   "de": "Was sagt die Schlagzeile?"
+  },
+  {
+   "who": "Ana",
+   "text": "Dice que el metro será ampliado el año próximo. Se construirán tres estaciones nuevas.",
+   "de": "Sie sagt, dass die U-Bahn nächstes Jahr erweitert wird. Es werden drei neue Stationen gebaut."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué bien! ¿Quién escribió el artículo?",
+   "de": "Wie schön! Wer hat den Artikel geschrieben?"
+  },
+  {
+   "who": "Ana",
+   "text": "Fue escrito por un periodista que conozco. Me dijo que había hablado con muchos vecinos.",
+   "de": "Er wurde von einem Journalisten geschrieben, den ich kenne. Er sagte mir, er habe mit vielen Nachbarn gesprochen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y qué dijeron los vecinos?",
+   "de": "Und was haben die Nachbarn gesagt?"
+  },
+  {
+   "who": "Ana",
+   "text": "Me contó que estaban contentos. Algunos preguntaron si el metro llegaría hasta el aeropuerto.",
+   "de": "Er erzählte mir, dass sie zufrieden waren. Einige fragten, ob die U-Bahn bis zum Flughafen fahren würde."
+  },
+  {
+   "who": "Pietro",
+   "text": "Interesante. Yo leo las noticias en una aplicación en mi celular. Se pueden descargar los artículos para leerlos sin internet.",
+   "de": "Interessant. Ich lese die Nachrichten in einer App auf meinem Handy. Man kann die Artikel herunterladen, um sie ohne Internet zu lesen."
+  },
+  {
+   "who": "Ana",
+   "text": "Qué práctico. Hoy se usan mucho las redes sociales para informarse.",
+   "de": "Wie praktisch. Heute nutzt man die sozialen Netzwerke viel, um sich zu informieren."
+  },
+  {
+   "who": "Pietro",
+   "text": "Es verdad, pero no todo lo que se publica en las redes sociales es verdad.",
+   "de": "Das stimmt, aber nicht alles, was in den sozialen Netzwerken veröffentlicht wird, ist wahr."
+  },
+  {
+   "who": "Ana",
+   "text": "Tienes razón. Mi madre me preguntó ayer si había visto el canal de noticias. Le dije que no.",
+   "de": "Du hast Recht. Meine Mutter hat mich gestern gefragt, ob ich den Nachrichtensender gesehen hatte. Ich habe ihr gesagt, nein."
+  },
+  {
+   "who": "Pietro",
+   "text": "Yo prefiero leer el periódico por la mañana. En el sitio web del periódico se pueden ver también videos.",
+   "de": "Ich lese lieber morgens die Zeitung. Auf der Website der Zeitung kann man auch Videos ansehen."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-noticia",
+   "text": "la noticia",
+   "de": "die Nachricht, die Neuigkeit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las noticias",
+   "note": "Meist in der Mehrzahl: «las noticias» (die Nachrichten, auch im Fernsehen). «una buena noticia» = eine gute Nachricht.",
+   "ex": "Tengo una buena noticia para ti.",
+   "exde": "Ich habe eine gute Nachricht für dich.",
+   "emoji": "📰"
+  },
+  {
+   "id": "es-el-periodico",
+   "text": "el periódico",
+   "de": "die Zeitung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los periódicos",
+   "note": "Betonung auf der zweiten Silbe: pe-RIÓ-di-co. In Mexiko und anderswo auch «el diario». Die Zeitschrift heisst «la revista».",
+   "ex": "Leo el periódico por la mañana.",
+   "exde": "Ich lese morgens die Zeitung.",
+   "emoji": "🗞️",
+   "photoHint": "newspaper on table"
+  },
+  {
+   "id": "es-el-titular",
+   "text": "el titular",
+   "de": "die Schlagzeile",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los titulares",
+   "note": "Auch Adjektiv-Gebrauch: «el titular de una cuenta» ist der Kontoinhaber. In Nachrichten meist «los titulares» (die Schlagzeilen).",
+   "ex": "El titular dice que habrá lluvia.",
+   "exde": "Die Schlagzeile sagt, dass es Regen geben wird.",
+   "emoji": "🔠"
+  },
+  {
+   "id": "es-el-articulo",
+   "text": "el artículo",
+   "de": "der Artikel",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los artículos",
+   "note": "Betonung auf «tí»: ar-TÍ-cu-lo (Akzent). Auch das grammatische Wort: «el artículo» (el, la, los, las).",
+   "ex": "Escribí un artículo sobre Suiza.",
+   "exde": "Ich habe einen Artikel über die Schweiz geschrieben.",
+   "emoji": "📃"
+  },
+  {
+   "id": "es-el-periodista",
+   "text": "el periodista / la periodista",
+   "de": "der Journalist / die Journalistin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los periodistas",
+   "note": "Wörter auf -ista haben für Mann und Frau dieselbe Form; nur der Artikel ändert sich: el periodista, la periodista.",
+   "ex": "La periodista escribió un buen artículo.",
+   "exde": "Die Journalistin schrieb einen guten Artikel.",
+   "emoji": "🖊️"
+  },
+  {
+   "id": "es-la-red-social",
+   "text": "la red social",
+   "de": "das soziale Netzwerk",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las redes sociales",
+   "note": "Mehrzahl: las redes sociales. «la red» heisst Netz. Im Alltag sagt man oft nur «las redes».",
+   "ex": "Uso las redes sociales poco.",
+   "exde": "Ich nutze die sozialen Netzwerke wenig.",
+   "emoji": "📱"
+  },
+  {
+   "id": "es-publicar",
+   "text": "publicar",
+   "de": "veröffentlichen",
+   "type": "Verb",
+   "note": "Vor e wird c zu qu: «publiqué» (ich veröffentlichte), «publique». «publicar un artículo» = einen Artikel veröffentlichen.",
+   "ex": "Publican las noticias a las ocho.",
+   "exde": "Sie veröffentlichen die Nachrichten um acht.",
+   "emoji": "📢"
+  },
+  {
+   "id": "es-informar",
+   "text": "informar",
+   "de": "informieren, berichten",
+   "type": "Verb",
+   "note": "Reflexiv «informarse» = sich informieren: «Me informo en el periódico.» «la información» = die Information.",
+   "ex": "Me informo por internet.",
+   "exde": "Ich informiere mich im Internet.",
+   "emoji": "ℹ️"
+  },
+  {
+   "id": "es-descargar",
+   "text": "descargar",
+   "de": "herunterladen",
+   "type": "Verb",
+   "note": "Vor e wird g zu gu: «descargue». Auch «bajar» (herunterladen) ist üblich. Gegenteil: «subir» (hochladen).",
+   "ex": "Voy a descargar la aplicación.",
+   "exde": "Ich werde die App herunterladen.",
+   "emoji": "⬇️"
+  },
+  {
+   "id": "es-la-aplicacion",
+   "text": "la aplicación",
+   "de": "die App, die Anwendung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las aplicaciones",
+   "note": "Im Alltag oft «la app» (la app). Endung -ción: weiblich. Mehrzahl: las aplicaciones.",
+   "ex": "Descargué una aplicación de noticias.",
+   "exde": "Ich habe eine Nachrichten-App heruntergeladen.",
+   "emoji": "📲",
+   "photoHint": "smartphone screen apps"
+  },
+  {
+   "id": "es-el-canal",
+   "text": "el canal",
+   "de": "der Kanal, der Sender",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los canales",
+   "note": "Fernsehkanal («el canal de noticias») oder Videokanal im Internet. Mehrzahl: los canales.",
+   "ex": "Veo un canal de noticias por la noche.",
+   "exde": "Abends schaue ich einen Nachrichtensender.",
+   "emoji": "📺"
+  },
+  {
+   "id": "es-el-sitio-web",
+   "text": "el sitio web",
+   "de": "die Website",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los sitios web",
+   "note": "Auch «la página web». Mehrzahl: los sitios web. «el sitio» heisst allgemein Ort.",
+   "ex": "Ese sitio web tiene muchos videos.",
+   "exde": "Diese Website hat viele Videos.",
+   "emoji": "🌐"
+  }
+ ],
+ "grammar": "<h2>Das Passiv mit ser</h2><p>Das Passiv sagt, <b>was mit etwas geschieht</b>, nicht wer es tut. Es besteht aus <b>ser + Partizip</b>; der Handelnde steht nach <b>por</b>. Das Partizip richtet sich nach dem Subjekt (Geschlecht und Zahl):</p><table><tr><th>Zeit</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>Gegenwart</td><td>La noticia <b>es publicada</b> por el periódico.</td><td>Die Nachricht wird von der Zeitung veröffentlicht.</td></tr><tr><td>indefinido</td><td>La noticia <b>fue publicada</b> ayer.</td><td>Die Nachricht wurde gestern veröffentlicht.</td></tr><tr><td>futuro</td><td>El metro <b>será ampliado</b> el año próximo.</td><td>Die U-Bahn wird nächstes Jahr erweitert werden.</td></tr><tr><td>Mehrzahl</td><td>Los artículos <b>fueron escritos</b> por periodistas.</td><td>Die Artikel wurden von Journalisten geschrieben.</td></tr></table><p>Dieses Passiv liest du vor allem in <b>Zeitungen und Berichten</b>. Im Gespräch klingt es steif. Merke: Das Partizip passt sich an («publicada», «escritos»), anders als beim perfecto. Unregelmässige Partizipien gelten auch hier: «escrito», «hecho», «visto».</p><h2>Das «se» als Passiv: se pasivo</h2><p>Im Alltag sagst du es einfacher: <b>se</b> + Verb in der 3. Person. Das Verb richtet sich nach dem Ding, um das es geht (Einzahl oder Mehrzahl):</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Se construye</b> una estación.</td><td>Es wird eine Station gebaut.</td></tr><tr><td><b>Se construyen</b> tres estaciones.</td><td>Es werden drei Stationen gebaut.</td></tr><tr><td><b>Se habla</b> español aquí.</td><td>Hier wird Spanisch gesprochen.</td></tr><tr><td><b>Se pueden</b> descargar los artículos.</td><td>Man kann die Artikel herunterladen.</td></tr><tr><td><b>Se dice</b> que va a llover.</td><td>Man sagt, es wird regnen.</td></tr></table><p>Typischer Fehler: «Se vende periódicos» (richtig: <b>Se venden</b> periódicos, denn «periódicos» ist Mehrzahl). Ohne «se» wäre «Venden periódicos» ein aktiver Satz: «Sie verkaufen Zeitungen».</p><h2>Wiedergeben, was jemand gesagt hat: estilo indirecto</h2><p>Mit <b>decir que</b> oder <b>contar que</b> gibst du Worte wieder. Bei Ja/Nein-Fragen steht <b>preguntar si</b> (ob). Sagt jemand etwas in der <b>Vergangenheit</b> («dijo que»), rücken die Zeiten zurück:</p><table><tr><th>Original</th><th>Wiedergabe mit «dijo que»</th><th>Deutsch</th></tr><tr><td>«Estoy cansada.» (Gegenwart)</td><td>Dijo que <b>estaba</b> cansada. (imperfecto)</td><td>Sie sagte, sie sei müde.</td></tr><tr><td>«He hablado con ellos.» (perfecto)</td><td>Dijo que <b>había hablado</b> con ellos. (pluscuamperfecto)</td><td>Sie sagte, sie habe mit ihnen gesprochen.</td></tr><tr><td>«El metro llegará.» (futuro)</td><td>Dijo que el metro <b>llegaría</b>. (condicional)</td><td>Sie sagte, die U-Bahn werde ankommen.</td></tr><tr><td>«¿Has visto el canal?»</td><td>Preguntó <b>si</b> había visto el canal.</td><td>Sie fragte, ob ich den Sender gesehen hatte.</td></tr></table><p>Sagst du «dice que» (Gegenwart), bleibt die Zeit gleich: «Dice que está cansada.» Auch die Personen ändern sich: «Dije: Estoy cansado» wird zu «Dije que estaba cansado».</p>",
+ "tags": {
+  "es-b1-pasiva-ser": [
+   "Passiv mit ser",
+   "ser + Partizip, das Partizip passt sich an das Subjekt an: fue publicada, fueron escritos. Der Handelnde steht nach «por»."
+  ],
+  "es-b1-se-pasivo": [
+   "se pasivo",
+   "se + 3. Person, Verb nach dem Ding gerichtet: se construye una estación, se construyen tres estaciones."
+  ],
+  "es-b1-indirecto": [
+   "indirekte Rede",
+   "dijo que + imperfecto (statt Gegenwart), pluscuamperfecto (statt perfecto), condicional (statt futuro). Ja/Nein-Frage: preguntó si."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-informar"
+   ],
+   "q": "Was heisst «informar»?",
+   "opts": [
+    "informieren",
+    "veröffentlichen",
+    "herunterladen",
+    "fragen"
+   ],
+   "a": 0,
+   "explain": "«informar» heisst informieren oder berichten. «informarse» heisst sich informieren."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-noticia",
+    "es-el-periodico",
+    "es-el-articulo",
+    "es-la-red-social",
+    "es-el-periodista",
+    "es-el-titular"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la noticia",
+     "die Nachricht"
+    ],
+    [
+     "el periódico",
+     "die Zeitung"
+    ],
+    [
+     "el artículo",
+     "der Artikel"
+    ],
+    [
+     "la red social",
+     "das soziale Netzwerk"
+    ],
+    [
+     "el periodista",
+     "der Journalist"
+    ],
+    [
+     "el titular",
+     "die Schlagzeile"
+    ]
+   ],
+   "explain": "la noticia (die Nachricht), el periódico (die Zeitung), el artículo (der Artikel), la red social (das soziale Netzwerk), el periodista (der Journalist), el titular (die Schlagzeile)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-aplicacion"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la aplicación",
+   "opts": [
+    "es-la-aplicacion",
+    "es-el-periodico",
+    "es-la-playa",
+    "es-la-llave"
+   ],
+   "a": 0,
+   "explain": "«la aplicación» ist die App. «la llave» ist der Schlüssel, «la playa» der Strand."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-pasiva-ser",
+   "words": [
+    "es-publicar",
+    "es-la-noticia"
+   ],
+   "q": "Ergänze das Partizip von «publicar» (richtig angepasst):",
+   "before": "La noticia fue",
+   "after": "ayer en el periódico.",
+   "de": "Die Nachricht wurde gestern in der Zeitung veröffentlicht.",
+   "answers": [
+    "publicada"
+   ],
+   "wrongs": {
+    "publicado": "Das Partizip richtet sich nach dem Subjekt: «la noticia» ist weiblich, also «publicada».",
+    "publicadas": "«la noticia» ist Einzahl: «publicada», ohne s.",
+    "publicó": "Das Passiv braucht das Partizip: «fue publicada»."
+   },
+   "explain": "Beim Passiv passt sich das Partizip an das Subjekt an: «la noticia» ist weiblich, also «publicada»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-pasiva-ser",
+   "words": [
+    "es-el-articulo",
+    "es-el-periodista"
+   ],
+   "q": "Ergänze das Partizip von «escribir» (richtig angepasst):",
+   "before": "Los artículos fueron",
+   "after": "por periodistas.",
+   "de": "Die Artikel wurden von Journalisten geschrieben.",
+   "answers": [
+    "escritos"
+   ],
+   "wrongs": {
+    "escrito": "«los artículos» ist Mehrzahl: Das Partizip braucht ein s: «escritos».",
+    "escritas": "«artículo» ist männlich: «escritos», nicht «escritas».",
+    "escribidos": "«escribir» hat das unregelmässige Partizip «escrito»."
+   },
+   "explain": "«escribir» hat das unregelmässige Partizip «escrito». Für «los artículos» (Mehrzahl, männlich): «escritos»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-indirecto",
+   "words": [
+    "es-informar"
+   ],
+   "q": "Ergänze die Zeit in der indirekten Rede:",
+   "before": "Ana dijo que",
+   "after": "cansada.",
+   "de": "Ana hat gesagt, dass sie müde war.",
+   "answers": [
+    "estaba"
+   ],
+   "wrongs": {
+    "está": "Nach «dijo que» (Vergangenheit) rückt die Zeit zurück: «estaba».",
+    "estuvo": "«estuvo» ist das indefinido. In der indirekten Rede wird die Gegenwart zum imperfecto: «estaba».",
+    "estará": "Das futuro passt nicht. Aus «Estoy cansada» wird «estaba cansada»."
+   },
+   "explain": "Nach «dijo que» (Vergangenheit) rückt die Gegenwart ins imperfecto: «está» wird zu «estaba»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-indirecto",
+   "words": [
+    "es-el-canal"
+   ],
+   "q": "Ergänze das passende Wort:",
+   "before": "Mi madre preguntó",
+   "after": "había visto el canal de noticias.",
+   "de": "Meine Mutter fragte, ob ich den Nachrichtensender gesehen hatte.",
+   "answers": [
+    "si"
+   ],
+   "wrongs": {
+    "que": "«que» leitet eine Aussage ein. Für «ob» bei Ja/Nein-Fragen brauchst du «si».",
+    "cuando": "«cuando» heisst «wann, wenn». Für «ob» brauchst du «si».",
+    "sí": "«sí» (mit Akzent) heisst «ja». Für «ob» schreibst du «si» ohne Akzent."
+   },
+   "explain": "Bei Ja/Nein-Fragen in der indirekten Rede steht «si» (ob)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-pasiva-ser",
+   "words": [
+    "es-el-periodico",
+    "es-publicar"
+   ],
+   "q": "Bilde den Satz: «Die Nachricht wurde von der Zeitung veröffentlicht.»",
+   "tokens": [
+    "La",
+    "noticia",
+    "fue",
+    "publicada",
+    "por",
+    "el",
+    "periódico.",
+    "publicado"
+   ],
+   "answers": [
+    "La noticia fue publicada por el periódico."
+   ],
+   "de": "Die Nachricht wurde von der Zeitung veröffentlicht.",
+   "explain": "«fue publicada» + «por»: Passiv mit ser. Das Partizip passt sich an («publicada»)."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-se-pasivo",
+   "words": [
+    "es-la-noticia"
+   ],
+   "q": "Bilde den Satz: «Es werden drei neue Stationen gebaut.»",
+   "tokens": [
+    "Se",
+    "construyen",
+    "tres",
+    "estaciones",
+    "nuevas.",
+    "construye"
+   ],
+   "answers": [
+    "Se construyen tres estaciones nuevas.",
+    "Tres estaciones nuevas se construyen."
+   ],
+   "de": "Es werden drei neue Stationen gebaut.",
+   "explain": "«se» + Verb in der Mehrzahl, weil «estaciones» Mehrzahl ist: «se construyen»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-se-pasivo",
+   "words": [
+    "es-descargar",
+    "es-la-aplicacion",
+    "es-el-sitio-web"
+   ],
+   "q": "Übersetze:",
+   "de": "Man kann die App auf der Website herunterladen.",
+   "answers": [
+    "Se puede descargar la aplicación en el sitio web.",
+    "La aplicación se puede descargar en el sitio web.",
+    "Se puede descargar la aplicación en la página web.",
+    "La aplicación se puede descargar en la página web.",
+    "Se puede descargar la app en el sitio web.",
+    "La app se puede descargar en el sitio web.",
+    "La aplicación puede descargarse en el sitio web.",
+    "Puede descargarse la aplicación en el sitio web.",
+    "Se puede bajar la aplicación en el sitio web.",
+    "La aplicación se puede bajar en el sitio web."
+   ],
+   "explain": "«se puede» + Infinitiv heisst «man kann». «descargar» heisst herunterladen. «la página web» ist eine gleichwertige Variante von «el sitio web»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-indirecto",
+   "words": [
+    "es-la-noticia"
+   ],
+   "q": "Übersetze:",
+   "de": "Ana sagte, dass sie die Zeitung gelesen hatte.",
+   "answers": [
+    "Ana dijo que había leído el periódico.",
+    "Ana dijo que ella había leído el periódico.",
+    "Ana dijo que había leído el diario.",
+    "Ana me dijo que había leído el periódico."
+   ],
+   "wrongs": {
+    "ana dijo que ha leído el periódico": "Nach «dijo que» wird «ha leído» zu «había leído»."
+   },
+   "explain": "Nach «dijo que» wird «he leído» (perfecto) zum pluscuamperfecto: «había leído»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-indirecto",
+   "words": [
+    "es-el-periodista",
+    "es-el-articulo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "El periodista me preguntó si había visto el artículo.",
+   "answers": [
+    "Der Journalist fragte mich, ob ich den Artikel gesehen hatte.",
+    "Der Journalist hat mich gefragt, ob ich den Artikel gesehen hatte.",
+    "Der Journalist fragte mich, ob ich den Artikel gesehen habe.",
+    "Der Journalist hat mich gefragt, ob ich den Artikel gesehen habe."
+   ],
+   "toDe": true,
+   "explain": "«preguntó si» heisst «fragte, ob». «había visto» ist das pluscuamperfecto: «gesehen hatte»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-el-titular"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Se dice que el metro será ampliado.",
+   "opts": [
+    "Se dice que el metro será ampliado.",
+    "Se dijo que el metro era ampliado.",
+    "El metro fue ampliado.",
+    "Se amplía el metro."
+   ],
+   "optsDe": [
+    "Man sagt, dass die U-Bahn erweitert werden wird.",
+    "Man sagte, dass die U-Bahn erweitert wurde.",
+    "Die U-Bahn wurde erweitert.",
+    "Die U-Bahn wird erweitert."
+   ],
+   "a": 0,
+   "explain": "«Se dice que» heisst «man sagt, dass». «será ampliado» ist das Passiv im futuro."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-se-pasivo",
+   "words": [
+    "es-el-titular",
+    "es-la-noticia"
+   ],
+   "q": "Ana fragt dich etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "¿Leíste la noticia sobre el metro?",
+     "de": "Hast du die Nachricht über die U-Bahn gelesen?"
+    }
+   ],
+   "opts": [
+    "Sí, el titular dice que se construirán tres estaciones nuevas.",
+    "No, ayer fui al mercado y compré frutas.",
+    "Me gustaría una aplicación nueva."
+   ],
+   "optsDe": [
+    "Ja, die Schlagzeile sagt, dass drei neue Stationen gebaut werden.",
+    "Nein, gestern war ich auf dem Markt und habe Obst gekauft.",
+    "Ich hätte gern eine neue App."
+   ],
+   "a": 0,
+   "explain": "Ana fragt nach der Nachricht. Die passende Antwort nennt den Inhalt mit «el titular dice que» und dem se pasivo."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-se-pasivo",
+   "words": [
+    "es-el-periodico"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Se",
+    "vende",
+    "periódicos",
+    "en",
+    "la",
+    "esquina."
+   ],
+   "a": 1,
+   "fix": "venden",
+   "de": "An der Ecke werden Zeitungen verkauft.",
+   "explain": "«periódicos» ist Mehrzahl, also muss auch das Verb im se pasivo Mehrzahl sein: «se venden»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-canal"
+   ],
+   "q": "Was ist «el canal»?",
+   "opts": [
+    "der Kanal, der Sender",
+    "die Schlagzeile",
+    "die Zeitschrift",
+    "das Passwort"
+   ],
+   "a": 0,
+   "explain": "«el canal» ist der Kanal oder Sender, zum Beispiel «el canal de noticias» (Nachrichtensender)."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-indirecto",
+   "words": [
+    "es-publicar"
+   ],
+   "q": "Welcher Satz gibt «Ana sagt: Ich habe die Zeitung gelesen» (in der Vergangenheit) richtig wieder?",
+   "opts": [
+    "Ana dijo que había leído el periódico.",
+    "Ana dijo que ha leído el periódico.",
+    "Ana dijo que leerá el periódico.",
+    "Ana dijo que lee el periódico."
+   ],
+   "optsDe": [
+    "Ana sagte, sie habe die Zeitung gelesen.",
+    "Ana sagte, sie hat die Zeitung gelesen. (falsche Zeit)",
+    "Ana sagte, sie wird die Zeitung lesen.",
+    "Ana sagte, sie liest die Zeitung."
+   ],
+   "a": 0,
+   "explain": "Nach «dijo que» wird das perfecto zum pluscuamperfecto: «había leído»."
+  }
+ ]
+}

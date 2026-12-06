@@ -61,7 +61,8 @@
    "ex": "Hello, Mrs. Miller!",
    "exde": "Hallo, Mrs. Miller!",
    "emoji": "👋",
-   "photoHint": "hand waving hello close-up"
+   "photoHint": "hand waving hello close-up",
+   "photo": "es-hola"
   },
   {
    "id": "en-hi",
@@ -82,7 +83,8 @@
    "ex": "Good morning, Mrs. Miller!",
    "exde": "Guten Morgen, Mrs. Miller!",
    "emoji": "🌅",
-   "photoHint": "sunrise over Chicago skyline"
+   "photoHint": "sunrise over Chicago skyline",
+   "photo": "es-buenos-dias"
   },
   {
    "id": "en-good-afternoon",
@@ -93,7 +95,8 @@
    "ex": "Good afternoon! How are you?",
    "exde": "Guten Tag! Wie geht es Ihnen?",
    "emoji": "☀️",
-   "photoHint": "sunny afternoon in a city park"
+   "photoHint": "sunny afternoon in a city park",
+   "photo": "es-buenas-tardes"
   },
   {
    "id": "en-good-evening",
@@ -104,7 +107,8 @@
    "ex": "Good evening! How are you?",
    "exde": "Guten Abend! Wie geht es dir?",
    "emoji": "🌆",
-   "photoHint": "Chicago skyline at dusk"
+   "photoHint": "Chicago skyline at dusk",
+   "photo": "es-buenas-noches"
   },
   {
    "id": "en-good-night",
@@ -115,7 +119,8 @@
    "ex": "Good night, Pietro!",
    "exde": "Gute Nacht, Pietro!",
    "emoji": "🌙",
-   "photoHint": "crescent moon in night sky"
+   "photoHint": "crescent moon in night sky",
+   "photo": "en-good-night"
   },
   {
    "id": "en-how-are-you",
@@ -135,7 +140,8 @@
    "note": "«I'm» ist die Kurzform von «I am», wörtlich «ich bin gut». Amerikaner sagen auch oft «I'm good» oder kurz «Good». Aussprache: ‹aim fain›.",
    "ex": "I'm fine, thanks.",
    "exde": "Mir geht es gut, danke.",
-   "emoji": "👍"
+   "emoji": "👍",
+   "photo": "es-bien-gracias"
   },
   {
    "id": "en-thanks",
@@ -166,7 +172,8 @@
    "ex": "I'm Pietro. Nice to meet you.",
    "exde": "Ich bin Pietro. Freut mich.",
    "emoji": "🤝",
-   "photoHint": "handshake close-up"
+   "photoHint": "handshake close-up",
+   "photo": "es-mucho-gusto"
   },
   {
    "id": "en-goodbye",
@@ -176,7 +183,8 @@
    "note": "Aussprache: ‹gudbai›. Eher förmlich oder für einen längeren Abschied. Im Alltag sagt man meist «bye».",
    "ex": "Goodbye, Mrs. Miller!",
    "exde": "Auf Wiedersehen, Mrs. Miller!",
-   "emoji": "🚶"
+   "emoji": "🚶",
+   "photo": "es-adios"
   },
   {
    "id": "en-bye",
@@ -196,7 +204,8 @@
    "note": "Sagt man auch, wenn man sich nicht am selben Tag wiedersieht. Kurz: «See you!».",
    "ex": "Bye, Pietro! See you later!",
    "exde": "Tschüss, Pietro! Bis später!",
-   "emoji": "🔜"
+   "emoji": "🔜",
+   "photo": "es-hasta-luego"
   }
  ],
  "grammar": "<h2>Grüssen zur richtigen Tageszeit</h2>\n<p><b>Hello</b> (hallo) und <b>hi</b> (hallo, locker) passen immer. In den USA sagt man «hi» sehr oft, auch zu Fremden, an der Kasse oder bei der Arbeit.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>wann</th></tr><tr><td><b>Good morning!</b></td><td>Guten Morgen!</td><td>bis etwa Mittag</td></tr><tr><td><b>Good afternoon!</b></td><td>Guten Tag!</td><td>von Mittag bis etwa 18 Uhr</td></tr><tr><td><b>Good evening!</b></td><td>Guten Abend!</td><td>zur Begrüssung am Abend</td></tr><tr><td><b>Good night!</b></td><td>Gute Nacht!</td><td>nur zum Abschied am Abend oder vor dem Schlafen</td></tr></table>\n<p>Achtung, häufiger Fehler: <b>Good night</b> ist nie eine Begrüssung. Kommst du am Abend in ein Restaurant, sagst du <b>Good evening!</b> (Guten Abend!) oder einfach <b>Hi!</b> (Hallo!). Gehst du am Abend nach Hause, sagst du <b>Good night!</b> (Gute Nacht!).</p>\n<p>«Guten Tag» heisst nicht «Good day», das sagt man in den USA kaum. Sag <b>Hello!</b> (Hallo!) oder am Nachmittag <b>Good afternoon!</b> (Guten Tag!).</p>\n<p>Zum Abschied ist <b>Bye!</b> (Tschüss!) am häufigsten. <b>Goodbye!</b> (Auf Wiedersehen!) klingt förmlicher. <b>See you later!</b> (Bis später!) sagt man auch, wenn man sich erst in ein paar Tagen wiedersieht.</p>\n<h2>I am, you are</h2>\n<p>Das Verb «sein» heisst auf Englisch <b>be</b>. In dieser Lektion brauchst du zwei Formen:</p>\n<table><tr><th>Langform</th><th>Kurzform</th><th>Deutsch</th></tr><tr><td><b>I am</b></td><td><b>I'm</b></td><td>ich bin</td></tr><tr><td><b>you are</b></td><td><b>you're</b></td><td>du bist, Sie sind, ihr seid</td></tr></table>\n<p>Im Gespräch sagt man fast immer die Kurzform: <b>I'm Pietro.</b> (Ich bin Pietro.) Der Apostroph (') ersetzt den fehlenden Buchstaben. In den Übungen gelten Lang- und Kurzform gleich.</p>\n<p>Nach <b>I</b> steht immer <b>am</b>, nach <b>you</b> immer <b>are</b>. Also nie «I are» oder «you is». Und <b>I</b> (ich) schreibst du immer gross, auch mitten im Satz: <b>Hi, I'm Emma.</b> (Hallo, ich bin Emma.)</p>\n<p>«Mir geht es gut» übersetzt du nicht Wort für Wort, nicht «It goes me good». Auf Englisch sagst du <b>I'm fine.</b> (Mir geht es gut, wörtlich: Ich bin gut.)</p>\n<p>Ein <b>you</b> für alle: Englisch kennt kein «du» und «Sie». <b>you</b> heisst du, Sie und ihr. Höflich bist du mit dem Namen und mit «thank you»: <b>Good morning, Mrs. Miller!</b> (Guten Morgen, Frau Miller!) <b>Mr.</b> heisst Herr, <b>Mrs.</b> heisst Frau, im amerikanischen Englisch mit Punkt.</p>\n<h2>How are you?</h2>\n<p>In der Frage steht <b>are</b> vor <b>you</b>:</p>\n<table><tr><td>You <b>are</b> fine.</td><td>Dir geht es gut.</td></tr><tr><td>How <b>are</b> you?</td><td>Wie geht es dir? / Wie geht es Ihnen?</td></tr></table>\n<p>Nicht wörtlich aus dem Deutschen übersetzen: «How goes it?» klingt altmodisch. Sag <b>How are you?</b> oder locker <b>How's it going?</b> (Wie läuft's?).</p>\n<p>In den USA ist «How are you?» oft einfach ein Gruss, zum Beispiel an der Kasse. Eine lange Antwort erwartet niemand. Du antwortest kurz und freundlich und fragst zurück: <b>I'm fine, thanks. And you?</b> (Mir geht es gut, danke. Und dir?) Viele Amerikaner sagen auch <b>Good, thanks!</b> (Gut, danke!)</p>\n<p>Beim ersten Treffen sagst du <b>Nice to meet you.</b> (Freut mich.) Die Antwort: <b>Nice to meet you, too.</b> (Freut mich auch.)</p>\n<p><b>Aussprache «th»:</b> Bei <b>thanks</b> und <b>thank you</b> (danke, danke schön) legst du die Zungenspitze leicht zwischen die Zähne und bläst Luft hinaus. Nicht ‹sänks› und nicht ‹tänks›.</p>",
@@ -609,5 +618,6 @@
    },
    "explain": "«Ich bin» heisst «I am», im Gespräch meist kurz «I'm». «I» schreibst du immer gross."
   }
- ]
+ ],
+ "photo": "intro-en"
 }

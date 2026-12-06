@@ -1,0 +1,603 @@
+{
+ "id": "es-b1-08",
+ "lang": "es",
+ "level": "B1",
+ "nr": 8,
+ "title": "En el trabajo",
+ "de": "Im Berufsleben",
+ "minutes": 14,
+ "can": [
+  "Kann einfache Aufgaben, Fristen und Arbeitszeiten verstehen und besprechen.",
+  "Kann Relativsätze mit «que», «quien» und «donde» bilden.",
+  "Kann Sätze mit «aunque», «sin embargo» und «por eso» logisch verbinden.",
+  "Kann eine kurze, höfliche Geschäfts-E-Mail verstehen und schreiben."
+ ],
+ "goal": "Du kannst im Arbeitsalltag über Aufgaben und Fristen sprechen, Relativsätze bilden und deine Aussagen mit Verbindungswörtern logisch verknüpfen.",
+ "intro": "Pietro hat in Bogotá eine Teilzeitstelle als Assistent bei einer kleinen Firma gefunden. In der Montagsbesprechung gibt ihm seine Chefin, Señora Ramírez, eine Aufgabe.",
+ "dialog": [
+  {
+   "who": "Señora Ramírez",
+   "text": "Buenos días, Pietro. Esta es la reunión en la que vamos a hablar del nuevo proyecto.",
+   "de": "Guten Morgen, Pietro. Das ist die Besprechung, in der wir über das neue Projekt sprechen werden."
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenos días, señora Ramírez. ¿Quién es el cliente que llega a las diez?",
+   "de": "Guten Morgen, Señora Ramírez. Wer ist der Kunde, der um zehn kommt?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Es el señor Londoño, quien trabaja con una empresa de Medellín. Aunque es un cliente nuevo, ya conoce muy bien nuestros productos.",
+   "de": "Das ist Herr Londoño, der für eine Firma aus Medellín arbeitet. Obwohl er ein neuer Kunde ist, kennt er unsere Produkte schon sehr gut."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entonces ya sabe lo que quiere, ¿verdad?",
+   "de": "Dann weiss er also schon, was er will, nicht wahr?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Sí. Sin embargo, el plazo es corto. Tenemos que entregar el informe el viernes.",
+   "de": "Ja. Allerdings ist die Frist kurz. Wir müssen den Bericht am Freitag abgeben."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Qué tarea tengo yo?",
+   "de": "Welche Aufgabe habe ich?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Necesito que prepares el informe y que lo envíes al cliente.",
+   "de": "Ich brauche, dass du den Bericht vorbereitest und ihn dem Kunden schickst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Muy bien. ¿Dónde puedo encontrar los datos?",
+   "de": "Sehr gut. Wo kann ich die Daten finden?"
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "En la oficina donde trabaja Marta. Ella es la compañera con quien debes hablar.",
+   "de": "Im Büro, wo Marta arbeitet. Sie ist die Kollegin, mit der du sprechen musst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Por eso quiero empezar hoy mismo. Mi horario es de nueve a dos.",
+   "de": "Perfekt. Deshalb möchte ich gleich heute anfangen. Meine Arbeitszeit ist von neun bis zwei."
+  },
+  {
+   "who": "Señora Ramírez",
+   "text": "Bien. Y adjunta los números al correo. Aunque el cliente es amable, es muy serio.",
+   "de": "Gut. Und häng die Zahlen an die E-Mail an. Auch wenn der Kunde freundlich ist, ist er sehr ernst."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entendido. Cumpliré con el plazo. Gracias, señora.",
+   "de": "Verstanden. Ich werde die Frist einhalten. Danke, Señora."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-cliente",
+   "text": "el cliente / la clienta",
+   "de": "der Kunde / die Kundin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los clientes",
+   "note": "Auch für Gäste im Geschäft oder Hotel. Bei Dienstleistungen: «atender al cliente» (den Kunden bedienen).",
+   "ex": "El cliente llega a las diez.",
+   "exde": "Der Kunde kommt um zehn.",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "es-el-plazo",
+   "text": "el plazo",
+   "de": "die Frist, der Termin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los plazos",
+   "note": "Für die Zeit, bis etwas fertig sein muss. «cumplir con el plazo» = die Frist einhalten. Ein Termin mit Uhrzeit ist «la cita».",
+   "ex": "El plazo termina el viernes.",
+   "exde": "Die Frist endet am Freitag.",
+   "emoji": "⏰"
+  },
+  {
+   "id": "es-la-tarea",
+   "text": "la tarea",
+   "de": "die Aufgabe",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tareas",
+   "note": "Auch die Hausaufgabe («la tarea» in der Schule). «tarea» ist weiblich, obwohl es auf -a endet: kein Problem, die Regel gilt.",
+   "ex": "Mi tarea es preparar el informe.",
+   "exde": "Meine Aufgabe ist es, den Bericht vorzubereiten.",
+   "emoji": "📌"
+  },
+  {
+   "id": "es-el-proyecto",
+   "text": "el proyecto",
+   "de": "das Projekt",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los proyectos",
+   "note": "Männlich: el proyecto. In der Firma: «el nuevo proyecto» (das neue Projekt).",
+   "ex": "Estamos trabajando en un proyecto nuevo.",
+   "exde": "Wir arbeiten an einem neuen Projekt.",
+   "emoji": "🗂️"
+  },
+  {
+   "id": "es-el-informe",
+   "text": "el informe",
+   "de": "der Bericht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los informes",
+   "note": "«informar» heisst informieren. «el informe» ist ein schriftlicher oder mündlicher Bericht.",
+   "ex": "El informe tiene diez páginas.",
+   "exde": "Der Bericht hat zehn Seiten.",
+   "emoji": "📄",
+   "photoHint": "stack of paper documents office"
+  },
+  {
+   "id": "es-el-horario",
+   "text": "el horario",
+   "de": "der Zeitplan, die Arbeitszeit",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los horarios",
+   "note": "Für Arbeitszeiten und Stundenpläne: «mi horario es de nueve a dos». «el horario de atención» = die Öffnungszeiten.",
+   "ex": "Mi horario es de nueve a dos.",
+   "exde": "Meine Arbeitszeit ist von neun bis zwei.",
+   "emoji": "🕘"
+  },
+  {
+   "id": "es-el-contrato",
+   "text": "el contrato",
+   "de": "der Vertrag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los contratos",
+   "note": "«firmar un contrato» = einen Vertrag unterschreiben. Der Arbeitsvertrag: «el contrato de trabajo».",
+   "ex": "Firmé el contrato ayer.",
+   "exde": "Ich habe den Vertrag gestern unterschrieben.",
+   "emoji": "✍️"
+  },
+  {
+   "id": "es-la-agenda",
+   "text": "la agenda",
+   "de": "der Terminkalender, die Agenda",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las agendas",
+   "note": "Im Spanischen ist «la agenda» der Kalender (nicht die Tagesordnung). Die Tagesordnung heisst «el orden del día».",
+   "ex": "Anoto la cita en mi agenda.",
+   "exde": "Ich trage den Termin in meinen Kalender ein.",
+   "emoji": "📒"
+  },
+  {
+   "id": "es-enviar",
+   "text": "enviar",
+   "de": "senden, schicken",
+   "type": "Verb",
+   "note": "Das «i» trägt in der Gegenwart den Akzent: envío, envías, envía. In Lateinamerika auch «mandar». «enviar un correo» = eine E-Mail schicken.",
+   "ex": "Envío el informe esta tarde.",
+   "exde": "Ich schicke den Bericht heute Nachmittag.",
+   "emoji": "📤"
+  },
+  {
+   "id": "es-adjuntar",
+   "text": "adjuntar",
+   "de": "anhängen, beilegen",
+   "type": "Verb",
+   "note": "In E-Mails: «Adjunto el informe» (Im Anhang der Bericht). Der Anhang heisst «el archivo adjunto».",
+   "ex": "Adjunto los números al correo.",
+   "exde": "Ich hänge die Zahlen an die E-Mail an.",
+   "emoji": "📎"
+  },
+  {
+   "id": "es-entregar",
+   "text": "entregar",
+   "de": "abgeben, übergeben, liefern",
+   "type": "Verb",
+   "note": "Stammwechsel e → ie: entrego, entregas, entrega, entregamos. Rechtschreibung: «entregue» (usted).",
+   "ex": "Tenemos que entregar el informe el viernes.",
+   "exde": "Wir müssen den Bericht am Freitag abgeben.",
+   "emoji": "📦"
+  },
+  {
+   "id": "es-cumplir",
+   "text": "cumplir",
+   "de": "einhalten, erfüllen; Geburtstag haben",
+   "type": "Verb",
+   "note": "«cumplir con el plazo» (Frist einhalten), «cumplir una promesa» (Versprechen halten), «cumplir años» (Geburtstag haben).",
+   "ex": "Voy a cumplir con el plazo.",
+   "exde": "Ich werde die Frist einhalten.",
+   "emoji": "🎯"
+  }
+ ],
+ "grammar": "<h2>Das, was ich meine: Relativsätze</h2><p>Mit einem <b>Relativpronomen</b> hängst du einen Satz an ein Nomen. Im Spanischen ist <b>que</b> fast immer richtig und gilt für Sachen und Personen.</p><table><tr><th>Wort</th><th>Wofür?</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td><b>que</b></td><td>Sachen und Personen</td><td>El cliente <b>que</b> llega a las diez es nuevo.</td><td>Der Kunde, der um zehn kommt, ist neu.</td></tr><tr><td><b>quien / quienes</b></td><td>Personen, nach Präposition oder nach Komma</td><td>Marta es la compañera con <b>quien</b> debes hablar.</td><td>Marta ist die Kollegin, mit der du sprechen musst.</td></tr><tr><td><b>donde</b></td><td>Orte</td><td>La oficina <b>donde</b> trabaja Marta es pequeña.</td><td>Das Büro, in dem Marta arbeitet, ist klein.</td></tr><tr><td><b>el que, la que, lo que</b></td><td>nach Präposition; «lo que» = das, was</td><td>La reunión <b>en la que</b> hablamos del proyecto. Ya sabe <b>lo que</b> quiere.</td><td>Die Besprechung, in der wir über das Projekt sprechen. Er weiss schon, was er will.</td></tr></table><p>Im Deutschen heisst es «der, die, das»; im Spanischen bleibt «que» unverändert. Nach einer Präposition (con, en, de) brauchst du bei Personen <b>quien</b> oder <b>el/la que</b>: «con quien», «con la que», nie «con que». Bei Sachen: «en la que», «de lo que».</p><h2>Verbindungswörter: aunque, sin embargo, por eso</h2><table><tr><th>Spanisch</th><th>Deutsch</th><th>Wofür?</th></tr><tr><td><b>aunque</b> es nuevo, …</td><td>obwohl er neu ist, …</td><td>Einschränkung (hier mit Indikativ)</td></tr><tr><td><b>sin embargo</b>, el plazo es corto.</td><td>allerdings, dennoch</td><td>Gegensatz</td></tr><tr><td><b>por eso</b> empezamos hoy.</td><td>deshalb</td><td>Folge</td></tr><tr><td><b>además</b></td><td>ausserdem</td><td>Ergänzung</td></tr><tr><td><b>así que</b> / <b>entonces</b></td><td>also, daher</td><td>Schluss</td></tr><tr><td><b>pero</b></td><td>aber</td><td>einfacher Gegensatz</td></tr></table><p>«Sin embargo» und «por eso» stehen am Satzanfang oder nach einem Strichpunkt und werden meist von einem Komma gefolgt: «El cliente es nuevo. Sin embargo, conoce los productos.» «Aunque» steht vor dem Nebensatz: «Aunque es nuevo, conoce los productos.» (Obwohl er neu ist, kennt er die Produkte.)</p><h2>Im Büro: E-Mails und Besprechungen</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Estimado señor Londoño:</b></td><td>Sehr geehrter Herr Londoño:</td></tr><tr><td>Le escribo <b>para</b> confirmar la reunión.</td><td>Ich schreibe Ihnen, um die Besprechung zu bestätigen.</td></tr><tr><td><b>Adjunto</b> el informe.</td><td>Im Anhang der Bericht.</td></tr><tr><td><b>Cumpliremos con el plazo</b>.</td><td>Wir werden die Frist einhalten.</td></tr><tr><td><b>Saludos cordiales</b></td><td>Freundliche Grüsse</td></tr></table><p>Zum Anfang einer E-Mail an Fremde steht «Estimado/a» + Name, am Ende «Saludos cordiales» oder «Atentamente». Unter Kollegen reicht «Hola, Marta:» und «Saludos».</p>",
+ "tags": {
+  "es-b1-relativos": [
+   "Relativpronomen",
+   "que für Sachen und Personen; quien nach Präposition (con quien); donde für Orte; lo que = das, was."
+  ],
+  "es-b1-conectores": [
+   "aunque, sin embargo, por eso",
+   "aunque = obwohl, sin embargo = allerdings, por eso = deshalb. Folge und Gegensatz nicht verwechseln."
+  ],
+  "es-b1-correo": [
+   "Büro und E-Mail",
+   "Estimado/a …:, Le escribo para …, Adjunto …, Saludos cordiales. Cumplir con el plazo, entregar el informe."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-plazo"
+   ],
+   "q": "Was heisst «el plazo»?",
+   "opts": [
+    "die Frist",
+    "der Plan",
+    "der Preis",
+    "die Pause"
+   ],
+   "a": 0,
+   "explain": "«el plazo» ist die Frist. «cumplir con el plazo» heisst die Frist einhalten."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-cliente",
+    "es-la-tarea",
+    "es-el-informe",
+    "es-el-proyecto",
+    "es-el-horario",
+    "es-el-contrato"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el cliente",
+     "der Kunde"
+    ],
+    [
+     "la tarea",
+     "die Aufgabe"
+    ],
+    [
+     "el informe",
+     "der Bericht"
+    ],
+    [
+     "el proyecto",
+     "das Projekt"
+    ],
+    [
+     "el horario",
+     "die Arbeitszeit"
+    ],
+    [
+     "el contrato",
+     "der Vertrag"
+    ]
+   ],
+   "explain": "el cliente (der Kunde), la tarea (die Aufgabe), el informe (der Bericht), el proyecto (das Projekt), el horario (die Arbeitszeit), el contrato (der Vertrag)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-agenda"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la agenda",
+   "opts": [
+    "es-la-agenda",
+    "es-la-playa",
+    "es-el-pastel",
+    "es-el-metro"
+   ],
+   "a": 0,
+   "explain": "«la agenda» ist der Terminkalender. «el metro» ist die U-Bahn, «la playa» der Strand."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-el-cliente"
+   ],
+   "q": "Ergänze das Relativpronomen:",
+   "before": "El cliente",
+   "after": "llega a las diez es nuevo.",
+   "de": "Der Kunde, der um zehn kommt, ist neu.",
+   "answers": [
+    "que"
+   ],
+   "wrongs": {
+    "quien": "«quien» steht bei Personen nach einer Präposition oder nach einem Komma. Hier, direkt nach dem Nomen, brauchst du «que».",
+    "donde": "«donde» gilt nur für Orte. Hier geht es um eine Person: «que».",
+    "lo que": "«lo que» heisst «das, was» und bezieht sich nicht auf ein Nomen. Hier: «que»."
+   },
+   "explain": "Nach einem Nomen ohne Präposition steht «que», für Personen und Sachen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-el-horario"
+   ],
+   "q": "Ergänze das Relativpronomen für einen Ort:",
+   "before": "La oficina",
+   "after": "trabaja Marta es pequeña.",
+   "de": "Das Büro, in dem Marta arbeitet, ist klein.",
+   "answers": [
+    "donde",
+    "en la que",
+    "en que",
+    "en la cual"
+   ],
+   "wrongs": {
+    "que": "Mit «que» allein fehlt die Präposition «en»: «en la que» oder einfach «donde».",
+    "quien": "«quien» steht für Personen. Für Orte brauchst du «donde».",
+    "como": "«como» heisst «wie». Für Orte brauchst du «donde»."
+   },
+   "explain": "Für Orte steht «donde» (oder «en la que»)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-la-tarea"
+   ],
+   "q": "Ergänze das Relativpronomen nach «con»:",
+   "before": "Marta es la compañera con",
+   "after": "debes hablar.",
+   "de": "Marta ist die Kollegin, mit der du sprechen musst.",
+   "answers": [
+    "quien",
+    "la que"
+   ],
+   "wrongs": {
+    "que": "Nach «con» brauchst du «quien» (oder «la que»), nicht «que» allein.",
+    "quienes": "«la compañera» ist Einzahl: «quien», nicht «quienes».",
+    "donde": "«donde» gilt nur für Orte. Für eine Person nach «con»: «quien»."
+   },
+   "explain": "Nach einer Präposition steht bei Personen «quien» (oder «la que»)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-conectores",
+   "words": [
+    "es-el-plazo"
+   ],
+   "q": "Ergänze das Verbindungswort für eine Folge («deshalb»):",
+   "before": "El plazo es corto;",
+   "after": "empezamos hoy.",
+   "de": "Die Frist ist kurz; deshalb fangen wir heute an.",
+   "answers": [
+    "por eso"
+   ],
+   "wrongs": {
+    "sin embargo": "«sin embargo» (allerdings) drückt einen Gegensatz aus. Hier ist es eine Folge: «por eso».",
+    "aunque": "«aunque» heisst «obwohl». Hier ist es eine Folge: «por eso».",
+    "pero": "«pero» heisst «aber». Hier ist es eine Folge: «por eso»."
+   },
+   "explain": "«por eso» zeigt eine Folge: Die Frist ist kurz, deshalb fangen wir heute an."
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "tag": "es-b1-conectores",
+   "words": [
+    "es-el-cliente"
+   ],
+   "q": "Ergänze das Verbindungswort für einen Gegensatz («dennoch»):",
+   "before": "El cliente es nuevo.",
+   "after": "ya conoce muy bien nuestros productos.",
+   "de": "Der Kunde ist neu. Dennoch kennt er unsere Produkte schon sehr gut.",
+   "answers": [
+    "sin embargo"
+   ],
+   "wrongs": {
+    "por eso": "«por eso» drückt eine Folge aus. Hier ist es ein Gegensatz: «sin embargo».",
+    "además": "«además» heisst «ausserdem». Hier ist es ein Gegensatz: «sin embargo».",
+    "entonces": "«entonces» heisst «also, dann». Hier ist es ein Gegensatz: «sin embargo»."
+   },
+   "explain": "«sin embargo» zeigt einen Gegensatz: Der Kunde ist neu, kennt aber die Produkte schon."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-el-cliente"
+   ],
+   "q": "Bilde den Satz: «Der Kunde, der um zehn kommt, ist neu.»",
+   "tokens": [
+    "El",
+    "cliente",
+    "que",
+    "llega",
+    "a",
+    "las",
+    "diez",
+    "es",
+    "nuevo.",
+    "quien"
+   ],
+   "answers": [
+    "El cliente que llega a las diez es nuevo."
+   ],
+   "de": "Der Kunde, der um zehn kommt, ist neu.",
+   "explain": "«que» verbindet «el cliente» und den Nebensatz."
+  },
+  {
+   "id": "t9",
+   "type": "order",
+   "tag": "es-b1-conectores",
+   "words": [
+    "es-entregar"
+   ],
+   "q": "Bilde den Satz: «Obwohl er neu ist, kennt er unsere Produkte.»",
+   "tokens": [
+    "Aunque",
+    "es",
+    "nuevo,",
+    "conoce",
+    "nuestros",
+    "productos.",
+    "pero"
+   ],
+   "answers": [
+    "Aunque es nuevo, conoce nuestros productos.",
+    "Conoce nuestros productos aunque es nuevo."
+   ],
+   "de": "Obwohl er neu ist, kennt er unsere Produkte.",
+   "explain": "«aunque» steht vor dem Nebensatz. Mit Indikativ: «aunque es nuevo»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-el-horario"
+   ],
+   "q": "Übersetze:",
+   "de": "Das Büro, in dem Marta arbeitet, ist klein.",
+   "answers": [
+    "La oficina donde trabaja Marta es pequeña.",
+    "La oficina en la que trabaja Marta es pequeña.",
+    "La oficina en que trabaja Marta es pequeña.",
+    "La oficina en la cual trabaja Marta es pequeña.",
+    "La oficina donde Marta trabaja es pequeña."
+   ],
+   "explain": "Für einen Ort steht «donde» oder «en la que». «donde» ist die einfachste Wahl."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-correo",
+   "words": [
+    "es-adjuntar",
+    "es-enviar"
+   ],
+   "q": "Übersetze (E-Mail an einen Kunden):",
+   "de": "Im Anhang sende ich Ihnen den Bericht.",
+   "answers": [
+    "Le adjunto el informe.",
+    "Adjunto el informe.",
+    "Le envío adjunto el informe.",
+    "Adjunto le envío el informe.",
+    "Le envío el informe adjunto."
+   ],
+   "explain": "In E-Mails schreibst du kurz: «Adjunto el informe.» Höflich mit «Le …» (an Sie)."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "es-b1-correo",
+   "words": [
+    "es-entregar",
+    "es-el-plazo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Tenemos que entregar el informe el viernes.",
+   "answers": [
+    "Wir müssen den Bericht am Freitag abgeben.",
+    "Wir müssen den Bericht am Freitag abliefern.",
+    "Wir müssen am Freitag den Bericht abgeben.",
+    "Den Bericht müssen wir am Freitag abgeben.",
+    "Wir müssen den Bericht bis Freitag abgeben."
+   ],
+   "toDe": true,
+   "explain": "«entregar» heisst abgeben oder abliefern. «tenemos que + Infinitiv» heisst «wir müssen»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-el-plazo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Por eso empezamos hoy.",
+   "opts": [
+    "Por eso empezamos hoy.",
+    "Sin embargo, empezamos hoy.",
+    "Por eso empezamos mañana.",
+    "Aunque empezamos hoy."
+   ],
+   "optsDe": [
+    "Deshalb fangen wir heute an.",
+    "Allerdings fangen wir heute an.",
+    "Deshalb fangen wir morgen an.",
+    "Obwohl wir heute anfangen."
+   ],
+   "a": 0,
+   "explain": "«por eso» heisst deshalb, «sin embargo» allerdings, «aunque» obwohl."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "es-b1-correo",
+   "words": [
+    "es-cumplir",
+    "es-enviar"
+   ],
+   "q": "Señora Ramírez gibt dir einen Auftrag. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora Ramírez",
+     "text": "Necesito que prepares el informe para el viernes. ¿Es posible?",
+     "de": "Ich brauche, dass du den Bericht bis Freitag vorbereitest. Ist das möglich?"
+    }
+   ],
+   "opts": [
+    "Sí, cumpliré con el plazo y lo enviaré al cliente.",
+    "No, el cliente es de Medellín.",
+    "Me gustaría un café."
+   ],
+   "optsDe": [
+    "Ja, ich werde die Frist einhalten und ihn dem Kunden schicken.",
+    "Nein, der Kunde ist aus Medellín.",
+    "Ich hätte gern einen Kaffee."
+   ],
+   "a": 0,
+   "explain": "Die Chefin gibt dir einen Auftrag. Die passende Antwort sagt zu und nennt, was du tun wirst."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "es-b1-relativos",
+   "words": [
+    "es-la-tarea"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "La",
+    "compañera",
+    "con",
+    "que",
+    "debo",
+    "hablar",
+    "es",
+    "Marta."
+   ],
+   "a": 3,
+   "fix": "quien",
+   "de": "Die Kollegin, mit der ich sprechen muss, ist Marta.",
+   "explain": "Nach «con» steht bei Personen «quien» (oder «la que»), nicht «que» allein."
+  }
+ ]
+}

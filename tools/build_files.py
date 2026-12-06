@@ -12,7 +12,13 @@ def files():
     out += re.findall(r'<link rel="stylesheet" href="([^"]+)"', html)
     out += re.findall(r'<script src="([^"]+)"', html)
     out += sorted(glob.glob('icons/*.png'))
-    out += sorted(glob.glob('content/*/*.json'))
+    # Lektionsdateien nur, wenn sie in course.json stehen (Entwürfe noch nicht freigegebener Stufen bleiben draussen)
+    for f in sorted(glob.glob('content/*/*.json')):
+        m = re.match(r'content/(\w+)/([a-c]\d-\d+)\.json$', f)
+        if m:
+            lessons = {u['lesson'] for u in json.load(open(f'content/{m.group(1)}/course.json'))['units']}
+            if f'{m.group(1)}-{m.group(2)}' not in lessons: continue
+        out.append(f)
     out += sorted(glob.glob('assets/audio/*/index.json'))
     if os.path.exists('assets/photos/credits.json'): out.append('assets/photos/credits.json')
     out = [f for f in out if not any(f.startswith(f'content/{h}/') or f.startswith(f'assets/audio/{h}/') for h in HIDDEN)]

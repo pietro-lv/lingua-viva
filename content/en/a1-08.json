@@ -76,7 +76,8 @@
    "ex": "I'd like some water, please.",
    "exde": "Ich möchte etwas Wasser, bitte.",
    "emoji": "💧",
-   "photoHint": "glass of water on a table"
+   "photoHint": "glass of water on a table",
+   "photo": "water"
   },
   {
    "id": "en-coffee",
@@ -87,7 +88,8 @@
    "ex": "Emma has coffee at work.",
    "exde": "Emma trinkt bei der Arbeit Kaffee.",
    "emoji": "☕",
-   "photoHint": "cup of coffee on a wooden table"
+   "photoHint": "cup of coffee on a wooden table",
+   "photo": "coffee"
   },
   {
    "id": "en-tea",
@@ -98,7 +100,8 @@
    "ex": "Mrs. Miller likes tea with milk.",
    "exde": "Mrs. Miller mag Tee mit Milch.",
    "emoji": "🍵",
-   "photoHint": "cup of tea with a tea bag"
+   "photoHint": "cup of tea with a tea bag",
+   "photo": "en-tea"
   },
   {
    "id": "en-juice",
@@ -109,7 +112,8 @@
    "ex": "Can I have some juice, please?",
    "exde": "Kann ich etwas Saft haben, bitte?",
    "emoji": "🧃",
-   "photoHint": "glass of orange juice"
+   "photoHint": "glass of orange juice",
+   "photo": "orange-juice"
   },
   {
    "id": "en-milk",
@@ -120,7 +124,8 @@
    "ex": "Can I have some milk, too?",
    "exde": "Kann ich auch etwas Milch haben?",
    "emoji": "🥛",
-   "photoHint": "glass bottle of milk"
+   "photoHint": "glass bottle of milk",
+   "photo": "milk"
   },
   {
    "id": "en-bread",
@@ -131,7 +136,8 @@
    "ex": "I always have bread for breakfast.",
    "exde": "Ich esse zum Frühstück immer Brot.",
    "emoji": "🍞",
-   "photoHint": "loaf of bread on a cutting board"
+   "photoHint": "loaf of bread on a cutting board",
+   "photo": "bread"
   },
   {
    "id": "en-fruit",
@@ -142,7 +148,8 @@
    "ex": "I'd like some fruit, please.",
    "exde": "Ich möchte etwas Obst, bitte.",
    "emoji": "🍇",
-   "photoHint": "bowl of fresh fruit"
+   "photoHint": "bowl of fresh fruit",
+   "photo": "en-fruit"
   },
   {
    "id": "en-apple",
@@ -153,7 +160,8 @@
    "ex": "Emma has an apple at work.",
    "exde": "Emma isst bei der Arbeit einen Apfel.",
    "emoji": "🍎",
-   "photoHint": "red apple"
+   "photoHint": "red apple",
+   "photo": "en-apple"
   },
   {
    "id": "en-chicken",
@@ -164,7 +172,8 @@
    "ex": "We have chicken and rice for dinner.",
    "exde": "Wir essen Poulet und Reis zum Abendessen.",
    "emoji": "🍗",
-   "photoHint": "roast chicken on a plate"
+   "photoHint": "roast chicken on a plate",
+   "photo": "roast-chicken"
   },
   {
    "id": "en-egg",
@@ -175,7 +184,8 @@
    "ex": "I'd like two eggs, please.",
    "exde": "Ich möchte zwei Eier, bitte.",
    "emoji": "🥚",
-   "photoHint": "eggs in a carton"
+   "photoHint": "eggs in a carton",
+   "photo": "en-egg"
   },
   {
    "id": "en-breakfast",
@@ -186,7 +196,8 @@
    "ex": "What do you have for breakfast?",
    "exde": "Was isst du zum Frühstück?",
    "emoji": "🍳",
-   "photoHint": "breakfast table with eggs and toast"
+   "photoHint": "breakfast table with eggs and toast",
+   "photo": "breakfast"
   },
   {
    "id": "en-lunch",
@@ -197,7 +208,8 @@
    "ex": "I have lunch at twelve.",
    "exde": "Ich esse um zwölf zu Mittag.",
    "emoji": "🥪",
-   "photoHint": "sandwich and salad lunch on a plate"
+   "photoHint": "sandwich and salad lunch on a plate",
+   "photo": "lunch"
   },
   {
    "id": "en-dinner",
@@ -208,7 +220,8 @@
    "ex": "Would you like to have dinner with us?",
    "exde": "Möchtest du mit uns zu Abend essen?",
    "emoji": "🍽️",
-   "photoHint": "dinner table set with plates"
+   "photoHint": "dinner table set with plates",
+   "photo": "dinner"
   },
   {
    "id": "en-delicious",

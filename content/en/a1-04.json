@@ -76,7 +76,8 @@
    "ex": "Her mother is from Chicago.",
    "exde": "Ihre Mutter ist aus Chicago.",
    "emoji": "👩",
-   "photoHint": "mother holding baby hand close-up"
+   "photoHint": "mother holding baby hand close-up",
+   "photo": "mother-baby-hand"
   },
   {
    "id": "en-father",
@@ -87,7 +88,8 @@
    "ex": "My father is seventy.",
    "exde": "Mein Vater ist siebzig.",
    "emoji": "👨",
-   "photoHint": "father carrying child on shoulders silhouette at sunset"
+   "photoHint": "father carrying child on shoulders silhouette at sunset",
+   "photo": "father-son"
   },
   {
    "id": "en-parents",
@@ -98,7 +100,8 @@
    "ex": "My parents are from Lugano.",
    "exde": "Meine Eltern sind aus Lugano.",
    "emoji": "👫",
-   "photoHint": "elderly couple holding hands close-up"
+   "photoHint": "elderly couple holding hands close-up",
+   "photo": "parents"
   },
   {
    "id": "en-brother",
@@ -149,7 +152,8 @@
    "ex": "Mrs. Miller's husband is eighty.",
    "exde": "Der Mann von Mrs. Miller ist achtzig.",
    "emoji": "🤵",
-   "photoHint": "groom figurine on wedding cake"
+   "photoHint": "groom figurine on wedding cake",
+   "photo": "groom"
   },
   {
    "id": "en-wife",
@@ -160,7 +164,8 @@
    "ex": "Mike's wife is from Boston.",
    "exde": "Mikes Frau ist aus Boston.",
    "emoji": "👰",
-   "photoHint": "bride figurine on wedding cake"
+   "photoHint": "bride figurine on wedding cake",
+   "photo": "bride"
   },
   {
    "id": "en-grandmother",
@@ -171,7 +176,8 @@
    "ex": "Mrs. Miller is a grandmother.",
    "exde": "Mrs. Miller ist Grossmutter.",
    "emoji": "👵",
-   "photoHint": "grandmother hands knitting close-up"
+   "photoHint": "grandmother hands knitting close-up",
+   "photo": "grandmother"
   },
   {
    "id": "en-children",

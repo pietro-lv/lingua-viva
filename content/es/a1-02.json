@@ -160,7 +160,8 @@
    "ex": "¿De qué país eres?",
    "exde": "Aus welchem Land kommst du?",
    "emoji": "🗺️",
-   "photoHint": "political world map"
+   "photoHint": "political world map",
+   "photo": "countries-map"
   },
   {
    "id": "es-la-ciudad",
@@ -173,7 +174,8 @@
    "ex": "¿Vives en la ciudad?",
    "exde": "Wohnst du in der Stadt?",
    "emoji": "🏙️",
-   "photoHint": "Bogotá city skyline"
+   "photoHint": "Bogotá city skyline",
+   "photo": "city"
   },
   {
    "id": "es-el-idioma",

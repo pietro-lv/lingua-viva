@@ -76,7 +76,8 @@
    "ex": "It's nine o'clock.",
    "exde": "Es ist neun Uhr.",
    "emoji": "🕘",
-   "photoHint": "analog wall clock showing nine o'clock"
+   "photoHint": "analog wall clock showing nine o'clock",
+   "photo": "clock"
   },
   {
    "id": "en-monday",
@@ -177,7 +178,8 @@
    "ex": "It's eight in the morning.",
    "exde": "Es ist acht Uhr morgens.",
    "emoji": "🌅",
-   "photoHint": "sunrise over a city skyline"
+   "photoHint": "sunrise over a city skyline",
+   "photo": "morning"
   },
   {
    "id": "en-afternoon",
@@ -188,7 +190,8 @@
    "ex": "I'm free in the afternoon.",
    "exde": "Am Nachmittag habe ich Zeit.",
    "emoji": "☀️",
-   "photoHint": "city street in afternoon sunlight"
+   "photoHint": "city street in afternoon sunlight",
+   "photo": "afternoon"
   },
   {
    "id": "en-evening",
@@ -199,7 +202,8 @@
    "ex": "It's nine in the evening.",
    "exde": "Es ist neun Uhr abends.",
    "emoji": "🌆",
-   "photoHint": "city skyline at dusk"
+   "photoHint": "city skyline at dusk",
+   "photo": "night"
   },
   {
    "id": "en-weekend",

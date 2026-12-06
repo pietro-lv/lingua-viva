@@ -1,0 +1,592 @@
+{
+ "id": "es-b1-07",
+ "lang": "es",
+ "level": "B1",
+ "nr": 7,
+ "title": "Mandatos y consejos",
+ "de": "Aufforderungen und Ratschläge",
+ "minutes": 14,
+ "can": [
+  "Kann Anweisungen und Aufforderungen verstehen und geben (bejahend und verneint).",
+  "Kann Verbote und Erlaubnisse ausdrücken («Está prohibido …», «Se puede …»).",
+  "Kann Pronomen an den Befehl hängen oder davorstellen («dímelo», «no me lo digas»).",
+  "Kann Hausregeln und einfache Gebrauchsanleitungen verstehen."
+ ],
+ "goal": "Du kannst Anweisungen geben und verstehen, Verbote und Erlaubnisse ausdrücken und die Pronomen beim Befehl richtig setzen.",
+ "intro": "Pietro zieht in Bogotá in die Wohnung ein. Señora Duarte, die Vermieterin, erklärt ihm die Regeln des Gebäudes.",
+ "dialog": [
+  {
+   "who": "Señora Duarte",
+   "text": "Pietro, bienvenido a casa. Antes de empezar, te explico las reglas del edificio.",
+   "de": "Pietro, willkommen zu Hause. Bevor wir beginnen, erkläre ich dir die Regeln des Gebäudes."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias, señora Duarte. Dígame, por favor.",
+   "de": "Danke, Señora Duarte. Sagen Sie es mir bitte."
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Primero, no hagas ruido después de las diez de la noche. Está prohibido.",
+   "de": "Erstens: Mach nach zehn Uhr abends keinen Lärm. Das ist verboten."
+  },
+  {
+   "who": "Pietro",
+   "text": "Claro. ¿Y puedo invitar a mis amigos?",
+   "de": "Klar. Und darf ich meine Freunde einladen?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Sí, te lo permito, pero avísame antes de las visitas largas.",
+   "de": "Ja, das erlaube ich dir, aber gib mir vor langen Besuchen Bescheid."
+  },
+  {
+   "who": "Pietro",
+   "text": "Entendido. ¿Qué hago con la basura?",
+   "de": "Verstanden. Was mache ich mit dem Müll?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Sácala los martes y los viernes por la noche. No la dejes en la entrada.",
+   "de": "Bring ihn dienstags und freitags am Abend hinaus. Lass ihn nicht im Eingang stehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y si el ascensor no funciona?",
+   "de": "Und wenn der Aufzug nicht funktioniert?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Llámame enseguida. No lo uses si está roto. Y apaga la luz al salir del edificio.",
+   "de": "Ruf mich sofort an. Benutz ihn nicht, wenn er kaputt ist. Und mach das Licht aus, wenn du das Gebäude verlässt."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Tengo permiso para fumar en el balcón?",
+   "de": "Habe ich die Erlaubnis, auf dem Balkon zu rauchen?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "No, por favor no fumes en el edificio. Pero puedes poner plantas en el balcón. Y si sales de viaje, dímelo antes.",
+   "de": "Nein, bitte rauch nicht im Gebäude. Aber du kannst Pflanzen auf den Balkon stellen. Und wenn du verreist, sag es mir vorher."
+  },
+  {
+   "who": "Pietro",
+   "text": "Se lo diré. Muchas gracias por las instrucciones, señora.",
+   "de": "Ich werde es Ihnen sagen. Vielen Dank für die Anweisungen, Señora."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-regla",
+   "text": "la regla",
+   "de": "die Regel",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las reglas",
+   "note": "Auch das Lineal heisst «la regla». «como regla general» = in der Regel. «seguir las reglas» = sich an die Regeln halten.",
+   "ex": "Es una regla importante del edificio.",
+   "exde": "Das ist eine wichtige Regel des Gebäudes.",
+   "emoji": "📏"
+  },
+  {
+   "id": "es-la-instruccion",
+   "text": "la instrucción",
+   "de": "die Anweisung, die Anleitung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las instrucciones",
+   "note": "Meist in der Mehrzahl: «las instrucciones» (Gebrauchsanweisung). Endung -ción: weiblich.",
+   "ex": "Lee las instrucciones antes de usarlo.",
+   "exde": "Lies die Anweisungen, bevor du es benutzt.",
+   "emoji": "📋"
+  },
+  {
+   "id": "es-prohibir",
+   "text": "prohibir",
+   "de": "verbieten",
+   "type": "Verb",
+   "note": "Endung -ir mit Akzent im Präsens: prohíbo, prohíbes, prohíbe, prohibimos. «Se prohíbe fumar» = Rauchen verboten.",
+   "ex": "Se prohíbe fumar en el edificio.",
+   "exde": "Rauchen ist im Gebäude verboten.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "es-permitir",
+   "text": "permitir",
+   "de": "erlauben",
+   "type": "Verb",
+   "note": "Regelmässig. «Se permite + Infinitiv» oder «Te permito + Infinitiv». Gegenteil: prohibir.",
+   "ex": "Te permito usar mi bicicleta.",
+   "exde": "Ich erlaube dir, mein Fahrrad zu benutzen.",
+   "emoji": "✅"
+  },
+  {
+   "id": "es-prohibido",
+   "text": "prohibido",
+   "de": "verboten",
+   "type": "Adjektiv",
+   "note": "Auf Schildern: «Prohibido fumar», «Prohibido el paso». Mit «estar»: «Está prohibido.» Gegenteil: «permitido» (erlaubt).",
+   "ex": "Está prohibido hacer ruido de noche.",
+   "exde": "Es ist verboten, nachts Lärm zu machen.",
+   "emoji": "⛔"
+  },
+  {
+   "id": "es-el-permiso",
+   "text": "el permiso",
+   "de": "die Erlaubnis, die Genehmigung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los permisos",
+   "note": "«tener permiso para» + Infinitiv = die Erlaubnis haben zu. Auch «Con permiso» = Mit Ihrer Erlaubnis (beim Vorbeigehen oder Weggehen).",
+   "ex": "¿Tengo permiso para entrar?",
+   "exde": "Habe ich die Erlaubnis einzutreten?",
+   "emoji": "🪪"
+  },
+  {
+   "id": "es-apagar",
+   "text": "apagar",
+   "de": "ausmachen, ausschalten",
+   "type": "Verb",
+   "note": "Vor e wird g zu gu: «apague» (usted), «no apagues» (tú verneint). Gegenteil: «encender». Gilt für Licht und Geräte.",
+   "ex": "Apaga la luz, por favor.",
+   "exde": "Mach bitte das Licht aus.",
+   "emoji": "🔌"
+  },
+  {
+   "id": "es-encender",
+   "text": "encender",
+   "de": "anmachen, einschalten",
+   "type": "Verb",
+   "note": "Stammwechsel e → ie: enciendo, enciendes. In Mexiko oft auch «prender» (prender la luz). Verneint: «no enciendas».",
+   "ex": "No enciendas la luz todavía.",
+   "exde": "Mach das Licht noch nicht an.",
+   "emoji": "💡"
+  },
+  {
+   "id": "es-la-basura",
+   "text": "la basura",
+   "de": "der Abfall, der Müll",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Ohne Mehrzahl, wenn man den Müll allgemein meint. «sacar la basura» = den Müll hinausbringen. «el bote de basura» = der Abfalleimer.",
+   "ex": "Saco la basura los martes.",
+   "exde": "Ich bringe dienstags den Müll hinaus.",
+   "emoji": "🗑️"
+  },
+  {
+   "id": "es-el-ascensor",
+   "text": "el ascensor",
+   "de": "der Aufzug, der Lift",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los ascensores",
+   "note": "In Mexiko auch «el elevador». Betonung auf der letzten Silbe: as-cen-SOR. Mehrzahl: los ascensores.",
+   "ex": "El ascensor está roto.",
+   "exde": "Der Aufzug ist kaputt.",
+   "emoji": "🛗",
+   "photoHint": "elevator building"
+  },
+  {
+   "id": "es-la-luz",
+   "text": "la luz",
+   "de": "das Licht",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las luces",
+   "note": "Mehrzahl: las luces (z wird c). «prender/apagar la luz» = das Licht an-/ausmachen. «la luz» heisst auch der Strom.",
+   "ex": "Apaga la luz al salir.",
+   "exde": "Mach das Licht aus, wenn du hinausgehst.",
+   "emoji": "💡"
+  },
+  {
+   "id": "es-avisar",
+   "text": "avisar",
+   "de": "Bescheid geben, benachrichtigen",
+   "type": "Verb",
+   "note": "«Avísame» = Gib mir Bescheid. «avisar a alguien de algo» = jemanden über etwas informieren. Regelmässig.",
+   "ex": "Avísame si llegas tarde.",
+   "exde": "Gib mir Bescheid, wenn du spät kommst.",
+   "emoji": "📣"
+  }
+ ],
+ "grammar": "<h2>Die Befehlsform: alle Personen</h2><p>Aus A2 kennst du <b>tú</b> bejahend (wie «él»: <b>habla, come</b>) und <b>usted</b> (<b>hable, coma</b>). Neu: Die <b>verneinte</b> Form ist immer der <b>subjuntivo</b>, auch bei tú: «no hables», «no hagas». Und es gibt acht unregelmässige tú-Befehle.</p><table><tr><th></th><th>tú</th><th>usted</th><th>ustedes</th></tr><tr><td>bejahend</td><td><b>habla</b>, <b>come</b></td><td><b>hable</b>, <b>coma</b></td><td><b>hablen</b>, <b>coman</b></td></tr><tr><td>verneint</td><td>no <b>hables</b>, no <b>comas</b></td><td>no <b>hable</b>, no <b>coma</b></td><td>no <b>hablen</b>, no <b>coman</b></td></tr></table><p>Unregelmässig (nur tú, bejahend): <b>decir → di, hacer → haz, ir → ve, poner → pon, salir → sal, tener → ten, venir → ven, ser → sé</b>. Verneint sind sie regelmässig vom subjuntivo: «no hagas», «no digas», «no vayas». Spezialfall mit Rechtschreibung: «apagar → apague / no apagues», «sacar → saque / no saques».</p><h2>Befehl mit Pronomen: dímelo, no me lo digas</h2><p>Pronomen für <b>wem</b> (me, te, le, nos, les) und für <b>was</b> (lo, la, los, las) gehören zum Befehl:</p><table><tr><th></th><th>Stellung</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>bejahend</td><td>hinten angehängt</td><td>Dime. / Dímelo. / Sácala. / Apágala.</td><td>Sag mir. / Sag es mir. / Bring sie hinaus. / Mach es aus.</td></tr><tr><td>verneint</td><td>vor dem Verb</td><td>No me lo digas. / No la dejes.</td><td>Sag es mir nicht. / Lass sie nicht stehen.</td></tr></table><p>Reihenfolge: zuerst <b>wem</b>, dann <b>was</b>: <b>me lo</b>, <b>te la</b>, <b>nos lo</b>. Wird ein Wort angehängt, kommt oft ein <b>Akzent</b>, damit die Betonung bleibt: dime → <b>dímelo</b>, saca → <b>sácala</b>, llama → <b>llámame</b>. Wichtig: <b>le/les + lo/la</b> wird zu <b>se lo / se la</b>: «Se lo diré.» (Ich werde es ihm/ihr/Ihnen sagen.) «Dáselo.» (Gib es ihm.) Einmal «le lo» zu sagen, ist falsch.</p><h2>Regeln und Verbote</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Está prohibido</b> hacer ruido.</td><td>Es ist verboten, Lärm zu machen.</td></tr><tr><td><b>Se prohíbe</b> fumar. / <b>Prohibido</b> fumar.</td><td>Rauchen verboten.</td></tr><tr><td><b>Está permitido</b> invitar amigos.</td><td>Es ist erlaubt, Freunde einzuladen.</td></tr><tr><td><b>Se puede</b> poner plantas. / <b>No se puede</b> fumar.</td><td>Man darf Pflanzen aufstellen. / Man darf nicht rauchen.</td></tr><tr><td><b>Tengo permiso para</b> entrar.</td><td>Ich habe die Erlaubnis einzutreten.</td></tr><tr><td><b>Te permito</b> usar mi bicicleta.</td><td>Ich erlaube dir, mein Fahrrad zu benutzen.</td></tr><tr><td>Apaga la luz <b>al salir</b>.</td><td>Mach das Licht aus, wenn du hinausgehst.</td></tr></table><p>Nach «prohibir», «permitir» und «es posible» steht der Infinitiv, wenn niemand bestimmtes gemeint ist. «al + Infinitiv» heisst «beim» oder «wenn man …»: «al salir» (beim Hinausgehen).</p>",
+ "tags": {
+  "es-b1-imperativo-irreg": [
+   "unregelmässige Befehle (tú)",
+   "di, haz, ve, pon, sal, ten, ven, sé. Nur bejahend; verneint ist es der subjuntivo: no hagas, no digas."
+  ],
+  "es-b1-imperativo-neg": [
+   "verneinte Befehle",
+   "Immer subjuntivo: no hables, no comas, no fumes. Das Pronomen steht davor: no la dejes."
+  ],
+  "es-b1-pronombres": [
+   "Pronomen beim Befehl",
+   "Bejahend angehängt mit Akzent: dímelo, sácala, llámame. Verneint davor: no me lo digas. le/les + lo/la = se lo/se la."
+  ],
+  "es-b1-prohibir": [
+   "Regeln und Verbote",
+   "Está prohibido / permitido + Infinitiv, se puede, no se puede, tengo permiso para, al + Infinitiv."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-permiso"
+   ],
+   "q": "Was heisst «el permiso»?",
+   "opts": [
+    "die Erlaubnis",
+    "die Anweisung",
+    "die Regel",
+    "der Aufzug"
+   ],
+   "a": 0,
+   "explain": "«el permiso» ist die Erlaubnis. «con permiso» sagt man beim Vorbeigehen oder Weggehen."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-prohibir",
+    "es-permitir",
+    "es-la-regla",
+    "es-la-basura",
+    "es-la-instruccion"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "prohibir",
+     "verbieten"
+    ],
+    [
+     "permitir",
+     "erlauben"
+    ],
+    [
+     "la regla",
+     "die Regel"
+    ],
+    [
+     "la basura",
+     "der Müll"
+    ],
+    [
+     "la instrucción",
+     "die Anweisung"
+    ]
+   ],
+   "explain": "prohibir (verbieten), permitir (erlauben), la regla (die Regel), la basura (der Müll), la instrucción (die Anweisung, weiblich)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-ascensor",
+    "es-la-luz"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el ascensor",
+   "opts": [
+    "es-el-ascensor",
+    "es-la-luz",
+    "es-la-llave",
+    "es-la-basura"
+   ],
+   "a": 0,
+   "explain": "«el ascensor» ist der Aufzug. «la luz» ist das Licht, «la llave» der Schlüssel."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "es-b1-imperativo-neg",
+   "words": [
+    "es-prohibido",
+    "es-el-permiso"
+   ],
+   "q": "Ergänze den verneinten Befehl von «hacer» (tú):",
+   "before": "Pietro, no",
+   "after": "ruido después de las diez.",
+   "de": "Pietro, mach nach zehn Uhr keinen Lärm.",
+   "answers": [
+    "hagas"
+   ],
+   "wrongs": {
+    "haces": "Verneinte Befehle stehen im subjuntivo: «no hagas».",
+    "haz": "«haz» ist der bejahende Befehl. Mit «no» steht der subjuntivo: «no hagas».",
+    "haga": "«haga» gehört zu usted. Zu «tú» sagst du «no hagas», mit s."
+   },
+   "explain": "Verneinte Befehle stehen im subjuntivo: hacer → yo hago → «no hagas»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-avisar"
+   ],
+   "q": "Ergänze «sag es mir» (tú, bejahend):",
+   "before": "Si sales de viaje,",
+   "after": "antes.",
+   "de": "Wenn du verreist, sag es mir vorher.",
+   "answers": [
+    "dímelo"
+   ],
+   "wrongs": {
+    "me lo di": "Bei bejahendem Befehl werden die Pronomen angehängt: «dímelo».",
+    "dime": "«dime» heisst «sag mir». Du willst «sag es mir»: «dímelo».",
+    "me lo digas": "Verneint würde das Pronomen vor dem Verb stehen. Bejahend hängst du es an: «dímelo»."
+   },
+   "explain": "Bejahend hängst du die Pronomen an: di + me + lo = «dímelo» (mit Akzent, damit die Betonung bleibt)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-la-basura"
+   ],
+   "q": "Ergänze den verneinten Befehl mit Pronomen (tú):",
+   "before": "La basura: no",
+   "after": "en la entrada.",
+   "de": "Der Müll: Lass ihn nicht im Eingang stehen.",
+   "answers": [
+    "la dejes"
+   ],
+   "wrongs": {
+    "dejes la": "Beim verneinten Befehl steht das Pronomen vor dem Verb: «no la dejes».",
+    "déjala": "«déjala» ist bejahend. Mit «no» steht das Pronomen davor und das Verb im subjuntivo: «no la dejes».",
+    "la dejas": "Verneinte Befehle stehen im subjuntivo: «no la dejes»."
+   },
+   "explain": "Verneint steht das Pronomen vor dem Verb, das Verb im subjuntivo: «no la dejes»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-avisar"
+   ],
+   "q": "Ergänze den bejahenden Befehl «ruf mich an» (tú):",
+   "before": "Si el ascensor no funciona,",
+   "after": "enseguida.",
+   "de": "Wenn der Aufzug nicht funktioniert, ruf mich sofort an.",
+   "answers": [
+    "llámame"
+   ],
+   "wrongs": {
+    "me llama": "Das wäre «er/sie ruft mich an». Der Befehl hat das Pronomen hinten: «llámame».",
+    "llámeme": "«llámeme» ist der Befehl für usted. Señora Duarte duzt Pietro: «llámame».",
+    "me llames": "Das wäre ein verneinter Befehl ohne «no». Bejahend: «llámame»."
+   },
+   "explain": "llamar + me, bejahend angehängt: «llámame». Der Akzent bewahrt die Betonung."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "es-b1-imperativo-neg",
+   "words": [
+    "es-prohibido"
+   ],
+   "q": "Bilde den Satz: «Mach nach zehn Uhr keinen Lärm.»",
+   "tokens": [
+    "No",
+    "hagas",
+    "ruido",
+    "después",
+    "de",
+    "las",
+    "diez.",
+    "haz"
+   ],
+   "answers": [
+    "No hagas ruido después de las diez.",
+    "Después de las diez no hagas ruido."
+   ],
+   "de": "Mach nach zehn Uhr keinen Lärm.",
+   "explain": "Verneinter Befehl: «no hagas» (subjuntivo, tú). «haz» wäre bejahend."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "es-b1-prohibir",
+   "words": [
+    "es-apagar",
+    "es-la-luz"
+   ],
+   "q": "Bilde den Satz: «Mach das Licht aus, wenn du hinausgehst.»",
+   "tokens": [
+    "Apaga",
+    "la",
+    "luz",
+    "al",
+    "salir.",
+    "apague"
+   ],
+   "answers": [
+    "Apaga la luz al salir.",
+    "Al salir, apaga la luz."
+   ],
+   "de": "Mach das Licht aus, wenn du hinausgehst.",
+   "explain": "«al salir» heisst «beim Hinausgehen». «apaga» ist der Befehl für tú."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-avisar"
+   ],
+   "q": "Übersetze:",
+   "de": "Sag es mir bitte.",
+   "answers": [
+    "Dímelo, por favor.",
+    "Por favor, dímelo.",
+    "Dímelo por favor."
+   ],
+   "explain": "di + me + lo = «dímelo». Die Pronomen kommen hinten dran, mit Akzent."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "es-b1-imperativo-neg",
+   "words": [
+    "es-encender",
+    "es-la-luz"
+   ],
+   "q": "Übersetze:",
+   "de": "Mach das Licht nicht an.",
+   "answers": [
+    "No enciendas la luz.",
+    "No prendas la luz."
+   ],
+   "wrongs": {
+    "no enciende la luz": "Verneinte Befehle stehen im subjuntivo: «no enciendas».",
+    "enciende la luz": "Das heisst «mach das Licht an». Verneint: «no enciendas la luz»."
+   },
+   "explain": "Verneinter Befehl: «no enciendas» (subjuntivo, tú). «prender» ist die mexikanische Variante von «encender»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "es-b1-prohibir",
+   "words": [
+    "es-prohibido"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Está prohibido fumar en el edificio.",
+   "answers": [
+    "Rauchen ist im Gebäude verboten.",
+    "Es ist verboten, im Gebäude zu rauchen.",
+    "Im Gebäude ist Rauchen verboten.",
+    "Im Haus ist Rauchen verboten.",
+    "Es ist verboten, im Haus zu rauchen.",
+    "Rauchen im Gebäude ist verboten."
+   ],
+   "toDe": true,
+   "explain": "«Está prohibido + Infinitiv» heisst «es ist verboten, zu …»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-prohibir"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "No me lo digas.",
+   "opts": [
+    "No me lo digas.",
+    "Dímelo.",
+    "No me lo dices.",
+    "No se lo digas."
+   ],
+   "optsDe": [
+    "Sag es mir nicht.",
+    "Sag es mir.",
+    "Du sagst es mir nicht.",
+    "Sag es ihm nicht."
+   ],
+   "a": 0,
+   "explain": "«No me lo digas» heisst «Sag es mir nicht». «Dímelo» wäre «Sag es mir»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-avisar"
+   ],
+   "q": "Señora Duarte bittet dich um etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora Duarte",
+     "text": "Si sales de viaje, dímelo antes.",
+     "de": "Wenn du verreist, sag es mir vorher."
+    }
+   ],
+   "opts": [
+    "Claro, se lo diré antes de salir.",
+    "No, hoy no llueve.",
+    "Sí, el ascensor está roto."
+   ],
+   "optsDe": [
+    "Klar, ich sage es Ihnen vor der Abreise.",
+    "Nein, heute regnet es nicht.",
+    "Ja, der Aufzug ist kaputt."
+   ],
+   "a": 0,
+   "explain": "Señora Duarte sagt «dímelo antes»: Du antwortest, dass du es tun wirst: «Claro, te lo diré.»"
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "es-b1-imperativo-neg",
+   "words": [
+    "es-prohibido"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Pietro,",
+    "no",
+    "fumas",
+    "en",
+    "el",
+    "edificio."
+   ],
+   "a": 2,
+   "fix": "fumes",
+   "de": "Pietro, rauch nicht im Gebäude.",
+   "explain": "Verneinte Befehle stehen im subjuntivo: «no fumes», nicht «no fumas»."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "es-b1-pronombres",
+   "words": [
+    "es-el-permiso"
+   ],
+   "q": "Welcher Satz ist richtig? («Ich werde es ihr sagen.»)",
+   "opts": [
+    "Le lo diré.",
+    "Se lo diré.",
+    "Lo le diré.",
+    "Me lo diré."
+   ],
+   "optsDe": [
+    "Ich werde es ihr sagen. (falsch: «le lo»)",
+    "Ich werde es ihr sagen.",
+    "Ich werde es ihr sagen. (falsch: Reihenfolge)",
+    "Ich werde es mir sagen."
+   ],
+   "a": 1,
+   "explain": "«le lo» wird zu «se lo»: «Se lo diré.»"
+  }
+ ]
+}

@@ -67,7 +67,8 @@
    "ex": "What's your name?",
    "exde": "Wie heisst du?",
    "emoji": "📛",
-   "photoHint": "blank name tag sticker"
+   "photoHint": "blank name tag sticker",
+   "photo": "en-name"
   },
   {
    "id": "en-my-name-is",
@@ -98,7 +99,8 @@
    "ex": "Zurich is in Switzerland.",
    "exde": "Zürich liegt in der Schweiz.",
    "emoji": "🇨🇭",
-   "photoHint": "Matterhorn mountain Switzerland"
+   "photoHint": "Matterhorn mountain Switzerland",
+   "photo": "en-switzerland"
   },
   {
    "id": "en-swiss",
@@ -131,7 +133,8 @@
    "ex": "Chicago is in the United States.",
    "exde": "Chicago liegt in den USA.",
    "emoji": "🗽",
-   "photoHint": "Statue of Liberty New York"
+   "photoHint": "Statue of Liberty New York",
+   "photo": "en-the-united-states"
   },
   {
    "id": "en-city",
@@ -143,7 +146,8 @@
    "ex": "Zurich is a city in Switzerland.",
    "exde": "Zürich ist eine Stadt in der Schweiz.",
    "emoji": "🏙️",
-   "photoHint": "Chicago skyline from Lake Michigan"
+   "photoHint": "Chicago skyline from Lake Michigan",
+   "photo": "city"
   },
   {
    "id": "en-country",
@@ -155,7 +159,8 @@
    "ex": "Switzerland is a country in Europe.",
    "exde": "Die Schweiz ist ein Land in Europa.",
    "emoji": "🗺️",
-   "photoHint": "world map on a wall"
+   "photoHint": "world map on a wall",
+   "photo": "countries-map"
   },
   {
    "id": "en-language",

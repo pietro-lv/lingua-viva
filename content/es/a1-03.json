@@ -151,7 +151,8 @@
    "ex": "Pietro, ¿cuántos años tienes?",
    "exde": "Pietro, wie alt bist du?",
    "emoji": "🎂",
-   "photoHint": "birthday cake with lit candles"
+   "photoHint": "birthday cake with lit candles",
+   "photo": "birthday-cake"
   },
   {
    "id": "es-tengo-anos",
@@ -174,7 +175,8 @@
    "ex": "¿Tienes el número de teléfono de Ana?",
    "exde": "Hast du die Telefonnummer von Ana?",
    "emoji": "☎️",
-   "photoHint": "telephone keypad buttons"
+   "photoHint": "telephone keypad buttons",
+   "photo": "phone-keypad"
   },
   {
    "id": "es-el-celular",
@@ -187,7 +189,8 @@
    "ex": "¿Tienes celular?",
    "exde": "Hast du ein Handy?",
    "emoji": "📱",
-   "photoHint": "smartphone lying on a wooden table"
+   "photoHint": "smartphone lying on a wooden table",
+   "photo": "smartphone"
   },
   {
    "id": "es-el-correo",
@@ -200,7 +203,8 @@
    "ex": "¿Tienes el correo de Carlos?",
    "exde": "Hast du die E-Mail-Adresse von Carlos?",
    "emoji": "📧",
-   "photoHint": "computer keyboard at sign key"
+   "photoHint": "computer keyboard at sign key",
+   "photo": "at-sign"
   },
   {
    "id": "es-hay",

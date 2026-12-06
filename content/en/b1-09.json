@@ -1,0 +1,590 @@
+{
+ "id": "en-b1-09",
+ "lang": "en",
+ "level": "B1",
+ "nr": 9,
+ "title": "News and media",
+ "de": "Nachrichten, Medien, Technik",
+ "minutes": 14,
+ "can": [
+  "Kann mit dem Passiv im Präsens und in der Vergangenheit sagen, was geschieht oder geschehen ist.",
+  "Kann einfach wiedergeben, was jemand gesagt hat.",
+  "Kann über Nachrichten und soziale Medien sprechen und nach der Quelle einer Information fragen."
+ ],
+ "goal": "Du kannst über Nachrichten und Medien sprechen, das Passiv verwenden und wiedergeben, was andere gesagt haben.",
+ "intro": "Emma und Pietro sprechen im Büro über eine Schlagzeile zum Schnee. Pietro fragt nach der Quelle, und beide erzählen, was Megan und Jake gesagt haben.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, did you see the news this morning? There's a big headline about the snow.",
+   "de": "Pietro, hast du heute Morgen die Nachrichten gesehen? Es gibt eine grosse Schlagzeile über den Schnee."
+  },
+  {
+   "who": "Pietro",
+   "text": "No, I haven't. I only read the newspaper on weekends. It's delivered to Mrs. Miller's door, and she gives it to me.",
+   "de": "Nein. Ich lese die Zeitung nur am Wochenende. Sie wird an Mrs. Millers Tür geliefert, und sie gibt sie mir."
+  },
+  {
+   "who": "Emma",
+   "text": "The article was written by a local journalist. It says that the streets are cleaned all night.",
+   "de": "Der Artikel wurde von einer Lokaljournalistin geschrieben. Darin steht, dass die Strassen die ganze Nacht gereinigt werden."
+  },
+  {
+   "who": "Pietro",
+   "text": "Impressive! Did you read it on their website?",
+   "de": "Beeindruckend! Hast du ihn auf ihrer Webseite gelesen?"
+  },
+  {
+   "who": "Emma",
+   "text": "No, a friend shared it on social media. My phone is full of notifications today!",
+   "de": "Nein, eine Freundin hat ihn in den sozialen Medien geteilt. Mein Handy ist heute voller Benachrichtigungen!"
+  },
+  {
+   "who": "Pietro",
+   "text": "I don't trust everything I read online. What's the source?",
+   "de": "Ich traue nicht allem, was ich online lese. Was ist die Quelle?"
+  },
+  {
+   "who": "Emma",
+   "text": "Good question. The journalist said that she had talked to the city office.",
+   "de": "Gute Frage. Die Journalistin sagte, dass sie mit dem Stadtamt gesprochen hatte."
+  },
+  {
+   "who": "Pietro",
+   "text": "Then it's probably true. Megan told me yesterday that her train was late.",
+   "de": "Dann stimmt es wahrscheinlich. Megan hat mir gestern erzählt, dass ihr Zug Verspätung hatte."
+  },
+  {
+   "who": "Emma",
+   "text": "Yes, she said she was waiting at the station for an hour!",
+   "de": "Ja, sie sagte, sie habe eine Stunde am Bahnhof gewartet!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Jake called me, too. He said that he missed Chicago.",
+   "de": "Jake hat mich auch angerufen. Er sagte, dass er Chicago vermisst."
+  },
+  {
+   "who": "Emma",
+   "text": "Oh, nice! By the way, a photo of Lily was posted yesterday by Mike.",
+   "de": "Oh, schön! Übrigens wurde gestern ein Foto von Lily von Mike gepostet."
+  },
+  {
+   "who": "Pietro",
+   "text": "I saw it. The newspaper should publish that one. She's adorable!",
+   "de": "Ich habe es gesehen. Die Zeitung sollte dieses veröffentlichen. Sie ist entzückend!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-news",
+   "text": "news",
+   "de": "die Nachrichten, die Neuigkeit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹njus› (amerikanisch ‹nus›). Achtung: «news» ist nicht zählbar und hat trotz -s kein Plural: The news is good. Ein Stück Nachricht: a piece of news. Die Tagesschau heisst «the news».",
+   "ex": "Did you hear the news?",
+   "exde": "Hast du die Neuigkeit gehört?",
+   "emoji": "📰"
+  },
+  {
+   "id": "en-newspaper",
+   "text": "newspaper",
+   "de": "die Zeitung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹NJUS-pei-per›. Die gedruckte Zeitung. Kurz: «paper». Eine grosse Stadt wie Chicago hat mehrere Zeitungen, und viele lesen sie heute online.",
+   "ex": "The newspaper is delivered every morning.",
+   "exde": "Die Zeitung wird jeden Morgen geliefert.",
+   "emoji": "🗞️",
+   "photoHint": "stack of newspapers"
+  },
+  {
+   "id": "en-social-media",
+   "text": "social media",
+   "de": "die sozialen Medien",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SOU-schel MII-di-e›. Immer ohne Artikel gebraucht und meist als Einzahl: Social media is popular. Zum Beispiel Plattformen, auf denen man Fotos und Texte teilt.",
+   "ex": "A friend shared the article on social media.",
+   "exde": "Ein Freund hat den Artikel in den sozialen Medien geteilt.",
+   "emoji": "📱"
+  },
+  {
+   "id": "en-headline",
+   "text": "headline",
+   "de": "die Schlagzeile",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹HED-lain›. Der grosse Titel oben auf einer Zeitungsseite: Wer nur die headlines liest, weiss nicht alles. «make headlines» heisst in die Schlagzeilen kommen.",
+   "ex": "There's a big headline about the snow.",
+   "exde": "Es gibt eine grosse Schlagzeile über den Schnee.",
+   "emoji": "📣"
+  },
+  {
+   "id": "en-article",
+   "text": "article",
+   "de": "der Artikel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹AR-ti-kel›. Ein Text in einer Zeitung oder einer Webseite. Auch die Wörtchen «a» und «the» heissen in der Grammatik «articles». Ein Gegenstand, der im Laden verkauft wird, heisst ebenfalls «article» (selten, eher «item»).",
+   "ex": "The article was written by a local journalist.",
+   "exde": "Der Artikel wurde von einer Lokaljournalistin geschrieben.",
+   "emoji": "📄"
+  },
+  {
+   "id": "en-journalist",
+   "text": "journalist",
+   "de": "der Journalist, die Journalistin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹DSCHÖR-ne-list›. Die Person, die für Zeitung, Radio, Fernsehen oder Internet berichtet. Ein «reporter» schreibt oder spricht oft direkt vom Ort des Geschehens.",
+   "ex": "The journalist talked to the city office.",
+   "exde": "Die Journalistin hat mit dem Stadtamt gesprochen.",
+   "emoji": "🎙️"
+  },
+  {
+   "id": "en-website",
+   "text": "website",
+   "de": "die Webseite",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹WEB-sait›. Die Mehrzahl heisst «websites». Für eine einzelne Seite sagt man «web page», für die Adresse «URL» oder «link». Auf einer website findest du Informationen.",
+   "ex": "I read the article on their website.",
+   "exde": "Ich habe den Artikel auf ihrer Webseite gelesen.",
+   "emoji": "🌐"
+  },
+  {
+   "id": "en-post",
+   "text": "post",
+   "de": "posten, veröffentlichen; der Beitrag",
+   "type": "Verb",
+   "note": "Aussprache: ‹poust›. Formen: post, posted, posted. Im Internet: a post (ein Beitrag), to post a photo (ein Foto posten). Das Wort heisst auch «Pfosten» und im britischen Englisch «Post» (mail).",
+   "ex": "Mike posted a photo of Lily.",
+   "exde": "Mike hat ein Foto von Lily gepostet.",
+   "emoji": "📌"
+  },
+  {
+   "id": "en-share",
+   "text": "share",
+   "de": "teilen",
+   "type": "Verb",
+   "note": "Aussprache: ‹schär›. Zwei Bedeutungen: etwas mit jemandem teilen (share a pizza) und etwas im Internet weitergeben (share an article). Substantiv: a share (ein Anteil).",
+   "ex": "A friend shared the article.",
+   "exde": "Ein Freund hat den Artikel geteilt.",
+   "emoji": "🔗"
+  },
+  {
+   "id": "en-source",
+   "text": "source",
+   "de": "die Quelle",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹sors›. Wo eine Information herkommt: What's your source? Bei Nachrichten wichtig: Man fragt, ob die Quelle verlässlich ist (reliable). Auch Quelle eines Flusses.",
+   "ex": "What's the source of the news?",
+   "exde": "Was ist die Quelle der Nachricht?",
+   "emoji": "🔎"
+  },
+  {
+   "id": "en-notification",
+   "text": "notification",
+   "de": "die Benachrichtigung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹nou-ti-fi-KEI-schen›. Eine Meldung auf dem Handy oder Computer. «turn off notifications» heisst die Benachrichtigungen ausschalten. Das Verb heisst «notify».",
+   "ex": "My phone is full of notifications today.",
+   "exde": "Mein Handy ist heute voller Benachrichtigungen.",
+   "emoji": "🔔"
+  },
+  {
+   "id": "en-publish",
+   "text": "publish",
+   "de": "veröffentlichen, herausgeben",
+   "type": "Verb",
+   "note": "Aussprache: ‹PA-blisch›. Etwas der Öffentlichkeit zugänglich machen: publish an article, publish a book. Das Substantiv für den Verlag heisst «publisher».",
+   "ex": "The newspaper published the article yesterday.",
+   "exde": "Die Zeitung hat den Artikel gestern veröffentlicht.",
+   "emoji": "🖨️"
+  }
+ ],
+ "grammar": "<h2>Das Passiv: was mit etwas geschieht</h2>\n<p>Im <b>Passiv</b> steht nicht der Handelnde im Mittelpunkt, sondern das, <b>was geschieht</b>. Du bildest es mit <b>be</b> + <b>past participle</b>. Die Zeitform steckt in «be».</p>\n<table><tr><th>Zeitform</th><th>Aktiv</th><th>Passiv</th><th>Deutsch</th></tr>\n<tr><td>present</td><td>They <b>deliver</b> the newspaper.</td><td>The newspaper <b>is delivered</b>.</td><td>Die Zeitung wird geliefert.</td></tr>\n<tr><td>present (Mehrzahl)</td><td>They clean the streets.</td><td>The streets <b>are cleaned</b>.</td><td>Die Strassen werden gereinigt.</td></tr>\n<tr><td>past</td><td>A journalist <b>wrote</b> the article.</td><td>The article <b>was written</b> by a journalist.</td><td>Der Artikel wurde von einer Journalistin geschrieben.</td></tr>\n<tr><td>Frage</td><td></td><td><b>Was</b> the photo <b>posted</b> by Mike?</td><td>Wurde das Foto von Mike gepostet?</td></tr></table>\n<p>Den Handelnden nennst du mit <b>by</b>: «posted <b>by</b> Mike». Oft lässt du ihn weg, weil er unbekannt oder unwichtig ist: «The streets are cleaned all night.» Im Deutschen heisst es «wird … geschrieben», im Englischen <b>is/was written</b>. Falsch ist «The article was write» oder «The article is wrote»: Nach «be» braucht es das Partizip.</p>\n<h2>Indirekte Rede: sagen, was jemand gesagt hat</h2>\n<p>Wenn du wiedergibst, was jemand gesagt hat, rückst du die Zeit meist <b>einen Schritt zurück</b>. Auch Pronomen und Zeitangaben ändern sich.</p>\n<table><tr><th>Direkt</th><th>Indirekt</th><th>Deutsch</th></tr>\n<tr><td>\"I <b>am</b> tired.\" (present)</td><td>She said that she <b>was</b> tired.</td><td>Sie sagte, sie sei müde.</td></tr>\n<tr><td>\"I <b>miss</b> Chicago.\" (present)</td><td>He said that he <b>missed</b> Chicago.</td><td>Er sagte, er vermisse Chicago.</td></tr>\n<tr><td>\"I <b>talked</b> to the office.\" (past)</td><td>She said that she <b>had talked</b> to the office.</td><td>Sie sagte, sie habe mit dem Amt gesprochen.</td></tr>\n<tr><td>\"I <b>will</b> come.\" (will)</td><td>He said that he <b>would</b> come.</td><td>Er sagte, er werde kommen.</td></tr></table>\n<p><b>said</b> steht ohne Person: «She <b>said</b> that she was tired». Mit einer Person brauchst du <b>told</b>: «She <b>told me</b> that she was tired.» Falsch ist «She said me» und «She told that». Das Wort <b>that</b> darfst du weglassen. Wenn die Aussage immer noch gilt, ist das Präsens auch erlaubt («She said she is tired»), aber die Rückverschiebung ist die sichere Regel.</p>\n<h2>Nachrichten und Medien</h2>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th></tr>\n<tr><td><b>headline</b></td><td>Schlagzeile</td><td>The headline is about snow.</td></tr>\n<tr><td><b>article</b></td><td>Artikel</td><td>I read an article about Chicago.</td></tr>\n<tr><td><b>source</b></td><td>Quelle</td><td>What's your source?</td></tr>\n<tr><td><b>post</b> / <b>share</b></td><td>posten / teilen</td><td>She posted a photo and shared it.</td></tr>\n<tr><td><b>notification</b></td><td>Benachrichtigung</td><td>I got three notifications.</td></tr></table>\n<p><b>news</b> ist nicht zählbar: «The news <b>is</b> good», nicht «are». Für eine einzelne Nachricht sagst du «a piece of news».</p>",
+ "tags": {
+  "en-b1-passive": [
+   "Passiv",
+   "be + Partizip: is/are delivered (Gegenwart), was/were written (Vergangenheit). Handelnder mit by. Nach «be» immer das Partizip."
+  ],
+  "en-b1-reported-speech": [
+   "Indirekte Rede",
+   "Zeit einen Schritt zurück: is → was, miss → missed, talked → had talked, will → would. said ohne Person, told me mit Person."
+  ],
+  "en-b1-media-words": [
+   "Nachrichten und Medien",
+   "news ist nicht zählbar (The news is good). headline, article, source, post, share, notification, publish."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-newspaper"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "newspaper",
+   "opts": [
+    "en-newspaper",
+    "en-laptop",
+    "en-cell-phone",
+    "en-card"
+   ],
+   "a": 0,
+   "explain": "«newspaper» ist die Zeitung, gesprochen ‹NJUS-pei-per›. «laptop» ist der Laptop, «cell phone» das Handy, «card» die Karte."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-newspaper"
+   ],
+   "q": "Die Zeitung wird jeden Morgen geliefert. Welcher Satz ist richtig?",
+   "opts": [
+    "The newspaper is delivered every morning.",
+    "The newspaper delivers every morning.",
+    "The newspaper is deliver every morning."
+   ],
+   "optsDe": [
+    "Die Zeitung wird jeden Morgen geliefert.",
+    "Die Zeitung liefert jeden Morgen.",
+    "Die Zeitung wird jeden Morgen geliefert."
+   ],
+   "a": 0,
+   "explain": "Das Passiv bildest du mit «be» + Partizip: is delivered. «delivers» wäre aktiv (sie liefert selbst), und «is deliver» ist falsch gebildet."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-headline",
+    "en-journalist",
+    "en-source",
+    "en-notification",
+    "en-share",
+    "en-article"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "headline",
+     "die Schlagzeile"
+    ],
+    [
+     "journalist",
+     "der Journalist"
+    ],
+    [
+     "source",
+     "die Quelle"
+    ],
+    [
+     "notification",
+     "die Benachrichtigung"
+    ],
+    [
+     "share",
+     "teilen"
+    ],
+    [
+     "article",
+     "der Artikel"
+    ]
+   ],
+   "explain": "headline = Schlagzeile, journalist = Journalist, source = Quelle, notification = Benachrichtigung, share = teilen, article = Artikel."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-article"
+   ],
+   "q": "Ergänze:",
+   "before": "The article",
+   "after": "written by a local journalist.",
+   "de": "Der Artikel wurde von einer Lokaljournalistin geschrieben.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "is": "Der Artikel wurde schon geschrieben, also Vergangenheit: was written.",
+    "were": "«article» ist Einzahl, also «was», nicht «were».",
+    "has": "«has written» wäre aktiv. Für das Passiv: was written.",
+    "did": "«did» braucht die Grundform. Für das Passiv in der Vergangenheit: was written."
+   },
+   "explain": "Passiv in der Vergangenheit: was/were + Partizip. Zu «article» (Einzahl) gehört «was»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-passive",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "Newspapers",
+   "after": "delivered every morning.",
+   "de": "Zeitungen werden jeden Morgen geliefert.",
+   "answers": [
+    "are"
+   ],
+   "wrongs": {
+    "is": "«Newspapers» ist Mehrzahl, also «are».",
+    "were": "Der Satz sagt «jeden Morgen» (Gegenwart), also «are», nicht «were».",
+    "be": "Vor «delivered» braucht es die richtige Form von «be»: are."
+   },
+   "explain": "Passiv im Präsens: am/is/are + Partizip. Zu einer Mehrzahl gehört «are»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-reported-speech",
+   "words": [
+    "en-journalist"
+   ],
+   "q": "Ergänze:",
+   "before": "Megan said that her train",
+   "after": "late.",
+   "de": "Megan sagte, dass ihr Zug Verspätung hatte.",
+   "answers": [
+    "was"
+   ],
+   "wrongs": {
+    "is": "Nach «said» rückt die Zeit zurück: is → was.",
+    "will be": "«will be» wäre die Zukunft. Megan sprach vom jetzigen Zustand: is → was.",
+    "were": "«train» ist Einzahl, also «was», nicht «were»."
+   },
+   "explain": "In der indirekten Rede rückt das Präsens ins past simple: «My train is late» → She said her train was late."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-journalist"
+   ],
+   "q": "Bilde den Satz: «Der Artikel wurde von einem Journalisten geschrieben.»",
+   "tokens": [
+    "The",
+    "article",
+    "was",
+    "written",
+    "by",
+    "a",
+    "journalist.",
+    "wrote"
+   ],
+   "answers": [
+    "The article was written by a journalist."
+   ],
+   "de": "Der Artikel wurde von einem Journalisten geschrieben.",
+   "explain": "Passiv in der Vergangenheit: was + Partizip (written). Der Handelnde steht mit «by»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-reported-speech",
+   "words": [],
+   "q": "Bilde den Satz: «Sie sagte, dass sie mit dem Stadtamt gesprochen hatte.»",
+   "tokens": [
+    "She",
+    "said",
+    "that",
+    "she",
+    "had",
+    "talked",
+    "to",
+    "the",
+    "city",
+    "office.",
+    "has"
+   ],
+   "answers": [
+    "She said that she had talked to the city office."
+   ],
+   "de": "Sie sagte, dass sie mit dem Stadtamt gesprochen hatte.",
+   "explain": "Das past simple (talked) rückt in der indirekten Rede ins past perfect: had talked."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-newspaper"
+   ],
+   "q": "Übersetze:",
+   "de": "Die Zeitung wird jeden Morgen geliefert.",
+   "answers": [
+    "The newspaper is delivered every morning.",
+    "The paper is delivered every morning.",
+    "The newspaper is delivered each morning."
+   ],
+   "wrongs": {
+    "the newspaper delivered every morning": "Dir fehlt «is»: The newspaper is delivered.",
+    "the newspaper is deliver every morning": "Nach «is» steht das Partizip: delivered.",
+    "the newspaper delivers every morning": "Das wäre aktiv (die Zeitung liefert). Für das Passiv brauchst du «is delivered»."
+   },
+   "explain": "Passiv Präsens: is/are + Partizip. «wird geliefert» = is delivered."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-reported-speech",
+   "words": [
+    "en-post"
+   ],
+   "q": "Übersetze:",
+   "de": "Mike sagte, dass er das Foto gepostet hatte.",
+   "answers": [
+    "Mike said that he had posted the photo.",
+    "Mike said he had posted the photo.",
+    "Mike said that he had posted the picture.",
+    "Mike said he had posted the picture."
+   ],
+   "wrongs": {
+    "mike said that he has posted the photo": "Nach «said» rückt das present perfect (has posted) ins past perfect: had posted.",
+    "mike said me that he had posted the photo": "«said» steht ohne Person. Mit Person brauchst du «told»: Mike told me that …",
+    "mike told that he had posted the photo": "«told» braucht eine Person: Mike told me that … Ohne Person sagst du «said»."
+   },
+   "explain": "«said» (ohne Person) + that + Satz. Die frühere Handlung steht im past perfect: had posted."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-social-media"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Don't believe everything you read on social media.",
+   "answers": [
+    "Glaub nicht alles, was du in den sozialen Medien liest.",
+    "Glaub nicht alles, was du auf Social Media liest.",
+    "Glaub nicht alles, was du in den sozialen Netzwerken liest.",
+    "Glaub nicht alles, was du in den Social Media liest.",
+    "Glaube nicht alles, was du in den sozialen Medien liest.",
+    "Glaube nicht alles, was du auf Social Media liest.",
+    "Glaube nicht alles, was du in den sozialen Netzwerken liest.",
+    "Glaube nicht alles, was du in den Social Media liest.",
+    "Glauben Sie nicht alles, was Sie in den sozialen Medien lesen.",
+    "Glauben Sie nicht alles, was Sie auf Social Media lesen.",
+    "Glauben Sie nicht alles, was Sie in den sozialen Netzwerken lesen.",
+    "Glauben Sie nicht alles, was Sie in den Social Media lesen."
+   ],
+   "toDe": true,
+   "explain": "«social media» sind die sozialen Medien. Für Vorsicht: Don't believe everything you read."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-article",
+    "en-website",
+    "en-publish"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The article was published on the website yesterday.",
+   "opts": [
+    "The article was published on the website yesterday.",
+    "The article is published on the website every day.",
+    "The article will be published on the website tomorrow."
+   ],
+   "optsDe": [
+    "Der Artikel wurde gestern auf der Webseite veröffentlicht.",
+    "Der Artikel wird jeden Tag auf der Webseite veröffentlicht.",
+    "Der Artikel wird morgen auf der Webseite veröffentlicht."
+   ],
+   "a": 0,
+   "explain": "Du hast «was published» und «yesterday» gehört: Passiv in der Vergangenheit. «is published» ist Gegenwart, «will be published» Zukunft."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "She said that she was tired.",
+   "opts": [
+    "She said that she was tired.",
+    "She says that she is tired.",
+    "She said that she had been tired."
+   ],
+   "optsDe": [
+    "Sie sagte, sie sei müde.",
+    "Sie sagt, dass sie müde ist.",
+    "Sie sagte, sie sei müde gewesen."
+   ],
+   "a": 0,
+   "explain": "Du hast «said that she was tired» gehört: indirekte Rede mit der Rückverschiebung. «says … is» wäre Gegenwart, «had been» die Vorvergangenheit."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-reported-speech",
+   "words": [
+    "en-news"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Did you hear the news? What did Jake say on the phone?",
+     "de": "Hast du die Neuigkeit gehört? Was hat Jake am Telefon gesagt?"
+    }
+   ],
+   "opts": [
+    "He said that he missed Chicago.",
+    "He says that he missed Chicago yesterday.",
+    "He told that he misses Chicago."
+   ],
+   "optsDe": [
+    "Er sagte, dass er Chicago vermisst.",
+    "Er sagt, dass er Chicago gestern vermisste.",
+    "Er sagte, dass er Chicago vermisst."
+   ],
+   "a": 0,
+   "explain": "Nach «said» rückt «miss» ins past simple: missed. Mit «told» brauchst du eine Person (told me). Die zweite Antwort mischt «says» mit «yesterday»."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-passive",
+   "words": [
+    "en-post"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "The",
+    "photo",
+    "was",
+    "post",
+    "by",
+    "Mike."
+   ],
+   "a": 3,
+   "fix": "posted",
+   "de": "Das Foto wurde von Mike gepostet.",
+   "explain": "Nach «was» steht das Partizip: was posted."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-reported-speech",
+   "words": [],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "She told me that she was tired.",
+    "She said me that she was tired.",
+    "She told that she was tired."
+   ],
+   "optsDe": [
+    "Sie sagte mir, dass sie müde war.",
+    "Sie sagte mir, dass sie müde war.",
+    "Sie sagte mir, dass sie müde war."
+   ],
+   "a": 0,
+   "explain": "Mit einer Person (me) brauchst du «told». «said» steht ohne Person, und «told» ohne Person ist unvollständig."
+  }
+ ]
+}

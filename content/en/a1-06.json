@@ -76,7 +76,8 @@
    "ex": "I get up at six every day.",
    "exde": "Ich stehe jeden Tag um sechs auf.",
    "emoji": "⏰",
-   "photoHint": "alarm clock on bedside table in the morning"
+   "photoHint": "alarm clock on bedside table in the morning",
+   "photo": "alarm-clock"
   },
   {
    "id": "en-take-a-shower",
@@ -87,7 +88,8 @@
    "ex": "I take a shower in the morning.",
    "exde": "Ich dusche am Morgen.",
    "emoji": "🚿",
-   "photoHint": "shower head with running water"
+   "photoHint": "shower head with running water",
+   "photo": "shower"
   },
   {
    "id": "en-have-breakfast",
@@ -98,7 +100,8 @@
    "ex": "We have breakfast at seven.",
    "exde": "Wir frühstücken um sieben.",
    "emoji": "🥞",
-   "photoHint": "breakfast table with coffee and toast"
+   "photoHint": "breakfast table with coffee and toast",
+   "photo": "breakfast"
   },
   {
    "id": "en-go-to-work",
@@ -109,7 +112,8 @@
    "ex": "I go to work at eight.",
    "exde": "Ich gehe um acht zur Arbeit.",
    "emoji": "🚶",
-   "photoHint": "downtown Chicago street in the morning"
+   "photoHint": "downtown Chicago street in the morning",
+   "photo": "en-go-to-work"
   },
   {
    "id": "en-work",
@@ -130,7 +134,8 @@
    "ex": "I have lunch at twelve thirty.",
    "exde": "Ich esse um halb eins zu Mittag.",
    "emoji": "🥪",
-   "photoHint": "sandwich and salad lunch on a table"
+   "photoHint": "sandwich and salad lunch on a table",
+   "photo": "lunch"
   },
   {
    "id": "en-come-home",
@@ -141,7 +146,8 @@
    "ex": "Jake comes home at three.",
    "exde": "Jake kommt um drei nach Hause.",
    "emoji": "🔑",
-   "photoHint": "key in the lock of a front door"
+   "photoHint": "key in the lock of a front door",
+   "photo": "en-come-home"
   },
   {
    "id": "en-have-dinner",
@@ -152,7 +158,8 @@
    "ex": "We have dinner at seven.",
    "exde": "Wir essen um sieben zu Abend.",
    "emoji": "🍽️",
-   "photoHint": "dinner table set with plates in the evening"
+   "photoHint": "dinner table set with plates in the evening",
+   "photo": "dinner"
   },
   {
    "id": "en-go-to-bed",
@@ -163,7 +170,8 @@
    "ex": "I go to bed at ten thirty.",
    "exde": "Ich gehe um halb elf ins Bett.",
    "emoji": "🛏️",
-   "photoHint": "made bed with pillows in a bedroom"
+   "photoHint": "made bed with pillows in a bedroom",
+   "photo": "bed"
   },
   {
    "id": "en-bus",
@@ -175,7 +183,8 @@
    "ex": "The bus comes at seven thirty.",
    "exde": "Der Bus kommt um halb acht.",
    "emoji": "🚌",
-   "photoHint": "Chicago city bus on a street"
+   "photoHint": "Chicago city bus on a street",
+   "photo": "bus"
   },
   {
    "id": "en-office",
@@ -187,7 +196,8 @@
    "ex": "My office is in Chicago.",
    "exde": "Mein Büro ist in Chicago.",
    "emoji": "🏢",
-   "photoHint": "office desk with computer"
+   "photoHint": "office desk with computer",
+   "photo": "office"
   },
   {
    "id": "en-home",
@@ -198,7 +208,8 @@
    "ex": "Emma is at home today.",
    "exde": "Emma ist heute zu Hause.",
    "emoji": "🏡",
-   "photoHint": "house with front porch"
+   "photoHint": "house with front porch",
+   "photo": "house"
   },
   {
    "id": "en-then",

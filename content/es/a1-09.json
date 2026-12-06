@@ -78,7 +78,8 @@
    "ex": "Busco una tienda de ropa.",
    "exde": "Ich suche ein Kleidergeschäft.",
    "emoji": "🏪",
-   "photoHint": "small clothing store front Mexico City"
+   "photoHint": "small clothing store front Mexico City",
+   "photo": "clothing-shop"
   },
   {
    "id": "es-el-mercado",
@@ -91,7 +92,8 @@
    "ex": "Los sábados voy al mercado.",
    "exde": "Am Samstag gehe ich jeweils auf den Markt.",
    "emoji": "🧺",
-   "photoHint": "traditional market stalls Mexico City"
+   "photoHint": "traditional market stalls Mexico City",
+   "photo": "market"
   },
   {
    "id": "es-la-camisa",
@@ -104,7 +106,8 @@
    "ex": "Busco una camisa azul.",
    "exde": "Ich suche ein blaues Hemd.",
    "emoji": "👔",
-   "photoHint": "blue button-up shirt on hanger"
+   "photoHint": "blue button-up shirt on hanger",
+   "photo": "shirts"
   },
   {
    "id": "es-los-pantalones",
@@ -116,7 +119,8 @@
    "ex": "Estos pantalones son muy caros.",
    "exde": "Diese Hose ist sehr teuer.",
    "emoji": "👖",
-   "photoHint": "folded trousers on shop shelf"
+   "photoHint": "folded trousers on shop shelf",
+   "photo": "trousers"
   },
   {
    "id": "es-los-zapatos",
@@ -128,7 +132,8 @@
    "ex": "Me gustan tus zapatos negros.",
    "exde": "Mir gefallen deine schwarzen Schuhe.",
    "emoji": "👞",
-   "photoHint": "pair of black leather shoes"
+   "photoHint": "pair of black leather shoes",
+   "photo": "shoes"
   },
   {
    "id": "es-rojo",

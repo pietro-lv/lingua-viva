@@ -1,0 +1,616 @@
+{
+ "id": "en-b1-08",
+ "lang": "en",
+ "level": "B1",
+ "nr": 8,
+ "title": "At work",
+ "de": "Arbeitsleben, E-Mails, Besprechungen",
+ "minutes": 14,
+ "can": [
+  "Kann Personen, Dinge und Orte mit Relativsätzen («who», «which», «that», «where») genauer beschreiben.",
+  "Kann Sätze mit «although», «however», «so» und «because» sinnvoll verbinden.",
+  "Kann eine einfache Besprechung vorbereiten und die wichtigsten Wörter für E-Mails und Aufgaben im Beruf verstehen."
+ ],
+ "goal": "Du kannst über deine Arbeit sprechen, Sätze mit Relativsätzen und Verbindungswörtern bauen und eine Besprechung vorbereiten.",
+ "intro": "Megan und Pietro bereiten im Büro in Chicago ein wichtiges Meeting mit einem Kunden vor. Sie verteilen Aufgaben und besprechen die Frist.",
+ "dialog": [
+  {
+   "who": "Megan",
+   "text": "Pietro, do you have a minute? I need to talk about the meeting on Thursday.",
+   "de": "Pietro, hast du einen Moment? Ich muss über das Meeting am Donnerstag sprechen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Sure. Which client are we meeting?",
+   "de": "Klar. Welchen Kunden treffen wir?"
+  },
+  {
+   "who": "Megan",
+   "text": "It's the client who called last week. He wants to see our project plan.",
+   "de": "Es ist der Kunde, der letzte Woche angerufen hat. Er möchte unseren Projektplan sehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "I've almost finished the report that you asked for. Although it's long, I think it's clear.",
+   "de": "Ich bin fast fertig mit dem Bericht, um den du gebeten hast. Obwohl er lang ist, finde ich ihn klar."
+  },
+  {
+   "who": "Megan",
+   "text": "Great. Please attach it to an email and send it to me. The meeting is in the room where we have our team meetings.",
+   "de": "Super. Bitte hänge ihn an eine E-Mail an und schick sie mir. Das Meeting ist in dem Raum, in dem wir unsere Teambesprechungen haben."
+  },
+  {
+   "who": "Pietro",
+   "text": "OK. Do we have an agenda yet?",
+   "de": "In Ordnung. Haben wir schon eine Tagesordnung?"
+  },
+  {
+   "who": "Megan",
+   "text": "Not yet. I'll write one this afternoon. The first task is the schedule, so we have to look at it together.",
+   "de": "Noch nicht. Ich schreibe heute Nachmittag eine. Die erste Aufgabe ist der Zeitplan, also müssen wir ihn gemeinsam ansehen."
+  },
+  {
+   "who": "Pietro",
+   "text": "The deadline is Friday, so we have to work fast. However, I think it's possible.",
+   "de": "Die Frist ist am Freitag, also müssen wir schnell arbeiten. Allerdings glaube ich, dass es möglich ist."
+  },
+  {
+   "who": "Megan",
+   "text": "I hope so. Emma is the colleague who knows the client best. She'll give the presentation.",
+   "de": "Ich hoffe es. Emma ist die Kollegin, die den Kunden am besten kennt. Sie hält die Präsentation."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good. I'll prepare the slides on my laptop.",
+   "de": "Gut. Ich bereite die Folien auf meinem Laptop vor."
+  },
+  {
+   "who": "Megan",
+   "text": "Perfect. Bring your laptop to the meeting, because the room has no computer. And be on time: the client is someone who hates waiting.",
+   "de": "Perfekt. Bring deinen Laptop zum Meeting mit, weil der Raum keinen Computer hat. Und sei pünktlich: Der Kunde ist jemand, der es hasst zu warten."
+  },
+  {
+   "who": "Pietro",
+   "text": "Understood. Thanks, Megan!",
+   "de": "Verstanden. Danke, Megan!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-email",
+   "text": "email",
+   "de": "die E-Mail",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹I-mejl›, Betonung vorne. Man schreibt «email» oder «e-mail», beides ist richtig. «send an email» heisst eine E-Mail senden. Im Büro sagt man meist «email» und nicht «mail».",
+   "ex": "I'll send you an email this afternoon.",
+   "exde": "Ich schicke dir heute Nachmittag eine E-Mail.",
+   "emoji": "📧"
+  },
+  {
+   "id": "en-task",
+   "text": "task",
+   "de": "die Aufgabe",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹täsk›. Eine konkrete Arbeit, die erledigt werden muss. Für Schulaufgaben sagt man «homework», für Übungen «exercise». Eine Liste dazu: to-do list.",
+   "ex": "The first task is the schedule.",
+   "exde": "Die erste Aufgabe ist der Zeitplan.",
+   "emoji": "📝"
+  },
+  {
+   "id": "en-deadline",
+   "text": "deadline",
+   "de": "die Frist, der Termin (Abgabe)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹DED-lain›. Der letzte Tag, an dem etwas fertig sein muss. «meet the deadline» heisst die Frist einhalten, «miss the deadline» heisst die Frist verpassen. Ein Treffen heisst nicht «deadline».",
+   "ex": "The deadline is Friday.",
+   "exde": "Die Frist ist am Freitag.",
+   "emoji": "⏰"
+  },
+  {
+   "id": "en-client",
+   "text": "client",
+   "de": "der Kunde, die Kundin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KLAI-ent›. «client» ist jemand, der von dir eine Dienstleistung oder Beratung kauft (Geschäftskunde). Im Laden sagt man eher «customer» (Kunde beim Einkaufen).",
+   "ex": "The client called last week.",
+   "exde": "Der Kunde hat letzte Woche angerufen.",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "en-presentation",
+   "text": "presentation",
+   "de": "die Präsentation",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pre-sen-TEI-schen›. «give a presentation» heisst eine Präsentation halten. Die Folien heissen «slides». Das Verb heisst «present». Auch die Vorstellung einer Person heisst «introduction».",
+   "ex": "Emma will give the presentation.",
+   "exde": "Emma hält die Präsentation.",
+   "emoji": "📊"
+  },
+  {
+   "id": "en-project",
+   "text": "project",
+   "de": "das Projekt",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PRO-dschekt›, Betonung vorne (das Verb «to project» hat sie hinten). Ein Vorhaben im Beruf oder in der Schule. «finish the project» heisst das Projekt abschliessen.",
+   "ex": "We have to finish the project before the deadline.",
+   "exde": "Wir müssen das Projekt vor der Frist abschliessen.",
+   "emoji": "🏗️"
+  },
+  {
+   "id": "en-report",
+   "text": "report",
+   "de": "der Bericht",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ri-PORT›. Ein schriftlicher Bericht: write a report. Als Verb: berichten. Das Wort gilt für Berichte im Beruf, in den Medien («news report») und in der Schule.",
+   "ex": "I've finished the report you asked for.",
+   "exde": "Ich habe den Bericht fertiggestellt, um den du gebeten hast.",
+   "emoji": "📄"
+  },
+  {
+   "id": "en-agenda",
+   "text": "agenda",
+   "de": "die Tagesordnung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹e-DSCHEN-de›. Die Liste der Themen für ein Meeting: What's on the agenda? Achtung, falscher Freund: «agenda» ist nicht der Terminkalender («calendar», «planner»).",
+   "ex": "Do we have an agenda yet?",
+   "exde": "Haben wir schon eine Tagesordnung?",
+   "emoji": "🗒️"
+  },
+  {
+   "id": "en-attach",
+   "text": "attach",
+   "de": "anhängen, beifügen",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-TÄTSCH›. Eine Datei an eine E-Mail anhängen: attach a file to an email. Das Wort für die Datei, die du anhängst, ist «attachment». In einer E-Mail: «Please find attached …» (Im Anhang finden Sie …).",
+   "ex": "Please attach the report to the email.",
+   "exde": "Bitte hänge den Bericht an die E-Mail an.",
+   "emoji": "📎"
+  },
+  {
+   "id": "en-schedule",
+   "text": "schedule",
+   "de": "der Zeitplan, der Terminplan",
+   "type": "Substantiv",
+   "note": "Aussprache: amerikanisch ‹SKE-dschul›. Ein Plan mit Zeiten: a work schedule (Dienstplan), a train schedule (Fahrplan, amerikanisch). Als Verb: einen Termin ansetzen: schedule a meeting. Britisch spricht man ‹SCHE-djul›.",
+   "ex": "The first task is the schedule.",
+   "exde": "Die erste Aufgabe ist der Zeitplan.",
+   "emoji": "📆"
+  },
+  {
+   "id": "en-although",
+   "text": "although",
+   "de": "obwohl",
+   "type": "Konjunktion",
+   "note": "Aussprache: ‹ol-DHOU›. Leitet einen Nebensatz mit einem Gegensatz ein: Although it's long, it's clear. Danach kommt kein «but». Gleiche Bedeutung haben «even though» (noch stärker) und «though».",
+   "ex": "Although it's late, we're still working.",
+   "exde": "Obwohl es spät ist, arbeiten wir noch.",
+   "emoji": "🔀"
+  },
+  {
+   "id": "en-however",
+   "text": "however",
+   "de": "jedoch, allerdings",
+   "type": "Adverb",
+   "note": "Aussprache: ‹hau-EW-er›. Verbindet zwei Sätze mit einem Gegensatz. Meist steht ein Punkt davor und ein Komma danach: It's long. However, it's clear. Es ist etwas formeller als «but».",
+   "ex": "It's long. However, it's clear.",
+   "exde": "Er ist lang. Allerdings ist er klar.",
+   "emoji": "↔️"
+  },
+  {
+   "id": "en-laptop",
+   "text": "laptop",
+   "de": "der Laptop, das Notebook",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LÄP-top›. «lap» ist der Schoss und «top» oben: ein Computer, den man auf dem Schoss benutzen kann. Mehrzahl: laptops. Für den Bildschirm sagt man «screen».",
+   "ex": "Bring your laptop to the meeting.",
+   "exde": "Bring deinen Laptop zum Meeting mit.",
+   "emoji": "💻",
+   "photoHint": "open laptop on a desk"
+  }
+ ],
+ "grammar": "<h2>Relativsätze: who, which, that, where</h2>\n<p>Mit einem <b>Relativsatz</b> sagst du genauer, wen oder was du meinst. Das Relativpronomen wählst du nach dem Bezugswort:</p>\n<table><tr><th>Pronomen</th><th>für</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>who</b></td><td>Personen</td><td>Emma is the colleague <b>who</b> knows the client.</td><td>Emma ist die Kollegin, die den Kunden kennt.</td></tr>\n<tr><td><b>which</b></td><td>Sachen</td><td>I wrote the report <b>which</b> you asked for.</td><td>Ich habe den Bericht geschrieben, um den du gebeten hast.</td></tr>\n<tr><td><b>that</b></td><td>Personen und Sachen</td><td>It's the client <b>that</b> called. / The report <b>that</b> I wrote is long.</td><td>Es ist der Kunde, der angerufen hat. / Der Bericht, den ich geschrieben habe, ist lang.</td></tr>\n<tr><td><b>where</b></td><td>Orte</td><td>It's the room <b>where</b> we have our meetings.</td><td>Es ist der Raum, in dem wir unsere Besprechungen haben.</td></tr></table>\n<p>Ist das Pronomen das <b>Objekt</b> des Relativsatzes, darfst du es weglassen: «the report <b>(that)</b> you asked for». Ist es das <b>Subjekt</b> («the client <b>who</b> called»), muss es stehen. Im Englischen steht vor dem Relativsatz <b>kein Komma</b>, wenn er die Person oder Sache näher bestimmt. «who» ist für Personen, «that» sagt man bei Personen ebenfalls oft, aber «which» nie für Personen.</p>\n<h2>Satzverbindungen: although, however, so, because</h2>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th></tr>\n<tr><td><b>although</b> / <b>even though</b></td><td>obwohl (Gegensatz, Nebensatz)</td><td><b>Although</b> it's long, it's clear.</td></tr>\n<tr><td><b>however</b></td><td>jedoch, allerdings (neuer Satz)</td><td>It's long. <b>However</b>, it's clear.</td></tr>\n<tr><td><b>but</b></td><td>aber (Verbindung zweier Hauptsätze)</td><td>It's long, <b>but</b> it's clear.</td></tr>\n<tr><td><b>so</b></td><td>also, deshalb (Folge)</td><td>The deadline is Friday, <b>so</b> we have to hurry.</td></tr>\n<tr><td><b>because</b></td><td>weil (Grund)</td><td>Bring your laptop, <b>because</b> the room has no computer.</td></tr></table>\n<p>Nach <b>although</b> steht nie «but»: «Although it's long, <b>but</b> it's clear» ist falsch. <b>however</b> steht allein am Satzanfang mit Komma, oder nach einem Semikolon, aber nicht mitten in einem Satz zwischen zwei Teilen ohne Punkt: «It's long, however it's clear» ist falsch. Vergleiche: <b>because</b> nennt den Grund (weil), <b>so</b> die Folge (also).</p>\n<h2>E-Mails und Besprechungen</h2>\n<table><tr><th>Situation</th><th>Wendung</th><th>Deutsch</th></tr>\n<tr><td>Anfang</td><td><b>Dear Ms. Miller, / Hi Megan,</b></td><td>Sehr geehrte Frau Miller, / Hallo Megan,</td></tr>\n<tr><td>Grund nennen</td><td><b>I'm writing to ask about …</b></td><td>Ich schreibe, um nach … zu fragen.</td></tr>\n<tr><td>Anhang</td><td><b>Please find attached the report.</b></td><td>Im Anhang finden Sie den Bericht.</td></tr>\n<tr><td>Bitte</td><td><b>Could you send me the schedule?</b></td><td>Könnten Sie mir den Zeitplan schicken?</td></tr>\n<tr><td>Schluss</td><td><b>Best regards, / Thanks,</b></td><td>Freundliche Grüsse, / Danke,</td></tr></table>\n<p>In einem Meeting gibt es die <b>agenda</b> (Themenliste). Wer die Besprechung leitet, sagt: «Let's start with the first item.» Wer eine <b>presentation</b> hält, sagt: «Let me show you the slides.»</p>",
+ "tags": {
+  "en-b1-relative-clauses": [
+   "Relativsätze",
+   "who für Personen, which für Sachen, that für beides, where für Orte. Als Objekt darf das Pronomen fehlen (the report you wrote). Kein Komma bei bestimmenden Relativsätzen."
+  ],
+  "en-b1-linking-words": [
+   "although, however, so, because",
+   "although + Nebensatz (kein «but» danach), however am Satzanfang mit Komma, but zwischen zwei Hauptsätzen, so = Folge, because = Grund."
+  ],
+  "en-b1-work-english": [
+   "E-Mail und Besprechung",
+   "attach a file to an email, meet the deadline, give a presentation, agenda = Tagesordnung (kein Terminkalender)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-laptop"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "laptop",
+   "opts": [
+    "en-laptop",
+    "en-cell-phone",
+    "en-coat",
+    "en-cake"
+   ],
+   "a": 0,
+   "explain": "«laptop» ist der Laptop, gesprochen ‹LÄP-top›. «cell phone» ist das Handy, «coat» der Mantel, «cake» der Kuchen."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-relative-clauses",
+   "words": [
+    "en-colleague"
+   ],
+   "q": "Welches Wort passt? «Emma is the colleague ___ knows the client best.»",
+   "opts": [
+    "who",
+    "which",
+    "where"
+   ],
+   "optsDe": [
+    "die",
+    "das",
+    "wo"
+   ],
+   "a": 0,
+   "explain": "Für Personen nimmst du «who» (oder «that»). «which» ist für Sachen, «where» für Orte."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-task",
+    "en-deadline",
+    "en-client",
+    "en-agenda",
+    "en-schedule",
+    "en-attach"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "task",
+     "die Aufgabe"
+    ],
+    [
+     "deadline",
+     "die Frist"
+    ],
+    [
+     "client",
+     "der Kunde"
+    ],
+    [
+     "agenda",
+     "die Tagesordnung"
+    ],
+    [
+     "schedule",
+     "der Zeitplan"
+    ],
+    [
+     "attach",
+     "anhängen"
+    ]
+   ],
+   "explain": "task = Aufgabe, deadline = Frist, client = Kunde, agenda = Tagesordnung (nicht Terminkalender!), schedule = Zeitplan, attach = anhängen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-relative-clauses",
+   "words": [
+    "en-report"
+   ],
+   "q": "Ergänze:",
+   "before": "I've finished the report",
+   "after": "you asked for.",
+   "de": "Ich habe den Bericht fertiggestellt, um den du gebeten hast.",
+   "answers": [
+    "that",
+    "which"
+   ],
+   "wrongs": {
+    "who": "«who» ist für Personen. Ein Bericht ist eine Sache: which oder that.",
+    "where": "«where» ist für Orte. Ein Bericht ist eine Sache: which oder that.",
+    "what": "«what» ist kein Relativpronomen. Nach «report» steht «which» oder «that»."
+   },
+   "explain": "Für Sachen nimmst du «which» oder «that». «who» ist nur für Personen."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-relative-clauses",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "This is the room",
+   "after": "we have our team meetings.",
+   "de": "Das ist der Raum, in dem wir unsere Teambesprechungen haben.",
+   "answers": [
+    "where"
+   ],
+   "wrongs": {
+    "which": "«which» braucht hier ein «in» (in which we meet). Ohne Präposition nimmst du für einen Ort «where».",
+    "who": "«who» ist für Personen. Ein Raum ist ein Ort: where.",
+    "that": "«that» braucht ein «in» am Satzende (the room that we meet in). Für einen Ort ohne Präposition: where."
+   },
+   "explain": "Für Orte nimmst du «where». Es ersetzt «in dem» und braucht keine Präposition."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-linking-words",
+   "words": [
+    "en-although"
+   ],
+   "q": "Ergänze:",
+   "before": "",
+   "after": "it's a long report, I think it's clear.",
+   "de": "Obwohl es ein langer Bericht ist, finde ich ihn klar.",
+   "answers": [
+    "although",
+    "even though",
+    "though"
+   ],
+   "wrongs": {
+    "however": "«however» steht am Anfang eines neuen Satzes mit Punkt davor. Für einen Nebensatz «obwohl» brauchst du «although».",
+    "but": "«but» verbindet zwei Hauptsätze in der Mitte (It's long, but …). Am Satzanfang mit «obwohl»: although.",
+    "because": "«because» heisst «weil». Hier ist «obwohl» gemeint: although.",
+    "so": "«so» heisst «also». Hier ist «obwohl» gemeint: although."
+   },
+   "explain": "«although» (obwohl) leitet einen Nebensatz mit Gegensatz ein. Danach steht kein «but»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-work-english",
+   "words": [
+    "en-project",
+    "en-deadline"
+   ],
+   "q": "Bilde den Satz: «Wir müssen das Projekt vor der Frist abschliessen.»",
+   "tokens": [
+    "We",
+    "have",
+    "to",
+    "finish",
+    "the",
+    "project",
+    "before",
+    "the",
+    "deadline.",
+    "after"
+   ],
+   "answers": [
+    "We have to finish the project before the deadline."
+   ],
+   "de": "Wir müssen das Projekt vor der Frist abschliessen.",
+   "explain": "«before» heisst vor, «after» nach. «have to» + Grundform: have to finish."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-relative-clauses",
+   "words": [
+    "en-client"
+   ],
+   "q": "Bilde den Satz: «Emma ist die Kollegin, die den Kunden am besten kennt.»",
+   "tokens": [
+    "Emma",
+    "is",
+    "the",
+    "colleague",
+    "who",
+    "knows",
+    "the",
+    "client",
+    "best.",
+    "which"
+   ],
+   "answers": [
+    "Emma is the colleague who knows the client best."
+   ],
+   "de": "Emma ist die Kollegin, die den Kunden am besten kennt.",
+   "explain": "Für Personen nimmst du «who». «which» wäre für Sachen."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-relative-clauses",
+   "words": [
+    "en-client"
+   ],
+   "q": "Übersetze:",
+   "de": "Das ist der Kunde, der letzte Woche angerufen hat.",
+   "answers": [
+    "That is the client who called last week.",
+    "That is the client who phoned last week.",
+    "That is the client that called last week.",
+    "That is the client that phoned last week.",
+    "That's the client who called last week.",
+    "That's the client who phoned last week.",
+    "That's the client that called last week.",
+    "That's the client that phoned last week.",
+    "This is the client who called last week.",
+    "This is the client who phoned last week.",
+    "This is the client that called last week.",
+    "This is the client that phoned last week."
+   ],
+   "wrongs": {
+    "that is the client which called last week": "«which» ist für Sachen. Für eine Person: who oder that.",
+    "that is the client where called last week": "«where» ist für Orte. Für eine Person: who oder that.",
+    "that is the client who he called last week": "Das Pronomen «who» ist hier das Subjekt, ein weiteres «he» ist zu viel: the client who called."
+   },
+   "explain": "Für Personen: «who» oder «that». Als Subjekt des Relativsatzes muss das Pronomen stehen."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-linking-words",
+   "words": [
+    "en-although"
+   ],
+   "q": "Übersetze:",
+   "de": "Obwohl der Bericht lang ist, ist er klar.",
+   "answers": [
+    "Although the report is long, it is clear.",
+    "Although the report is long, it's clear.",
+    "Even though the report is long, it is clear.",
+    "Even though the report is long, it's clear.",
+    "Though the report is long, it is clear.",
+    "Though the report is long, it's clear.",
+    "The report is clear although it is long.",
+    "The report is clear even though it is long.",
+    "The report is clear though it is long.",
+    "The report is clear although it's long.",
+    "The report is clear even though it's long.",
+    "The report is clear though it's long."
+   ],
+   "wrongs": {
+    "although the report is long but it is clear": "Nach «although» steht kein «but». Entscheide dich: Although … , it is clear.",
+    "however the report is long it is clear": "«however» ist kein Ersatz für «obwohl». Du brauchst «although» am Satzanfang.",
+    "although the report is long however it is clear": "Nach «although» steht kein «however»."
+   },
+   "explain": "«Although» (obwohl) leitet den Gegensatz ein. Danach folgt direkt der Hauptsatz, ohne «but»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-attach",
+    "en-report",
+    "en-email"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "I'll attach the report to the email.",
+   "answers": [
+    "Ich hänge den Bericht an die E-Mail an.",
+    "Ich hänge den Bericht an die Mail an.",
+    "Ich werde den Bericht an die E-Mail anhängen.",
+    "Ich werde den Bericht an die Mail anhängen.",
+    "Ich füge den Bericht der E-Mail bei.",
+    "Ich füge den Bericht der Mail bei."
+   ],
+   "toDe": true,
+   "explain": "«attach» heisst anhängen oder beifügen, «report» der Bericht, «email» die E-Mail."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-linking-words",
+   "words": [
+    "en-however"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "However, I think it's possible.",
+   "opts": [
+    "However, I think it's possible.",
+    "Although I think it's possible.",
+    "Because I think it's possible."
+   ],
+   "optsDe": [
+    "Allerdings glaube ich, dass es möglich ist.",
+    "Obwohl ich glaube, dass es möglich ist.",
+    "Weil ich glaube, dass es möglich ist."
+   ],
+   "a": 0,
+   "explain": "Du hast «However» gehört, das ein neuer Satz mit Gegensatz einleitet. «Although» und «Because» wären Nebensätze und bräuchten einen Hauptsatz."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-presentation"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Emma will give the presentation on Thursday.",
+   "opts": [
+    "Emma will give the presentation on Thursday.",
+    "Emma will give the presentation on Tuesday.",
+    "Emma will finish the presentation on Thursday."
+   ],
+   "optsDe": [
+    "Emma hält die Präsentation am Donnerstag.",
+    "Emma hält die Präsentation am Dienstag.",
+    "Emma wird die Präsentation am Donnerstag fertigstellen."
+   ],
+   "a": 0,
+   "explain": "Du hast «give the presentation» und «Thursday» gehört. Achte auf die Wochentage und auf «give» (halten) gegenüber «finish» (fertigstellen)."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-work-english",
+   "words": [
+    "en-attach",
+    "en-email"
+   ],
+   "q": "Megan fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "Can you send me the report by email today?",
+     "de": "Kannst du mir den Bericht heute per E-Mail schicken?"
+    }
+   ],
+   "opts": [
+    "Of course. I'll attach it to an email right away.",
+    "Of course. I send it last week to the email.",
+    "Of course. I'll attach it to the meeting."
+   ],
+   "optsDe": [
+    "Natürlich. Ich hänge ihn gleich an eine E-Mail an.",
+    "Natürlich. Ich habe ihn letzte Woche an die E-Mail geschickt.",
+    "Natürlich. Ich hänge ihn an das Meeting an."
+   ],
+   "a": 0,
+   "explain": "Eine Datei hängst du an eine E-Mail an: attach it to an email. «I send … last week» ist falsch gebildet, und an ein Meeting kann man nichts anhängen."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-relative-clauses",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Emma",
+    "is",
+    "the",
+    "colleague",
+    "which",
+    "knows",
+    "the",
+    "client."
+   ],
+   "a": 4,
+   "fix": "who",
+   "de": "Emma ist die Kollegin, die den Kunden kennt.",
+   "explain": "«which» ist für Sachen. Für eine Person nimmst du «who» (oder «that»)."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-linking-words",
+   "words": [],
+   "q": "Welche Satzfolge ist richtig?",
+   "opts": [
+    "The report is long. However, it is clear.",
+    "Although the report is long, but it is clear.",
+    "The report is long, so however it is clear."
+   ],
+   "a": 0,
+   "explain": "«However» steht am Anfang eines neuen Satzes (nach einem Punkt) mit Komma danach. Nach «although» steht kein «but», und «so however» gibt es nicht."
+  }
+ ]
+}

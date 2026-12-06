@@ -76,7 +76,8 @@
    "ex": "Emma likes this restaurant in Chicago.",
    "exde": "Emma mag dieses Restaurant in Chicago.",
    "emoji": "🍽️",
-   "photoHint": "restaurant dining room interior with tables"
+   "photoHint": "restaurant dining room interior with tables",
+   "photo": "restaurant"
   },
   {
    "id": "en-table",
@@ -87,7 +88,8 @@
    "ex": "A table for two, please.",
    "exde": "Einen Tisch für zwei, bitte.",
    "emoji": "🪑",
-   "photoHint": "restaurant table set for two"
+   "photoHint": "restaurant table set for two",
+   "photo": "table"
   },
   {
    "id": "en-menu",
@@ -98,7 +100,8 @@
    "ex": "Could I have the menu, please?",
    "exde": "Könnte ich die Speisekarte haben, bitte?",
    "emoji": "📋",
-   "photoHint": "restaurant menu card on table"
+   "photoHint": "restaurant menu card on table",
+   "photo": "menu"
   },
   {
    "id": "en-server",
@@ -108,7 +111,8 @@
    "note": "Aussprache: ‹SÖR-wer›. In den USA das übliche Wort für Männer und Frauen. Auch «waiter» (Kellner) und «waitress» (Kellnerin).",
    "ex": "Our server is very nice.",
    "exde": "Unsere Bedienung ist sehr nett.",
-   "emoji": "🤵"
+   "emoji": "🤵",
+   "photo": "waiter-tray"
   },
   {
    "id": "en-soup",
@@ -119,7 +123,8 @@
    "ex": "The chicken soup is delicious.",
    "exde": "Die Hühnersuppe ist köstlich.",
    "emoji": "🍲",
-   "photoHint": "bowl of soup on table"
+   "photoHint": "bowl of soup on table",
+   "photo": "soup"
   },
   {
    "id": "en-steak",
@@ -130,7 +135,8 @@
    "ex": "I'd like the steak, please.",
    "exde": "Ich hätte gern das Steak, bitte.",
    "emoji": "🥩",
-   "photoHint": "grilled steak on plate"
+   "photoHint": "grilled steak on plate",
+   "photo": "steak"
   },
   {
    "id": "en-fish",
@@ -141,7 +147,8 @@
    "ex": "In Seattle, the fish is very good.",
    "exde": "In Seattle ist der Fisch sehr gut.",
    "emoji": "🐟",
-   "photoHint": "grilled fish fillet on plate"
+   "photoHint": "grilled fish fillet on plate",
+   "photo": "grilled-fish"
   },
   {
    "id": "en-salad",
@@ -152,7 +159,8 @@
    "ex": "A green salad for me, please.",
    "exde": "Für mich einen grünen Salat, bitte.",
    "emoji": "🥗",
-   "photoHint": "green salad in bowl"
+   "photoHint": "green salad in bowl",
+   "photo": "salad"
   },
   {
    "id": "en-dessert",
@@ -163,7 +171,8 @@
    "ex": "What would you like for dessert?",
    "exde": "Was möchtest du zum Dessert?",
    "emoji": "🍰",
-   "photoHint": "slice of chocolate cake dessert on plate"
+   "photoHint": "slice of chocolate cake dessert on plate",
+   "photo": "flan"
   },
   {
    "id": "en-check",
@@ -174,7 +183,8 @@
    "ex": "Could we have the check, please?",
    "exde": "Könnten wir die Rechnung haben, bitte?",
    "emoji": "🧾",
-   "photoHint": "restaurant check receipt on table"
+   "photoHint": "restaurant check receipt on table",
+   "photo": "bill"
   },
   {
    "id": "en-tip",
@@ -185,7 +195,8 @@
    "ex": "We always give a tip.",
    "exde": "Wir geben immer Trinkgeld.",
    "emoji": "💵",
-   "photoHint": "cash tip on restaurant table"
+   "photoHint": "cash tip on restaurant table",
+   "photo": "tip"
   },
   {
    "id": "en-restroom",
@@ -196,7 +207,8 @@
    "ex": "Where's the restroom, please?",
    "exde": "Wo ist die Toilette, bitte?",
    "emoji": "🚻",
-   "photoHint": "restroom sign"
+   "photoHint": "restroom sign",
+   "photo": "toilet-sign"
   },
   {
    "id": "en-could-i-have",

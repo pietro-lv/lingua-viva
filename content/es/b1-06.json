@@ -588,29 +588,6 @@
    ],
    "a": 0,
    "explain": "«en contra de» heisst «gegen», «a favor de» heisst «für»."
-  },
-  {
-   "id": "t16",
-   "type": "mc",
-   "tag": "es-b1-no-creo-que",
-   "words": [
-    "es-la-desventaja"
-   ],
-   "q": "Welcher Satz ist richtig?",
-   "opts": [
-    "No creo que tienes razón.",
-    "No creo que tengas razón.",
-    "No creo que tener razón.",
-    "No creo que eres razón."
-   ],
-   "optsDe": [
-    "Ich glaube nicht, dass du Recht hast. (Indikativ, falsch)",
-    "Ich glaube nicht, dass du Recht hast.",
-    "Ich glaube nicht, Recht zu haben. (falsch)",
-    "Ich glaube nicht, dass du Recht bist. (falsch)"
-   ],
-   "a": 1,
-   "explain": "Nach «no creo que» steht der subjuntivo von «tener»: «tengas»."
   }
  ]
 }

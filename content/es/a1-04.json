@@ -78,7 +78,8 @@
    "ex": "Mi familia es de Lima.",
    "exde": "Meine Familie ist aus Lima.",
    "emoji": "👨‍👩‍👧‍👦",
-   "photoHint": "family silhouette walking on beach at sunset"
+   "photoHint": "family silhouette walking on beach at sunset",
+   "photo": "family"
   },
   {
    "id": "es-la-madre",
@@ -91,7 +92,8 @@
    "ex": "Mi madre se llama Rosa.",
    "exde": "Meine Mutter heisst Rosa.",
    "emoji": "👩",
-   "photoHint": "mother holding baby hand close-up"
+   "photoHint": "mother holding baby hand close-up",
+   "photo": "mother-baby-hand"
   },
   {
    "id": "es-el-padre",
@@ -104,7 +106,8 @@
    "ex": "Mi padre tiene setenta años.",
    "exde": "Mein Vater ist siebzig Jahre alt.",
    "emoji": "👨",
-   "photoHint": "father and child walking silhouette"
+   "photoHint": "father and child walking silhouette",
+   "photo": "father-son"
   },
   {
    "id": "es-los-padres",
@@ -116,7 +119,8 @@
    "ex": "Mis padres son de Lugano.",
    "exde": "Meine Eltern sind aus Lugano.",
    "emoji": "👫",
-   "photoHint": "elderly couple walking from behind in park"
+   "photoHint": "elderly couple walking from behind in park",
+   "photo": "parents"
   },
   {
    "id": "es-el-hermano",
@@ -177,7 +181,8 @@
    "ex": "Su esposo es de Cali.",
    "exde": "Ihr Mann ist aus Cali.",
    "emoji": "🤵",
-   "photoHint": "groom figurine on wedding cake"
+   "photoHint": "groom figurine on wedding cake",
+   "photo": "groom"
   },
   {
    "id": "es-la-esposa",
@@ -190,7 +195,8 @@
    "ex": "Mi esposa es de Lima.",
    "exde": "Meine Frau ist aus Lima.",
    "emoji": "👰",
-   "photoHint": "bride figurine on wedding cake"
+   "photoHint": "bride figurine on wedding cake",
+   "photo": "bride"
   },
   {
    "id": "es-el-abuelo",
@@ -203,7 +209,8 @@
    "ex": "Mi abuelo tiene ochenta años.",
    "exde": "Mein Grossvater ist achtzig Jahre alt.",
    "emoji": "👴",
-   "photoHint": "old man hands on walking cane"
+   "photoHint": "old man hands on walking cane",
+   "photo": "grandfather"
   },
   {
    "id": "es-la-abuela",
@@ -216,7 +223,8 @@
    "ex": "Mi abuela tiene noventa años.",
    "exde": "Meine Grossmutter ist neunzig Jahre alt.",
    "emoji": "👵",
-   "photoHint": "old woman hands knitting"
+   "photoHint": "old woman hands knitting",
+   "photo": "grandmother"
   },
   {
    "id": "es-simpatico",

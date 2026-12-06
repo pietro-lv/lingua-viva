@@ -1,0 +1,599 @@
+{
+ "id": "en-b1-10",
+ "lang": "en",
+ "level": "B1",
+ "nr": 10,
+ "title": "Travel and the world",
+ "de": "Reisen, Umwelt, Zusammenfassung B1",
+ "minutes": 15,
+ "can": [
+  "Kann über Reisen, Umweltschutz und Tourismus sprechen und die eigene Meinung dazu äussern.",
+  "Kann zero, first und second conditional unterscheiden und richtig verwenden.",
+  "Kann Verben mit -ing oder «to» richtig verbinden und die wichtigsten Strukturen der Stufe B1 wiederholen."
+ ],
+ "goal": "Du kannst über Reisen und Umwelt sprechen, Bedingungssätze sicher bilden und die B1-Grammatik wiederholen.",
+ "intro": "Emma und Pietro sprechen über Reisepläne, Umweltschutz und Tourismus. Dabei kommt zusammen, was Pietro in Chicago schon gelernt und erlebt hat.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, are you planning any more trips while you're here?",
+   "de": "Pietro, planst du noch weitere Reisen, solange du hier bist?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I'd like to visit Seattle and see your brother. I enjoy traveling by train, but it takes two days.",
+   "de": "Ich würde gern Seattle besuchen und deinen Bruder sehen. Ich reise gern mit dem Zug, aber es dauert zwei Tage."
+  },
+  {
+   "who": "Emma",
+   "text": "If you fly, you'll save a lot of time. But flying isn't good for the environment.",
+   "de": "Wenn du fliegst, sparst du viel Zeit. Aber Fliegen ist nicht gut für die Umwelt."
+  },
+  {
+   "who": "Pietro",
+   "text": "That's true. If I had more time, I would always take the train. Do you try to reduce your plastic?",
+   "de": "Das stimmt. Wenn ich mehr Zeit hätte, würde ich immer den Zug nehmen. Versuchst du, dein Plastik zu verringern?"
+  },
+  {
+   "who": "Emma",
+   "text": "Yes! I've decided to stop buying plastic bottles. I use a metal bottle now.",
+   "de": "Ja! Ich habe beschlossen, keine Plastikflaschen mehr zu kaufen. Ich benutze jetzt eine Metallflasche."
+  },
+  {
+   "who": "Pietro",
+   "text": "In Switzerland, we recycle almost everything: glass, paper, plastic. Mrs. Miller was surprised when I sorted my waste.",
+   "de": "In der Schweiz recyceln wir fast alles: Glas, Papier, Plastik. Mrs. Miller war überrascht, als ich meinen Abfall sortiert habe."
+  },
+  {
+   "who": "Emma",
+   "text": "Really? Is it true that people pay for garbage bags in Zurich?",
+   "de": "Wirklich? Stimmt es, dass man in Zürich für Abfallsäcke bezahlt?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes. If you produce a lot of waste, you pay more. It's a smart way to protect the environment.",
+   "de": "Ja. Wenn man viel Abfall produziert, zahlt man mehr. Das ist eine kluge Art, die Umwelt zu schützen."
+  },
+  {
+   "who": "Emma",
+   "text": "Smart! Tourism is big in Chicago, too. Millions of tourists come every year, and pollution is a problem.",
+   "de": "Klug! Der Tourismus ist auch in Chicago gross. Jedes Jahr kommen Millionen von Touristen, und die Verschmutzung ist ein Problem."
+  },
+  {
+   "who": "Pietro",
+   "text": "I'm a tourist, too, but I try to be careful. I walk or take the subway, and I save energy at home.",
+   "de": "Ich bin auch ein Tourist, aber ich versuche, vorsichtig zu sein. Ich gehe zu Fuss oder fahre mit der U-Bahn, und ich spare zu Hause Energie."
+  },
+  {
+   "who": "Emma",
+   "text": "Good! What's your favorite destination so far?",
+   "de": "Gut! Was ist bisher dein Lieblingsreiseziel?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Chicago! I love sightseeing here, and I bought a small souvenir for each friend. When I go home, I'll have many stories to tell.",
+   "de": "Chicago! Ich liebe es, hier die Stadt zu besichtigen, und ich habe für jeden Freund ein kleines Souvenir gekauft. Wenn ich nach Hause gehe, habe ich viele Geschichten zu erzählen."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-environment",
+   "text": "environment",
+   "de": "die Umwelt",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹in-WAI-ren-ment›, das n vor dem m wird oft leise gesprochen. «the environment» heisst die Umwelt (Natur). Das Adjektiv ist «environmental»: environmental protection (Umweltschutz).",
+   "ex": "Flying is bad for the environment.",
+   "exde": "Fliegen ist schlecht für die Umwelt.",
+   "emoji": "🌍"
+  },
+  {
+   "id": "en-tourism",
+   "text": "tourism",
+   "de": "der Tourismus",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TUR-i-sem›. Die Reisebranche und das Reisen insgesamt: Tourism is important for Chicago. Nicht zählbar, kein «a tourism» und keine Mehrzahl.",
+   "ex": "Tourism is big in Chicago.",
+   "exde": "Der Tourismus ist in Chicago gross.",
+   "emoji": "🧳"
+  },
+  {
+   "id": "en-tourist",
+   "text": "tourist",
+   "de": "der Tourist, die Touristin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TUR-ist›. Jemand, der aus Neugier reist. Ein «tourist attraction» ist eine Sehenswürdigkeit. Wer in einer Stadt wohnt, ist «a local».",
+   "ex": "I'm a tourist, too.",
+   "exde": "Ich bin auch ein Tourist.",
+   "emoji": "📷"
+  },
+  {
+   "id": "en-recycle",
+   "text": "recycle",
+   "de": "wiederverwerten, recyceln",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-SAI-kel›, Betonung auf der zweiten Silbe. Wertstoffe wie Glas und Papier werden wiederverwertet. Das Substantiv ist «recycling», der Behälter «recycling bin».",
+   "ex": "In Switzerland, we recycle almost everything.",
+   "exde": "In der Schweiz recyceln wir fast alles.",
+   "emoji": "♻️"
+  },
+  {
+   "id": "en-save",
+   "text": "save",
+   "de": "sparen; retten",
+   "type": "Verb",
+   "note": "Aussprache: ‹seiw›. Zwei Bedeutungen: sparen (save money, save time, save energy) und retten (save the planet). Im Computer heisst «save» speichern. Das Gegenteil von sparen ist «waste» (verschwenden).",
+   "ex": "If you fly, you will save time.",
+   "exde": "Wenn du fliegst, sparst du Zeit.",
+   "emoji": "💾"
+  },
+  {
+   "id": "en-plastic",
+   "text": "plastic",
+   "de": "das Plastik, der Kunststoff",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PLÄS-tik›. Nicht zählbar: a lot of plastic. Plastikflasche: plastic bottle. Im Gespräch auch als Adjektiv: a plastic bag.",
+   "ex": "I use less plastic now.",
+   "exde": "Ich benutze jetzt weniger Plastik.",
+   "emoji": "🧴",
+   "photoHint": "plastic bottles"
+  },
+  {
+   "id": "en-energy",
+   "text": "energy",
+   "de": "die Energie",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹E-ner-dschi›, Betonung vorne. Nicht zählbar: save energy (Energie sparen). Auch die persönliche Energie: I have a lot of energy today. Das Adjektiv ist «energetic».",
+   "ex": "We should save energy.",
+   "exde": "Wir sollten Energie sparen.",
+   "emoji": "⚡"
+  },
+  {
+   "id": "en-reduce",
+   "text": "reduce",
+   "de": "verringern, reduzieren",
+   "type": "Verb",
+   "note": "Aussprache: ‹ri-DJUS›. Etwas weniger machen: reduce waste, reduce plastic. Das Gegenteil ist «increase». Das Substantiv heisst «reduction» (Verringerung).",
+   "ex": "I want to reduce the plastic I use.",
+   "exde": "Ich möchte das Plastik verringern, das ich benutze.",
+   "emoji": "📉"
+  },
+  {
+   "id": "en-pollution",
+   "text": "pollution",
+   "de": "die Verschmutzung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pe-LU-schen›. Nicht zählbar: air pollution (Luftverschmutzung), noise pollution (Lärm). Das Verb heisst «pollute», das Gegenteil «clean».",
+   "ex": "Pollution is a problem in big cities.",
+   "exde": "Die Verschmutzung ist in grossen Städten ein Problem.",
+   "emoji": "🏭"
+  },
+  {
+   "id": "en-destination",
+   "text": "destination",
+   "de": "das Reiseziel, der Zielort",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹des-ti-NEI-schen›. Der Ort, zu dem man reist: a popular destination. Chicago ist ein beliebtes Reiseziel.",
+   "ex": "Chicago is a popular destination.",
+   "exde": "Chicago ist ein beliebtes Reiseziel.",
+   "emoji": "📍"
+  },
+  {
+   "id": "en-souvenir",
+   "text": "souvenir",
+   "de": "das Souvenir, das Andenken",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹su-ve-NIR›, Betonung hinten. Etwas, das man von einer Reise mitbringt: a souvenir from Chicago. Gleiches Wort wie im Französischen, aber amerikanisch ausgesprochen.",
+   "ex": "I bought a small souvenir for each friend.",
+   "exde": "Ich habe für jeden Freund ein kleines Souvenir gekauft.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "en-sightseeing",
+   "text": "sightseeing",
+   "de": "die Besichtigung, das Sightseeing",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SAIT-sii-ing›. «go sightseeing» heisst Sehenswürdigkeiten besichtigen: We went sightseeing in Chicago. Ein Mensch, der das macht, ist ein «sightseer» (selten).",
+   "ex": "We went sightseeing on Sunday.",
+   "exde": "Wir haben am Sonntag die Stadt besichtigt.",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "en-waste",
+   "text": "waste",
+   "de": "der Abfall, die Verschwendung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹weist›. «waste» ist Abfall (household waste) und Verschwendung (a waste of time). Das Verb heisst «waste»: Don't waste energy. Garbage und trash sind amerikanische Wörter für Müll.",
+   "ex": "If you produce a lot of waste, you pay more.",
+   "exde": "Wer viel Abfall produziert, zahlt mehr.",
+   "emoji": "🗑️"
+  }
+ ],
+ "grammar": "<h2>Conditionals im Überblick</h2>\n<p>Du kennst jetzt drei Bedingungssätze. Der Unterschied liegt darin, wie wahrscheinlich die Bedingung ist.</p>\n<table><tr><th>Typ</th><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>zero conditional</b> (immer so)</td><td>if + present, present</td><td>If you produce a lot of waste, you <b>pay</b> more.</td><td>Wenn man viel Abfall produziert, zahlt man mehr (immer).</td></tr>\n<tr><td><b>first conditional</b> (möglich)</td><td>if + present, will</td><td>If you fly, you <b>will save</b> time.</td><td>Wenn du fliegst, sparst du Zeit.</td></tr>\n<tr><td><b>second conditional</b> (unwahrscheinlich)</td><td>if + past, would</td><td>If I had more time, I <b>would</b> take the train.</td><td>Wenn ich mehr Zeit hätte, würde ich den Zug nehmen.</td></tr></table>\n<p>Merke: Nach <b>if</b> steht nie «will» und nie «would». Beim zero conditional kannst du «if» oft durch «when» ersetzen («When you produce a lot of waste, …»), weil es immer gilt.</p>\n<h2>Gerund oder Infinitiv: -ing oder to?</h2>\n<p>Nach manchen Verben steht ein Verb mit <b>-ing</b> (gerund), nach anderen <b>to</b> + Grundform, nach einigen beides. Du musst das zu den Verben lernen.</p>\n<table><tr><th>Muster</th><th>Verben</th><th>Beispiel</th></tr>\n<tr><td>Verb + <b>-ing</b></td><td>enjoy, finish, stop, avoid, suggest, mind, regret</td><td>I enjoy <b>traveling</b>. / She stopped <b>buying</b> bottles.</td></tr>\n<tr><td>Verb + <b>to</b> + Grundform</td><td>decide, want, plan, hope, learn, agree, would like</td><td>I decided <b>to stop</b>. / I'd like <b>to visit</b> Seattle.</td></tr>\n<tr><td>beides (kaum Unterschied)</td><td>like, love, prefer, start</td><td>I love <b>traveling</b> / <b>to travel</b>.</td></tr></table>\n<p>Bei <b>stop</b> ändert sich die Bedeutung: «She stopped <b>buying</b> bottles» (Sie hört damit auf), aber «She stopped <b>to buy</b> a bottle» (Sie hielt an, um eine zu kaufen). Nach Präpositionen steht immer -ing: «interested <b>in learning</b>», «instead <b>of flying</b>».</p>\n<h2>Wiederholung B1 auf einen Blick</h2>\n<table><tr><th>Thema</th><th>Beispiel</th></tr>\n<tr><td>present perfect (Erfahrung)</td><td>Have you <b>ever been</b> to Seattle?</td></tr>\n<tr><td>past perfect</td><td>When I arrived, he <b>had left</b>.</td></tr>\n<tr><td>used to / would</td><td>We <b>used to</b> walk along the lake.</td></tr>\n<tr><td>Zukunft, first conditional</td><td>If it snows, we <b>will</b> stay home.</td></tr>\n<tr><td>Bitten und Ratschläge</td><td><b>Would you mind</b> helping? You <b>should</b> go.</td></tr>\n<tr><td>second conditional, wish</td><td>If I <b>were</b> you, I <b>would</b> …  I <b>wish</b> I <b>had</b> time.</td></tr>\n<tr><td>tag question</td><td>It's good, <b>isn't it</b>?</td></tr>\n<tr><td>must / have to / allowed to</td><td>You <b>mustn't</b> … You <b>don't have to</b> …</td></tr>\n<tr><td>Relativsatz, although</td><td>The client <b>who</b> called … <b>Although</b> it's long, …</td></tr>\n<tr><td>Passiv, indirekte Rede</td><td>It <b>was written</b> by … She <b>said</b> that she <b>was</b> tired.</td></tr></table>",
+ "tags": {
+  "en-b1-conditionals-review": [
+   "Conditionals im Überblick",
+   "zero: if + present, present (immer so). first: if + present, will. second: if + past, would. Nach if nie will/would."
+  ],
+  "en-b1-gerund-infinitive": [
+   "-ing oder to",
+   "enjoy, finish, stop, avoid + -ing; decide, want, plan, hope, would like + to. Nach Präpositionen immer -ing. stop doing = aufhören, stop to do = anhalten, um zu."
+  ],
+  "en-b1-review": [
+   "Wiederholung B1",
+   "Mischung der B1-Themen: Zeiten, Bedingungen, Modalverben, Relativsätze, Passiv, indirekte Rede."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-plastic"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "plastic",
+   "opts": [
+    "en-plastic",
+    "en-towel",
+    "en-gift",
+    "en-coat"
+   ],
+   "a": 0,
+   "explain": "«plastic» ist das Plastik, gesprochen ‹PLÄS-tik›. «towel» ist das Handtuch, «gift» das Geschenk, «coat» der Mantel."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-b1-conditionals-review",
+   "words": [
+    "en-waste"
+   ],
+   "q": "In Zürich gilt immer: Wer mehr wegwirft, zahlt mehr. Welcher Satz passt?",
+   "opts": [
+    "If you produce a lot of waste, you pay more.",
+    "If you will produce a lot of waste, you pay more.",
+    "If you produced a lot of waste, you pay more."
+   ],
+   "optsDe": [
+    "Wenn man viel Abfall produziert, zahlt man mehr.",
+    "Wenn man viel Abfall produzieren wird, zahlt man mehr.",
+    "Wenn man viel Abfall produzierte, zahlt man mehr."
+   ],
+   "a": 0,
+   "explain": "Etwas, das immer gilt, sagst du mit «if» + present und dem present im Hauptsatz (zero conditional). Nach «if» steht kein «will», und «produced … pay» mischt die Zeiten."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-environment",
+    "en-tourism",
+    "en-recycle",
+    "en-reduce",
+    "en-pollution",
+    "en-destination"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "environment",
+     "die Umwelt"
+    ],
+    [
+     "tourism",
+     "der Tourismus"
+    ],
+    [
+     "recycle",
+     "wiederverwerten"
+    ],
+    [
+     "reduce",
+     "verringern"
+    ],
+    [
+     "pollution",
+     "die Verschmutzung"
+    ],
+    [
+     "destination",
+     "das Reiseziel"
+    ]
+   ],
+   "explain": "environment = Umwelt, tourism = Tourismus, recycle = wiederverwerten, reduce = verringern, pollution = Verschmutzung, destination = Reiseziel."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-b1-gerund-infinitive",
+   "words": [],
+   "q": "Ergänze:",
+   "before": "I enjoy",
+   "after": "by train.",
+   "de": "Ich reise gern mit dem Zug.",
+   "answers": [
+    "traveling",
+    "travelling"
+   ],
+   "wrongs": {
+    "to travel": "Nach «enjoy» steht die -ing-Form, nicht «to».",
+    "travel": "Nach «enjoy» steht die -ing-Form: traveling.",
+    "travelled": "Nach «enjoy» steht die -ing-Form, nicht die Vergangenheit: traveling."
+   },
+   "explain": "«enjoy» + -ing: enjoy traveling. Amerikanisch schreibst du «traveling», britisch «travelling»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-b1-gerund-infinitive",
+   "words": [
+    "en-plastic"
+   ],
+   "q": "Ergänze:",
+   "before": "I decided",
+   "after": "a metal bottle instead of plastic.",
+   "de": "Ich habe beschlossen, statt Plastik eine Metallflasche zu benutzen.",
+   "answers": [
+    "to use"
+   ],
+   "wrongs": {
+    "using": "Nach «decide» steht «to» + Grundform: decide to use.",
+    "use": "Nach «decide» fehlt das «to»: decided to use.",
+    "to using": "Nach «to» steht hier die Grundform: to use."
+   },
+   "explain": "«decide» + to + Grundform. Nach «instead of» (statt) hingegen steht -ing: instead of using."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-b1-conditionals-review",
+   "words": [
+    "en-save"
+   ],
+   "q": "Ergänze:",
+   "before": "If you fly, you",
+   "after": "save a lot of time.",
+   "de": "Wenn du fliegst, sparst du viel Zeit.",
+   "answers": [
+    "will"
+   ],
+   "wrongs": {
+    "would": "«would» gehört zum second conditional. Fliegen ist möglich, also first conditional: will.",
+    "are": "«are save» gibt es nicht. Im Hauptsatz steht «will» + Grundform.",
+    "did": "«did save» wäre die Vergangenheit. Hier steht «will» für die mögliche Zukunft."
+   },
+   "explain": "First conditional: if + present (fly), will + Grundform (will save)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-b1-conditionals-review",
+   "words": [],
+   "q": "Bilde den Satz: «Wenn ich mehr Zeit hätte, würde ich den Zug nehmen.»",
+   "tokens": [
+    "If",
+    "I",
+    "had",
+    "more",
+    "time,",
+    "I",
+    "would",
+    "take",
+    "the",
+    "train.",
+    "will"
+   ],
+   "answers": [
+    "If I had more time, I would take the train."
+   ],
+   "de": "Wenn ich mehr Zeit hätte, würde ich den Zug nehmen.",
+   "explain": "Second conditional: if + past (had), would + Grundform."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-b1-gerund-infinitive",
+   "words": [
+    "en-plastic"
+   ],
+   "q": "Bilde den Satz: «Sie hat aufgehört, Plastikflaschen zu kaufen.»",
+   "tokens": [
+    "She",
+    "has",
+    "stopped",
+    "buying",
+    "plastic",
+    "bottles.",
+    "to"
+   ],
+   "answers": [
+    "She has stopped buying plastic bottles."
+   ],
+   "de": "Sie hat aufgehört, Plastikflaschen zu kaufen.",
+   "explain": "«stop» + -ing heisst aufhören. Mit «to» hiesse es «anhalten, um zu …»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-b1-conditionals-review",
+   "words": [
+    "en-save"
+   ],
+   "q": "Übersetze:",
+   "de": "Wenn du fliegst, sparst du viel Zeit.",
+   "answers": [
+    "If you fly, you will save a lot of time.",
+    "If you fly, you'll save a lot of time.",
+    "If you fly, you will save lots of time.",
+    "If you fly, you'll save lots of time.",
+    "If you take a plane, you will save a lot of time.",
+    "If you take a plane, you'll save a lot of time.",
+    "You will save a lot of time if you fly.",
+    "You'll save a lot of time if you fly."
+   ],
+   "wrongs": {
+    "if you will fly you will save a lot of time": "Nach «if» steht kein «will»: If you fly, …",
+    "if you flew you would save a lot of time": "Das wäre der second conditional (unwahrscheinlich). Fliegen ist möglich, also: If you fly, you will save …",
+    "if you fly you would save a lot of time": "Im first conditional steht im Hauptsatz «will», nicht «would»."
+   },
+   "explain": "First conditional: if + present (fly), will + Grundform (will save)."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-b1-gerund-infinitive",
+   "words": [
+    "en-reduce"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe beschlossen, weniger Plastik zu benutzen.",
+   "answers": [
+    "I decided to use less plastic.",
+    "I've decided to use less plastic.",
+    "I have decided to use less plastic."
+   ],
+   "wrongs": {
+    "i decided using less plastic": "Nach «decide» steht «to» + Grundform, nicht -ing.",
+    "i decided to using less plastic": "Nach «to» steht hier die Grundform: to use.",
+    "i decided to use fewer plastic": "«plastic» ist nicht zählbar: less plastic, nicht «fewer»."
+   },
+   "explain": "«decide» + to + Grundform. «plastic» ist nicht zählbar, darum «less», nicht «fewer»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-tourist"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Millions of tourists visit Chicago every year.",
+   "answers": [
+    "Jedes Jahr besuchen Millionen von Touristen Chicago.",
+    "Jedes Jahr besuchen Millionen Touristen Chicago.",
+    "Millionen von Touristen besuchen jedes Jahr Chicago.",
+    "Millionen Touristen besuchen jedes Jahr Chicago.",
+    "Millionen von Touristen besuchen Chicago jedes Jahr.",
+    "Millionen Touristen besuchen Chicago jedes Jahr.",
+    "Jährlich besuchen Millionen von Touristen Chicago.",
+    "Jährlich besuchen Millionen Touristen Chicago."
+   ],
+   "toDe": true,
+   "explain": "«tourist» ist der Tourist, «millions of» heisst Millionen von."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-b1-conditionals-review",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "If I had more time, I would travel more.",
+   "opts": [
+    "If I had more time, I would travel more.",
+    "If I have more time, I will travel more.",
+    "If I had more time, I would travel less."
+   ],
+   "optsDe": [
+    "Wenn ich mehr Zeit hätte, würde ich mehr reisen.",
+    "Wenn ich mehr Zeit habe, werde ich mehr reisen.",
+    "Wenn ich mehr Zeit hätte, würde ich weniger reisen."
+   ],
+   "a": 0,
+   "explain": "Du hast «had» und «would» gehört: second conditional. «have … will» wäre ein first conditional, und «less» ist das Gegenteil von «more»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-sightseeing"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I enjoy sightseeing in big cities.",
+   "opts": [
+    "I enjoy sightseeing in big cities.",
+    "I'd like to go sightseeing in big cities.",
+    "I enjoy shopping in big cities."
+   ],
+   "optsDe": [
+    "Ich besichtige gern grosse Städte.",
+    "Ich würde gern grosse Städte besichtigen.",
+    "Ich gehe gern in grossen Städten einkaufen."
+   ],
+   "a": 0,
+   "explain": "Du hast «enjoy sightseeing» gehört. «I'd like to go» wäre ein Wunsch, und «shopping» ist Einkaufen."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-b1-review",
+   "words": [
+    "en-destination",
+    "en-souvenir",
+    "en-sightseeing"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "What's your favorite destination so far?",
+     "de": "Was ist bisher dein Lieblingsreiseziel?"
+    }
+   ],
+   "opts": [
+    "Chicago! I love sightseeing here, and I bought a souvenir for each friend.",
+    "Chicago! I enjoy to see it, and I have bought a souvenir yesterday.",
+    "Chicago! It is a good tourism."
+   ],
+   "optsDe": [
+    "Chicago! Ich liebe es, hier die Stadt zu besichtigen, und ich habe für jeden Freund ein Souvenir gekauft.",
+    "Chicago! Ich sehe es gern, und ich habe gestern ein Souvenir gekauft.",
+    "Chicago! Es ist ein guter Tourismus."
+   ],
+   "a": 0,
+   "explain": "«love» + -ing ist richtig, und «bought» steht mit einer vergangenen Handlung. «enjoy to see» ist falsch (enjoy + -ing), «have bought … yesterday» mischt die Zeiten, und «a tourism» gibt es nicht."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-b1-gerund-infinitive",
+   "words": [],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "enjoy",
+    "travel",
+    "by",
+    "train."
+   ],
+   "a": 2,
+   "fix": "traveling",
+   "de": "Ich reise gern mit dem Zug.",
+   "explain": "Nach «enjoy» steht die -ing-Form: enjoy traveling."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-b1-review",
+   "words": [
+    "en-energy",
+    "en-save"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "We should save energy.",
+    "We should save an energy.",
+    "We should saving energy."
+   ],
+   "optsDe": [
+    "Wir sollten Energie sparen.",
+    "Wir sollten Energie sparen.",
+    "Wir sollten Energie sparen."
+   ],
+   "a": 0,
+   "explain": "«energy» ist nicht zählbar und hat kein «an». Nach «should» steht die Grundform: should save."
+  }
+ ]
+}

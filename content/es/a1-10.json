@@ -78,7 +78,8 @@
    "ex": "Me gusta mucho este restaurante.",
    "exde": "Dieses Restaurant gefällt mir sehr.",
    "emoji": "🍽️",
-   "photoHint": "small restaurant dining room with tables"
+   "photoHint": "small restaurant dining room with tables",
+   "photo": "restaurant"
   },
   {
    "id": "es-la-mesa",
@@ -91,7 +92,8 @@
    "ex": "Una mesa para dos, por favor.",
    "exde": "Einen Tisch für zwei, bitte.",
    "emoji": "🪑",
-   "photoHint": "restaurant table set for two"
+   "photoHint": "restaurant table set for two",
+   "photo": "table"
   },
   {
    "id": "es-el-menu",
@@ -104,7 +106,8 @@
    "ex": "¿Me trae el menú, por favor?",
    "exde": "Bringen Sie mir bitte die Speisekarte?",
    "emoji": "📖",
-   "photoHint": "restaurant menu card on a table"
+   "photoHint": "restaurant menu card on a table",
+   "photo": "menu"
   },
   {
    "id": "es-el-mesero",
@@ -117,7 +120,8 @@
    "ex": "El mesero es muy simpático.",
    "exde": "Der Kellner ist sehr nett.",
    "emoji": "🤵",
-   "photoHint": "waiter carrying a tray with plates in a restaurant"
+   "photoHint": "waiter carrying a tray with plates in a restaurant",
+   "photo": "waiter-tray"
   },
   {
    "id": "es-la-sopa",
@@ -130,7 +134,8 @@
    "ex": "La sopa de tortilla es muy rica.",
    "exde": "Die Tortillasuppe ist sehr lecker.",
    "emoji": "🍲",
-   "photoHint": "bowl of mexican tortilla soup"
+   "photoHint": "bowl of mexican tortilla soup",
+   "photo": "soup"
   },
   {
    "id": "es-la-carne",
@@ -143,7 +148,8 @@
    "ex": "No como carne.",
    "exde": "Ich esse kein Fleisch.",
    "emoji": "🥩",
-   "photoHint": "grilled beef on a plate"
+   "photoHint": "grilled beef on a plate",
+   "photo": "steak"
   },
   {
    "id": "es-el-pescado",
@@ -156,7 +162,8 @@
    "ex": "Quisiera el pescado con arroz.",
    "exde": "Ich hätte gern den Fisch mit Reis.",
    "emoji": "🐟",
-   "photoHint": "grilled fish on a plate with rice and lemon"
+   "photoHint": "grilled fish on a plate with rice and lemon",
+   "photo": "grilled-fish"
   },
   {
    "id": "es-la-ensalada",
@@ -169,7 +176,8 @@
    "ex": "Para mí, una ensalada, por favor.",
    "exde": "Für mich einen Salat, bitte.",
    "emoji": "🥗",
-   "photoHint": "fresh mixed salad in a bowl"
+   "photoHint": "fresh mixed salad in a bowl",
+   "photo": "salad"
   },
   {
    "id": "es-el-postre",
@@ -182,7 +190,8 @@
    "ex": "¿Qué hay de postre?",
    "exde": "Was gibt es zum Dessert?",
    "emoji": "🍮",
-   "photoHint": "flan caramel dessert on a plate"
+   "photoHint": "flan caramel dessert on a plate",
+   "photo": "flan"
   },
   {
    "id": "es-la-cuenta",
@@ -195,7 +204,8 @@
    "ex": "La cuenta, por favor.",
    "exde": "Die Rechnung, bitte.",
    "emoji": "🧾",
-   "photoHint": "restaurant bill on a small tray"
+   "photoHint": "restaurant bill on a small tray",
+   "photo": "bill"
   },
   {
    "id": "es-la-propina",
@@ -208,7 +218,8 @@
    "ex": "La propina es para el mesero.",
    "exde": "Das Trinkgeld ist für den Kellner.",
    "emoji": "💵",
-   "photoHint": "coins and banknote left as a tip on a restaurant table"
+   "photoHint": "coins and banknote left as a tip on a restaurant table",
+   "photo": "tip"
   },
   {
    "id": "es-el-bano",
@@ -221,7 +232,8 @@
    "ex": "¿Dónde está el baño, por favor?",
    "exde": "Wo ist die Toilette, bitte?",
    "emoji": "🚻",
-   "photoHint": "restroom sign on a door"
+   "photoHint": "restroom sign on a door",
+   "photo": "toilet-sign"
   },
   {
    "id": "es-delicioso",

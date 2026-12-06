@@ -1,0 +1,660 @@
+{
+ "id": "es-a1-04",
+ "lang": "es",
+ "level": "A1",
+ "nr": 4,
+ "title": "La familia",
+ "de": "Familie",
+ "minutes": 15,
+ "can": [
+  "Kann die Mitglieder der eigenen Familie nennen und mit einfachen Sätzen vorstellen.",
+  "Kann einfache Fragen zur Familie stellen und beantworten, zum Beispiel, ob jemand Geschwister oder Kinder hat.",
+  "Kann Name und Alter von Familienmitgliedern angeben.",
+  "Kann Personen mit einfachen Adjektiven wie «nett» oder «jung» beschreiben."
+ ],
+ "goal": "Du kannst deine Familie vorstellen, nach der Familie von anderen fragen und Personen mit einfachen Wörtern wie «nett» und «jung» beschreiben.",
+ "intro": "Pietro ist am Sonntag bei Lucía in Lima zum Mittagessen eingeladen. Lucía stellt ihm ihre Familie vor.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Pietro, ella es mi madre, Rosa.",
+   "de": "Pietro, das ist meine Mutter, Rosa."
+  },
+  {
+   "who": "Pietro",
+   "text": "Mucho gusto. ¿Cómo está usted?",
+   "de": "Freut mich. Wie geht es Ihnen?"
+  },
+  {
+   "who": "Rosa",
+   "text": "Muy bien, gracias. ¿Tienes familia en Suiza?",
+   "de": "Sehr gut, danke. Hast du Familie in der Schweiz?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, mis padres y mi hermana. Mi hermana tiene dos hijos.",
+   "de": "Ja, meine Eltern und meine Schwester. Meine Schwester hat zwei Kinder."
+  },
+  {
+   "who": "Lucía",
+   "text": "Y él es mi hermano Diego. Su esposa se llama Carmen.",
+   "de": "Und das ist mein Bruder Diego. Seine Frau heisst Carmen."
+  },
+  {
+   "who": "Diego",
+   "text": "Hola, Pietro. ¿Tienes hijos?",
+   "de": "Hallo, Pietro. Hast du Kinder?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, no tengo hijos.",
+   "de": "Nein, ich habe keine Kinder."
+  },
+  {
+   "who": "Diego",
+   "text": "Nosotros tenemos una hija, Valeria. Tiene seis años.",
+   "de": "Wir haben eine Tochter, Valeria. Sie ist sechs Jahre alt."
+  },
+  {
+   "who": "Lucía",
+   "text": "Y ella es mi abuela, Elena. Tiene noventa años.",
+   "de": "Und das ist meine Grossmutter, Elena. Sie ist neunzig Jahre alt."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Tu familia es muy simpática, Lucía!",
+   "de": "Deine Familie ist sehr nett, Lucía!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-familia",
+   "text": "la familia",
+   "de": "die Familie",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las familias",
+   "note": "Einzahl, auch wenn viele Personen dazugehören: «Mi familia es de Lima», nicht «son».",
+   "ex": "Mi familia es de Lima.",
+   "exde": "Meine Familie ist aus Lima.",
+   "emoji": "👨‍👩‍👧‍👦",
+   "photoHint": "family silhouette walking on beach at sunset"
+  },
+  {
+   "id": "es-la-madre",
+   "text": "la madre",
+   "de": "die Mutter",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las madres",
+   "note": "Im Alltag sagt man meist «mamá» (Mama), betont auf dem letzten a.",
+   "ex": "Mi madre se llama Rosa.",
+   "exde": "Meine Mutter heisst Rosa.",
+   "emoji": "👩",
+   "photoHint": "mother holding baby hand close-up"
+  },
+  {
+   "id": "es-el-padre",
+   "text": "el padre",
+   "de": "der Vater",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los padres",
+   "note": "Im Alltag oft «papá». Achtung: «los padres» heisst meist «die Eltern».",
+   "ex": "Mi padre tiene setenta años.",
+   "exde": "Mein Vater ist siebzig Jahre alt.",
+   "emoji": "👨",
+   "photoHint": "father and child walking silhouette"
+  },
+  {
+   "id": "es-los-padres",
+   "text": "los padres",
+   "de": "die Eltern",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Mehrzahl von «el padre», meint aber Vater und Mutter zusammen. Achtung: «los parientes» (ähnlich wie englisch «parents») sind die Verwandten, nicht die Eltern.",
+   "ex": "Mis padres son de Lugano.",
+   "exde": "Meine Eltern sind aus Lugano.",
+   "emoji": "👫",
+   "photoHint": "elderly couple walking from behind in park"
+  },
+  {
+   "id": "es-el-hermano",
+   "text": "el hermano",
+   "de": "der Bruder",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los hermanos",
+   "note": "Das h ist stumm. «los hermanos» heisst «die Brüder» oder «die Geschwister».",
+   "ex": "Mi hermano vive en Bogotá.",
+   "exde": "Mein Bruder wohnt in Bogotá.",
+   "emoji": "👬"
+  },
+  {
+   "id": "es-la-hermana",
+   "text": "la hermana",
+   "de": "die Schwester",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las hermanas",
+   "note": "Das h ist stumm: gesprochen «ermana».",
+   "ex": "Mi hermana se llama Giulia.",
+   "exde": "Meine Schwester heisst Giulia.",
+   "emoji": "👭"
+  },
+  {
+   "id": "es-el-hijo",
+   "text": "el hijo",
+   "de": "der Sohn",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los hijos",
+   "note": "Das h ist stumm, das j klingt wie «ch» in «Bach», in Lateinamerika oft weicher, fast wie ein h. «los hijos» heisst auch «die Kinder» (Söhne und Töchter).",
+   "ex": "Su hijo tiene ocho años.",
+   "exde": "Sein Sohn ist acht Jahre alt.",
+   "emoji": "👦"
+  },
+  {
+   "id": "es-la-hija",
+   "text": "la hija",
+   "de": "die Tochter",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las hijas",
+   "note": "Das h ist stumm, das j klingt wie «ch» in «Bach», in Lateinamerika oft weicher, fast wie ein h.",
+   "ex": "Nuestra hija se llama Valeria.",
+   "exde": "Unsere Tochter heisst Valeria.",
+   "emoji": "👧"
+  },
+  {
+   "id": "es-el-esposo",
+   "text": "el esposo",
+   "de": "der Ehemann",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los esposos",
+   "note": "Man hört auch «el marido». «los esposos» kann auch «das Ehepaar» heissen.",
+   "ex": "Su esposo es de Cali.",
+   "exde": "Ihr Mann ist aus Cali.",
+   "emoji": "🤵",
+   "photoHint": "groom figurine on wedding cake"
+  },
+  {
+   "id": "es-la-esposa",
+   "text": "la esposa",
+   "de": "die Ehefrau",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las esposas",
+   "note": "Man hört auch «la mujer» (die Frau). Für «meine Frau» sagt man oft «mi esposa».",
+   "ex": "Mi esposa es de Lima.",
+   "exde": "Meine Frau ist aus Lima.",
+   "emoji": "👰",
+   "photoHint": "bride figurine on wedding cake"
+  },
+  {
+   "id": "es-el-abuelo",
+   "text": "el abuelo",
+   "de": "der Grossvater",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los abuelos",
+   "note": "«los abuelos» heisst «die Grosseltern». Liebevoll sagt man «el abuelito».",
+   "ex": "Mi abuelo tiene ochenta años.",
+   "exde": "Mein Grossvater ist achtzig Jahre alt.",
+   "emoji": "👴",
+   "photoHint": "old man hands on walking cane"
+  },
+  {
+   "id": "es-la-abuela",
+   "text": "la abuela",
+   "de": "die Grossmutter",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las abuelas",
+   "note": "Liebevoll sagt man «la abuelita».",
+   "ex": "Mi abuela tiene noventa años.",
+   "exde": "Meine Grossmutter ist neunzig Jahre alt.",
+   "emoji": "👵",
+   "photoHint": "old woman hands knitting"
+  },
+  {
+   "id": "es-simpatico",
+   "text": "simpático",
+   "de": "nett, sympathisch",
+   "type": "Adjektiv",
+   "note": "Weiblich: simpática. Mehrzahl: simpáticos, simpáticas. Betont auf «pá».",
+   "ex": "Tu hermana es muy simpática.",
+   "exde": "Deine Schwester ist sehr nett.",
+   "emoji": "😊"
+  },
+  {
+   "id": "es-joven",
+   "text": "joven",
+   "de": "jung",
+   "type": "Adjektiv",
+   "note": "Gleich für Mann und Frau. Mehrzahl mit Akzent: jóvenes. Für «älter» sagt man bei Personen «mayor».",
+   "ex": "Tu madre es muy joven.",
+   "exde": "Deine Mutter ist sehr jung.",
+   "emoji": "🌱"
+  }
+ ],
+ "grammar": "<h2>Artikel und Mehrzahl</h2>\n<p>Jedes Nomen ist männlich oder weiblich. Ein «das» gibt es nicht. Lern jedes Wort mit seinem Artikel.</p>\n<table><tr><th></th><th>männlich</th><th>weiblich</th></tr><tr><td>der / die</td><td><b>el</b> hijo<br>der Sohn</td><td><b>la</b> hija<br>die Tochter</td></tr><tr><td>die (Mehrzahl)</td><td><b>los</b> hijos<br>die Söhne, die Kinder</td><td><b>las</b> hijas<br>die Töchter</td></tr><tr><td>ein / eine</td><td><b>un</b> amigo<br>ein Freund</td><td><b>una</b> amiga<br>eine Freundin</td></tr></table>\n<p>Faustregel: Wörter auf <b>-o</b> sind meist männlich, Wörter auf <b>-a</b> meist weiblich. Bei <b>-e</b> zeigt die Endung nichts, dann lernst du den Artikel einfach mit. Bei Personen hilft die Bedeutung: <b>el padre</b> (der Vater), <b>la madre</b> (die Mutter).</p>\n<p>Vor einem Nomen heisst es <b>un</b>, nicht «uno»: <b>Tengo un hermano.</b> (Ich habe einen Bruder.) «uno» sagst du nur beim Zählen.</p>\n<p>Mehrzahl: nach einem Vokal <b>-s</b> (hermana → hermanas), nach einem Konsonanten <b>-es</b> (joven → jóvenes). Bei «jóvenes» kommt ein Akzent dazu, damit die Betonung gleich bleibt.</p>\n<p>Wichtig bei der Familie: Die männliche Mehrzahl steht auch für gemischte Gruppen.</p>\n<table><tr><td><b>los padres</b></td><td>die Eltern (Vater und Mutter)</td></tr><tr><td><b>los hermanos</b></td><td>die Brüder oder die Geschwister</td></tr><tr><td><b>los hijos</b></td><td>die Söhne oder die Kinder</td></tr><tr><td><b>los abuelos</b></td><td>die Grosseltern</td></tr></table>\n<p>Achtung: <b>los parientes</b> (ähnlich wie englisch «parents») sind die Verwandten, nicht die Eltern.</p>\n<h2>mi, tu, su, nuestro</h2>\n<table><tr><th>Einzahl</th><th>Mehrzahl</th><th>Deutsch</th></tr><tr><td><b>mi</b> hermano</td><td><b>mis</b> hermanos</td><td>mein Bruder, meine Geschwister</td></tr><tr><td><b>tu</b> hija</td><td><b>tus</b> hijas</td><td>deine Tochter, deine Töchter</td></tr><tr><td><b>su</b> padre</td><td><b>sus</b> padres</td><td>sein/ihr/Ihr Vater, seine/ihre/Ihre Eltern</td></tr><tr><td><b>nuestro</b> abuelo<br><b>nuestra</b> abuela</td><td><b>nuestros</b> abuelos<br><b>nuestras</b> abuelas</td><td>unser Grossvater, unsere Grossmutter<br>unsere Grosseltern, unsere Grossmütter</td></tr></table>\n<p>Die Form richtet sich nach dem, was folgt, nicht nach dem Besitzer: Pietro sagt <b>mis padres</b> (meine Eltern), mit s, weil «padres» Mehrzahl ist. Bei «nuestro» zählt auch das Geschlecht: <b>nuestra hija</b> (unsere Tochter).</p>\n<p>Vor mi, tu, su steht nie ein Artikel: <b>mi padre</b>, nie «el mi padre».</p>\n<p><b>tu</b> ohne Akzent heisst «dein», <b>tú</b> mit Akzent heisst «du».</p>\n<p><b>su</b> hat mehrere Bedeutungen: <b>su hermana</b> kann «seine Schwester», «ihre Schwester» oder höflich «Ihre Schwester» (usted) heissen. Was gemeint ist, zeigt das Gespräch.</p>\n<h2>ser + Adjektiv: es, son</h2>\n<p>Mit <b>es</b> (er/sie ist) und dem neuen <b>son</b> (sie sind) beschreibst du Personen. «son» gilt auch für «ustedes»: <b>Ustedes son muy simpáticos.</b> (Ihr seid sehr nett. / Sie sind sehr nett.)</p>\n<p>Wo du auf Deutsch beim Vorstellen «das ist» sagst, heisst es <b>él es</b> oder <b>ella es</b>: <b>Ella es mi madre, Rosa.</b> (Das ist meine Mutter, Rosa.) <b>Él es mi hermano Diego.</b> (Das ist mein Bruder Diego.)</p>\n<p>Im Deutschen bleibt das Adjektiv nach «ist» immer gleich: Der Vater ist nett, die Mutter ist nett. Im Spanischen passt es sich an die Person an. Das ist ein häufiger Fehler!</p>\n<table><tr><td>Mi padre es <b>simpático</b>.</td><td>Mein Vater ist nett.</td></tr><tr><td>Mi madre es <b>simpática</b>.</td><td>Meine Mutter ist nett.</td></tr><tr><td>Mis hermanos son <b>simpáticos</b>.</td><td>Meine Geschwister sind nett.</td></tr><tr><td>Mis hermanas son <b>simpáticas</b>.</td><td>Meine Schwestern sind nett.</td></tr></table>\n<p>Bei einer gemischten Gruppe steht die männliche Form: <b>Mi madre y mi padre son simpáticos.</b> (Meine Mutter und mein Vater sind nett.)</p>\n<p>Adjektive auf <b>-e</b> oder einen Konsonanten haben für Mann und Frau dieselbe Form: <b>Diego es joven. Carmen es joven.</b> (Diego ist jung. Carmen ist jung.) Mehrzahl: <b>Son jóvenes.</b> (Sie sind jung.) Ausnahme sind die Nationalitäten aus Lektion 2: <b>español, española</b> (Spanier, Spanierin), <b>alemán, alemana</b> (Deutscher, Deutsche). Wie «simpático» funktioniert auch <b>alto/alta</b> (gross gewachsen): <b>Diego es alto. Lucía es alta.</b> (Diego ist gross. Lucía ist gross.)</p>\n<p>«la familia» ist Einzahl und weiblich: <b>Tu familia es muy simpática.</b> (Deine Familie ist sehr nett.)</p>",
+ "tags": {
+  "artikel": [
+   "Artikel",
+   "el/la, los/las, un/una: Lern jedes Wort mit Artikel. -o meist männlich, -a meist weiblich, bei -e den Artikel mitlernen."
+  ],
+  "plural": [
+   "Mehrzahl",
+   "Nach Vokal -s, nach Konsonant -es (jóvenes). Gemischte Gruppen stehen in der männlichen Form: los padres = die Eltern."
+  ],
+  "possessiv": [
+   "mi, tu, su, nuestro",
+   "Die Form richtet sich nach dem, was folgt: mis padres, nuestra hija. «su» heisst sein, ihr oder Ihr."
+  ],
+  "angleichung": [
+   "Adjektiv angleichen",
+   "Nach es/son passt sich das Adjektiv an: Ana es simpática, mis padres son simpáticos."
+  ],
+  "ser": [
+   "ser: soy, eres, es, son",
+   "soy = ich bin, eres = du bist, es = er/sie ist, Sie sind, son = sie sind, ihr seid, Sie sind (mehrere). Für Eigenschaften wie «nett» oder «jung» steht ser."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-abuela"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la abuela",
+   "opts": [
+    "es-el-abuelo",
+    "es-la-abuela",
+    "es-la-madre",
+    "es-la-hija"
+   ],
+   "a": 1,
+   "explain": "«la abuela» ist die Grossmutter. «el abuelo» ist der Grossvater, «la madre» die Mutter, «la hija» die Tochter."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-los-padres"
+   ],
+   "q": "Was heisst «los padres»?",
+   "opts": [
+    "die Eltern",
+    "die Verwandten",
+    "die Brüder",
+    "die Grosseltern"
+   ],
+   "a": 0,
+   "explain": "«los padres» ist die Mehrzahl von «el padre» und meint Vater und Mutter zusammen: die Eltern. Verwandte heissen «los parientes», Brüder «los hermanos», Grosseltern «los abuelos»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-hermano",
+    "es-la-hermana",
+    "es-el-hijo",
+    "es-la-hija",
+    "es-el-esposo"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el hermano",
+     "der Bruder"
+    ],
+    [
+     "la hermana",
+     "die Schwester"
+    ],
+    [
+     "el hijo",
+     "der Sohn"
+    ],
+    [
+     "la hija",
+     "die Tochter"
+    ],
+    [
+     "el esposo",
+     "der Ehemann"
+    ]
+   ],
+   "explain": "Männlich mit «el» und -o: el hermano, el hijo, el esposo. Weiblich mit «la» und -a: la hermana, la hija."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "artikel",
+   "words": [
+    "es-el-padre"
+   ],
+   "q": "Ergänze den Artikel:",
+   "before": "",
+   "after": "padre de Carlos es de Bogotá.",
+   "de": "Der Vater von Carlos ist aus Bogotá.",
+   "answers": [
+    "el"
+   ],
+   "wrongs": {
+    "la": "«padre» endet auf -e. Da hilft nur die Bedeutung: Vater ist männlich, also «el padre».",
+    "los": "«los» steht vor der Mehrzahl. «padre» ist Einzahl: «el padre».",
+    "un": "«un padre» heisst «ein Vater». Gemeint ist ein bestimmter Vater, der von Carlos: «el padre»."
+   },
+   "explain": "«el padre» ist männlich. Bei Wörtern auf -e zeigt die Endung das Geschlecht nicht: el padre, aber la madre."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "possessiv",
+   "words": [
+    "es-los-padres"
+   ],
+   "q": "Ergänze:",
+   "before": "Soy Pietro y",
+   "after": "padres son de Lugano.",
+   "de": "Ich bin Pietro und meine Eltern sind aus Lugano.",
+   "answers": [
+    "mis"
+   ],
+   "wrongs": {
+    "mi": "«padres» ist Mehrzahl. Darum «mis» mit s: mis padres.",
+    "sus": "«sus» heisst «seine» oder «ihre». Für «meine» brauchst du «mis».",
+    "tus": "«tus» heisst «deine». Für «meine» brauchst du «mis».",
+    "los": "«los padres» heisst «die Eltern». Für «meine Eltern» brauchst du «mis».",
+    "mios": "Vor dem Nomen steht die kurze Form: «mis padres»."
+   },
+   "explain": "«mi» bekommt in der Mehrzahl ein s: mi padre, mis padres. Die Form richtet sich nach «padres», nicht nach Pietro."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "ser",
+   "words": [
+    "es-la-madre",
+    "es-el-padre",
+    "es-simpatico"
+   ],
+   "q": "Ergänze die Form von «ser»:",
+   "before": "Mi madre y mi padre",
+   "after": "muy simpáticos.",
+   "de": "Meine Mutter und mein Vater sind sehr nett.",
+   "answers": [
+    "son"
+   ],
+   "wrongs": {
+    "es": "«es» heisst «er/sie ist». Hier sind es zwei Personen: «son» (sie sind).",
+    "eres": "«eres» heisst «du bist». Für «sie sind» brauchst du «son».",
+    "soy": "«soy» heisst «ich bin». Für «sie sind» brauchst du «son».",
+    "estan": "«están» gehört zu «estar» (Befinden, wie in «¿Cómo está usted?»). Für Eigenschaften wie «nett» brauchst du «ser»: son."
+   },
+   "explain": "Zwei Personen, also «son» (sie sind). Bei einer gemischten Gruppe steht das Adjektiv in der männlichen Mehrzahl: simpáticos."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "plural",
+   "words": [
+    "es-los-padres",
+    "es-joven"
+   ],
+   "q": "Bilde den Satz: «Deine Eltern sind sehr jung.»",
+   "tokens": [
+    "Tus",
+    "padres",
+    "son",
+    "muy",
+    "jóvenes.",
+    "joven"
+   ],
+   "answers": [
+    "Tus padres son muy jóvenes."
+   ],
+   "de": "Deine Eltern sind sehr jung.",
+   "explain": "«padres» ist Mehrzahl. Darum «tus», «son» und «jóvenes». In der Mehrzahl bekommt «joven» die Endung -es und einen Akzent."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "artikel",
+   "words": [
+    "es-la-hermana",
+    "es-el-hijo",
+    "es-la-hija"
+   ],
+   "q": "Bilde den Satz: «Meine Schwester hat einen Sohn und eine Tochter.»",
+   "tokens": [
+    "Mi",
+    "hermana",
+    "tiene",
+    "un",
+    "hijo",
+    "y",
+    "una",
+    "hija.",
+    "uno"
+   ],
+   "answers": [
+    "Mi hermana tiene un hijo y una hija.",
+    "Mi hermana tiene una hija y un hijo."
+   ],
+   "de": "Meine Schwester hat einen Sohn und eine Tochter.",
+   "explain": "«un» steht vor männlichen Wörtern (un hijo), «una» vor weiblichen (una hija). «uno» sagst du nur beim Zählen, nie direkt vor einem Nomen."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "plural",
+   "words": [
+    "es-el-hermano"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe zwei Geschwister.",
+   "answers": [
+    "Tengo dos hermanos.",
+    "Yo tengo dos hermanos.",
+    "Tengo 2 hermanos.",
+    "Yo tengo 2 hermanos."
+   ],
+   "wrongs": {
+    "tengo dos hermanas": "«hermanas» heisst «Schwestern». Für Geschwister (Brüder und Schwestern gemischt) sagst du «hermanos».",
+    "tengo dos parientes": "«parientes» sind Verwandte. Geschwister heissen «hermanos».",
+    "tengo dos hermano": "Nach «dos» braucht es die Mehrzahl: «hermanos».",
+    "tiene dos hermanos": "«tiene» heisst «er/sie hat». Für «ich habe» sagst du «tengo»."
+   },
+   "explain": "«los hermanos» heisst «die Brüder» oder «die Geschwister». Ein eigenes Wort für «Geschwister» gibt es nicht."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "possessiv",
+   "words": [
+    "es-la-hija"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Nuestra hija tiene diez años.",
+   "toDe": true,
+   "answers": [
+    "Unsere Tochter ist zehn Jahre alt.",
+    "Unsere Tochter ist zehn.",
+    "Unsere Tochter ist 10 Jahre alt.",
+    "Unsere Tochter ist 10.",
+    "Unsere Tochter ist zehnjährig."
+   ],
+   "explain": "«nuestra» ist weiblich, weil «hija» weiblich ist: unsere Tochter. Das Alter sagt man mit «tener», wörtlich: «hat zehn Jahre»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "possessiv",
+   "words": [
+    "es-la-esposa"
+   ],
+   "q": "Übersetze (Lucía spricht über Diego):",
+   "de": "Seine Frau heisst Carmen.",
+   "answers": [
+    "Su esposa se llama Carmen.",
+    "Su mujer se llama Carmen.",
+    "La esposa de él se llama Carmen."
+   ],
+   "wrongs": {
+    "su esposo se llama carmen": "«el esposo» ist der Ehemann. Die Ehefrau ist «la esposa».",
+    "sus esposa se llama carmen": "«sus» steht vor der Mehrzahl. Für eine Frau: «su esposa».",
+    "la su esposa se llama carmen": "Vor «su» steht kein Artikel: «su esposa».",
+    "tu esposa se llama carmen": "«tu» heisst «dein». Für «sein» brauchst du «su»."
+   },
+   "explain": "«su» heisst hier «sein». Dasselbe «su» kann auch «ihr» oder «Ihr» heissen. Den Namen sagst du mit «se llama»."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "plural",
+   "words": [
+    "es-el-abuelo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Mis abuelos son de Bogotá.",
+   "opts": [
+    "Mis abuelos son de Bogotá.",
+    "Mi abuelo es de Bogotá.",
+    "Mis abuelas son de Bogotá.",
+    "Mi abuela es de Bogotá."
+   ],
+   "optsDe": [
+    "Meine Grosseltern sind aus Bogotá.",
+    "Mein Grossvater ist aus Bogotá.",
+    "Meine Grossmütter sind aus Bogotá.",
+    "Meine Grossmutter ist aus Bogotá."
+   ],
+   "a": 0,
+   "explain": "Du hast «mis abuelos son» gehört: Mehrzahl mit s und «son». «los abuelos» sind die Grosseltern."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-la-familia",
+    "es-simpatico"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Tu familia es muy simpática.",
+   "opts": [
+    "Tu familia es muy simpática.",
+    "Tu hermana es muy simpática.",
+    "Tu madre es muy simpática."
+   ],
+   "optsDe": [
+    "Deine Familie ist sehr nett.",
+    "Deine Schwester ist sehr nett.",
+    "Deine Mutter ist sehr nett."
+   ],
+   "a": 0,
+   "explain": "Du hast «familia» gehört. «la familia» ist Einzahl und weiblich, darum «es» und «simpática»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-hijo"
+   ],
+   "q": "Carlos fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "Pietro, ¿tienes hijos?",
+     "de": "Pietro, hast du Kinder?"
+    }
+   ],
+   "opts": [
+    "No, no tengo hijos.",
+    "No, no es mi hijo.",
+    "Sí, tengo cuarenta años."
+   ],
+   "optsDe": [
+    "Nein, ich habe keine Kinder.",
+    "Nein, er ist nicht mein Sohn.",
+    "Ja, ich bin vierzig Jahre alt."
+   ],
+   "a": 0,
+   "explain": "Auf «¿Tienes hijos?» antwortest du mit «tengo»: «No, no tengo hijos.» Das erste «no» heisst «nein», das zweite steht vor dem Verb und heisst «nicht» oder «kein»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "angleichung",
+   "words": [
+    "es-la-hermana",
+    "es-simpatico"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Mis",
+    "hermanas",
+    "Sofía",
+    "y",
+    "Paula",
+    "son",
+    "muy",
+    "simpáticos."
+   ],
+   "a": 7,
+   "fix": "simpáticas",
+   "de": "Meine Schwestern Sofía und Paula sind sehr nett.",
+   "explain": "Sofía und Paula sind zwei Frauen: weiblich und Mehrzahl. Darum «simpáticas» mit -as. Im Deutschen bleibt «nett» gleich, im Spanischen nicht."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "possessiv",
+   "words": [
+    "es-la-hermana"
+   ],
+   "q": "Was kann «su hermana» heissen?",
+   "opts": [
+    "seine Schwester",
+    "ihre Schwester",
+    "Ihre Schwester (höflich)",
+    "alle drei"
+   ],
+   "a": 3,
+   "explain": "«su» kann «sein», «ihr» oder höflich «Ihr» (usted) heissen. Was gemeint ist, zeigt das Gespräch."
+  },
+  {
+   "id": "t16",
+   "type": "gap",
+   "tag": "angleichung",
+   "words": [
+    "es-la-madre",
+    "es-simpatico"
+   ],
+   "q": "Ergänze «nett» (simpático) in der richtigen Form:",
+   "before": "Lucía y su madre son muy",
+   "after": ".",
+   "de": "Lucía und ihre Mutter sind sehr nett.",
+   "answers": [
+    "simpáticas"
+   ],
+   "wrongs": {
+    "simpaticos": "«simpáticos» steht für Männer oder gemischte Gruppen. Lucía und ihre Mutter sind zwei Frauen: simpáticas.",
+    "simpatica": "Es sind zwei Personen, also Mehrzahl: simpáticas.",
+    "simpatico": "Zwei Frauen: weiblich und Mehrzahl, also simpáticas mit -as.",
+    "simpatic": "Das Adjektiv braucht eine Endung: zwei Frauen, also simpáticas."
+   },
+   "explain": "Das Adjektiv passt sich an: zwei Frauen, also weiblich und Mehrzahl: simpáticas. Im Deutschen bleibt «nett» gleich."
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "id": "es-a1-03",
+ "lang": "es",
+ "level": "A1",
+ "nr": 3,
+ "title": "Números",
+ "de": "Zahlen und Alter",
+ "minutes": 15,
+ "can": [
+  "Kann Zahlen von 0 bis 100 verstehen und sagen, zum Beispiel bei Altersangaben und Telefonnummern.",
+  "Kann jemanden nach dem Alter fragen und das eigene Alter angeben.",
+  "Kann die eigene Telefonnummer angeben und eine Nummer verstehen, wenn sie langsam und deutlich gesagt wird.",
+  "Kann mit «hay» und «¿cuántos?» fragen und sagen, wie viele Personen oder Dinge es gibt."
+ ],
+ "goal": "Du kannst auf Spanisch bis 100 zählen, dein Alter sagen, deine Handynummer angeben und mit «hay» sagen, was es gibt.",
+ "intro": "Pietro meldet sich in Lima für einen Spanischkurs an. Lucía arbeitet in der Sprachschule und fragt ihn nach seinem Alter und seiner Handynummer.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Buenos días. ¿Cómo se llama usted?",
+   "de": "Guten Morgen. Wie heissen Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenos días. Me llamo Pietro.",
+   "de": "Guten Morgen. Ich heisse Pietro."
+  },
+  {
+   "who": "Lucía",
+   "text": "Mucho gusto, Pietro. ¿Cuántos años tiene usted?",
+   "de": "Freut mich, Pietro. Wie alt sind Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Tengo cuarenta años.",
+   "de": "Ich bin vierzig Jahre alt."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Y tiene celular?",
+   "de": "Und haben Sie ein Handy?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí. Es el nueve, ocho, siete, cuatro, cinco, dos, seis, uno, cero.",
+   "de": "Ja. Die Nummer ist: neun, acht, sieben, vier, fünf, zwei, sechs, eins, null."
+  },
+  {
+   "who": "Lucía",
+   "text": "Nueve, ocho, siete, cuatro, cinco, dos, seis, uno, cero. Gracias.",
+   "de": "Neun, acht, sieben, vier, fünf, zwei, sechs, eins, null. Danke."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Cuántos estudiantes hay en la clase?",
+   "de": "Wie viele Teilnehmende hat es im Kurs?"
+  },
+  {
+   "who": "Lucía",
+   "text": "Hay ocho. ¡Usted es el número ocho!",
+   "de": "Es sind acht. Sie sind die Nummer acht!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-cero",
+   "text": "cero",
+   "de": "null",
+   "type": "Zahl",
+   "note": "Bei Telefonnummern sagt man die Null immer: «cero».",
+   "ex": "Es el cero, siete, nueve …",
+   "exde": "Die Nummer ist null, sieben, neun …",
+   "emoji": "0️⃣"
+  },
+  {
+   "id": "es-uno",
+   "text": "uno",
+   "de": "eins",
+   "type": "Zahl",
+   "note": "Vor einem männlichen Wort wird «uno» zu «un»: un año, veintiún años, treinta y un años.",
+   "ex": "Tengo veintiún años.",
+   "exde": "Ich bin einundzwanzig Jahre alt.",
+   "emoji": "1️⃣"
+  },
+  {
+   "id": "es-diez",
+   "text": "diez",
+   "de": "zehn",
+   "type": "Zahl",
+   "note": "Das z spricht man in Lateinamerika wie ein scharfes s: «dies».",
+   "ex": "Diez, nueve, ocho, siete …",
+   "exde": "Zehn, neun, acht, sieben …",
+   "emoji": "🔟"
+  },
+  {
+   "id": "es-quince",
+   "text": "quince",
+   "de": "fünfzehn",
+   "type": "Zahl",
+   "note": "qu spricht man wie k: «kinse». Nicht verwechseln mit «cinco» (fünf) und «cincuenta» (fünfzig).",
+   "ex": "Hay quince personas aquí.",
+   "exde": "Hier sind fünfzehn Leute.",
+   "emoji": "🔢"
+  },
+  {
+   "id": "es-veinte",
+   "text": "veinte",
+   "de": "zwanzig",
+   "type": "Zahl",
+   "note": "21 bis 29 schreibt man in einem Wort: veintiuno, veintidós, veintitrés …",
+   "ex": "Veinte más uno es veintiuno.",
+   "exde": "Zwanzig plus eins ist einundzwanzig.",
+   "emoji": "🔢"
+  },
+  {
+   "id": "es-treinta",
+   "text": "treinta",
+   "de": "dreissig",
+   "type": "Zahl",
+   "note": "Ab 31 mit «y» und in getrennten Wörtern: treinta y uno, treinta y dos …",
+   "ex": "Lucía tiene treinta y dos años.",
+   "exde": "Lucía ist zweiunddreissig Jahre alt.",
+   "emoji": "🧮"
+  },
+  {
+   "id": "es-cien",
+   "text": "cien",
+   "de": "hundert",
+   "type": "Zahl",
+   "note": "Genau 100 heisst «cien». Ab 101 sagt man «ciento»: ciento uno.",
+   "ex": "En la escuela hay cien estudiantes.",
+   "exde": "In der Schule sind hundert Kursteilnehmende.",
+   "emoji": "💯"
+  },
+  {
+   "id": "es-tener",
+   "text": "tener",
+   "de": "haben",
+   "type": "Verb",
+   "note": "Unregelmässig: tengo, tienes, tiene, tenemos, tienen. Auch für das Alter: Tengo cuarenta años.",
+   "ex": "¿Ustedes tienen celular?",
+   "exde": "Habt ihr ein Handy?",
+   "emoji": "🤲"
+  },
+  {
+   "id": "es-cuantos-anos-tienes",
+   "text": "¿Cuántos años tienes?",
+   "de": "Wie alt bist du?",
+   "type": "Frage",
+   "note": "Wörtlich: Wie viele Jahre hast du? Höflich: ¿Cuántos años tiene usted? Achte auf das ñ in «años».",
+   "ex": "Pietro, ¿cuántos años tienes?",
+   "exde": "Pietro, wie alt bist du?",
+   "emoji": "🎂",
+   "photoHint": "birthday cake with lit candles"
+  },
+  {
+   "id": "es-tengo-anos",
+   "text": "tengo … años",
+   "de": "ich bin … Jahre alt",
+   "type": "Wendung",
+   "note": "Das Alter sagt man mit «tener» (haben), nie mit «soy». Ohne «años» geht auch: Tengo cuarenta.",
+   "ex": "Tengo cuarenta años. ¿Y tú?",
+   "exde": "Ich bin vierzig Jahre alt. Und du?",
+   "emoji": "🎈"
+  },
+  {
+   "id": "es-el-numero-de-telefono",
+   "text": "el número de teléfono",
+   "de": "die Telefonnummer",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los números de teléfono",
+   "note": "Zwei Akzente: número, teléfono. Umgekehrte Reihenfolge als im Deutschen: «Nummer von Telefon». Kurz oft nur «el número».",
+   "ex": "¿Tienes el número de teléfono de Ana?",
+   "exde": "Hast du die Telefonnummer von Ana?",
+   "emoji": "☎️",
+   "photoHint": "telephone keypad buttons"
+  },
+  {
+   "id": "es-el-celular",
+   "text": "el celular",
+   "de": "das Handy",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los celulares",
+   "note": "So sagt man in Lateinamerika. In Spanien heisst das Handy «el móvil». Betonung auf -lar.",
+   "ex": "¿Tienes celular?",
+   "exde": "Hast du ein Handy?",
+   "emoji": "📱",
+   "photoHint": "smartphone lying on a wooden table"
+  },
+  {
+   "id": "es-el-correo",
+   "text": "el correo",
+   "de": "die E-Mail, die E-Mail-Adresse",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los correos",
+   "note": "Kurz für «el correo electrónico». Das Zeichen @ heisst «arroba», der Punkt «punto».",
+   "ex": "¿Tienes el correo de Carlos?",
+   "exde": "Hast du die E-Mail-Adresse von Carlos?",
+   "emoji": "📧",
+   "photoHint": "computer keyboard at sign key"
+  },
+  {
+   "id": "es-hay",
+   "text": "hay",
+   "de": "es gibt, es hat",
+   "type": "Verb",
+   "note": "Eine Form für eins und viele: Hay wifi. Hay ocho estudiantes. Das h ist stumm: «ai».",
+   "ex": "¿Hay wifi aquí?",
+   "exde": "Gibt es hier WLAN?",
+   "emoji": "👥"
+  }
+ ],
+ "grammar": "<h2>Zahlen von 0 bis 100</h2>\n<p>Die Zahlen bis 15 lernst du einzeln:</p>\n<table><tr><td>0</td><td><b>cero</b></td><td>1</td><td><b>uno</b></td><td>2</td><td><b>dos</b></td><td>3</td><td><b>tres</b></td></tr><tr><td>4</td><td><b>cuatro</b></td><td>5</td><td><b>cinco</b></td><td>6</td><td><b>seis</b></td><td>7</td><td><b>siete</b></td></tr><tr><td>8</td><td><b>ocho</b></td><td>9</td><td><b>nueve</b></td><td>10</td><td><b>diez</b></td><td>11</td><td><b>once</b></td></tr><tr><td>12</td><td><b>doce</b></td><td>13</td><td><b>trece</b></td><td>14</td><td><b>catorce</b></td><td>15</td><td><b>quince</b></td></tr></table>\n<p>Von 16 bis 29 schreibt man <b>ein Wort</b>. Achte auf die Akzente bei 16, 22, 23 und 26:</p>\n<table><tr><td>16</td><td><b>dieciséis</b></td><td>17</td><td><b>diecisiete</b></td><td>18</td><td><b>dieciocho</b></td><td>19</td><td><b>diecinueve</b></td></tr><tr><td>20</td><td><b>veinte</b></td><td>21</td><td><b>veintiuno</b></td><td>22</td><td><b>veintidós</b></td><td>23</td><td><b>veintitrés</b></td></tr><tr><td>24</td><td><b>veinticuatro</b></td><td>25</td><td><b>veinticinco</b></td><td>26</td><td><b>veintiséis</b></td><td>27</td><td><b>veintisiete</b></td></tr><tr><td>28</td><td><b>veintiocho</b></td><td>29</td><td><b>veintinueve</b></td><td></td><td><b></b></td><td></td><td><b></b></td></tr></table>\n<p>Die Zehner. Ab 31 kommt <b>y</b> (und) dazwischen, in getrennten Wörtern: <b>treinta y uno</b> (31), <b>cuarenta y cinco</b> (45), <b>noventa y nueve</b> (99).</p>\n<table><tr><td>30</td><td><b>treinta</b></td><td>40</td><td><b>cuarenta</b></td><td>50</td><td><b>cincuenta</b></td><td>60</td><td><b>sesenta</b></td></tr><tr><td>70</td><td><b>setenta</b></td><td>80</td><td><b>ochenta</b></td><td>90</td><td><b>noventa</b></td><td>100</td><td><b>cien</b></td></tr></table>\n<p><b>Achtung, typische Fehler:</b></p><ul><li>Die Reihenfolge ist umgekehrt: Deutsch «einund<b>zwanzig</b>», Spanisch <b>veinti</b>uno («zwanzig und eins»). Bei Telefonnummern genau hinhören!</li><li>Leicht zu verwechseln: <b>cinco</b> (5), <b>quince</b> (15), <b>cincuenta</b> (50) · <b>seis</b> (6), <b>sesenta</b> (60) · <b>siete</b> (7), <b>setenta</b> (70) · <b>cuatro</b> (4), <b>cuarenta</b> (40, nicht «cuatrenta»).</li><li>Nicht «veinte y uno», sondern <b>veintiuno</b> in einem Wort.</li><li>Vor einem männlichen Wort wird <b>uno</b> zu <b>un</b>: <b>veintiún años</b> (21 Jahre), <b>treinta y un años</b> (31 Jahre). Ohne Wort danach bleibt es <b>uno</b>: <b>Tengo treinta y uno.</b> (Ich bin einunddreissig.)</li><li>Genau 100 heisst <b>cien</b>.</li></ul>\n<p><b>Telefonnummern:</b> In Mexiko sagt man die Nummer meist in Zweiergruppen: 55 12 34 56 78 = <b>cincuenta y cinco, doce, treinta y cuatro, cincuenta y seis, setenta y ocho</b>. In Peru und anderen Ländern hört man oft jede Ziffer einzeln: <b>nueve, ocho, siete …</b> Man beginnt gern mit <b>Es el …</b> (Die Nummer ist …).</p>\n<h2>tener: haben</h2>\n<p><b>tener</b> ist unregelmässig. Lerne alle Formen auswendig. Das Pronomen (yo, tú …) kannst du weglassen.</p>\n<table><tr><td><b>(yo) tengo</b></td><td>ich habe</td></tr><tr><td><b>(tú) tienes</b></td><td>du hast</td></tr><tr><td><b>(él, ella, usted) tiene</b></td><td>er/sie hat, Sie haben</td></tr><tr><td><b>(nosotros, nosotras) tenemos</b></td><td>wir haben</td></tr><tr><td><b>(ellos, ellas, ustedes) tienen</b></td><td>sie haben, ihr habt, Sie haben (mehrere)</td></tr></table>\n<p>In Lateinamerika sagt man für «ihr» immer <b>ustedes</b>, mit derselben Form wie «ellos»: <b>¿Ustedes tienen celular?</b> (Habt ihr ein Handy?)</p>\n<p><b>Das Alter sagt man mit tener</b>, nicht mit «ser». Wörtlich: «Ich habe vierzig Jahre».</p>\n<table><tr><td><b>¿Cuántos años tienes?</b></td><td>Wie alt bist du?</td></tr><tr><td><b>¿Cuántos años tiene usted?</b></td><td>Wie alt sind Sie?</td></tr><tr><td><b>Tengo cuarenta años.</b></td><td>Ich bin vierzig Jahre alt.</td></tr><tr><td><b>Lucía tiene treinta y dos años.</b></td><td>Lucía ist zweiunddreissig Jahre alt.</td></tr></table>\n<p>Falsch ist «Soy cuarenta años». Achte auch auf das <b>ñ</b>: «años» (Jahre). Ohne Tilde ergibt «anos» ein ganz anderes Wort.</p>\n<p>Bei Fragen wie <b>¿Tienes celular?</b> (Hast du ein Handy?) lässt man das «ein» meistens weg.</p>\n<h2>hay und ¿cuántos?</h2>\n<p><b>hay</b> heisst «es gibt» oder, wie man in der Schweiz sagt, «es hat». Es gibt nur diese eine Form, für eins und für viele, und ohne «es» davor.</p>\n<table><tr><td><b>¿Hay wifi aquí?</b></td><td>Gibt es hier WLAN?</td></tr><tr><td><b>Sí, hay.</b></td><td>Ja, gibt es.</td></tr><tr><td><b>En la clase hay ocho estudiantes.</b></td><td>Im Kurs sind acht Teilnehmende.</td></tr></table>\n<p>Mit <b>¿cuántos?</b> oder <b>¿cuántas?</b> fragst du «wie viele?». Die Endung passt sich dem Nomen an:</p>\n<table><tr><td><b>¿Cuántos años tienes?</b></td><td>Wie alt bist du? (el año, männlich)</td></tr><tr><td><b>¿Cuántos estudiantes hay?</b></td><td>Wie viele Teilnehmende hat es?</td></tr><tr><td><b>¿Cuántas personas hay?</b></td><td>Wie viele Personen hat es? (la persona, weiblich)</td></tr></table>\n<p>Fragewörter haben immer einen Akzent: <b>¿cuántos?</b>, <b>¿cómo?</b>, <b>¿dónde?</b></p>",
+ "tags": {
+  "zahlen": [
+   "Zahlen",
+   "16 bis 29 in einem Wort (dieciséis, veintidós), ab 31 mit «y» (treinta y uno). Die Zehnerzahl steht zuerst."
+  ],
+  "tener": [
+   "Alter mit tener",
+   "Das Alter sagt man mit «tener»: Tengo cuarenta años. Nicht: soy cuarenta años."
+  ],
+  "hay": [
+   "hay",
+   "«hay» heisst «es gibt» oder «es hat», für Einzahl und Mehrzahl, ohne «es» davor."
+  ],
+  "cuantos": [
+   "¿cuántos? oder ¿cuántas?",
+   "Passt sich dem Nomen an: ¿cuántos años?, ¿cuántas personas? Mit Akzent auf dem a."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-celular"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el celular",
+   "opts": [
+    "es-el-correo",
+    "es-el-celular",
+    "es-el-numero-de-telefono",
+    "es-cuantos-anos-tienes"
+   ],
+   "a": 1,
+   "explain": "«el celular» ist das Handy. In Spanien sagt man «el móvil», in Lateinamerika «el celular»."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "zahlen",
+   "words": [
+    "es-quince"
+   ],
+   "q": "Wie heisst 15 auf Spanisch?",
+   "opts": [
+    "cinco",
+    "quince",
+    "cincuenta",
+    "catorce"
+   ],
+   "optsDe": [
+    "fünf",
+    "fünfzehn",
+    "fünfzig",
+    "vierzehn"
+   ],
+   "a": 1,
+   "explain": "15 heisst «quince». «cinco» ist 5, «cincuenta» ist 50 und «catorce» ist 14."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "zahlen",
+   "words": [
+    "es-cero",
+    "es-diez",
+    "es-veinte",
+    "es-cien"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "cero",
+     "null"
+    ],
+    [
+     "diez",
+     "zehn"
+    ],
+    [
+     "veintidós",
+     "zweiundzwanzig"
+    ],
+    [
+     "setenta",
+     "siebzig"
+    ],
+    [
+     "cien",
+     "hundert"
+    ]
+   ],
+   "explain": "cero (0), diez (10), veintidós (22, ein Wort mit Akzent), setenta (70, von siete), cien (100)."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "zahlen",
+   "words": [],
+   "q": "Welche Zahl ist «sesenta»?",
+   "opts": [
+    "sechs",
+    "sechzehn",
+    "sechzig",
+    "siebzig"
+   ],
+   "a": 2,
+   "explain": "«sesenta» kommt von «seis» (6) und heisst 60. Siebzig heisst «setenta», von «siete» (7)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "tener",
+   "words": [
+    "es-tener",
+    "es-tengo-anos"
+   ],
+   "q": "Ergänze:",
+   "before": "Pietro",
+   "after": "cuarenta años.",
+   "de": "Pietro ist vierzig Jahre alt.",
+   "answers": [
+    "tiene"
+   ],
+   "wrongs": {
+    "es": "Das Alter sagt man auf Spanisch mit «tener» (haben), nicht mit «ser». Für Pietro (er): «tiene».",
+    "esta": "Das Alter sagt man mit «tener» (haben). Für Pietro (er): «tiene».",
+    "tengo": "«tengo» heisst «ich habe». Für Pietro (er) brauchst du «tiene».",
+    "tienes": "«tienes» heisst «du hast». Für Pietro (er) brauchst du «tiene».",
+    "tienen": "«tienen» ist für mehrere (sie, ustedes). Für Pietro (er): «tiene»."
+   },
+   "explain": "Auf Spanisch «hat» man Jahre: Pietro tiene cuarenta años. Für er, sie und usted heisst die Form «tiene»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "konjugation",
+   "words": [
+    "es-tener",
+    "es-el-correo"
+   ],
+   "q": "Ergänze die richtige Form von «tener»:",
+   "before": "Ana y Carlos",
+   "after": "correo.",
+   "de": "Ana und Carlos haben eine E-Mail-Adresse.",
+   "answers": [
+    "tienen"
+   ],
+   "wrongs": {
+    "tiene": "«tiene» ist für eine Person (er, sie, usted). Ana und Carlos sind zwei: «tienen».",
+    "tenemos": "«tenemos» heisst «wir haben». Für Ana und Carlos (sie): «tienen».",
+    "tienes": "«tienes» heisst «du hast». Für Ana und Carlos (sie): «tienen».",
+    "tengo": "«tengo» heisst «ich habe». Für Ana und Carlos (sie): «tienen»."
+   },
+   "explain": "Ana und Carlos sind «ellos» (sie). Die Form dazu ist «tienen»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "cuantos",
+   "words": [
+    "es-hay"
+   ],
+   "q": "Ergänze das Fragewort:",
+   "before": "¿",
+   "after": "personas hay en la clase?",
+   "de": "Wie viele Personen sind im Kurs?",
+   "answers": [
+    "cuántas"
+   ],
+   "wrongs": {
+    "cuantos": "«personas» ist weiblich (la persona). Darum «cuántas», mit a.",
+    "cuanto": "Bei mehreren Personen brauchst du die Mehrzahl, und «persona» ist weiblich: «cuántas».",
+    "como": "«cómo» heisst «wie». Für «wie viele» brauchst du «cuántas»."
+   },
+   "explain": "«wie viele» heisst «cuántos» oder «cuántas». «persona» ist weiblich, darum «¿Cuántas personas hay?»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "hay",
+   "words": [
+    "es-hay"
+   ],
+   "q": "Bilde die Frage: «Wie viele Teilnehmende hat es im Kurs?»",
+   "tokens": [
+    "¿Cuántos",
+    "estudiantes",
+    "hay",
+    "en",
+    "la",
+    "clase?",
+    "es"
+   ],
+   "answers": [
+    "¿Cuántos estudiantes hay en la clase?"
+   ],
+   "de": "Wie viele Teilnehmende hat es im Kurs?",
+   "explain": "Für «es gibt» oder «es hat» sagst du «hay». Das Fragewort steht vorne: ¿Cuántos estudiantes hay …? «es» passt hier nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "zahlen",
+   "words": [
+    "es-treinta",
+    "es-tener"
+   ],
+   "q": "Bilde den Satz: «Lucía ist zweiunddreissig Jahre alt.»",
+   "tokens": [
+    "Lucía",
+    "tiene",
+    "treinta",
+    "y",
+    "dos",
+    "años.",
+    "es"
+   ],
+   "answers": [
+    "Lucía tiene treinta y dos años."
+   ],
+   "de": "Lucía ist zweiunddreissig Jahre alt.",
+   "explain": "Zuerst der Zehner, dann «y», dann die Einer: treinta y dos. Das Alter mit «tiene», nicht mit «es»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortstellung",
+   "words": [
+    "es-el-numero-de-telefono",
+    "es-tener"
+   ],
+   "q": "Übersetze (zu Ana):",
+   "de": "Hast du die Telefonnummer von Carlos?",
+   "answers": [
+    "¿Tienes el número de teléfono de Carlos?",
+    "¿Tú tienes el número de teléfono de Carlos?",
+    "¿Tienes el número de Carlos?",
+    "¿Tú tienes el número de Carlos?",
+    "¿Tienes el teléfono de Carlos?",
+    "¿Tú tienes el teléfono de Carlos?",
+    "¿Tienes el número de celular de Carlos?",
+    "¿Tú tienes el número de celular de Carlos?",
+    "¿Tienes el celular de Carlos?",
+    "¿Tú tienes el celular de Carlos?",
+    "¿Tienes el número telefónico de Carlos?",
+    "¿Tú tienes el número telefónico de Carlos?"
+   ],
+   "wrongs": {
+    "tienes el telefono numero de carlos": "Im Spanischen steht das Hauptwort vorne: «el número de teléfono», wörtlich «die Nummer von Telefon».",
+    "tienes carlos numero de telefono": "So geht es nicht. Man sagt «el número de teléfono de Carlos» (die Nummer von Carlos).",
+    "tienes el numero de telefono carlos": "Es fehlt «de»: «el número de teléfono de Carlos».",
+    "tiene el numero de telefono de carlos": "«tiene» ist für er, sie oder usted. Ana duzt du: «tienes».",
+    "tienes numero de telefono de carlos": "Vor «número» brauchst du hier den Artikel: «el número de teléfono de Carlos»."
+   },
+   "explain": "«die Telefonnummer» heisst «el número de teléfono», das Hauptwort steht vorne. «von Carlos» heisst «de Carlos». Zu Ana sagst du «tienes»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "zahlen",
+   "words": [
+    "es-uno",
+    "es-veinte",
+    "es-tengo-anos"
+   ],
+   "q": "Übersetze und schreib die Zahl als Wort:",
+   "de": "Ich bin einundzwanzig Jahre alt.",
+   "answers": [
+    "Tengo veintiún años.",
+    "Yo tengo veintiún años.",
+    "Tengo veintiuno.",
+    "Yo tengo veintiuno."
+   ],
+   "wrongs": {
+    "tengo veintiuno anos": "Vor «años» wird «veintiuno» zu «veintiún», mit Akzent auf dem u.",
+    "yo tengo veintiuno anos": "Vor «años» wird «veintiuno» zu «veintiún», mit Akzent auf dem u.",
+    "tengo veinte y uno anos": "21 schreibt man in einem Wort, und vor «años» heisst es «veintiún»: Tengo veintiún años.",
+    "tengo veinte y un anos": "21 schreibt man in einem Wort: Tengo veintiún años.",
+    "tengo uno y veinte anos": "Auf Spanisch kommt der Zehner zuerst: veintiún (zwanzig und eins).",
+    "soy veintiun anos": "Das Alter sagt man mit «tener»: Tengo veintiún años.",
+    "yo soy veintiun anos": "Das Alter sagt man mit «tener»: Tengo veintiún años.",
+    "soy veintiuno": "Das Alter sagt man mit «tener»: Tengo veintiuno.",
+    "tengo 21 anos": "Auch richtig geschrieben, aber hier übst du die Zahlwörter: Schreib «veintiún» statt 21.",
+    "yo tengo 21 anos": "Auch richtig geschrieben, aber hier übst du die Zahlwörter: Schreib «veintiún» statt 21.",
+    "tengo 21": "Auch richtig geschrieben, aber hier übst du die Zahlwörter: Schreib «veintiún» statt 21.",
+    "yo tengo 21": "Auch richtig geschrieben, aber hier übst du die Zahlwörter: Schreib «veintiún» statt 21.",
+    "tengo veintiun": "Ohne «años» danach bleibt es «veintiuno»: Tengo veintiuno. Mit «años»: Tengo veintiún años.",
+    "yo tengo veintiun": "Ohne «años» danach bleibt es «veintiuno»: Tengo veintiuno. Mit «años»: Tengo veintiún años."
+   },
+   "explain": "Alter mit «tener». 21 heisst «veintiuno», vor «años» aber «veintiún»: Tengo veintiún años."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "tu-usted",
+   "words": [
+    "es-cuantos-anos-tienes",
+    "es-tener"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "¿Cuántos años tiene usted?",
+   "toDe": true,
+   "answers": [
+    "Wie alt sind Sie?",
+    "Wie viele Jahre haben Sie?"
+   ],
+   "explain": "Wörtlich «Wie viele Jahre haben Sie?». Mit «usted» ist es die höfliche Frage: Wie alt sind Sie?",
+   "wrongs": {
+    "wie alt bist du": "«usted» ist die höfliche Form. Darum «Wie alt sind Sie?», nicht «bist du»."
+   }
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "zahlen",
+   "words": [
+    "es-quince"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "cincuenta y cinco",
+   "opts": [
+    "quince",
+    "cincuenta y cinco",
+    "cinco",
+    "sesenta y cinco"
+   ],
+   "optsDe": [
+    "fünfzehn",
+    "fünfundfünfzig",
+    "fünf",
+    "fünfundsechzig"
+   ],
+   "a": 1,
+   "explain": "Du hast «cincuenta y cinco» gehört: 55. Zuerst der Zehner (cincuenta), dann «y», dann die Einer (cinco)."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "zahlen",
+   "words": [
+    "es-tengo-anos"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Tengo setenta años.",
+   "opts": [
+    "Tengo sesenta años.",
+    "Tengo setenta años.",
+    "Tengo siete años.",
+    "Tengo diecisiete años."
+   ],
+   "optsDe": [
+    "Ich bin sechzig Jahre alt.",
+    "Ich bin siebzig Jahre alt.",
+    "Ich bin sieben Jahre alt.",
+    "Ich bin siebzehn Jahre alt."
+   ],
+   "a": 1,
+   "explain": "«setenta» (70) kommt von «siete», «sesenta» (60) von «seis». Hör auf das t: se-TEN-ta."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-celular",
+    "es-tener"
+   ],
+   "q": "Ana fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "Pietro, ¿tienes celular?",
+     "de": "Pietro, hast du ein Handy?"
+    }
+   ],
+   "opts": [
+    "Sí, es el nueve, ocho, siete, cuatro, cinco, dos, seis, uno, cero.",
+    "Sí, tengo cuarenta años.",
+    "No, no tengo correo."
+   ],
+   "optsDe": [
+    "Ja, die Nummer ist 987 452 610.",
+    "Ja, ich bin vierzig Jahre alt.",
+    "Nein, ich habe keine E-Mail-Adresse."
+   ],
+   "a": 0,
+   "explain": "Ana fragt nach deinem Handy. Du antwortest mit «Sí» und sagst die Nummer: «Es el …». Hier jede Ziffer einzeln, so wie bei Lucía."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "tener",
+   "words": [
+    "es-tengo-anos"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Hola,",
+    "soy",
+    "Pietro",
+    "y",
+    "soy",
+    "cuarenta",
+    "años."
+   ],
+   "a": 4,
+   "fix": "tengo",
+   "de": "Hallo, ich bin Pietro und ich bin vierzig Jahre alt.",
+   "explain": "Den Namen sagst du mit «soy»: soy Pietro. Das Alter aber mit «tener»: tengo cuarenta años."
+  }
+ ]
+}

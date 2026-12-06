@@ -9,6 +9,12 @@
   "es-CO",
   "es-AR"
  ],
+ "tags": {
+  "tu-usted": [
+   "tú oder usted",
+   "«tú» für Freunde und Familie, «usted» für Fremde und ältere Menschen; die Verbform ändert sich mit (estás / está)."
+  ]
+ },
  "units": [
   {
    "level": "A1",

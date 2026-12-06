@@ -1,0 +1,890 @@
+{
+ "id": "en-a1-10",
+ "lang": "en",
+ "level": "A1",
+ "nr": 10,
+ "title": "At the restaurant",
+ "de": "Im Restaurant",
+ "minutes": 15,
+ "can": [
+  "Kann in einem Restaurant mit einfachen, höflichen Wendungen einen Tisch verlangen und Essen und Getränke bestellen.",
+  "Kann auf einer einfachen Speisekarte bekannte Gerichte wie Suppe, Salat, Fisch oder Steak erkennen.",
+  "Kann nach der Toilette fragen und um die Rechnung bitten.",
+  "Kann einfache Fragen der Bedienung verstehen und sagen, dass das Essen schmeckt."
+ ],
+ "goal": "Du kannst im Restaurant einen Tisch verlangen, höflich bestellen, nach der Toilette fragen und die Rechnung verlangen. Du weisst, wie das mit dem Trinkgeld in den USA läuft.",
+ "intro": "Pietro und Emma gehen am Abend in Chicago zusammen essen. Pietro bestellt zum ersten Mal auf Englisch.",
+ "dialog": [
+  {
+   "who": "Server",
+   "text": "Hi, welcome! A table for two?",
+   "de": "Hallo, willkommen! Ein Tisch für zwei?"
+  },
+  {
+   "who": "Emma",
+   "text": "Yes, please. Could we have two menus?",
+   "de": "Ja, bitte. Könnten wir zwei Speisekarten haben?"
+  },
+  {
+   "who": "Server",
+   "text": "Sure. Here you go. What would you like?",
+   "de": "Gern. Bitte schön. Was möchten Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I'd like the fish and a salad, please.",
+   "de": "Ich hätte gern den Fisch und einen Salat, bitte."
+  },
+  {
+   "who": "Emma",
+   "text": "Can I get the steak? And water for me, please.",
+   "de": "Kann ich das Steak haben? Und für mich Wasser, bitte."
+  },
+  {
+   "who": "Pietro",
+   "text": "Excuse me, where's the restroom?",
+   "de": "Entschuldigung, wo ist die Toilette?"
+  },
+  {
+   "who": "Server",
+   "text": "It's over there.",
+   "de": "Sie ist dort drüben."
+  },
+  {
+   "who": "Emma",
+   "text": "Mmm, the dessert is delicious!",
+   "de": "Mmm, das Dessert ist köstlich!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes! Could we have the check, please?",
+   "de": "Ja! Könnten wir die Rechnung haben, bitte?"
+  },
+  {
+   "who": "Emma",
+   "text": "Pietro, in the US we always give a tip: 15 to 20 percent.",
+   "de": "Pietro, in den USA geben wir immer Trinkgeld: 15 bis 20 Prozent."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-restaurant",
+   "text": "restaurant",
+   "de": "das Restaurant",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹RES-te-rahnt› oder kurz ‹REST-rahnt›, Betonung vorne. Das t am Ende spricht man.",
+   "ex": "Emma likes this restaurant in Chicago.",
+   "exde": "Emma mag dieses Restaurant in Chicago.",
+   "emoji": "🍽️",
+   "photoHint": "restaurant dining room interior with tables"
+  },
+  {
+   "id": "en-table",
+   "text": "table",
+   "de": "der Tisch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TEJ-bel›. Im Restaurant: «a table for two» (ein Tisch für zwei).",
+   "ex": "A table for two, please.",
+   "exde": "Einen Tisch für zwei, bitte.",
+   "emoji": "🪑",
+   "photoHint": "restaurant table set for two"
+  },
+  {
+   "id": "en-menu",
+   "text": "menu",
+   "de": "die Speisekarte",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MEN-ju›. Achtung: «menu» ist die Speisekarte, nicht ein festes «Menü» mit mehreren Gängen.",
+   "ex": "Could I have the menu, please?",
+   "exde": "Könnte ich die Speisekarte haben, bitte?",
+   "emoji": "📋",
+   "photoHint": "restaurant menu card on table"
+  },
+  {
+   "id": "en-server",
+   "text": "server",
+   "de": "der Kellner, die Kellnerin, die Bedienung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SÖR-wer›. In den USA das übliche Wort für Männer und Frauen. Auch «waiter» (Kellner) und «waitress» (Kellnerin).",
+   "ex": "Our server is very nice.",
+   "exde": "Unsere Bedienung ist sehr nett.",
+   "emoji": "🤵"
+  },
+  {
+   "id": "en-soup",
+   "text": "soup",
+   "de": "die Suppe",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹suup›, mit langem u. «ou» spricht man hier wie ein langes u.",
+   "ex": "The chicken soup is delicious.",
+   "exde": "Die Hühnersuppe ist köstlich.",
+   "emoji": "🍲",
+   "photoHint": "bowl of soup on table"
+  },
+  {
+   "id": "en-steak",
+   "text": "steak",
+   "de": "das Steak",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹stejk›, wie «break», nicht ‹stiik›.",
+   "ex": "I'd like the steak, please.",
+   "exde": "Ich hätte gern das Steak, bitte.",
+   "emoji": "🥩",
+   "photoHint": "grilled steak on plate"
+  },
+  {
+   "id": "en-fish",
+   "text": "fish",
+   "de": "der Fisch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fisch›. Die Mehrzahl ist meist auch «fish»: two fish (zwei Fische).",
+   "ex": "In Seattle, the fish is very good.",
+   "exde": "In Seattle ist der Fisch sehr gut.",
+   "emoji": "🐟",
+   "photoHint": "grilled fish fillet on plate"
+  },
+  {
+   "id": "en-salad",
+   "text": "salad",
+   "de": "der Salat",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹SÄL-ed›, Betonung vorne. «salad» ist der zubereitete Salat; der Kopfsalat im Garten heisst «lettuce».",
+   "ex": "A green salad for me, please.",
+   "exde": "Für mich einen grünen Salat, bitte.",
+   "emoji": "🥗",
+   "photoHint": "green salad in bowl"
+  },
+  {
+   "id": "en-dessert",
+   "text": "dessert",
+   "de": "das Dessert, der Nachtisch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹di-SÖRT›, Betonung hinten. Nicht verwechseln mit «desert» ‹DES-ert› (die Wüste).",
+   "ex": "What would you like for dessert?",
+   "exde": "Was möchtest du zum Dessert?",
+   "emoji": "🍰",
+   "photoHint": "slice of chocolate cake dessert on plate"
+  },
+  {
+   "id": "en-check",
+   "text": "check",
+   "de": "die Rechnung (im Restaurant)",
+   "type": "Substantiv",
+   "note": "Amerikanisch. Britisch sagt man «bill». Beides ist richtig.",
+   "ex": "Could we have the check, please?",
+   "exde": "Könnten wir die Rechnung haben, bitte?",
+   "emoji": "🧾",
+   "photoHint": "restaurant check receipt on table"
+  },
+  {
+   "id": "en-tip",
+   "text": "tip",
+   "de": "das Trinkgeld",
+   "type": "Substantiv",
+   "note": "In den USA gehört Trinkgeld im Restaurant fast immer dazu: etwa 15 bis 20 Prozent. «tip» heisst auch «Tipp» (Ratschlag).",
+   "ex": "We always give a tip.",
+   "exde": "Wir geben immer Trinkgeld.",
+   "emoji": "💵",
+   "photoHint": "cash tip on restaurant table"
+  },
+  {
+   "id": "en-restroom",
+   "text": "restroom",
+   "de": "die Toilette (in Restaurants, Geschäften)",
+   "type": "Substantiv",
+   "note": "Amerikanisch, auch «bathroom». Britisch «toilet». In den USA klingt «toilet» sehr direkt (es meint vor allem die WC-Schüssel).",
+   "ex": "Where's the restroom, please?",
+   "exde": "Wo ist die Toilette, bitte?",
+   "emoji": "🚻",
+   "photoHint": "restroom sign"
+  },
+  {
+   "id": "en-could-i-have",
+   "text": "Could I have …?",
+   "de": "Könnte ich … haben?",
+   "type": "Frage",
+   "note": "Sehr höflich, passt immer. Für zwei oder mehr Personen: «Could we have …?»",
+   "ex": "Could I have some water, please?",
+   "exde": "Könnte ich etwas Wasser haben, bitte?",
+   "emoji": "🙋"
+  },
+  {
+   "id": "en-can-i-get",
+   "text": "Can I get …?",
+   "de": "Kann ich … haben? (wörtlich: bekommen)",
+   "type": "Frage",
+   "note": "Typisch amerikanisch und höflich, im Café und im Restaurant. Achtung: «bekommen» heisst «get», nicht «become» (werden).",
+   "ex": "Can I get a coffee, please?",
+   "exde": "Kann ich einen Kaffee haben, bitte?",
+   "emoji": "☕"
+  }
+ ],
+ "grammar": "<h2>Höflich bestellen</h2>\n<p>Im Restaurant bestellst du mit diesen Formen. Alle sind höflich, mit <b>please</b> (bitte) noch freundlicher.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>I'd like</b> the fish, please.</td><td>Ich hätte gern den Fisch, bitte.</td></tr>\n<tr><td><b>Could I have</b> the soup, please?</td><td>Könnte ich die Suppe haben, bitte?</td></tr>\n<tr><td><b>Can I get</b> a salad, please?</td><td>Kann ich einen Salat haben, bitte?</td></tr>\n<tr><td>The steak <b>for me</b>, please.</td><td>Für mich das Steak, bitte.</td></tr>\n<tr><td><b>Could we have</b> two menus?</td><td>Könnten wir zwei Speisekarten haben?</td></tr></table>\n<p><b>I'd like</b> ist die Kurzform von <b>I would like</b> (Lektion 8). <b>Could I have …?</b> ist besonders höflich und passt immer. <b>Can I get …?</b> hörst du in den USA überall, im Café und im Restaurant; das ist nicht unhöflich. <b>Can I have …?</b> aus Lektion 8 passt in den USA und in Grossbritannien. Bestellen mehrere Personen, sagst du mit <b>for me</b>, was du möchtest. Für dich und andere: <b>we</b> statt <b>I</b>.</p>\n<p>Zwei typische Fehler von Deutschsprachigen:</p>\n<table><tr><th>falsch</th><th>richtig</th></tr>\n<tr><td>I <b>become</b> a coffee.<br>(heisst: Ich werde ein Kaffee.)</td><td>Can I <b>get</b> a coffee?<br>Kann ich einen Kaffee bekommen?</td></tr>\n<tr><td>I <b>like</b> the fish, please.<br>(heisst: Ich mag den Fisch, bitte.)</td><td><b>I'd like</b> the fish, please.<br>Ich hätte gern den Fisch, bitte.</td></tr></table>\n<p><b>become</b> ist ein falscher Freund: Es heisst «werden», nicht «bekommen». <b>bekommen</b> heisst <b>get</b>. Und <b>I like fish</b> heisst «ich mag Fisch» (allgemein), zum Bestellen brauchst du <b>I'd like</b>. «I want the fish» ist zwar richtig, klingt aber fordernd.</p>\n<h2>Rechnung, Trinkgeld, Toilette</h2>\n<p>Im Restaurant verwenden Amerikaner und Briten teils andere Wörter. Beide sind richtig, in den USA hörst du die linke Spalte.</p>\n<table><tr><th>amerikanisch</th><th>britisch</th><th>Deutsch</th></tr>\n<tr><td><b>check</b></td><td>bill</td><td>die Rechnung</td></tr>\n<tr><td><b>restroom</b>, bathroom</td><td>toilet</td><td>die Toilette</td></tr>\n<tr><td><b>server</b>, waiter, waitress</td><td>waiter, waitress</td><td>der Kellner, die Kellnerin</td></tr></table>\n<p>Achtung: <b>menu</b> ist die Speisekarte, nicht ein festes «Menü». Die Rechnung verlangst du so: <b>Could we have the check, please?</b> (Könnten wir die Rechnung haben, bitte?) oder <b>Can I get the check, please?</b> (Kann ich die Rechnung haben, bitte?)</p>\n<p>Trinkgeld (<b>tip</b>): In den USA verdienen Servicekräfte wenig Lohn und leben zu einem grossen Teil vom Trinkgeld. Üblich sind 15 bis 20 Prozent des Betrags. In der Schweiz ist die Bedienung im Preis inbegriffen, in den USA nicht. Oft steht auch die Steuer (tax) erst auf der Rechnung, nicht auf der Speisekarte.</p>\n<h2>Where is …? und Rückblick auf A1</h2>\n<p>Mit <b>Where is …?</b>, kurz <b>Where's …?</b>, fragst du, wo etwas ist. Bei Mehrzahl heisst es <b>Where are …?</b></p>\n<table><tr><td>Excuse me, <b>where's</b> the restroom?</td><td>Entschuldigung, wo ist die Toilette?</td></tr>\n<tr><td><b>Where are</b> the restrooms?</td><td>Wo sind die Toiletten?</td></tr>\n<tr><td>It's over there.</td><td>Sie ist dort drüben.</td></tr></table>\n<p>Mit dieser Lektion schliesst du A1 ab. Das Wichtigste auf einen Blick:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>Achtung</th></tr>\n<tr><td>I'm 40 (years old).</td><td>Ich bin 40 (Jahre alt).</td><td>nicht «I have 40 years»</td></tr>\n<tr><td>Emma live<b>s</b> in Chicago.</td><td>Emma wohnt in Chicago.</td><td>he/she/it mit -s</td></tr>\n<tr><td><b>Do</b> you like fish? – Yes, I <b>do</b>.</td><td>Magst du Fisch? – Ja.</td><td>Fragen mit do/does</td></tr>\n<tr><td>I <b>don't</b> like tea.</td><td>Ich mag keinen Tee.</td><td>Verneinung mit don't/doesn't</td></tr>\n<tr><td><b>Is there</b> a restroom here?</td><td>Gibt es hier eine Toilette?</td><td>there is = es gibt</td></tr>\n<tr><td><b>How much is</b> the steak?</td><td>Wie viel kostet das Steak?</td><td>Preis mit be</td></tr></table>",
+ "tags": {
+  "en-ordering-10": [
+   "Höflich bestellen",
+   "I'd like … / Could I have …? / Can I get …? mit please. «I like» heisst «ich mag», nicht «ich hätte gern». Für mich = for me."
+  ],
+  "en-become-10": [
+   "get, nicht become",
+   "bekommen = get. «become» heisst «werden»: Can I get the check? (Kann ich die Rechnung bekommen?)"
+  ],
+  "en-us-words-10": [
+   "Restaurant: amerikanische Wörter",
+   "check = Rechnung (britisch bill), restroom = Toilette (britisch toilet), server = Kellner/Kellnerin, menu = Speisekarte, kein festes Menü."
+  ],
+  "en-where-is-10": [
+   "Where is / Where are",
+   "Where is (Where's) für eine Sache: Where's the restroom? Where are für mehrere: Where are the restrooms?"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-soup"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "soup",
+   "opts": [
+    "en-salad",
+    "en-soup",
+    "en-steak",
+    "en-fish"
+   ],
+   "a": 1,
+   "explain": "«soup» ist die Suppe, gesprochen ‹suup›. «salad» ist der Salat, «steak» das Steak, «fish» der Fisch."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-us-words-10",
+   "words": [
+    "en-check"
+   ],
+   "q": "Emma sagt im Restaurant: «Could we have the check, please?» Was möchte sie?",
+   "opts": [
+    "die Rechnung",
+    "eine Kontrolle",
+    "die Speisekarte",
+    "das Trinkgeld"
+   ],
+   "a": 0,
+   "explain": "«Could we have the check, please?» heisst «Könnten wir die Rechnung haben, bitte?». «check» heisst im amerikanischen Restaurant «die Rechnung». Britisch sagt man «bill». Die Speisekarte ist «menu», das Trinkgeld «tip»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-menu",
+    "en-tip",
+    "en-table",
+    "en-server",
+    "en-restroom"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "menu",
+     "die Speisekarte"
+    ],
+    [
+     "tip",
+     "das Trinkgeld"
+    ],
+    [
+     "table",
+     "der Tisch"
+    ],
+    [
+     "server",
+     "die Bedienung"
+    ],
+    [
+     "restroom",
+     "die Toilette"
+    ]
+   ],
+   "explain": "menu = Speisekarte (kein festes Menü), tip = Trinkgeld, table = Tisch, server = Kellner oder Kellnerin, restroom = Toilette."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "en-ordering-10",
+   "words": [
+    "en-fish"
+   ],
+   "q": "Du möchtest den Fisch bestellen. Was sagst du?",
+   "opts": [
+    "I like the fish, please.",
+    "I'd like the fish, please.",
+    "I become the fish, please."
+   ],
+   "optsDe": [
+    "Ich mag den Fisch, bitte.",
+    "Ich hätte gern den Fisch, bitte.",
+    "Ich werde der Fisch, bitte."
+   ],
+   "a": 1,
+   "explain": "Zum Bestellen sagst du «I'd like» (ich hätte gern). «I like» heisst «ich mag» und «I become» heisst «ich werde»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-become-10",
+   "words": [
+    "en-could-i-have",
+    "en-menu"
+   ],
+   "q": "Ergänze:",
+   "before": "Could I",
+   "after": "the menu, please?",
+   "de": "Könnte ich die Speisekarte haben, bitte?",
+   "answers": [
+    "have",
+    "get",
+    "see",
+    "look at"
+   ],
+   "wrongs": {
+    "become": "«become» heisst «werden», nicht «bekommen». Hier passt «have» (haben) oder «get» (bekommen).",
+    "has": "Nach «I» steht «have». «has» gilt nur für he, she, it.",
+    "having": "Nach «Could I» steht die Grundform: «Could I have …?»",
+    "like": "«Could I like» gibt es nicht. Richtig: «Could I have the menu?»"
+   },
+   "explain": "«Could I have …?» heisst «Könnte ich … haben?» und ist sehr höflich. Auch «Could I get …?», «Could I see the menu?» oder «Could I look at the menu?» sind richtig."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-where-is-10",
+   "words": [
+    "en-restroom"
+   ],
+   "q": "Ergänze:",
+   "before": "Excuse me, where",
+   "after": "the restrooms?",
+   "de": "Entschuldigung, wo sind die Toiletten?",
+   "answers": [
+    "are"
+   ],
+   "wrongs": {
+    "is": "«restrooms» ist Mehrzahl (mit -s). Darum «are»: Where are the restrooms?",
+    "be": "Nach «where» brauchst du eine Form von «be»: Mehrzahl, also «are».",
+    "am": "«am» gibt es nur mit «I». Für Mehrzahl: «are».",
+    "do": "Mit «where» und einem Ort brauchst du «be», nicht «do»: Where are the restrooms?"
+   },
+   "explain": "Eine Toilette: «Where is the restroom?» Mehrere: «Where are the restrooms?» In den USA haben Restaurants oft zwei Toiletten, darum hörst du beides."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-ordering-10",
+   "words": [
+    "en-steak"
+   ],
+   "q": "Ergänze «für»:",
+   "before": "The steak",
+   "after": "me, please.",
+   "de": "Für mich das Steak, bitte.",
+   "answers": [
+    "for"
+   ],
+   "wrongs": {
+    "four": "«four» ist die Zahl 4. Gemeint ist «for» (für). Die beiden klingen genau gleich!",
+    "to": "«to me» heisst «zu mir» oder «mir». «für mich» heisst «for me».",
+    "fur": "«für» heisst auf Englisch «for».",
+    "of": "«of» heisst «von». «für mich» heisst «for me».",
+    "with": "«with» heisst «mit». «für mich» heisst «for me»."
+   },
+   "explain": "«for me» heisst «für mich». Damit sagst du beim Bestellen, was du möchtest: The steak for me, please."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-become-10",
+   "words": [
+    "en-can-i-get",
+    "en-salad"
+   ],
+   "q": "Bilde den Satz: «Kann ich einen Salat haben, bitte?»",
+   "tokens": [
+    "Can",
+    "I",
+    "get",
+    "a",
+    "salad,",
+    "please?",
+    "become"
+   ],
+   "answers": [
+    "Can I get a salad, please?"
+   ],
+   "de": "Kann ich einen Salat haben, bitte?",
+   "explain": "«Can I get …?» ist typisch amerikanisch und höflich. «become» heisst «werden» und passt hier nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-ordering-10",
+   "words": [
+    "en-check",
+    "en-could-i-have"
+   ],
+   "q": "Bilde den Satz: «Könnten wir die Rechnung haben, bitte?»",
+   "tokens": [
+    "Could",
+    "we",
+    "have",
+    "the",
+    "check,",
+    "please?",
+    "has"
+   ],
+   "answers": [
+    "Could we have the check, please?"
+   ],
+   "de": "Könnten wir die Rechnung haben, bitte?",
+   "explain": "Für dich und Emma sagst du «Could we have …?». Nach «we» steht «have», nicht «has». «check» ist amerikanisch, britisch «bill»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-table"
+   ],
+   "q": "Übersetze (du kommst mit Emma ins Restaurant):",
+   "de": "Einen Tisch für zwei, bitte.",
+   "answers": [
+    "A table for two, please.",
+    "A table for two.",
+    "A table for two people, please.",
+    "A table for two people.",
+    "A table for 2, please.",
+    "A table for 2.",
+    "A table for 2 people, please.",
+    "A table for 2 people.",
+    "A table for two persons, please.",
+    "A table for two persons.",
+    "A table for 2 persons, please.",
+    "A table for 2 persons.",
+    "Table for two, please.",
+    "Table for two.",
+    "Table for two people, please.",
+    "Table for two people.",
+    "Table for 2, please.",
+    "Table for 2.",
+    "Table for 2 people, please.",
+    "Table for 2 people.",
+    "Table for two persons, please.",
+    "Table for two persons.",
+    "Table for 2 persons, please.",
+    "Table for 2 persons.",
+    "One table for two, please.",
+    "One table for two.",
+    "Do you have a table for two, please?",
+    "Do you have a table for two?",
+    "Do you have a table for two people, please?",
+    "Do you have a table for two people?",
+    "Do you have a table for 2, please?",
+    "Do you have a table for 2?",
+    "Do you have a table for 2 people, please?",
+    "Do you have a table for 2 people?",
+    "Do you have a table for two persons, please?",
+    "Do you have a table for two persons?",
+    "Do you have a table for 2 persons, please?",
+    "Do you have a table for 2 persons?",
+    "Could we have a table for two, please?",
+    "Could we have a table for two?",
+    "Could we have a table for two people, please?",
+    "Could we have a table for two people?",
+    "Could we have a table for 2, please?",
+    "Could we have a table for 2?",
+    "Could we have a table for 2 people, please?",
+    "Could we have a table for 2 people?",
+    "Could we have a table for two persons, please?",
+    "Could we have a table for two persons?",
+    "Could we have a table for 2 persons, please?",
+    "Could we have a table for 2 persons?",
+    "Can we have a table for two, please?",
+    "Can we have a table for two?",
+    "Can we have a table for two people, please?",
+    "Can we have a table for two people?",
+    "Can we have a table for 2, please?",
+    "Can we have a table for 2?",
+    "Can we have a table for 2 people, please?",
+    "Can we have a table for 2 people?",
+    "Can we have a table for two persons, please?",
+    "Can we have a table for two persons?",
+    "Can we have a table for 2 persons, please?",
+    "Can we have a table for 2 persons?",
+    "Can we get a table for two, please?",
+    "Can we get a table for two?",
+    "Can we get a table for two people, please?",
+    "Can we get a table for two people?",
+    "Can we get a table for 2, please?",
+    "Can we get a table for 2?",
+    "Can we get a table for 2 people, please?",
+    "Can we get a table for 2 people?",
+    "Can we get a table for two persons, please?",
+    "Can we get a table for two persons?",
+    "Can we get a table for 2 persons, please?",
+    "Can we get a table for 2 persons?",
+    "Could we get a table for two, please?",
+    "Could we get a table for two?",
+    "Could we get a table for two people, please?",
+    "Could we get a table for two people?",
+    "Could we get a table for 2, please?",
+    "Could we get a table for 2?",
+    "Could we get a table for 2 people, please?",
+    "Could we get a table for 2 people?",
+    "Could we get a table for two persons, please?",
+    "Could we get a table for two persons?",
+    "Could we get a table for 2 persons, please?",
+    "Could we get a table for 2 persons?",
+    "Could I have a table for two, please?",
+    "Could I have a table for two?",
+    "Could I have a table for two people, please?",
+    "Could I have a table for two people?",
+    "Could I have a table for 2, please?",
+    "Could I have a table for 2?",
+    "Could I have a table for 2 people, please?",
+    "Could I have a table for 2 people?",
+    "Could I have a table for two persons, please?",
+    "Could I have a table for two persons?",
+    "Could I have a table for 2 persons, please?",
+    "Could I have a table for 2 persons?",
+    "Can I have a table for two, please?",
+    "Can I have a table for two?",
+    "Can I have a table for two people, please?",
+    "Can I have a table for two people?",
+    "Can I have a table for 2, please?",
+    "Can I have a table for 2?",
+    "Can I have a table for 2 people, please?",
+    "Can I have a table for 2 people?",
+    "Can I have a table for two persons, please?",
+    "Can I have a table for two persons?",
+    "Can I have a table for 2 persons, please?",
+    "Can I have a table for 2 persons?",
+    "Can I get a table for two, please?",
+    "Can I get a table for two?",
+    "Can I get a table for two people, please?",
+    "Can I get a table for two people?",
+    "Can I get a table for 2, please?",
+    "Can I get a table for 2?",
+    "Can I get a table for 2 people, please?",
+    "Can I get a table for 2 people?",
+    "Can I get a table for two persons, please?",
+    "Can I get a table for two persons?",
+    "Can I get a table for 2 persons, please?",
+    "Can I get a table for 2 persons?",
+    "Could I get a table for two, please?",
+    "Could I get a table for two?",
+    "Could I get a table for two people, please?",
+    "Could I get a table for two people?",
+    "Could I get a table for 2, please?",
+    "Could I get a table for 2?",
+    "Could I get a table for 2 people, please?",
+    "Could I get a table for 2 people?",
+    "Could I get a table for two persons, please?",
+    "Could I get a table for two persons?",
+    "Could I get a table for 2 persons, please?",
+    "Could I get a table for 2 persons?",
+    "We'd like a table for two, please.",
+    "We'd like a table for two.",
+    "We'd like a table for two people, please.",
+    "We'd like a table for two people.",
+    "We'd like a table for 2, please.",
+    "We'd like a table for 2.",
+    "We'd like a table for 2 people, please.",
+    "We'd like a table for 2 people.",
+    "We'd like a table for two persons, please.",
+    "We'd like a table for two persons.",
+    "We'd like a table for 2 persons, please.",
+    "We'd like a table for 2 persons.",
+    "I'd like a table for two, please.",
+    "I'd like a table for two.",
+    "I'd like a table for two people, please.",
+    "I'd like a table for two people.",
+    "I'd like a table for 2, please.",
+    "I'd like a table for 2.",
+    "I'd like a table for 2 people, please.",
+    "I'd like a table for 2 people.",
+    "I'd like a table for two persons, please.",
+    "I'd like a table for two persons.",
+    "I'd like a table for 2 persons, please.",
+    "I'd like a table for 2 persons."
+   ],
+   "wrongs": {
+    "a desk for two please": "«desk» ist ein Schreibtisch. Im Restaurant heisst der Tisch «table».",
+    "a table for two person please": "Nach «two» steht die Mehrzahl: «two people». Am einfachsten: «a table for two».",
+    "a table for two person": "Nach «two» steht die Mehrzahl: «two people». Am einfachsten: «a table for two».",
+    "a table for two peoples please": "«people» (Leute) ist schon Mehrzahl, ohne -s: «two people».",
+    "can we become a table for two please": "«become» heisst «werden», nicht «bekommen». Richtig: «Can we get a table for two, please?»",
+    "can i become a table for two please": "«become» heisst «werden», nicht «bekommen». Richtig: «Can I get a table for two, please?»"
+   },
+   "explain": "«A table for two, please» ist die übliche Bitte. Oft fragt die Bedienung schon selbst: «A table for two?» Sehr üblich ist auch «Do you have a table for two?». «two persons» oder «one table» sind nicht falsch, aber man sagt meist «two people» oder einfach «a table for two»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-us-words-10",
+   "words": [
+    "en-restroom"
+   ],
+   "q": "Übersetze (in einem Restaurant in Chicago):",
+   "de": "Wo ist die Toilette, bitte?",
+   "answers": [
+    "Where is the restroom?",
+    "Where is the restroom, please?",
+    "Where is the bathroom?",
+    "Where is the bathroom, please?",
+    "Where is the toilet?",
+    "Where is the toilet, please?",
+    "Where are the restrooms?",
+    "Where are the restrooms, please?",
+    "Where are the bathrooms?",
+    "Where are the bathrooms, please?",
+    "Where are the toilets?",
+    "Where are the toilets, please?",
+    "Excuse me, where is the restroom?",
+    "Excuse me, where is the restroom, please?",
+    "Excuse me, where is the bathroom?",
+    "Excuse me, where is the bathroom, please?",
+    "Excuse me, where is the toilet?",
+    "Excuse me, where is the toilet, please?",
+    "Excuse me, where are the restrooms?",
+    "Excuse me, where are the restrooms, please?",
+    "Excuse me, where are the bathrooms?",
+    "Excuse me, where are the bathrooms, please?",
+    "Excuse me, where are the toilets?",
+    "Excuse me, where are the toilets, please?",
+    "Sorry, where is the restroom?",
+    "Sorry, where is the restroom, please?",
+    "Sorry, where is the bathroom?",
+    "Sorry, where is the bathroom, please?",
+    "Sorry, where is the toilet?",
+    "Sorry, where is the toilet, please?",
+    "Sorry, where are the restrooms?",
+    "Sorry, where are the restrooms, please?",
+    "Sorry, where are the bathrooms?",
+    "Sorry, where are the bathrooms, please?",
+    "Sorry, where are the toilets?",
+    "Sorry, where are the toilets, please?",
+    "Where can I find the restroom?",
+    "Where can I find the restroom, please?",
+    "Excuse me, where can I find the restroom?",
+    "Where can I find the bathroom?",
+    "Where can I find the bathroom, please?",
+    "Excuse me, where can I find the restroom, please?",
+    "Excuse me, where can I find the bathroom?",
+    "Excuse me, where can I find the bathroom, please?"
+   ],
+   "wrongs": {
+    "where are the restroom": "«restroom» ist Einzahl. Darum «is»: Where is the restroom?",
+    "where is restroom": "Vor «restroom» braucht es «the»: Where is the restroom?",
+    "where is the restrooms": "«restrooms» ist Mehrzahl, dann «are»: Where are the restrooms? Für eine Toilette: Where is the restroom?",
+    "where is the wc": "«WC» versteht man in den USA kaum. Sag «restroom» oder «bathroom»."
+   },
+   "explain": "In den USA sagt man «restroom» oder «bathroom». «toilet» ist britisch und verständlich, klingt in den USA aber sehr direkt."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "toDe": true,
+   "tag": "wortschatz",
+   "words": [
+    "en-dessert"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "The dessert is delicious!",
+   "answers": [
+    "Das Dessert ist köstlich!",
+    "Das Dessert ist sehr lecker!",
+    "Das Dessert ist lecker!",
+    "Das Dessert ist sehr fein!",
+    "Das Dessert ist fein!",
+    "Das Dessert ist ausgezeichnet!",
+    "Das Dessert ist super!",
+    "Das Dessert ist sehr gut!",
+    "Das Dessert ist wunderbar!",
+    "Das Dessert ist herrlich!",
+    "Das Dessert ist himmlisch!",
+    "Das Dessert schmeckt köstlich!",
+    "Das Dessert schmeckt sehr gut!",
+    "Das Dessert schmeckt lecker!",
+    "Das Dessert schmeckt sehr lecker!",
+    "Das Dessert schmeckt fein!",
+    "Das Dessert schmeckt wunderbar!",
+    "Der Nachtisch ist köstlich!",
+    "Der Nachtisch ist sehr lecker!",
+    "Der Nachtisch ist lecker!",
+    "Der Nachtisch ist sehr fein!",
+    "Der Nachtisch ist fein!",
+    "Der Nachtisch ist ausgezeichnet!",
+    "Der Nachtisch ist super!",
+    "Der Nachtisch ist sehr gut!",
+    "Der Nachtisch ist wunderbar!",
+    "Der Nachtisch ist herrlich!",
+    "Der Nachtisch ist himmlisch!",
+    "Der Nachtisch schmeckt köstlich!",
+    "Der Nachtisch schmeckt sehr gut!",
+    "Der Nachtisch schmeckt lecker!",
+    "Der Nachtisch schmeckt sehr lecker!",
+    "Der Nachtisch schmeckt fein!",
+    "Der Nachtisch schmeckt wunderbar!",
+    "Die Nachspeise ist köstlich!",
+    "Die Nachspeise ist sehr lecker!",
+    "Die Nachspeise ist lecker!",
+    "Die Nachspeise ist sehr fein!",
+    "Die Nachspeise ist fein!",
+    "Die Nachspeise ist ausgezeichnet!",
+    "Die Nachspeise ist super!",
+    "Die Nachspeise ist sehr gut!",
+    "Die Nachspeise ist wunderbar!",
+    "Die Nachspeise ist herrlich!",
+    "Die Nachspeise ist himmlisch!",
+    "Die Nachspeise schmeckt köstlich!",
+    "Die Nachspeise schmeckt sehr gut!",
+    "Die Nachspeise schmeckt lecker!",
+    "Die Nachspeise schmeckt sehr lecker!",
+    "Die Nachspeise schmeckt fein!",
+    "Die Nachspeise schmeckt wunderbar!",
+    "Das Dessert hier ist köstlich!",
+    "Das Dessert hier ist sehr lecker!",
+    "Das Dessert hier ist lecker!",
+    "Das Dessert hier ist sehr fein!",
+    "Das Dessert hier ist fein!",
+    "Das Dessert hier ist ausgezeichnet!",
+    "Das Dessert hier ist super!",
+    "Das Dessert hier ist sehr gut!",
+    "Das Dessert hier ist wunderbar!",
+    "Das Dessert hier ist herrlich!",
+    "Das Dessert hier ist himmlisch!",
+    "Das Dessert hier schmeckt köstlich!",
+    "Das Dessert hier schmeckt sehr gut!",
+    "Das Dessert hier schmeckt lecker!",
+    "Das Dessert hier schmeckt sehr lecker!",
+    "Das Dessert hier schmeckt fein!",
+    "Das Dessert hier schmeckt wunderbar!",
+    "Das Dessert schmeckt ausgezeichnet!",
+    "Das Dessert schmeckt herrlich!",
+    "Das Dessert schmeckt himmlisch!",
+    "Das Dessert schmeckt super!",
+    "Der Nachtisch schmeckt ausgezeichnet!",
+    "Der Nachtisch schmeckt herrlich!",
+    "Der Nachtisch schmeckt himmlisch!",
+    "Der Nachtisch schmeckt super!",
+    "Die Nachspeise schmeckt ausgezeichnet!",
+    "Die Nachspeise schmeckt herrlich!",
+    "Die Nachspeise schmeckt himmlisch!",
+    "Die Nachspeise schmeckt super!"
+   ],
+   "explain": "«dessert» ist das Dessert oder der Nachtisch, «delicious» (Lektion 8) heisst köstlich oder sehr lecker. Aussprache ‹di-SÖRT›, Betonung hinten."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-fish"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The fish for me, please.",
+   "opts": [
+    "The salad for me, please.",
+    "The fish for me, please.",
+    "The soup for me, please.",
+    "The steak for me, please."
+   ],
+   "optsDe": [
+    "Für mich den Salat, bitte.",
+    "Für mich den Fisch, bitte.",
+    "Für mich die Suppe, bitte.",
+    "Für mich das Steak, bitte."
+   ],
+   "a": 1,
+   "explain": "Du hast «fish» gehört: Für mich den Fisch, bitte. «for me» klingt oft kurz wie ‹fer mi›."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "en-ordering-10",
+   "words": [
+    "en-could-i-have",
+    "en-steak",
+    "en-server"
+   ],
+   "q": "Die Bedienung fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Server",
+     "text": "Hi! What can I get you?",
+     "de": "Hallo! Was darf ich Ihnen bringen?"
+    }
+   ],
+   "opts": [
+    "It's over there.",
+    "Could I have the steak, please?",
+    "Here you go."
+   ],
+   "optsDe": [
+    "Sie ist dort drüben.",
+    "Könnte ich das Steak haben, bitte?",
+    "Bitte schön."
+   ],
+   "a": 1,
+   "explain": "Die Bedienung fragt, was sie dir bringen darf. Du bestellst: «Could I have the steak, please?» «Here you go» sagt man, wenn man jemandem etwas gibt."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "en-become-10",
+   "words": [
+    "en-can-i-get",
+    "en-check"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Excuse",
+    "me,",
+    "can",
+    "I",
+    "become",
+    "the",
+    "check,",
+    "please?"
+   ],
+   "a": 4,
+   "fix": "get",
+   "de": "Entschuldigung, kann ich die Rechnung bekommen, bitte?",
+   "explain": "«become» heisst «werden», nicht «bekommen». Richtig: «Can I get the check, please?»"
+  },
+  {
+   "id": "t15",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-restaurant"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "This restaurant is very nice.",
+   "opts": [
+    "This restaurant is very nice.",
+    "These restaurants are very nice.",
+    "This restaurant isn't very nice."
+   ],
+   "optsDe": [
+    "Dieses Restaurant ist sehr schön.",
+    "Diese Restaurants sind sehr schön.",
+    "Dieses Restaurant ist nicht sehr schön."
+   ],
+   "a": 0,
+   "explain": "Du hast «this restaurant is» gehört: ein Restaurant (Lektion 9: this für eins, these für mehrere). Aussprache ‹RES-te-rahnt›, Betonung vorne."
+  }
+ ]
+}

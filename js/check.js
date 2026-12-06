@@ -1,15 +1,15 @@
 /* ================= Antwortprüfung (exercises) ================= */
 const strip = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 const norm = s => String(s).toLowerCase().normalize('NFC').replace(/[’‘`´]/g, "'").replace(/[¿¡?!.,;:"«»]/g, ' ').replace(/\s+/g, ' ').trim();
-/* Englische Kurzformen: I'm = I am, don't = do not, can't = cannot = can not (gelten gleich). */
+/* Englische Kurzformen: I'm = I am, don't = do not, can't = cannot = can not, I'd = I would (gelten gleich). */
 const SHORT = [[/\bcan't\b/g, 'can not'], [/\bcannot\b/g, 'can not'], [/\bwon't\b/g, 'will not'], [/\bshan't\b/g, 'shall not'], [/\bain't\b/g, 'is not'], [/n't\b/g, ' not'],
- [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/\b(it|that|what|he|she|there|where|who|here|how|this)'s\b/g, '$1 is'], [/\blet's\b/g, 'let us']];
+ [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/'d\b/g, ' would'], [/\b(it|that|what|he|she|there|where|who|here|how|this)'s\b/g, '$1 is'], [/\blet's\b/g, 'let us']];
 const canon = s => { let x = norm(s); if (x.includes("'") || /\bcannot\b/.test(x)) for (const [r, t] of SHORT) x = x.replace(r, t); return x.replace(/\s+/g, ' ').trim(); };
 /* Unterscheiden sich zwei Wörter nur in der Endung (o/a, Einzahl/Mehrzahl), ist das ein Grammatikfehler, kein Tippfehler. */
 function endingDiff(a, b){
  if (a === b) return false;
  const [s, l] = a.length <= b.length ? [a, b] : [b, a];
- if (l.startsWith(s) && ['s', 'es'].includes(l.slice(s.length))) return true;
+ if (l.startsWith(s) && ['s', 'es', 'n'].includes(l.slice(s.length))) return true;
  return a.length === b.length && a.length > 1 && a.slice(0, -1) === b.slice(0, -1) && /[oae]/.test(a.slice(-1)) && /[oae]/.test(b.slice(-1));
 }
 function dist(a, b){
@@ -30,8 +30,8 @@ function check(input, answers, wrongs){
   const miss = aw.filter((w, i) => xw[i] !== undefined && w !== xw[i] && strip(w) === strip(xw[i]));
   return {kind:'accent', a, miss};
  }
- const wk = wrongs && (wrongs[x] || wrongs[strip(x)] || wrongs[norm(input)] || wrongs[strip(norm(input))]);
- if (wk) return {kind:'wrong', a:answers[0], why:wk};
+ const wk = wrongs && Object.entries(wrongs).find(([k]) => strip(canon(k)) === strip(x));
+ if (wk) return {kind:'wrong', a:answers[0], why:wk[1]};
  for (const a of answers) {
   const t = canon(a); if (t.length < 5 || dist(strip(t), strip(x)) > 1) continue;
   const aw = strip(t).split(' '), xw = strip(x).split(' ');

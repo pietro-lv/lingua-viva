@@ -1,0 +1,657 @@
+{
+ "id": "es-a1-06",
+ "lang": "es",
+ "level": "A1",
+ "nr": 6,
+ "title": "El día",
+ "de": "Der Tagesablauf",
+ "minutes": 15,
+ "can": [
+  "Kann in einfachen Sätzen den eigenen Tagesablauf beschreiben.",
+  "Kann jemanden nach seinem Alltag fragen (wann er aufsteht, wo er arbeitet, wo er isst) und einfache Antworten verstehen.",
+  "Kann alltägliche Tätigkeiten mit primero, después und luego in eine Reihenfolge bringen.",
+  "Kann sagen, was mehrere Personen tun (wir, sie, ihr), zum Beispiel: Wir frühstücken um sieben."
+ ],
+ "goal": "Du kannst deinen Tag beschreiben: wann du aufstehst, frühstückst, arbeitest und isst. Du kennst die Verbformen für alle Personen.",
+ "intro": "Pietro wohnt ein paar Wochen in Bogotá. Am Sonntag trinkt er mit seinem Freund Carlos einen Kaffee, und Carlos fragt ihn nach seinem Alltag.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, ¿a qué hora te levantas?",
+   "de": "Pietro, um wie viel Uhr stehst du auf?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Me levanto a las seis. Primero me ducho y después desayuno.",
+   "de": "Ich stehe um sechs Uhr auf. Zuerst dusche ich, und danach frühstücke ich."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Qué temprano! ¿Trabajas en una oficina?",
+   "de": "So früh! Arbeitest du in einem Büro?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí. Tomo el autobús a las siete y media.",
+   "de": "Ja. Ich nehme den Bus um halb acht."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Y comes en la oficina?",
+   "de": "Und isst du im Büro zu Mittag?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, como en casa a la una.",
+   "de": "Nein, ich esse um eins zu Hause."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Y en la noche?",
+   "de": "Und am Abend?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Ceno a las ocho y luego estudio español.",
+   "de": "Ich esse um acht Uhr zu Abend, und dann lerne ich Spanisch."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Qué bien! Mi esposa y yo trabajamos los sábados. ¿Y tú?",
+   "de": "Wie schön! Meine Frau und ich arbeiten samstags. Und du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yo no. Los sábados duermo hasta tarde.",
+   "de": "Ich nicht. Samstags schlafe ich lange."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-levantarse",
+   "text": "levantarse",
+   "de": "aufstehen",
+   "type": "Verb",
+   "note": "Reflexiv: me levanto (ich stehe auf), te levantas, se levanta. Das «me» nicht vergessen!",
+   "ex": "Me levanto a las seis.",
+   "exde": "Ich stehe um sechs Uhr auf.",
+   "emoji": "⏰",
+   "photoHint": "alarm clock on bedside table in the morning"
+  },
+  {
+   "id": "es-ducharse",
+   "text": "ducharse",
+   "de": "duschen",
+   "type": "Verb",
+   "note": "Reflexiv: me ducho (ich dusche). In Mexiko sagt man oft «bañarse»: me baño.",
+   "ex": "Me ducho a las seis y cuarto.",
+   "exde": "Ich dusche um Viertel nach sechs.",
+   "emoji": "🚿",
+   "photoHint": "shower head with running water"
+  },
+  {
+   "id": "es-desayunar",
+   "text": "desayunar",
+   "de": "frühstücken",
+   "type": "Verb",
+   "note": "Regelmässig auf -ar: desayuno, desayunas, desayuna … Ein Wort für «frühstücken».",
+   "ex": "Desayuno a las siete.",
+   "exde": "Ich frühstücke um sieben Uhr.",
+   "emoji": "🍳",
+   "photoHint": "breakfast with eggs, fruit and coffee on a table"
+  },
+  {
+   "id": "es-trabajar",
+   "text": "trabajar",
+   "de": "arbeiten",
+   "type": "Verb",
+   "note": "«trabajo» heisst «ich arbeite», aber auch «die Arbeit».",
+   "ex": "Ana trabaja en Ciudad de México.",
+   "exde": "Ana arbeitet in Mexiko-Stadt.",
+   "emoji": "👩‍💻"
+  },
+  {
+   "id": "es-comer",
+   "text": "comer",
+   "de": "essen, zu Mittag essen",
+   "type": "Verb",
+   "note": "In Lateinamerika heisst «comer» oft «zu Mittag essen». Achtung: «como» heisst «ich esse», aber auch «wie».",
+   "ex": "Comemos a la una.",
+   "exde": "Wir essen um ein Uhr zu Mittag.",
+   "emoji": "🍽️",
+   "photoHint": "lunch plate with rice, beans and chicken"
+  },
+  {
+   "id": "es-cenar",
+   "text": "cenar",
+   "de": "zu Abend essen",
+   "type": "Verb",
+   "note": "Ein einziges Wort für «zu Abend essen». Regelmässig auf -ar: ceno, cenas, cena …",
+   "ex": "¿A qué hora cenas?",
+   "exde": "Um wie viel Uhr isst du zu Abend?",
+   "emoji": "🍲",
+   "photoHint": "dinner table set in the evening"
+  },
+  {
+   "id": "es-duermo",
+   "text": "duermo",
+   "de": "ich schlafe",
+   "type": "Verb",
+   "note": "Von «dormir» (schlafen). Es heisst «duermo» mit ue, nicht «dormo». Die anderen Formen lernst du später.",
+   "ex": "Los sábados duermo hasta tarde.",
+   "exde": "Samstags schlafe ich lange.",
+   "emoji": "😴",
+   "photoHint": "made bed with pillows and blanket"
+  },
+  {
+   "id": "es-estudiar",
+   "text": "estudiar",
+   "de": "lernen, studieren",
+   "type": "Verb",
+   "note": "Für «lernen» (Schule, Sprachen) und «studieren»: Estudio español. (Ich lerne Spanisch.)",
+   "ex": "Luego estudio español.",
+   "exde": "Dann lerne ich Spanisch.",
+   "emoji": "📚",
+   "photoHint": "open books and notebook on a desk"
+  },
+  {
+   "id": "es-tomar-el-autobus",
+   "text": "tomar el autobús",
+   "de": "den Bus nehmen",
+   "type": "Wendung",
+   "note": "Akzent auf dem u: autobús. In Mexiko sagt man auch «el camión», in Kolumbien «el bus». «coger» aus Spanien sagst du in Lateinamerika besser nicht.",
+   "ex": "Tomo el autobús a las siete.",
+   "exde": "Ich nehme den Bus um sieben Uhr.",
+   "emoji": "🚌",
+   "photoHint": "city bus at a bus stop in Latin America"
+  },
+  {
+   "id": "es-el-trabajo",
+   "text": "el trabajo",
+   "de": "die Arbeit, die Stelle",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los trabajos",
+   "note": "«en el trabajo» heisst «bei der Arbeit».",
+   "ex": "Carlos come en el trabajo.",
+   "exde": "Carlos isst bei der Arbeit zu Mittag.",
+   "emoji": "💼"
+  },
+  {
+   "id": "es-la-casa",
+   "text": "la casa",
+   "de": "das Haus, das Zuhause",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las casas",
+   "note": "«en casa» (ohne Artikel) heisst «zu Hause».",
+   "ex": "Como en casa.",
+   "exde": "Ich esse zu Hause.",
+   "emoji": "🏠",
+   "photoHint": "colorful houses in a street in Bogotá"
+  },
+  {
+   "id": "es-la-oficina",
+   "text": "la oficina",
+   "de": "das Büro",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las oficinas",
+   "note": "Betonung auf «ci»: o-fi-CI-na. Weiblich: una oficina, la oficina.",
+   "ex": "Trabajo en una oficina.",
+   "exde": "Ich arbeite in einem Büro.",
+   "emoji": "🏢",
+   "photoHint": "office with desks and computers"
+  },
+  {
+   "id": "es-primero",
+   "text": "primero",
+   "de": "zuerst",
+   "type": "Adverb",
+   "note": "Zum Aufzählen: primero … después … luego (zuerst … danach … dann).",
+   "ex": "Primero me ducho.",
+   "exde": "Zuerst dusche ich.",
+   "emoji": "1️⃣"
+  },
+  {
+   "id": "es-despues",
+   "text": "después",
+   "de": "danach, nachher",
+   "type": "Adverb",
+   "note": "Akzent auf dem e: des-PUÉS. «luego» (dann) bedeutet fast dasselbe.",
+   "ex": "Después desayuno.",
+   "exde": "Danach frühstücke ich.",
+   "emoji": "➡️"
+  }
+ ],
+ "grammar": "<h2>Regelmässige Verben: -ar, -er, -ir</h2>\n<p>Spanische Verben enden in der Grundform auf <b>-ar</b>, <b>-er</b> oder <b>-ir</b>. Bei den regelmässigen Verben fällt diese Endung weg, und eine neue Endung zeigt, wer etwas tut: <b>trabaj-ar → trabaj-o</b> (ich arbeite).</p>\n<table><tr><th></th><th>trabajar<br>arbeiten</th><th>comer<br>essen</th><th>vivir<br>wohnen</th></tr><tr><td><b>yo</b><br>ich</td><td><b>trabajo</b><br>ich arbeite</td><td><b>como</b><br>ich esse</td><td><b>vivo</b><br>ich wohne</td></tr><tr><td><b>tú</b><br>du</td><td><b>trabajas</b><br>du arbeitest</td><td><b>comes</b><br>du isst</td><td><b>vives</b><br>du wohnst</td></tr><tr><td><b>él, ella, usted</b><br>er, sie, Sie</td><td><b>trabaja</b><br>er/sie arbeitet, Sie arbeiten</td><td><b>come</b><br>er/sie isst, Sie essen</td><td><b>vive</b><br>er/sie wohnt, Sie wohnen</td></tr><tr><td><b>nosotros, nosotras</b><br>wir</td><td><b>trabajamos</b><br>wir arbeiten</td><td><b>comemos</b><br>wir essen</td><td><b>vivimos</b><br>wir wohnen</td></tr><tr><td><b>ellos, ellas, ustedes</b><br>sie, ihr, Sie</td><td><b>trabajan</b><br>sie arbeiten, ihr arbeitet, Sie arbeiten</td><td><b>comen</b><br>sie essen, ihr esst, Sie essen</td><td><b>viven</b><br>sie wohnen, ihr wohnt, Sie wohnen</td></tr></table>\n<p><b>-er und -ir</b> haben fast die gleichen Endungen. Nur bei «wir» unterscheiden sie sich: <b>comemos</b> (wir essen), aber <b>vivimos</b> (wir wohnen).</p>\n<p><b>ustedes</b> heisst in Lateinamerika «ihr» und auch «Sie» (mehrere Personen). Es hat immer die Verbform von «ellos»: <b>¿Ustedes trabajan hoy?</b> (Arbeitet ihr heute?) Die eigene «ihr»-Form aus Spanien brauchst du nicht.</p>\n<p>«yo», «tú» und «nosotros» lässt man meist weg, denn die Endung zeigt schon, wer gemeint ist: <b>Trabajo en una oficina.</b> (Ich arbeite in einem Büro.)</p>\n<p>Achtung, Doppelgänger: <b>trabajo</b> heisst «ich arbeite» und «die Arbeit», <b>como</b> heisst «ich esse» und «wie». Und <b>duermo</b> (ich schlafe) ist unregelmässig: nicht «dormo». Lerne es vorerst als festen Ausdruck.</p>\n<h2>Reflexive Verben: me levanto</h2>\n<p>Manche Verben haben ein kleines Wort dabei, das auf die Person selbst zurückzeigt, wie im Deutschen «ich wasche mich». In der Grundform hängt es hinten: <b>levantarse</b> (aufstehen), <b>ducharse</b> (duschen). Beim konjugierten Verb steht es <b>vor</b> dem Verb und passt zur Person.</p>\n<table><tr><th></th><th>levantarse<br>aufstehen</th><th>ducharse<br>duschen</th></tr><tr><td><b>yo</b></td><td><b>me levanto</b><br>ich stehe auf</td><td><b>me ducho</b><br>ich dusche</td></tr><tr><td><b>tú</b></td><td><b>te levantas</b><br>du stehst auf</td><td><b>te duchas</b><br>du duschst</td></tr><tr><td><b>él, ella, usted</b></td><td><b>se levanta</b><br>er/sie steht auf, Sie stehen auf</td><td><b>se ducha</b><br>er/sie duscht, Sie duschen</td></tr><tr><td><b>nosotros, nosotras</b></td><td><b>nos levantamos</b><br>wir stehen auf</td><td><b>nos duchamos</b><br>wir duschen</td></tr><tr><td><b>ellos, ellas, ustedes</b></td><td><b>se levantan</b><br>sie stehen auf, ihr steht auf, Sie stehen auf</td><td><b>se duchan</b><br>sie duschen, ihr duscht, Sie duschen</td></tr></table>\n<p>Typischer Fehler: «aufstehen» ist im Deutschen nicht reflexiv, darum vergisst man «me» leicht. Nicht <b>Levanto a las seis</b>, sondern <b>Me levanto a las seis.</b> (Ich stehe um sechs Uhr auf.) Auch nicht «Levanto me»: Das kleine Wort steht vor dem Verb.</p>\n<p>In Mexiko sagt man für «duschen» oft <b>bañarse</b>: <b>Me baño a las siete.</b> (Ich dusche um sieben Uhr.)</p>\n<h2>Der Reihe nach: primero, después, luego</h2>\n<p>Mit diesen Wörtern erzählst du deinen Tag der Reihe nach: <b>primero</b> (zuerst), <b>después</b> (danach), <b>luego</b> (dann). <b>después</b> und <b>luego</b> kannst du meist austauschen.</p>\n<table><tr><td><b>Primero me ducho, después desayuno y luego tomo el autobús.</b><br>Zuerst dusche ich, danach frühstücke ich, und dann nehme ich den Bus.</td></tr></table>\n<p>Wortstellung: Im Deutschen rutscht das «ich» nach hinten (danach frühstücke <b>ich</b>). Im Spanischen folgt nach <b>después</b> einfach das Verb, ohne «yo»: <b>Después desayuno.</b> (Danach frühstücke ich.) Denk an den Akzent: <b>después</b>.</p>\n<p>«den Bus nehmen» heisst in Lateinamerika <b>tomar el autobús</b>. Das Wort «coger», das man in Spanien dafür braucht, vermeidest du in Lateinamerika besser: Dort ist es in vielen Ländern ein unanständiges Wort.</p>",
+ "tags": {
+  "reflexiv": [
+   "Reflexive Verben",
+   "me levanto, te levantas, se levanta: Das kleine Wort steht vor dem Verb und passt zur Person."
+  ],
+  "ustedes": [
+   "ustedes",
+   "In Lateinamerika heisst «ihr» immer «ustedes», mit der Verbform von «ellos»: ustedes trabajan, ustedes comen."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-ducharse"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "Me ducho.",
+   "opts": [
+    "es-desayunar",
+    "es-ducharse",
+    "es-tomar-el-autobus",
+    "es-la-oficina"
+   ],
+   "a": 1,
+   "explain": "«Me ducho» heisst «ich dusche». Die Grundform ist «ducharse»."
+  },
+  {
+   "id": "t1",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-levantarse",
+    "es-desayunar",
+    "es-estudiar",
+    "es-el-trabajo",
+    "es-la-casa"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "levantarse",
+     "aufstehen"
+    ],
+    [
+     "desayunar",
+     "frühstücken"
+    ],
+    [
+     "estudiar",
+     "lernen"
+    ],
+    [
+     "el trabajo",
+     "die Arbeit"
+    ],
+    [
+     "la casa",
+     "das Haus"
+    ]
+   ],
+   "explain": "levantarse (aufstehen), desayunar (frühstücken), estudiar (lernen, studieren), el trabajo (die Arbeit), la casa (das Haus)."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-primero"
+   ],
+   "q": "Wie sagst du «zuerst»?",
+   "opts": [
+    "después",
+    "primero",
+    "luego",
+    "temprano"
+   ],
+   "optsDe": [
+    "danach",
+    "zuerst",
+    "dann",
+    "früh"
+   ],
+   "a": 1,
+   "explain": "«primero» heisst «zuerst». Danach kommen «después» (danach) oder «luego» (dann). «temprano» heisst «früh»."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "reflexiv",
+   "words": [
+    "es-levantarse"
+   ],
+   "q": "Ergänze das fehlende Wörtchen:",
+   "before": "Ana",
+   "after": "levanta a las siete.",
+   "de": "Ana steht um sieben Uhr auf.",
+   "answers": [
+    "se"
+   ],
+   "wrongs": {
+    "me": "«me» gehört zu «yo»: me levanto. Bei Ana (sie) heisst es «se»: se levanta.",
+    "te": "«te» gehört zu «tú»: te levantas. Bei Ana (sie) heisst es «se»: se levanta.",
+    "nos": "«nos» gehört zu «nosotros»: nos levantamos. Bei Ana (sie) heisst es «se»: se levanta."
+   },
+   "explain": "«levantarse» ist reflexiv. Bei er, sie und usted steht «se» vor dem Verb: Ana se levanta."
+  },
+  {
+   "id": "t4",
+   "type": "translate",
+   "tag": "reflexiv",
+   "words": [
+    "es-levantarse"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich stehe um sieben Uhr auf.",
+   "answers": [
+    "Me levanto a las siete.",
+    "Yo me levanto a las siete.",
+    "Me levanto a las 7.",
+    "Yo me levanto a las 7."
+   ],
+   "wrongs": {
+    "levanto a las siete": "Es fehlt «me». «levantarse» ist reflexiv: Me levanto a las siete.",
+    "yo levanto a las siete": "Es fehlt «me». «levantarse» ist reflexiv: Yo me levanto a las siete.",
+    "levanto me a las siete": "«me» steht vor dem Verb: Me levanto a las siete.",
+    "me levanta a las siete": "«levanta» gehört zu er/sie. Für «ich» heisst es «me levanto».",
+    "me levantas a las siete": "«levantas» gehört zu «tú». Für «ich» heisst es «me levanto».",
+    "me levanto a la siete": "Ab zwei Uhr steht «las»: a las siete. «a la» nur bei eins: a la una."
+   },
+   "explain": "«aufstehen» heisst «levantarse». Für «ich»: me levanto. Die Uhrzeit mit «a las»: a las siete."
+  },
+  {
+   "id": "t5",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-primero",
+    "es-ducharse",
+    "es-desayunar"
+   ],
+   "q": "Bilde den Satz: «Zuerst dusche ich, und dann frühstücke ich.»",
+   "tokens": [
+    "Primero",
+    "me",
+    "ducho",
+    "y",
+    "luego",
+    "desayuno",
+    "levanto"
+   ],
+   "answers": [
+    "Primero me ducho y luego desayuno."
+   ],
+   "de": "Zuerst dusche ich, und dann frühstücke ich.",
+   "explain": "«me» steht vor «ducho». Nach «luego» folgt direkt das Verb, ohne «yo». «levanto» (ich stehe auf) passt hier nicht."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-tomar-el-autobus"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "Tomo el autobús.",
+   "opts": [
+    "es-la-casa",
+    "es-duermo",
+    "es-estudiar",
+    "es-tomar-el-autobus"
+   ],
+   "a": 3,
+   "explain": "«Tomo el autobús» heisst «ich nehme den Bus»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "konjugation",
+   "words": [
+    "es-comer",
+    "es-la-oficina"
+   ],
+   "q": "Ergänze mit der richtigen Form von «comer» (essen):",
+   "before": "¿Tú",
+   "after": "en la oficina?",
+   "de": "Isst du im Büro?",
+   "answers": [
+    "comes"
+   ],
+   "wrongs": {
+    "comer": "Das ist die Grundform. Für «tú» brauchst du die Endung -es: comes.",
+    "come": "«come» gehört zu er, sie, usted. Für «tú» kommt ein s dazu: comes.",
+    "como": "«como» heisst «ich esse». Für «tú»: comes.",
+    "comas": "-as ist die Endung der -ar-Verben. «comer» endet auf -er, darum: comes.",
+    "comen": "«comen» gehört zu ellos und ustedes. Für «tú»: comes."
+   },
+   "explain": "Bei Verben auf -er bekommt «tú» die Endung -es: tú comes."
+  },
+  {
+   "id": "t7",
+   "type": "gap",
+   "tag": "konjugation",
+   "words": [
+    "es-cenar"
+   ],
+   "q": "Ergänze mit der richtigen Form von «cenar» (zu Abend essen):",
+   "before": "Mi esposa y yo",
+   "after": "a las ocho.",
+   "de": "Meine Frau und ich essen um acht Uhr zu Abend.",
+   "answers": [
+    "cenamos"
+   ],
+   "wrongs": {
+    "ceno": "«ceno» heisst «ich esse zu Abend». «Mi esposa y yo» ist «wir»: cenamos.",
+    "cenan": "«cenan» gehört zu ellos und ustedes. «Mi esposa y yo» ist «wir»: cenamos.",
+    "cena": "«cena» gehört zu er, sie, usted. «Mi esposa y yo» ist «wir»: cenamos.",
+    "cenar": "Das ist die Grundform. «Mi esposa y yo» ist «wir»: cenamos.",
+    "cenemos": "Bei Verben auf -ar endet «wir» auf -amos: cenamos."
+   },
+   "explain": "«Mi esposa y yo» (meine Frau und ich) ist «nosotros». Bei -ar-Verben endet «wir» auf -amos: cenamos."
+  },
+  {
+   "id": "t8",
+   "type": "mc",
+   "tag": "reflexiv",
+   "words": [
+    "es-ducharse"
+   ],
+   "q": "Welche Form passt zu «nosotros» (wir)?",
+   "opts": [
+    "se duchan",
+    "te duchas",
+    "nos duchamos",
+    "me ducho"
+   ],
+   "optsDe": [
+    "sie duschen, ihr duscht",
+    "du duschst",
+    "wir duschen",
+    "ich dusche"
+   ],
+   "a": 2,
+   "explain": "Bei «nosotros» passen beide Teile zu «wir»: nos (uns) und die Endung -amos. Also: nos duchamos."
+  },
+  {
+   "id": "t9",
+   "type": "listen",
+   "tag": "konjugation",
+   "words": [
+    "es-estudiar"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Estudio español a las ocho.",
+   "opts": [
+    "Estudias español a las ocho.",
+    "Estudio español a las ocho.",
+    "Estudian español a las ocho.",
+    "Estudio español a las once."
+   ],
+   "optsDe": [
+    "Du lernst um acht Uhr Spanisch.",
+    "Ich lerne um acht Uhr Spanisch.",
+    "Sie lernen um acht Uhr Spanisch. / Ihr lernt um acht Uhr Spanisch.",
+    "Ich lerne um elf Uhr Spanisch."
+   ],
+   "a": 1,
+   "explain": "Du hast «estudio» gehört, mit o am Ende: ich lerne. Und «a las ocho»: um acht Uhr."
+  },
+  {
+   "id": "t10",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-despues",
+    "es-tomar-el-autobus"
+   ],
+   "q": "Bilde den Satz: «Danach nehmen wir den Bus.»",
+   "tokens": [
+    "Después",
+    "tomamos",
+    "el",
+    "autobús",
+    "tomo"
+   ],
+   "answers": [
+    "Después tomamos el autobús.",
+    "Tomamos el autobús después."
+   ],
+   "de": "Danach nehmen wir den Bus.",
+   "explain": "Im Deutschen rutscht «wir» nach hinten (danach nehmen wir). Im Spanischen zeigt die Endung -amos schon «wir», darum braucht es kein «nosotros». «tomo» heisst «ich nehme» und passt nicht."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "konjugation",
+   "words": [
+    "es-trabajar",
+    "es-la-oficina"
+   ],
+   "q": "Übersetze:",
+   "de": "Wir arbeiten in einem Büro.",
+   "answers": [
+    "Trabajamos en una oficina.",
+    "Nosotros trabajamos en una oficina.",
+    "Nosotras trabajamos en una oficina."
+   ],
+   "wrongs": {
+    "trabajo en una oficina": "«trabajo» heisst «ich arbeite». Für «wir»: trabajamos.",
+    "trabajan en una oficina": "«trabajan» gehört zu ellos und ustedes. Für «wir»: trabajamos.",
+    "trabajemos en una oficina": "Bei Verben auf -ar endet «wir» auf -amos: trabajamos.",
+    "trabajamos en un oficina": "«oficina» ist weiblich: una oficina.",
+    "trabajamos en la oficina": "Fast! «en la oficina» heisst «im Büro». «in einem Büro» heisst «en una oficina»."
+   },
+   "explain": "«wir arbeiten» heisst «trabajamos» (Endung -amos). «oficina» ist weiblich: en una oficina."
+  },
+  {
+   "id": "t12",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-trabajar",
+    "es-duermo"
+   ],
+   "q": "Señora López fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora López",
+     "text": "Buenos días, Pietro. ¿Usted trabaja los sábados?",
+     "de": "Guten Morgen, Pietro. Arbeiten Sie samstags?"
+    }
+   ],
+   "opts": [
+    "Sí, trabaja en una oficina.",
+    "No, los sábados duermo hasta tarde.",
+    "Buenas noches, señora."
+   ],
+   "optsDe": [
+    "Ja, er/sie arbeitet in einem Büro.",
+    "Nein, samstags schlafe ich lange.",
+    "Guten Abend, Frau López."
+   ],
+   "a": 1,
+   "explain": "Sie fragt, ob du samstags arbeitest. «No, los sábados duermo hasta tarde» passt. «trabaja» wäre er oder sie, nicht du selbst. Und am Morgen sagst du nicht «buenas noches»."
+  },
+  {
+   "id": "t13",
+   "type": "error",
+   "tag": "ustedes",
+   "words": [
+    "es-desayunar",
+    "es-la-casa"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Diego",
+    "y",
+    "Carmen,",
+    "¿ustedes",
+    "desayunamos",
+    "en",
+    "casa?"
+   ],
+   "a": 4,
+   "fix": "desayunan",
+   "de": "Diego und Carmen, frühstückt ihr zu Hause?",
+   "explain": "Mit «ustedes» (ihr) steht die Verbform von «ellos»: desayunan. «desayunamos» heisst «wir frühstücken»."
+  },
+  {
+   "id": "t14",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-duermo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Los sábados duermo hasta tarde.",
+   "toDe": true,
+   "answers": [
+    "Samstags schlafe ich lange.",
+    "Samstags schlafe ich lange aus.",
+    "Samstags schlafe ich aus.",
+    "Samstags schlafe ich bis spät.",
+    "Am Samstag schlafe ich lange.",
+    "Am Samstag schlafe ich aus.",
+    "Am Samstag schlafe ich lange aus.",
+    "Jeden Samstag schlafe ich lange.",
+    "Jeden Samstag schlafe ich aus.",
+    "Ich schlafe samstags lange.",
+    "Ich schlafe samstags aus.",
+    "Ich schlafe am Samstag lange.",
+    "An Samstagen schlafe ich lange.",
+    "Samstags schlafe ich lang.",
+    "Am Samstag schlafe ich bis spät.",
+    "Ich schlafe samstags lange aus.",
+    "Ich schlafe samstags bis spät.",
+    "Ich schlafe am Samstag aus.",
+    "Ich schlafe am Samstag lange aus.",
+    "An Samstagen schlafe ich aus.",
+    "An Samstagen schlafe ich lange aus.",
+    "Jeden Samstag schlafe ich lange aus."
+   ],
+   "explain": "«los sábados» heisst «samstags» (jeden Samstag), «duermo» heisst «ich schlafe», «hasta tarde» heisst «bis spät», also: lange."
+  },
+  {
+   "id": "t15",
+   "type": "gap",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-trabajo",
+    "es-despues"
+   ],
+   "q": "Ergänze das Wort für «danach»:",
+   "before": "Como en el trabajo y",
+   "after": "estudio español.",
+   "de": "Ich esse bei der Arbeit zu Mittag, und danach lerne ich Spanisch.",
+   "answers": [
+    "después",
+    "luego"
+   ],
+   "wrongs": {
+    "primero": "«primero» heisst «zuerst». Für «danach»: después (oder luego)."
+   },
+   "explain": "«después» heisst «danach», «luego» heisst fast dasselbe. Nach «después» folgt direkt das Verb: después estudio."
+  }
+ ]
+}

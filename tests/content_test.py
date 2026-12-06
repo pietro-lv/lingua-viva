@@ -147,6 +147,23 @@ def main():
             check_lesson(os.path.abspath(f), all_words, errs, warns); n += 1
         except json.JSONDecodeError as e:
             errs.append(f'{f}: kein gültiges JSON ({e})')
+    # Jede Fehlerkategorie (tag) einer Übung muss definiert sein: Standard, course.json oder eine Lektion derselben Sprache.
+    BASE = {'wortschatz', 'akzent', 'wortstellung', 'konjugation', 'hoeren'}
+    for lang in ('es', 'en'):
+        known, used = set(BASE), {}
+        cp = os.path.join(ROOT, 'content', lang, 'course.json')
+        if os.path.exists(cp): known |= set((json.load(open(cp)).get('tags') or {}).keys())
+        for f in sorted(glob.glob(os.path.join(ROOT, 'content', lang, '[abc][12]-*.json'))):
+            try: L = json.load(open(f))
+            except Exception: continue
+            known |= set((L.get('tags') or {}).keys())
+            for t in L.get('tasks', []): used.setdefault(t.get('tag'), L.get('id'))
+        for k, lid in used.items():
+            if k not in known: errs.append(f'{lid}: Fehlerkategorie «{k}» ist nirgends definiert')
+        if lang == 'en':
+            for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'en', '[abc][12]-*.json'))):
+                for k in (json.load(open(f)).get('tags') or {}): 
+                    if not k.startswith('en-'): errs.append(f'{os.path.basename(f)}: englische Fehlerkategorie «{k}» muss mit «en-» beginnen')
     for lang in ('es', 'en'):
         cp = os.path.join(ROOT, 'content', lang, 'course.json')
         if os.path.exists(cp):

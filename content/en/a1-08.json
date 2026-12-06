@@ -1,0 +1,763 @@
+{
+ "id": "en-a1-08",
+ "lang": "en",
+ "level": "A1",
+ "nr": 8,
+ "title": "Food and drink",
+ "de": "Essen und Trinken",
+ "minutes": 15,
+ "can": [
+  "Kann einfache Speisen und Getränke nennen, zum Beispiel Wasser, Kaffee, Brot oder Eier.",
+  "Kann mit «I'd like …» und «Can I have …?» höflich sagen, was er möchte, und um etwas bitten.",
+  "Kann einfache Angebote wie «Would you like coffee or tea?» verstehen und mit «Yes, please» oder «No, thanks» antworten.",
+  "Kann sagen, was er zum Frühstück, zum Mittagessen oder zum Abendessen isst."
+ ],
+ "goal": "Du kannst sagen, was du essen und trinken möchtest, höflich um etwas bitten und Angebote annehmen oder ablehnen.",
+ "intro": "Pietro ist am Samstagmorgen bei Emma in Chicago zum Frühstück eingeladen. Emma fragt ihn, was er möchte.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Good morning, Pietro! Would you like coffee or tea?",
+   "de": "Guten Morgen, Pietro! Möchtest du Kaffee oder Tee?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Coffee, please. Can I have some milk, too?",
+   "de": "Kaffee, bitte. Kann ich auch etwas Milch haben?"
+  },
+  {
+   "who": "Emma",
+   "text": "Sure. And would you like some juice?",
+   "de": "Klar. Und möchtest du etwas Saft?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, thanks. I'd like some water, please.",
+   "de": "Nein, danke. Ich möchte etwas Wasser, bitte."
+  },
+  {
+   "who": "Emma",
+   "text": "Do you have breakfast at home in Zurich?",
+   "de": "Frühstückst du in Zürich zu Hause?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes. I always have bread, an egg, and some fruit. And you?",
+   "de": "Ja. Ich esse immer Brot, ein Ei und etwas Obst. Und du?"
+  },
+  {
+   "who": "Emma",
+   "text": "I sometimes have an apple at work. But on Saturdays, I cook breakfast!",
+   "de": "Ich esse manchmal bei der Arbeit einen Apfel. Aber samstags mache ich Frühstück!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Mmm, the eggs are delicious! Can I have some bread, please?",
+   "de": "Mmm, die Eier sind köstlich! Kann ich etwas Brot haben, bitte?"
+  },
+  {
+   "who": "Emma",
+   "text": "Of course! Would you like to have dinner here on Sunday? I'd like to cook chicken and rice.",
+   "de": "Natürlich! Möchtest du am Sonntag hier zu Abend essen? Ich möchte Poulet und Reis kochen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I'd like that! Thank you, Emma.",
+   "de": "Ja, sehr gern! Danke, Emma."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-water",
+   "text": "water",
+   "de": "das Wasser",
+   "type": "Substantiv",
+   "note": "Aussprache amerikanisch: ‹waader›, das t klingt fast wie ein weiches d, das r am Schluss hört man. Unzählbar: some water.",
+   "ex": "I'd like some water, please.",
+   "exde": "Ich möchte etwas Wasser, bitte.",
+   "emoji": "💧",
+   "photoHint": "glass of water on a table"
+  },
+  {
+   "id": "en-coffee",
+   "text": "coffee",
+   "de": "der Kaffee",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kaafi›, Betonung vorne. Unzählbar; beim Bestellen sagt man aber auch «a coffee» (eine Tasse Kaffee).",
+   "ex": "Emma has coffee at work.",
+   "exde": "Emma trinkt bei der Arbeit Kaffee.",
+   "emoji": "☕",
+   "photoHint": "cup of coffee on a wooden table"
+  },
+  {
+   "id": "en-tea",
+   "text": "tea",
+   "de": "der Tee",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹tii›, mit langem i. Unzählbar: some tea.",
+   "ex": "Mrs. Miller likes tea with milk.",
+   "exde": "Mrs. Miller mag Tee mit Milch.",
+   "emoji": "🍵",
+   "photoHint": "cup of tea with a tea bag"
+  },
+  {
+   "id": "en-juice",
+   "text": "juice",
+   "de": "der Saft",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dschuus›. Orangensaft heisst «orange juice», Apfelsaft «apple juice».",
+   "ex": "Can I have some juice, please?",
+   "exde": "Kann ich etwas Saft haben, bitte?",
+   "emoji": "🧃",
+   "photoHint": "glass of orange juice"
+  },
+  {
+   "id": "en-milk",
+   "text": "milk",
+   "de": "die Milch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹milk›, mit k am Schluss, nicht ch. Unzählbar: some milk, nicht «a milk».",
+   "ex": "Can I have some milk, too?",
+   "exde": "Kann ich auch etwas Milch haben?",
+   "emoji": "🥛",
+   "photoHint": "glass bottle of milk"
+  },
+  {
+   "id": "en-bread",
+   "text": "bread",
+   "de": "das Brot",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹bredd›, mit kurzem e. Unzählbar: some bread. «Ein Brot» (ein ganzes) heisst «a loaf of bread».",
+   "ex": "I always have bread for breakfast.",
+   "exde": "Ich esse zum Frühstück immer Brot.",
+   "emoji": "🍞",
+   "photoHint": "loaf of bread on a cutting board"
+  },
+  {
+   "id": "en-fruit",
+   "text": "fruit",
+   "de": "das Obst, die Frucht",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fruut›, das i hört man nicht. Für «Obst» unzählbar und ohne -s: some fruit.",
+   "ex": "I'd like some fruit, please.",
+   "exde": "Ich möchte etwas Obst, bitte.",
+   "emoji": "🍇",
+   "photoHint": "bowl of fresh fruit"
+  },
+  {
+   "id": "en-apple",
+   "text": "apple",
+   "de": "der Apfel",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹äpl›, mit offenem ä. Zählbar, mit an: an apple, two apples.",
+   "ex": "Emma has an apple at work.",
+   "exde": "Emma isst bei der Arbeit einen Apfel.",
+   "emoji": "🍎",
+   "photoHint": "red apple"
+  },
+  {
+   "id": "en-chicken",
+   "text": "chicken",
+   "de": "das Poulet, das Huhn",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹tschicken›. Als Essen ohne a: I'd like chicken. «a chicken» ist ein ganzes Huhn.",
+   "ex": "We have chicken and rice for dinner.",
+   "exde": "Wir essen Poulet und Reis zum Abendessen.",
+   "emoji": "🍗",
+   "photoHint": "roast chicken on a plate"
+  },
+  {
+   "id": "en-egg",
+   "text": "egg",
+   "de": "das Ei",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹egg›, mit kurzem e. Zählbar, mit an: an egg, two eggs.",
+   "ex": "I'd like two eggs, please.",
+   "exde": "Ich möchte zwei Eier, bitte.",
+   "emoji": "🥚",
+   "photoHint": "eggs in a carton"
+  },
+  {
+   "id": "en-breakfast",
+   "text": "breakfast",
+   "de": "das Frühstück",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹brekfest›, Betonung vorne. «frühstücken» heisst «have breakfast» (Lektion 6), «zum Frühstück» heisst «for breakfast».",
+   "ex": "What do you have for breakfast?",
+   "exde": "Was isst du zum Frühstück?",
+   "emoji": "🍳",
+   "photoHint": "breakfast table with eggs and toast"
+  },
+  {
+   "id": "en-lunch",
+   "text": "lunch",
+   "de": "das Mittagessen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹lantsch›. In den USA ist lunch oft klein und schnell, zum Beispiel ein Sandwich.",
+   "ex": "I have lunch at twelve.",
+   "exde": "Ich esse um zwölf zu Mittag.",
+   "emoji": "🥪",
+   "photoHint": "sandwich and salad lunch on a plate"
+  },
+  {
+   "id": "en-dinner",
+   "text": "dinner",
+   "de": "das Abendessen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dinner›, Betonung vorne. In den USA ist dinner meist die warme Hauptmahlzeit am Abend.",
+   "ex": "Would you like to have dinner with us?",
+   "exde": "Möchtest du mit uns zu Abend essen?",
+   "emoji": "🍽️",
+   "photoHint": "dinner table set with plates"
+  },
+  {
+   "id": "en-delicious",
+   "text": "delicious",
+   "de": "köstlich, sehr fein",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹dilischess›, Betonung auf ‹li›. Stärker als «good» (gut).",
+   "ex": "Mmm, the chicken is delicious!",
+   "exde": "Mmm, das Poulet ist sehr fein!",
+   "emoji": "😋"
+  }
+ ],
+ "grammar": "<h2>I'd like: ich möchte</h2>\n<p>Mit <b>would like</b> sagst du höflich, was du möchtest. Im Gespräch sagt man fast immer die Kurzform <b>I'd like</b> (gesprochen ‹aid laik›). Die Form ist für alle Personen gleich, auch bei he, she und it: kein -s!</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr><tr><td><b>I'd like</b> (I would like)</td><td>ich möchte</td></tr><tr><td><b>you'd like</b></td><td>du möchtest, Sie möchten</td></tr><tr><td><b>he'd like</b> / <b>she'd like</b></td><td>er möchte / sie möchte</td></tr><tr><td><b>we'd like</b></td><td>wir möchten</td></tr><tr><td><b>they'd like</b></td><td>sie möchten</td></tr></table>\n<p>In der Frage kommt <b>would</b> nach vorne, ohne do: <b>Would you like coffee or tea?</b> (Möchtest du Kaffee oder Tee?) Antworten: <b>Yes, please.</b> (Ja, gern.) <b>No, thanks.</b> oder <b>No, thank you.</b> (Nein, danke.)</p>\n<p>Nach would like steht ein Nomen oder <b>to</b> + Verb: <b>I'd like some water.</b> (Ich möchte etwas Wasser.) <b>I'd like to cook.</b> (Ich möchte kochen.)</p>\n<p><b>Achtung, typischer Fehler:</b> <b>I like</b> heisst «ich mag» (allgemein, immer). <b>I'd like</b> heisst «ich möchte» (jetzt, gleich).</p>\n<table><tr><td><b>I like coffee.</b></td><td>Ich mag Kaffee.</td></tr><tr><td><b>I'd like a coffee.</b></td><td>Ich möchte einen Kaffee.</td></tr></table>\n<p>Und: <b>I will</b> heisst nicht «ich will», sondern «ich werde». «Ich will» heisst <b>I want</b>. Das ist richtiges Englisch, klingt beim Bestellen und Bitten aber ziemlich direkt. Höflicher ist <b>I'd like</b>.</p>\n<h2>Can I have …? Um etwas bitten</h2>\n<p>So bittest du um etwas: <b>Can I have some milk, please?</b> (Kann ich etwas Milch haben, bitte?) Nach can steht die Grundform, ohne to. <b>please</b> (bitte) steht meist am Schluss.</p>\n<p><b>Falscher Freund:</b> «bekommen» heisst nicht «become»! <b>become</b> heisst «werden». «Can I become a coffee?» heisst also «Kann ich ein Kaffee werden?». Richtig ist <b>Can I have a coffee?</b> (Kann ich einen Kaffee haben?)</p>\n<p>Zu den Mahlzeiten sagst du <b>for</b>:</p>\n<table><tr><td><b>for breakfast</b></td><td>zum Frühstück</td></tr><tr><td><b>for lunch</b></td><td>zum Mittagessen</td></tr><tr><td><b>for dinner</b></td><td>zum Abendessen</td></tr></table>\n<p>Beispiel: <b>I have bread for breakfast.</b> (Ich esse Brot zum Frühstück.) Ohne Artikel: nicht «the breakfast», sondern einfach <b>breakfast</b>.</p>\n<h2>a, an, some: zählbar und unzählbar</h2>\n<p>Manche Dinge kann man zählen: <b>one apple, two apples</b> (ein Apfel, zwei Äpfel). Vor der Einzahl steht <b>a</b> oder <b>an</b> (wie in Lektion 4): <b>an</b> vor einem Vokal-Laut, <b>a</b> vor einem Konsonanten-Laut.</p>\n<p>Andere Dinge zählt man nicht, zum Beispiel Getränke. Sie haben kein a/an und kein -s. Für «etwas» steht <b>some</b>.</p>\n<table><tr><th>zählbar</th><th>unzählbar</th></tr><tr><td><b>an apple</b> (ein Apfel)<br><b>two apples</b> (zwei Äpfel)</td><td><b>some water</b> (etwas Wasser)<br><b>some milk</b> (etwas Milch)</td></tr><tr><td><b>an egg</b> (ein Ei)<br><b>some eggs</b> (ein paar Eier)</td><td><b>some bread</b> (etwas Brot)<br><b>some fruit</b> (etwas Obst)</td></tr></table>\n<p><b>some</b> heisst also «etwas» oder «ein paar». Bei Angeboten und Bitten steht some auch in Fragen: <b>Would you like some juice?</b> (Möchtest du etwas Saft?)</p>\n<p><b>Typische Fehler:</b> «ein Brot» heisst nicht «a bread». Sag <b>some bread</b> (etwas Brot) oder <b>a loaf of bread</b> (ein Laib Brot). «Obst» heisst <b>fruit</b>, ohne -s: <b>I'd like some fruit.</b> (Ich möchte etwas Obst.) <b>chicken</b> ohne a ist das Poulet zum Essen, <b>a chicken</b> ist ein ganzes Huhn.</p>\n<p>Beim Bestellen hörst du auch <b>a coffee</b> (ein Kaffee) oder <b>two coffees</b> (zwei Kaffee). Gemeint ist eine Tasse. Das ist richtig und ganz normal.</p>",
+ "tags": {
+  "en-would-like-08": [
+   "I'd like, Would you like?, Can I have?",
+   "I'd like = ich möchte (für alle Personen gleich, kein -s). I like = ich mag. Bitten: Can I have …?, nie «become» (= werden)."
+  ],
+  "en-some-08": [
+   "a, an, some",
+   "an vor Vokal-Laut (an apple, an egg), a vor Konsonanten-Laut. some = etwas, ein paar."
+  ],
+  "en-uncountable-08": [
+   "Zählbar und unzählbar",
+   "water, milk, bread, fruit: kein a/an, kein -s. Sag some water, some bread, nicht «a bread»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-egg"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "egg",
+   "opts": [
+    "en-apple",
+    "en-egg",
+    "en-milk",
+    "en-juice"
+   ],
+   "a": 1,
+   "explain": "«egg» ist das Ei. «apple» ist der Apfel, «milk» die Milch, «juice» der Saft."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-coffee"
+   ],
+   "q": "Was heisst «I'd like a coffee»?",
+   "opts": [
+    "Ich mag Kaffee.",
+    "Ich möchte einen Kaffee.",
+    "Ich werde einen Kaffee.",
+    "Ich habe einen Kaffee."
+   ],
+   "a": 1,
+   "explain": "«I'd like» ist die Kurzform von «I would like» und heisst «ich möchte». «Ich mag Kaffee» wäre «I like coffee», ohne 'd."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-water",
+    "en-milk",
+    "en-juice",
+    "en-tea",
+    "en-bread"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "water",
+     "das Wasser"
+    ],
+    [
+     "milk",
+     "die Milch"
+    ],
+    [
+     "juice",
+     "der Saft"
+    ],
+    [
+     "tea",
+     "der Tee"
+    ],
+    [
+     "bread",
+     "das Brot"
+    ]
+   ],
+   "explain": "Alle fünf sind unzählbar: some water, some milk, some juice, some tea, some bread. Ohne a und ohne -s."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-some-08",
+   "words": [
+    "en-apple"
+   ],
+   "q": "Ergänze:",
+   "before": "I'd like",
+   "after": "apple, please.",
+   "de": "Ich möchte einen Apfel, bitte.",
+   "answers": [
+    "an",
+    "one"
+   ],
+   "wrongs": {
+    "a": "apple beginnt mit einem Vokal-Laut (ä). Darum «an apple», nicht «a apple».",
+    "some": "apple ist zählbar. Für «einen Apfel» steht an: an apple. «some apples» wären «ein paar Äpfel».",
+    "the": "«the apple» heisst «der Apfel» (ein bestimmter). Für «einen Apfel» steht an."
+   },
+   "explain": "Vor einem Vokal-Laut steht an: an apple, an egg. Vor einem Konsonanten-Laut steht a: a coffee."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-uncountable-08",
+   "words": [
+    "en-milk"
+   ],
+   "q": "Ergänze:",
+   "before": "Can I have",
+   "after": "milk, please?",
+   "de": "Kann ich etwas Milch haben, bitte?",
+   "answers": [
+    "some",
+    "a little"
+   ],
+   "wrongs": {
+    "a": "milk ist unzählbar, darum kein a. Für «etwas Milch» sagst du «some milk».",
+    "an": "milk ist unzählbar, darum kein an. Für «etwas Milch» sagst du «some milk».",
+    "any": "Beim Bitten und Anbieten steht some: Can I have some milk?",
+    "the": "«the milk» heisst «die Milch» (eine bestimmte). Für «etwas Milch» sagst du «some milk»."
+   },
+   "explain": "milk ist unzählbar: kein a, kein -s. «etwas Milch» heisst «some milk»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-tea"
+   ],
+   "q": "Ergänze «möchte» mit would like:",
+   "before": "Emma",
+   "after": "some tea.",
+   "de": "Emma möchte etwas Tee.",
+   "answers": [
+    "would like"
+   ],
+   "wrongs": {
+    "would likes": "Nach would steht like immer ohne -s, auch bei he und she: Emma would like.",
+    "woulds like": "would bekommt nie ein -s: Emma would like.",
+    "likes": "«Emma likes tea» heisst «Emma mag Tee» (allgemein). Für «möchte» brauchst du «would like».",
+    "will like": "«will» heisst «wird», nicht «will». Für «möchte» brauchst du «would like».",
+    "wants": "«wants» heisst «will». Das ist auch richtiges Englisch, hier übst du aber das höfliche «möchte»: would like.",
+    "is like": "Hier braucht es kein «is». «möchte» heisst «would like»: Emma would like some tea."
+   },
+   "explain": "«would like» ist für alle Personen gleich. Bei he, she und Emma kommt kein -s dazu: Emma would like some tea."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-uncountable-08",
+   "words": [
+    "en-water"
+   ],
+   "q": "Bilde den Satz: «Ich möchte etwas Wasser, bitte.»",
+   "tokens": [
+    "I'd",
+    "like",
+    "some",
+    "water,",
+    "please.",
+    "a"
+   ],
+   "answers": [
+    "I'd like some water, please.",
+    "I'd like water, please."
+   ],
+   "de": "Ich möchte etwas Wasser, bitte.",
+   "explain": "water ist unzählbar, darum kein a. «etwas Wasser» heisst «some water». please steht am Schluss."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-coffee",
+    "en-tea"
+   ],
+   "q": "Bilde die Frage: «Möchtest du Kaffee oder Tee?»",
+   "tokens": [
+    "Would",
+    "you",
+    "like",
+    "coffee",
+    "or",
+    "tea?",
+    "do"
+   ],
+   "answers": [
+    "Would you like coffee or tea?",
+    "Would you like tea or coffee?"
+   ],
+   "de": "Möchtest du Kaffee oder Tee?",
+   "explain": "In der Frage kommt would an den Anfang. Ein do braucht es nicht: Would you like …?"
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "tag": "hoeren",
+   "words": [
+    "en-chicken"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "chicken",
+   "audio": true,
+   "opts": [
+    "en-egg",
+    "en-bread",
+    "en-chicken",
+    "en-fruit"
+   ],
+   "a": 2,
+   "explain": "«chicken» (‹tschicken›) ist das Poulet. «egg» ist das Ei, «bread» das Brot, «fruit» das Obst."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-bread"
+   ],
+   "q": "Übersetze:",
+   "de": "Kann ich etwas Brot haben, bitte?",
+   "answers": [
+    "Can I have some bread, please?",
+    "Can I have some bread?",
+    "Can I please have some bread?",
+    "Please, can I have some bread?",
+    "Can I have bread, please?",
+    "Can I have bread?",
+    "Can I please have bread?",
+    "Please, can I have bread?",
+    "Can I get some bread, please?",
+    "Can I get some bread?",
+    "Can I please get some bread?",
+    "Please, can I get some bread?",
+    "Can I get bread, please?",
+    "Can I get bread?",
+    "Can I please get bread?",
+    "Please, can I get bread?",
+    "Could I have some bread, please?",
+    "Could I have some bread?",
+    "Could I please have some bread?",
+    "Please, could I have some bread?",
+    "Could I have bread, please?",
+    "Could I have bread?",
+    "Could I please have bread?",
+    "Please, could I have bread?",
+    "Could I get some bread, please?",
+    "Could I get some bread?",
+    "Could I please get some bread?",
+    "Please, could I get some bread?",
+    "Could I get bread, please?",
+    "Could I get bread?",
+    "Could I please get bread?",
+    "Please, could I get bread?",
+    "May I have some bread, please?",
+    "May I have some bread?",
+    "May I please have some bread?",
+    "Please, may I have some bread?",
+    "May I have bread, please?",
+    "May I have bread?",
+    "May I please have bread?",
+    "Please, may I have bread?"
+   ],
+   "wrongs": {
+    "can i become some bread please": "Falscher Freund: «become» heisst «werden». Für «haben» oder «bekommen» sagst du «have»: Can I have …?",
+    "can i become some bread": "Falscher Freund: «become» heisst «werden». Für «haben» oder «bekommen» sagst du «have»: Can I have …?",
+    "can i have a bread please": "bread ist unzählbar, darum kein a. «etwas Brot» heisst «some bread».",
+    "can i have a bread": "bread ist unzählbar, darum kein a. «etwas Brot» heisst «some bread».",
+    "can i have some breads please": "bread ist unzählbar und hat kein -s: some bread.",
+    "can i have some breads": "bread ist unzählbar und hat kein -s: some bread.",
+    "i can have some bread please": "In der Frage kommt can nach vorne: Can I have …?",
+    "can i to have some bread please": "Nach can steht die Grundform ohne to: Can I have …?"
+   },
+   "explain": "Um etwas bitten: Can I have …? «etwas Brot» heisst «some bread», ohne a, weil bread unzählbar ist."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-some-08",
+   "words": [
+    "en-egg",
+    "en-apple"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich möchte ein Ei und einen Apfel.",
+   "answers": [
+    "I'd like an egg and an apple.",
+    "I'd like an egg and an apple, please.",
+    "I'd like an apple and an egg.",
+    "I'd like an apple and an egg, please.",
+    "I'd like one egg and one apple.",
+    "I'd like one egg and one apple, please.",
+    "I would like an egg and an apple.",
+    "I would like an egg and an apple, please.",
+    "I would like an apple and an egg.",
+    "I would like an apple and an egg, please.",
+    "I would like one egg and one apple.",
+    "I would like one egg and one apple, please.",
+    "I want an egg and an apple.",
+    "I want an egg and an apple, please.",
+    "I want an apple and an egg.",
+    "I want an apple and an egg, please."
+   ],
+   "wrongs": {
+    "i'd like a egg and a apple": "Vor egg und apple steht an, weil sie mit einem Vokal-Laut beginnen: an egg, an apple.",
+    "i'd like an egg and a apple": "Auch apple beginnt mit einem Vokal-Laut: an apple.",
+    "i'd like a egg and an apple": "Auch egg beginnt mit einem Vokal-Laut: an egg.",
+    "i'd like some egg and some apple": "egg und apple sind zählbar. Für «ein» steht an: an egg and an apple.",
+    "i would like a egg and a apple": "Vor egg und apple steht an, weil sie mit einem Vokal-Laut beginnen: an egg, an apple.",
+    "i would like an egg and a apple": "Auch apple beginnt mit einem Vokal-Laut: an apple.",
+    "i would like a egg and an apple": "Auch egg beginnt mit einem Vokal-Laut: an egg.",
+    "i would like some egg and some apple": "egg und apple sind zählbar. Für «ein» steht an: an egg and an apple.",
+    "i like an egg and an apple": "«I like» heisst «ich mag». Für «ich möchte» sagst du «I'd like».",
+    "i will an egg and an apple": "«I will» heisst «ich werde», nicht «ich will». Für «ich möchte» sagst du «I'd like».",
+    "i'd likes an egg and an apple": "Nach would bzw. 'd steht like ohne -s: I'd like."
+   },
+   "explain": "«ich möchte» heisst «I'd like». egg und apple beginnen mit einem Vokal-Laut, darum steht an: an egg, an apple. «I want …» ist auch richtig, klingt aber direkter; höflicher ist «I'd like …»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "toDe": true,
+   "tag": "wortschatz",
+   "words": [
+    "en-chicken",
+    "en-delicious"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "The chicken is delicious.",
+   "answers": [
+    "Das Poulet ist köstlich.",
+    "Das Poulet ist sehr fein.",
+    "Das Poulet ist fein.",
+    "Das Poulet ist sehr lecker.",
+    "Das Poulet ist lecker.",
+    "Das Poulet ist sehr gut.",
+    "Das Poulet ist ausgezeichnet.",
+    "Das Poulet ist herrlich.",
+    "Das Poulet ist delikat.",
+    "Das Poulet schmeckt köstlich.",
+    "Das Poulet schmeckt sehr fein.",
+    "Das Poulet schmeckt fein.",
+    "Das Poulet schmeckt lecker.",
+    "Das Poulet schmeckt sehr lecker.",
+    "Das Poulet schmeckt sehr gut.",
+    "Das Poulet schmeckt ausgezeichnet.",
+    "Das Poulet schmeckt herrlich.",
+    "Das Huhn ist köstlich.",
+    "Das Huhn ist sehr fein.",
+    "Das Huhn ist fein.",
+    "Das Huhn ist sehr lecker.",
+    "Das Huhn ist lecker.",
+    "Das Huhn ist sehr gut.",
+    "Das Huhn ist ausgezeichnet.",
+    "Das Huhn ist herrlich.",
+    "Das Huhn ist delikat.",
+    "Das Huhn schmeckt köstlich.",
+    "Das Huhn schmeckt sehr fein.",
+    "Das Huhn schmeckt fein.",
+    "Das Huhn schmeckt lecker.",
+    "Das Huhn schmeckt sehr lecker.",
+    "Das Huhn schmeckt sehr gut.",
+    "Das Huhn schmeckt ausgezeichnet.",
+    "Das Huhn schmeckt herrlich.",
+    "Das Hähnchen ist köstlich.",
+    "Das Hähnchen ist sehr fein.",
+    "Das Hähnchen ist fein.",
+    "Das Hähnchen ist sehr lecker.",
+    "Das Hähnchen ist lecker.",
+    "Das Hähnchen ist sehr gut.",
+    "Das Hähnchen ist ausgezeichnet.",
+    "Das Hähnchen ist herrlich.",
+    "Das Hähnchen ist delikat.",
+    "Das Hähnchen schmeckt köstlich.",
+    "Das Hähnchen schmeckt sehr fein.",
+    "Das Hähnchen schmeckt fein.",
+    "Das Hähnchen schmeckt lecker.",
+    "Das Hähnchen schmeckt sehr lecker.",
+    "Das Hähnchen schmeckt sehr gut.",
+    "Das Hähnchen schmeckt ausgezeichnet.",
+    "Das Hähnchen schmeckt herrlich.",
+    "Das Hühnchen ist köstlich.",
+    "Das Hühnchen ist sehr fein.",
+    "Das Hühnchen ist fein.",
+    "Das Hühnchen ist sehr lecker.",
+    "Das Hühnchen ist lecker.",
+    "Das Hühnchen ist sehr gut.",
+    "Das Hühnchen ist ausgezeichnet.",
+    "Das Hühnchen ist herrlich.",
+    "Das Hühnchen ist delikat.",
+    "Das Hühnchen schmeckt köstlich.",
+    "Das Hühnchen schmeckt sehr fein.",
+    "Das Hühnchen schmeckt fein.",
+    "Das Hühnchen schmeckt lecker.",
+    "Das Hühnchen schmeckt sehr lecker.",
+    "Das Hühnchen schmeckt sehr gut.",
+    "Das Hühnchen schmeckt ausgezeichnet.",
+    "Das Hühnchen schmeckt herrlich.",
+    "Das Hühnerfleisch ist köstlich.",
+    "Das Hühnerfleisch ist sehr fein.",
+    "Das Hühnerfleisch ist fein.",
+    "Das Hühnerfleisch ist sehr lecker.",
+    "Das Hühnerfleisch ist lecker.",
+    "Das Hühnerfleisch ist sehr gut.",
+    "Das Hühnerfleisch ist ausgezeichnet.",
+    "Das Hühnerfleisch ist herrlich.",
+    "Das Hühnerfleisch ist delikat.",
+    "Das Hühnerfleisch schmeckt köstlich.",
+    "Das Hühnerfleisch schmeckt sehr fein.",
+    "Das Hühnerfleisch schmeckt fein.",
+    "Das Hühnerfleisch schmeckt lecker.",
+    "Das Hühnerfleisch schmeckt sehr lecker.",
+    "Das Hühnerfleisch schmeckt sehr gut.",
+    "Das Hühnerfleisch schmeckt ausgezeichnet.",
+    "Das Hühnerfleisch schmeckt herrlich.",
+    "Das Poulet ist gut.",
+    "Das Poulet schmeckt gut.",
+    "Das Huhn ist gut.",
+    "Das Huhn schmeckt gut.",
+    "Das Hähnchen ist gut.",
+    "Das Hähnchen schmeckt gut.",
+    "Das Hühnchen ist gut.",
+    "Das Hühnchen schmeckt gut.",
+    "Das Hühnerfleisch ist gut.",
+    "Das Hühnerfleisch schmeckt gut."
+   ],
+   "explain": "«delicious» heisst «köstlich» oder «sehr fein», also mehr als nur «gut» (good). «chicken» als Essen ist das Poulet (in Deutschland: das Hähnchen)."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-breakfast",
+    "en-lunch",
+    "en-dinner"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I have breakfast at seven.",
+   "opts": [
+    "I have breakfast at seven.",
+    "I have lunch at seven.",
+    "I have dinner at seven.",
+    "I have breakfast at eleven."
+   ],
+   "optsDe": [
+    "Ich frühstücke um sieben.",
+    "Ich esse um sieben zu Mittag.",
+    "Ich esse um sieben zu Abend.",
+    "Ich frühstücke um elf."
+   ],
+   "a": 0,
+   "explain": "Du hast «breakfast» (Frühstück) und «seven» (sieben) gehört. «lunch» ist das Mittagessen, «dinner» das Abendessen."
+  },
+  {
+   "id": "t12",
+   "type": "reply",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-fruit",
+    "en-apple"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Would you like some fruit?",
+     "de": "Möchtest du etwas Obst?"
+    }
+   ],
+   "opts": [
+    "Yes, please. I'd like an apple.",
+    "Yes, I like.",
+    "Yes, I'm fine, thanks."
+   ],
+   "optsDe": [
+    "Ja, gern. Ich möchte einen Apfel.",
+    "Ja, ich mag. (So sagt man es nicht: like braucht ein Objekt.)",
+    "Ja, mir geht es gut, danke."
+   ],
+   "a": 0,
+   "explain": "Auf ein Angebot antwortest du mit «Yes, please.» (Ja, gern.) oder «No, thanks.» (Nein, danke.). «Yes, I like» geht nicht: Nach like muss etwas folgen, zum Beispiel «I like fruit»."
+  },
+  {
+   "id": "t13",
+   "type": "error",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-water"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Can",
+    "I",
+    "become",
+    "some",
+    "water,",
+    "please?"
+   ],
+   "a": 2,
+   "fix": "have",
+   "de": "Kann ich etwas Wasser haben, bitte?",
+   "explain": "Falscher Freund: «become» heisst «werden», nicht «bekommen». Richtig ist «Can I have some water, please?». Du hörst auch «Can I get …?»."
+  },
+  {
+   "id": "t14",
+   "type": "mc",
+   "tag": "en-would-like-08",
+   "words": [
+    "en-tea"
+   ],
+   "q": "Du möchtest Tee. Was sagst du?",
+   "opts": [
+    "I'd like some tea, please.",
+    "I like some tea, please.",
+    "I'd likes some tea, please.",
+    "I become some tea, please."
+   ],
+   "optsDe": [
+    "Ich möchte etwas Tee, bitte.",
+    "Ich mag etwas Tee, bitte. (falsch)",
+    "Ich möchte etwas Tee, bitte. (falsch: nach 'd steht like ohne -s)",
+    "Ich werde etwas Tee, bitte. (falsch)"
+   ],
+   "a": 0,
+   "explain": "«I'd like» heisst «ich möchte», immer ohne -s. «I like» heisst «ich mag», «become» heisst «werden»."
+  }
+ ]
+}

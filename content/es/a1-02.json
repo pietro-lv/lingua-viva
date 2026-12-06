@@ -1,0 +1,625 @@
+{
+ "id": "es-a1-02",
+ "lang": "es",
+ "level": "A1",
+ "nr": 2,
+ "title": "Presentarse",
+ "de": "Sich vorstellen",
+ "minutes": 15,
+ "can": [
+  "Kann sich mit Namen, Herkunft und Wohnort vorstellen.",
+  "Kann andere nach Namen, Herkunft und Wohnort fragen und einfache Antworten darauf verstehen.",
+  "Kann sagen, welche Sprachen er oder sie spricht.",
+  "Kann Nationalitäten in der männlichen und weiblichen Form verwenden."
+ ],
+ "goal": "Du kannst sagen, wie du heisst, woher du kommst, wo du wohnst und welche Sprachen du sprichst. Und du kannst andere danach fragen.",
+ "intro": "Pietro ist in Bogotá. In einem Café kommt er mit Carlos ins Gespräch, der am Nebentisch sitzt.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "¡Hola! Me llamo Carlos. ¿Cómo te llamas?",
+   "de": "Hallo! Ich heisse Carlos. Wie heisst du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Hola, Carlos. Me llamo Pietro. Mucho gusto.",
+   "de": "Hallo, Carlos. Ich heisse Pietro. Freut mich."
+  },
+  {
+   "who": "Carlos",
+   "text": "Mucho gusto, Pietro. ¿De dónde eres?",
+   "de": "Freut mich, Pietro. Woher kommst du?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Soy de Suiza. ¿Y tú?",
+   "de": "Ich komme aus der Schweiz. Und du?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Soy colombiano, de Bogotá. ¿Y dónde vives en Suiza?",
+   "de": "Ich bin Kolumbianer, aus Bogotá. Und wo wohnst du in der Schweiz?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Vivo en Zúrich.",
+   "de": "Ich wohne in Zürich."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿Hablas alemán?",
+   "de": "Sprichst du Deutsch?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, hablo alemán e inglés. ¡Y un poco de español!",
+   "de": "Ja, ich spreche Deutsch und Englisch. Und ein bisschen Spanisch!"
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Hablas muy bien español!",
+   "de": "Du sprichst sehr gut Spanisch!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias, Carlos.",
+   "de": "Danke, Carlos."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-me-llamo",
+   "text": "me llamo",
+   "de": "ich heisse",
+   "type": "Wendung",
+   "note": "Wörtlich «ich nenne mich». Danach folgt direkt der Name, ohne «es». Das ll klingt in Lateinamerika meist wie das j in «ja».",
+   "ex": "Me llamo Pietro.",
+   "exde": "Ich heisse Pietro.",
+   "emoji": "🏷️"
+  },
+  {
+   "id": "es-como-te-llamas",
+   "text": "¿Cómo te llamas?",
+   "de": "Wie heisst du?",
+   "type": "Frage",
+   "note": "Für Freunde und Gleichaltrige (tú). Höflich (usted): «¿Cómo se llama usted?»",
+   "ex": "Hola, soy Ana. ¿Cómo te llamas?",
+   "exde": "Hallo, ich bin Ana. Wie heisst du?",
+   "emoji": "❓"
+  },
+  {
+   "id": "es-soy-de",
+   "text": "soy de",
+   "de": "ich komme aus, ich bin aus",
+   "type": "Wendung",
+   "note": "Nach «de» kommt das Land oder die Stadt, ohne Artikel: «Soy de Suiza», nicht «de la Suiza».",
+   "ex": "Soy de Suiza.",
+   "exde": "Ich komme aus der Schweiz.",
+   "emoji": "📍"
+  },
+  {
+   "id": "es-de-donde-eres",
+   "text": "¿De dónde eres?",
+   "de": "Woher kommst du?",
+   "type": "Frage",
+   "note": "«de dónde» heisst «woher», das «de» steht vorne. Höflich: «¿De dónde es usted?»",
+   "ex": "Hola, Carlos. ¿De dónde eres?",
+   "exde": "Hallo, Carlos. Woher kommst du?",
+   "emoji": "🌍"
+  },
+  {
+   "id": "es-vivo-en",
+   "text": "vivo en",
+   "de": "ich wohne in, ich lebe in",
+   "type": "Wendung",
+   "note": "Von «vivir» (wohnen, leben). Immer mit «en», nie mit «a». Die Frage dazu: «¿Dónde vives?» (Wo wohnst du?)",
+   "ex": "Vivo en Zúrich.",
+   "exde": "Ich wohne in Zürich.",
+   "emoji": "🏠"
+  },
+  {
+   "id": "es-hablo",
+   "text": "hablo",
+   "de": "ich spreche",
+   "type": "Verb",
+   "note": "Von «hablar» (sprechen). Das h ist stumm. Sprachen ohne Artikel: «hablo español».",
+   "ex": "Hablo alemán y español.",
+   "exde": "Ich spreche Deutsch und Spanisch.",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-suizo",
+   "text": "suizo, suiza",
+   "de": "Schweizer, Schweizerin; schweizerisch",
+   "type": "Adjektiv",
+   "note": "Klein geschrieben. Mann: suizo, Frau: suiza. Das Land heisst «Suiza», mit grossem S.",
+   "ex": "Pietro es suizo.",
+   "exde": "Pietro ist Schweizer.",
+   "emoji": "🇨🇭",
+   "photoHint": "Swiss flag on a flagpole"
+  },
+  {
+   "id": "es-colombiano",
+   "text": "colombiano, colombiana",
+   "de": "Kolumbianer, Kolumbianerin; kolumbianisch",
+   "type": "Adjektiv",
+   "note": "Mann -o, Frau -a. Das Land heisst «Colombia», mit o nach dem l (nicht «Columbia»).",
+   "ex": "Carlos es colombiano.",
+   "exde": "Carlos ist Kolumbianer.",
+   "emoji": "🇨🇴",
+   "photoHint": "flag of Colombia on a flagpole"
+  },
+  {
+   "id": "es-el-pais",
+   "text": "el país",
+   "de": "das Land (der Staat)",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los países",
+   "note": "Zwei Silben: pa-ís, mit Akzent auf dem i. «¿De qué país …?» heisst «Aus welchem Land …?». Der Pass heisst «el pasaporte».",
+   "ex": "¿De qué país eres?",
+   "exde": "Aus welchem Land kommst du?",
+   "emoji": "🗺️",
+   "photoHint": "political world map"
+  },
+  {
+   "id": "es-la-ciudad",
+   "text": "la ciudad",
+   "de": "die Stadt",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ciudades",
+   "note": "Wörter auf -dad sind weiblich. Das d am Ende hört man kaum.",
+   "ex": "¿Vives en la ciudad?",
+   "exde": "Wohnst du in der Stadt?",
+   "emoji": "🏙️",
+   "photoHint": "Bogotá city skyline"
+  },
+  {
+   "id": "es-el-idioma",
+   "text": "el idioma",
+   "de": "die Sprache",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los idiomas",
+   "note": "Endet auf -a, ist aber männlich: el idioma. Gleichbedeutend: «la lengua».",
+   "ex": "El español es el idioma de Colombia.",
+   "exde": "Spanisch ist die Sprache von Kolumbien.",
+   "emoji": "💬"
+  },
+  {
+   "id": "es-aleman",
+   "text": "el alemán",
+   "de": "Deutsch (die Sprache)",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Falscher Freund: «alemán» heisst Deutsch, nicht Alemannisch. Schweizerdeutsch: «el alemán suizo». Person: alemán, alemana (Deutscher, Deutsche).",
+   "ex": "Hablo alemán.",
+   "exde": "Ich spreche Deutsch.",
+   "emoji": "🇩🇪"
+  },
+  {
+   "id": "es-espanol",
+   "text": "el español",
+   "de": "Spanisch (die Sprache)",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Klein geschrieben. In vielen Ländern Lateinamerikas sagt man auch «el castellano».",
+   "ex": "Hablo un poco de español.",
+   "exde": "Ich spreche ein bisschen Spanisch.",
+   "emoji": "🇪🇸"
+  },
+  {
+   "id": "es-ingles",
+   "text": "el inglés",
+   "de": "Englisch (die Sprache)",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Akzent auf dem e. Vor «inglés» wird «y» (und) zu «e»: alemán e inglés.",
+   "ex": "Carlos habla inglés.",
+   "exde": "Carlos spricht Englisch.",
+   "emoji": "🇺🇸"
+  }
+ ],
+ "grammar": "<h2>Wer bist du? ser und llamarse</h2>\n<p>Du kennst schon <b>soy</b> und <b>eres</b>. Neu ist <b>es</b>: er, sie, und auch das höfliche Sie (usted).</p>\n<table><tr><td><b>(yo) soy</b></td><td>ich bin</td><td>Soy Pietro. (Ich bin Pietro.)</td></tr><tr><td><b>(tú) eres</b></td><td>du bist</td><td>¿Eres de Bogotá? (Bist du aus Bogotá?)</td></tr><tr><td><b>él / ella / usted es</b></td><td>er / sie ist, Sie sind</td><td>Carlos es colombiano. (Carlos ist Kolumbianer.)</td></tr></table>\n<p>Herkunft: <b>ser de</b> + Land oder Stadt: <b>Soy de Suiza.</b> (Ich komme aus der Schweiz.) Ohne Artikel, also nicht «de la Suiza». Und nicht mit «está»: das brauchst du zum Beispiel für das Befinden (¿Cómo está usted?).</p>\n<p>Für den Namen gibt es <b>llamarse</b>, wörtlich «sich nennen»:</p>\n<table><tr><td><b>me llamo</b></td><td>ich heisse</td><td>Me llamo Pietro. (Ich heisse Pietro.)</td></tr><tr><td><b>te llamas</b></td><td>du heisst</td><td>¿Cómo te llamas? (Wie heisst du?)</td></tr><tr><td><b>se llama</b></td><td>er / sie heisst, Sie heissen</td><td>Ella se llama Ana. (Sie heisst Ana.) ¿Cómo se llama usted? (Wie heissen Sie?)</td></tr></table>\n<p>Typischer Fehler: «Me llamo es Pietro». Nach «me llamo» kommt direkt der Name. Kürzer geht auch: <b>Soy Pietro.</b></p>\n<h2>Wo wohnst du? vivir und hablar</h2>\n<table><tr><td></td><td><b>vivir</b> (wohnen, leben)</td><td><b>hablar</b> (sprechen)</td></tr><tr><td>yo</td><td><b>vivo</b> (ich wohne)</td><td><b>hablo</b> (ich spreche)</td></tr><tr><td>tú</td><td><b>vives</b> (du wohnst)</td><td><b>hablas</b> (du sprichst)</td></tr><tr><td>él / ella / usted</td><td><b>vive</b> (er / sie wohnt, Sie wohnen)</td><td><b>habla</b> (er / sie spricht, Sie sprechen)</td></tr></table>\n<ul><li>Wohnort immer mit <b>en</b>: <b>Vivo en Zúrich.</b> (Ich wohne in Zürich.) Nicht «a».</li><li>Sprachen ohne Artikel: <b>Hablo alemán.</b> (Ich spreche Deutsch.) <b>¿Hablas inglés? – Sí.</b> (Sprichst du Englisch? – Ja.)</li><li>Vor einem Wort, das mit i- (oder hi-) beginnt, wird <b>y</b> (und) zu <b>e</b>: <b>alemán e inglés</b> (Deutsch und Englisch).</li></ul>\n<p>Fragewörter haben immer einen Akzent:</p>\n<table><tr><td><b>¿Cómo?</b></td><td>wie</td><td>¿Cómo te llamas? (Wie heisst du?)</td></tr><tr><td><b>¿Dónde?</b></td><td>wo</td><td>¿Dónde vives? (Wo wohnst du?)</td></tr><tr><td><b>¿De dónde?</b></td><td>woher</td><td>¿De dónde eres? (Woher kommst du?)</td></tr></table>\n<p>Achtung: «woher» ist <b>de dónde</b>, das «de» steht vorne. «¿Dónde eres?» ist falsch. Höflich (usted): ¿De dónde es usted? ¿Dónde vive usted? (Woher kommen Sie? Wo wohnen Sie?)</p>\n<h2>Nationalitäten und Sprachen</h2>\n<table><tr><td><b>Mann</b></td><td><b>Frau</b></td><td><b>Sprache</b></td></tr><tr><td>suizo (Schweizer)</td><td>suiza (Schweizerin)</td><td></td></tr><tr><td>colombiano (Kolumbianer)</td><td>colombiana (Kolumbianerin)</td><td></td></tr><tr><td>mexicano (Mexikaner)</td><td>mexicana (Mexikanerin)</td><td></td></tr><tr><td>alemán (Deutscher)</td><td>alemana (Deutsche)</td><td>el alemán (Deutsch)</td></tr><tr><td>español (Spanier)</td><td>española (Spanierin)</td><td>el español (Spanisch)</td></tr><tr><td>inglés (Engländer)</td><td>inglesa (Engländerin)</td><td>el inglés (Englisch)</td></tr></table>\n<ul><li>Nationalitäten und Sprachen schreibt man <b>klein</b>, anders als im Deutschen. Gross schreibt man nur Länder und Städte: Suiza, Colombia, México.</li><li>Mann -o, Frau -a: <b>Carlos es colombiano. Ana es mexicana.</b> (Carlos ist Kolumbianer. Ana ist Mexikanerin.)</li><li>alemán und inglés haben einen Akzent, die weiblichen Formen alemana und inglesa nicht.</li><li>Falscher Freund: <b>alemán</b> heisst «Deutsch», nicht «Alemannisch».</li></ul>",
+ "tags": {
+  "llamarse": [
+   "me llamo, te llamas",
+   "me llamo = ich heisse, te llamas = du heisst, se llama = er/sie heisst, Sie heissen. Danach direkt der Name, ohne «es»."
+  ],
+  "fragewort": [
+   "Fragewörter",
+   "¿Cómo? = wie, ¿Dónde? = wo, ¿De dónde? = woher. Immer mit Akzent."
+  ],
+  "praeposition": [
+   "en und de",
+   "vivo en = ich wohne in, soy de = ich komme aus. Länder ohne Artikel: de Suiza."
+  ],
+  "nationalitaet": [
+   "Nationalitäten",
+   "Mann -o, Frau -a: suizo, suiza. Klein geschrieben, nur Länder gross (Suiza)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-ciudad"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la ciudad",
+   "opts": [
+    "es-el-pais",
+    "es-la-ciudad",
+    "es-vivo-en",
+    "es-hablo"
+   ],
+   "a": 1,
+   "explain": "«la ciudad» heisst «die Stadt», zum Beispiel Bogotá oder Zúrich."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-pais"
+   ],
+   "q": "Was heisst «el país»?",
+   "opts": [
+    "das Land",
+    "die Stadt",
+    "die Sprache",
+    "der Pass"
+   ],
+   "a": 0,
+   "explain": "«el país» ist das Land, zum Beispiel Suiza oder Colombia. Der Pass heisst «el pasaporte»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-ciudad",
+    "es-el-idioma",
+    "es-aleman",
+    "es-espanol",
+    "es-ingles"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la ciudad",
+     "die Stadt"
+    ],
+    [
+     "el idioma",
+     "die Sprache"
+    ],
+    [
+     "el alemán",
+     "Deutsch"
+    ],
+    [
+     "el español",
+     "Spanisch"
+    ],
+    [
+     "el inglés",
+     "Englisch"
+    ]
+   ],
+   "explain": "la ciudad (Stadt), el idioma (Sprache), el alemán (Deutsch), el español (Spanisch), el inglés (Englisch). Sprachen schreibt man auf Spanisch klein."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "fragewort",
+   "words": [
+    "es-de-donde-eres"
+   ],
+   "q": "Du willst wissen, woher Carlos kommt. Was fragst du?",
+   "opts": [
+    "¿Dónde vives?",
+    "¿De dónde eres?",
+    "¿Cómo te llamas?"
+   ],
+   "optsDe": [
+    "Wo wohnst du?",
+    "Woher kommst du?",
+    "Wie heisst du?"
+   ],
+   "a": 1,
+   "explain": "«woher» heisst «de dónde», mit «de» vorne: «¿De dónde eres?». «¿Dónde vives?» fragt nach dem Wohnort."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "ser",
+   "words": [
+    "es-soy-de"
+   ],
+   "q": "Ergänze die passende Form von «ser» (sein):",
+   "before": "Carlos",
+   "after": "de Bogotá.",
+   "de": "Carlos ist aus Bogotá.",
+   "answers": [
+    "es"
+   ],
+   "wrongs": {
+    "soy": "«soy» heisst «ich bin». Bei Carlos (er) heisst es «es».",
+    "eres": "«eres» heisst «du bist». Bei Carlos (er) heisst es «es».",
+    "esta": "«está» brauchst du für das Befinden (¿Cómo está?). Für die Herkunft nimmst du «ser»: Carlos es de Bogotá."
+   },
+   "explain": "Bei er, sie und usted heisst es «es». Die Herkunft sagst du mit «ser de»: Carlos es de Bogotá."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "praeposition",
+   "words": [
+    "es-vivo-en"
+   ],
+   "q": "Ergänze das fehlende Wort:",
+   "before": "Vivo",
+   "after": "Zúrich.",
+   "de": "Ich wohne in Zürich.",
+   "answers": [
+    "en"
+   ],
+   "wrongs": {
+    "a": "«a» heisst «nach» oder «zu». Wohnen in einer Stadt: «vivo en».",
+    "de": "«de» brauchst du für die Herkunft (soy de Suiza). Wohnen in einer Stadt: «vivo en»."
+   },
+   "explain": "Wohnen in einer Stadt oder einem Land: immer «vivir en». Vivo en Zúrich."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "konjugation",
+   "words": [
+    "es-vivo-en"
+   ],
+   "q": "Ergänze die passende Form von «vivir» (wohnen):",
+   "before": "Ana",
+   "after": "en Ciudad de México.",
+   "de": "Ana wohnt in Mexiko-Stadt.",
+   "answers": [
+    "vive"
+   ],
+   "wrongs": {
+    "vivo": "«vivo» heisst «ich wohne». Bei Ana (sie) heisst es «vive».",
+    "vives": "«vives» ist die du-Form. Bei Ana (sie) heisst es «vive».",
+    "es": "«es» heisst «ist». Für «wohnt» brauchst du «vive»."
+   },
+   "explain": "vivir: vivo (ich wohne), vives (du wohnst), vive (er, sie wohnt, Sie wohnen)."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "llamarse",
+   "words": [
+    "es-me-llamo",
+    "es-soy-de"
+   ],
+   "q": "Bilde den Satz: «Ich heisse Pietro und komme aus der Schweiz.»",
+   "tokens": [
+    "Me",
+    "llamo",
+    "Pietro",
+    "y",
+    "soy",
+    "de",
+    "Suiza.",
+    "es"
+   ],
+   "answers": [
+    "Me llamo Pietro y soy de Suiza.",
+    "Soy de Suiza y me llamo Pietro."
+   ],
+   "de": "Ich heisse Pietro und komme aus der Schweiz.",
+   "explain": "Nach «me llamo» folgt direkt der Name, ohne «es». Die Herkunft sagst du mit «soy de» und dem Land."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "konjugation",
+   "words": [
+    "es-hablo",
+    "es-aleman",
+    "es-espanol"
+   ],
+   "q": "Bilde den Satz: «Ich spreche Deutsch und ein bisschen Spanisch.»",
+   "tokens": [
+    "Hablo",
+    "alemán",
+    "y",
+    "un",
+    "poco",
+    "de",
+    "español.",
+    "hablas"
+   ],
+   "answers": [
+    "Hablo alemán y un poco de español."
+   ],
+   "de": "Ich spreche Deutsch und ein bisschen Spanisch.",
+   "explain": "«hablo» heisst «ich spreche», «hablas» heisst «du sprichst». Sprachen stehen ohne Artikel und klein: alemán, español. «un poco de» heisst «ein bisschen»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "llamarse",
+   "words": [
+    "es-como-te-llamas"
+   ],
+   "q": "Übersetze (zu Carlos):",
+   "de": "Wie heisst du?",
+   "answers": [
+    "¿Cómo te llamas?",
+    "¿Cómo te llamas tú?",
+    "¿Tú cómo te llamas?",
+    "¿Cuál es tu nombre?"
+   ],
+   "wrongs": {
+    "como se llama": "Das ist die höfliche Form (Sie) oder heisst «Wie heisst er/sie?». Zu Carlos sagst du «¿Cómo te llamas?».",
+    "como se llama usted": "Das ist die höfliche Form (Sie). Zu Carlos sagst du «¿Cómo te llamas?».",
+    "como llamas": "Es braucht noch «te»: ¿Cómo te llamas? (wörtlich: Wie nennst du dich?)",
+    "que es tu nombre": "Wörtlich übersetzt, aber so fragt man nicht. Richtig: «¿Cómo te llamas?»",
+    "como eres": "«¿Cómo eres?» heisst «Wie bist du?» (Charakter). Nach dem Namen fragst du mit «¿Cómo te llamas?»."
+   },
+   "explain": "Nach dem Namen fragst du mit «llamarse»: ¿Cómo te llamas? Wörtlich: Wie nennst du dich?"
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "praeposition",
+   "words": [
+    "es-soy-de",
+    "es-vivo-en"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich komme aus der Schweiz und wohne in Zürich.",
+   "answers": [
+    "Soy de Suiza y vivo en Zúrich.",
+    "Soy de Suiza y vivo en Zurich.",
+    "Soy de Suiza y yo vivo en Zúrich.",
+    "Soy de Suiza y yo vivo en Zurich.",
+    "Yo soy de Suiza y vivo en Zúrich.",
+    "Yo soy de Suiza y vivo en Zurich.",
+    "Yo soy de Suiza y yo vivo en Zúrich.",
+    "Yo soy de Suiza y yo vivo en Zurich.",
+    "Soy suizo y vivo en Zúrich.",
+    "Soy suizo y vivo en Zurich.",
+    "Soy suizo y yo vivo en Zúrich.",
+    "Soy suizo y yo vivo en Zurich.",
+    "Yo soy suizo y vivo en Zúrich.",
+    "Yo soy suizo y vivo en Zurich.",
+    "Yo soy suizo y yo vivo en Zúrich.",
+    "Yo soy suizo y yo vivo en Zurich.",
+    "Vengo de Suiza y vivo en Zúrich.",
+    "Vengo de Suiza y vivo en Zurich.",
+    "Yo vengo de Suiza y vivo en Zúrich.",
+    "Yo vengo de Suiza y vivo en Zurich."
+   ],
+   "wrongs": {
+    "soy de la suiza y vivo en zurich": "Länder stehen ohne Artikel: «soy de Suiza», nicht «de la Suiza».",
+    "soy de suiza y vivo a zurich": "Wohnen in einer Stadt heisst «vivo en», nicht «a».",
+    "soy de suiza y vivo de zurich": "«de» heisst «aus». Wohnen in einer Stadt heisst «vivo en».",
+    "soy suiza y vivo en zurich": "«suiza» ist die weibliche Form (Schweizerin). Pietro ist ein Mann: «soy suizo»."
+   },
+   "explain": "Herkunft: «soy de Suiza» (oder «soy suizo»). Wohnort: «vivo en Zúrich». Länder ohne Artikel."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "toDe": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-hablo",
+    "es-espanol",
+    "es-ingles"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Carlos habla español e inglés.",
+   "answers": [
+    "Carlos spricht Spanisch und Englisch.",
+    "Carlos spricht Englisch und Spanisch."
+   ],
+   "explain": "«habla» heisst «er spricht». Vor «inglés» wird «y» (und) zu «e», damit das «und» (y, gesprochen wie i) nicht mit dem i am Wortanfang verschmilzt."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "nationalitaet",
+   "words": [
+    "es-colombiano"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "Carlos es colombiano.",
+   "opts": [
+    "es-suizo",
+    "es-colombiano",
+    "es-aleman",
+    "es-ingles"
+   ],
+   "a": 1,
+   "explain": "«colombiano» heisst «Kolumbianer». Carlos kommt aus Kolumbien (Colombia)."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "fragewort",
+   "words": [
+    "es-vivo-en"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "¿Dónde vives?",
+   "opts": [
+    "¿De dónde eres?",
+    "¿Dónde vives?",
+    "¿Cómo te llamas?",
+    "¿Hablas inglés?"
+   ],
+   "optsDe": [
+    "Woher kommst du?",
+    "Wo wohnst du?",
+    "Wie heisst du?",
+    "Sprichst du Englisch?"
+   ],
+   "a": 1,
+   "explain": "Du hast «¿Dónde vives?» gehört: Wo wohnst du? Die Antwort beginnt mit «Vivo en …»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "llamarse",
+   "words": [
+    "es-me-llamo"
+   ],
+   "q": "Eine ältere Dame am Nebentisch spricht dich an. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora",
+     "text": "Buenas tardes. ¿Cómo se llama usted?",
+     "de": "Guten Tag. Wie heissen Sie?"
+    }
+   ],
+   "opts": [
+    "Me llamo Pietro. Mucho gusto, señora.",
+    "Soy de Suiza. ¿Y usted?",
+    "Se llama Pietro."
+   ],
+   "optsDe": [
+    "Ich heisse Pietro. Freut mich, Frau …",
+    "Ich komme aus der Schweiz. Und Sie?",
+    "Er heisst Pietro."
+   ],
+   "a": 0,
+   "explain": "Auf «¿Cómo se llama usted?» antwortest du mit «Me llamo …». «Se llama» heisst «er/sie heisst» und passt nicht für dich selbst."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "nationalitaet",
+   "words": [
+    "es-suizo"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Pietro",
+    "es",
+    "suiza.",
+    "Vive",
+    "en",
+    "Zúrich."
+   ],
+   "a": 2,
+   "fix": "suizo.",
+   "de": "Pietro ist Schweizer. Er wohnt in Zürich.",
+   "explain": "Pietro ist ein Mann, also «suizo» mit -o. «suiza» ist die weibliche Form (Schweizerin), und «Suiza» mit grossem S ist das Land."
+  }
+ ]
+}

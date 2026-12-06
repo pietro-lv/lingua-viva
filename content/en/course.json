@@ -1,0 +1,211 @@
+{
+ "lang": "en",
+ "name": "Englisch",
+ "variant": "amerikanisch",
+ "ttsLangs": [
+  "en-US",
+  "en-CA",
+  "en-GB",
+  "en-AU"
+ ],
+ "units": [
+  {
+   "level": "A1",
+   "nr": 1,
+   "title": "Hello!",
+   "de": "Begrüssen und verabschieden",
+   "icon": "hola",
+   "color": "#e2a93b",
+   "lesson": "en-a1-01"
+  },
+  {
+   "level": "A1",
+   "nr": 2,
+   "title": "Nice to meet you",
+   "de": "Sich vorstellen",
+   "icon": "badge",
+   "color": "#9bbf5c",
+   "lesson": "en-a1-02"
+  },
+  {
+   "level": "A1",
+   "nr": 3,
+   "title": "Numbers",
+   "de": "Zahlen, Alter, Telefonnummer",
+   "icon": "numbers",
+   "color": "#d0583a",
+   "lesson": "en-a1-03"
+  },
+  {
+   "level": "A1",
+   "nr": 4,
+   "title": "Family",
+   "de": "Familie",
+   "icon": "house",
+   "color": "#8bbfd3",
+   "lesson": "en-a1-04"
+  },
+  {
+   "level": "A1",
+   "nr": 5,
+   "title": "What time is it?",
+   "de": "Uhrzeit und Wochentage",
+   "icon": "clock",
+   "color": "#6b98cf",
+   "lesson": "en-a1-05"
+  },
+  {
+   "level": "A1",
+   "nr": 6,
+   "title": "My day",
+   "de": "Tagesablauf",
+   "icon": "mug",
+   "color": "#58ad75",
+   "lesson": "en-a1-06"
+  },
+  {
+   "level": "A1",
+   "nr": 7,
+   "title": "Free time",
+   "de": "Freizeit und Vorlieben",
+   "icon": "ball",
+   "color": "#b9594f",
+   "lesson": "en-a1-07"
+  },
+  {
+   "level": "A1",
+   "nr": 8,
+   "title": "Food and drink",
+   "de": "Essen und Trinken",
+   "icon": "avocado",
+   "color": "#d4b268",
+   "lesson": "en-a1-08"
+  },
+  {
+   "level": "A1",
+   "nr": 9,
+   "title": "Shopping",
+   "de": "Einkaufen, Preise, Farben",
+   "icon": "bag",
+   "color": "#c46aa0",
+   "lesson": "en-a1-09"
+  },
+  {
+   "level": "A1",
+   "nr": 10,
+   "title": "At the restaurant",
+   "de": "Im Restaurant",
+   "icon": "plate",
+   "color": "#5e8fbd",
+   "lesson": "en-a1-10"
+  },
+  {
+   "level": "A2",
+   "nr": 11,
+   "title": "Travel",
+   "de": "Reisen und Ferien",
+   "icon": "suitcase",
+   "color": "#4a95b3",
+   "lesson": "en-a2-11"
+  },
+  {
+   "level": "A2",
+   "nr": 12,
+   "title": "At the hotel",
+   "de": "Hotel und Unterkunft",
+   "icon": "key",
+   "color": "#a0b86e",
+   "lesson": "en-a2-12"
+  },
+  {
+   "level": "A2",
+   "nr": 13,
+   "title": "At the airport",
+   "de": "Flughafen und Verkehrsmittel",
+   "icon": "plane",
+   "color": "#6c6aa0",
+   "lesson": "en-a2-13"
+  },
+  {
+   "level": "A2",
+   "nr": 14,
+   "title": "Work",
+   "de": "Beruf und Arbeitsplatz",
+   "icon": "brief",
+   "color": "#7fc1ad",
+   "lesson": "en-a2-14"
+  },
+  {
+   "level": "A2",
+   "nr": 15,
+   "title": "Health",
+   "de": "Gesundheit und Körper",
+   "icon": "heart",
+   "color": "#bf5a62",
+   "lesson": "en-a2-15"
+  },
+  {
+   "level": "A2",
+   "nr": 16,
+   "title": "At the doctor's",
+   "de": "Arztbesuche",
+   "icon": "plaster",
+   "color": "#9b8bd0",
+   "lesson": "en-a2-16"
+  },
+  {
+   "level": "B1",
+   "nr": 17,
+   "title": "Hobbies",
+   "de": "Freizeit und Interessen",
+   "icon": "ball",
+   "color": "#e0a36d",
+   "lesson": "en-b1-17"
+  },
+  {
+   "level": "B1",
+   "nr": 18,
+   "title": "Feelings",
+   "de": "Gefühle und Gedanken",
+   "icon": "smile",
+   "color": "#a983c9",
+   "lesson": "en-b1-18"
+  },
+  {
+   "level": "B1",
+   "nr": 19,
+   "title": "On the phone",
+   "de": "Telefonieren",
+   "icon": "phone",
+   "color": "#5d9d84",
+   "lesson": "en-b1-19"
+  },
+  {
+   "level": "B1",
+   "nr": 20,
+   "title": "Relationships",
+   "de": "Gespräche und Beziehungen",
+   "icon": "chat",
+   "color": "#c8735a",
+   "lesson": "en-b1-20"
+  },
+  {
+   "level": "B2",
+   "nr": 21,
+   "title": "Emergencies",
+   "de": "Notfälle und Hilfe",
+   "icon": "buoy",
+   "color": "#4f7fb0",
+   "lesson": "en-b2-21"
+  },
+  {
+   "level": "B2",
+   "nr": 22,
+   "title": "Music and culture",
+   "de": "Musik und Kultur",
+   "icon": "guitar",
+   "color": "#b49a52",
+   "lesson": "en-b2-22"
+  }
+ ]
+}

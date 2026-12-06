@@ -1,0 +1,679 @@
+{
+ "id": "es-a1-05",
+ "lang": "es",
+ "level": "A1",
+ "nr": 5,
+ "title": "La hora",
+ "de": "Die Uhrzeit",
+ "minutes": 15,
+ "can": [
+  "Kann nach der Uhrzeit fragen und die Uhrzeit angeben.",
+  "Kann Wochentage und Tageszeiten verstehen und nennen.",
+  "Kann einfache Zeitangaben zu Terminen verstehen und machen, zum Beispiel «am Samstag um zehn Uhr».",
+  "Kann mit einfachen Worten ein Treffen mit Tag und Uhrzeit abmachen."
+ ],
+ "goal": "Du kannst sagen, wie spät es ist, die Wochentage nennen und mit Tag und Uhrzeit ein Treffen abmachen.",
+ "intro": "Pietro ist in Bogotá und trifft am Nachmittag seinen Freund Carlos. Carlos hat es eilig, und die beiden wollen sich am Wochenende sehen.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "¡Hola, Pietro! ¿Qué hora es?",
+   "de": "Hallo, Pietro! Wie spät ist es?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Hola, Carlos. Son las cuatro y media.",
+   "de": "Hallo, Carlos. Es ist halb fünf."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Uy, es tarde! Tengo clase de inglés a las cinco.",
+   "de": "Oh, es ist spät! Ich habe um fünf Uhr Englischkurs."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Hoy? ¿No es mañana?",
+   "de": "Heute? Ist der nicht morgen?"
+  },
+  {
+   "who": "Carlos",
+   "text": "No, tengo clase los lunes y los miércoles. Hoy es miércoles.",
+   "de": "Nein, ich habe montags und mittwochs Kurs. Heute ist Mittwoch."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y el fin de semana? ¿Tienes tiempo el sábado?",
+   "de": "Und am Wochenende? Hast du am Samstag Zeit?"
+  },
+  {
+   "who": "Carlos",
+   "text": "El sábado no. El domingo sí. ¿A qué hora?",
+   "de": "Am Samstag nicht. Am Sonntag schon. Um wie viel Uhr?"
+  },
+  {
+   "who": "Pietro",
+   "text": "¿A las diez de la mañana?",
+   "de": "Um zehn Uhr morgens?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Uf, es muy temprano. ¿A las once?",
+   "de": "Puh, das ist sehr früh. Um elf?"
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Perfecto! Hasta el domingo, Carlos.",
+   "de": "Perfekt! Bis Sonntag, Carlos."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-hora",
+   "text": "la hora",
+   "de": "die Stunde, die Uhrzeit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las horas",
+   "note": "Das h ist stumm: «ora». «¿Qué hora es?» heisst «Wie spät ist es?».",
+   "ex": "¿Qué hora es? Son las tres.",
+   "exde": "Wie spät ist es? Es ist drei Uhr.",
+   "emoji": "🕒",
+   "photoHint": "analog wall clock"
+  },
+  {
+   "id": "es-el-lunes",
+   "text": "el lunes",
+   "de": "der Montag; am Montag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los lunes",
+   "note": "Wochentage schreibt man klein. «el lunes» heisst auch «am Montag», ohne «en».",
+   "ex": "El lunes tengo clase.",
+   "exde": "Am Montag habe ich Kurs.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-martes",
+   "text": "el martes",
+   "de": "der Dienstag; am Dienstag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los martes",
+   "note": "Betonung auf «mar». Mehrzahl gleich: los martes (dienstags).",
+   "ex": "La clase de español es el martes.",
+   "exde": "Der Spanischkurs ist am Dienstag.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-miercoles",
+   "text": "el miércoles",
+   "de": "der Mittwoch; am Mittwoch",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los miércoles",
+   "note": "Akzent auf dem ersten e: miércoles.",
+   "ex": "Hoy es miércoles.",
+   "exde": "Heute ist Mittwoch.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-jueves",
+   "text": "el jueves",
+   "de": "der Donnerstag; am Donnerstag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los jueves",
+   "note": "Das j klingt wie ein weiches «ch» in «Bach»: «chuewes».",
+   "ex": "El jueves tengo tiempo.",
+   "exde": "Am Donnerstag habe ich Zeit.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-viernes",
+   "text": "el viernes",
+   "de": "der Freitag; am Freitag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los viernes",
+   "note": "Das v klingt fast wie ein b: «biernes».",
+   "ex": "El viernes es la fiesta.",
+   "exde": "Am Freitag ist das Fest.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-sabado",
+   "text": "el sábado",
+   "de": "der Samstag; am Samstag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los sábados",
+   "note": "Akzent auf dem ersten a. Mehrzahl mit s: los sábados (samstags).",
+   "ex": "El sábado no tengo clase.",
+   "exde": "Am Samstag habe ich keinen Kurs.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-el-domingo",
+   "text": "el domingo",
+   "de": "der Sonntag; am Sonntag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los domingos",
+   "note": "Mehrzahl mit s: los domingos (sonntags).",
+   "ex": "Los domingos tengo tiempo.",
+   "exde": "Sonntags habe ich Zeit.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-hoy",
+   "text": "hoy",
+   "de": "heute",
+   "type": "Adverb",
+   "note": "Das h ist stumm: «oi».",
+   "ex": "Hoy es viernes.",
+   "exde": "Heute ist Freitag.",
+   "emoji": "📆"
+  },
+  {
+   "id": "es-manana",
+   "text": "mañana",
+   "de": "morgen",
+   "type": "Adverb",
+   "note": "Ohne Artikel heisst es «morgen» (der nächste Tag). Das ñ klingt wie «nj»: «manjana».",
+   "ex": "Mañana es sábado.",
+   "exde": "Morgen ist Samstag.",
+   "emoji": "⏭️"
+  },
+  {
+   "id": "es-la-manana",
+   "text": "la mañana",
+   "de": "der Morgen, der Vormittag",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las mañanas",
+   "note": "Vom Aufstehen bis etwa Mittag. «por la mañana» oder in Lateinamerika oft «en la mañana»: am Morgen.",
+   "ex": "Tengo clase a las nueve de la mañana.",
+   "exde": "Ich habe um neun Uhr morgens Kurs.",
+   "emoji": "🌄",
+   "photoHint": "sunrise over a city"
+  },
+  {
+   "id": "es-la-tarde",
+   "text": "la tarde",
+   "de": "der Nachmittag, der frühe Abend",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tardes",
+   "note": "Vom Mittag bis zum Eindunkeln. Ohne Artikel heisst «tarde» «spät»: Es tarde. (Es ist spät.)",
+   "ex": "Son las cinco de la tarde.",
+   "exde": "Es ist fünf Uhr nachmittags.",
+   "emoji": "🌇",
+   "photoHint": "city street in afternoon sunlight"
+  },
+  {
+   "id": "es-la-noche",
+   "text": "la noche",
+   "de": "der Abend, die Nacht",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las noches",
+   "note": "Ab dem Eindunkeln. «las diez de la noche» heisst 22 Uhr.",
+   "ex": "La fiesta es a las nueve de la noche.",
+   "exde": "Das Fest ist um neun Uhr abends.",
+   "emoji": "🌙",
+   "photoHint": "city skyline at night with lights"
+  },
+  {
+   "id": "es-el-fin-de-semana",
+   "text": "el fin de semana",
+   "de": "das Wochenende; am Wochenende",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los fines de semana",
+   "note": "Wörtlich «das Ende der Woche». Auch hier ohne «en»: el fin de semana = am Wochenende.",
+   "ex": "¿Tienes tiempo el fin de semana?",
+   "exde": "Hast du am Wochenende Zeit?",
+   "emoji": "🛋️"
+  }
+ ],
+ "grammar": "<h2>¿Qué hora es? Wie spät ist es?</h2>\n<p>In Mexiko und Mittelamerika fragt man oft auch in der Mehrzahl: <b>¿Qué horas son?</b> (Wie spät ist es?) Beides ist richtig.</p>\n<p>Die Uhrzeit sagst du mit <b>ser</b>. Bei ein Uhr steht die Einzahl: <b>Es la una.</b> Ab zwei Uhr steht die Mehrzahl: <b>Son las dos.</b> Es heisst «la» und «las», weil <b>la hora</b> (die Stunde) weiblich ist.</p>\n<table><tr><th>Uhr</th><th>Spanisch</th><th>Deutsch</th></tr><tr><td>1.00</td><td><b>Es la una.</b></td><td>Es ist ein Uhr.</td></tr><tr><td>2.00</td><td><b>Son las dos.</b></td><td>Es ist zwei Uhr.</td></tr><tr><td>3.05</td><td><b>Son las tres y cinco.</b></td><td>Es ist fünf nach drei.</td></tr><tr><td>3.15</td><td><b>Son las tres y cuarto.</b></td><td>Es ist Viertel nach drei.</td></tr><tr><td>3.30</td><td><b>Son las tres y media.</b></td><td>Es ist halb vier.</td></tr><tr><td>3.40</td><td><b>Son veinte para las cuatro.</b><br><b>Son las cuatro menos veinte.</b></td><td>Es ist zwanzig vor vier.</td></tr><tr><td>3.45</td><td><b>Son quince para las cuatro.</b><br><b>Es un cuarto para las cuatro.</b><br><b>Son las cuatro menos cuarto.</b></td><td>Es ist Viertel vor vier.</td></tr></table>\n<p>Bis zur halben Stunde zählst du mit <b>y</b> (und) dazu. Danach sagst du in Lateinamerika meist, wie viele Minuten <b>bis zur</b> nächsten Stunde fehlen, mit <b>para</b> (bis): <b>quince para las cuatro</b> oder <b>un cuarto para las cuatro</b> (Viertel vor vier). Ebenso richtig und überall verstanden ist die Form mit <b>menos</b> (weniger): <b>las cuatro menos cuarto</b>. So sagt man es auch in Spanien.</p>\n<p><b>Achtung, Falle:</b> «halb vier» heisst <b>las tres y media</b> (drei und eine halbe), nicht «las cuatro y media». Spanisch zählt von der vollen Stunde weiter, Deutsch schaut schon auf die nächste Stunde.</p>\n<p>Sehr oft hörst du auch die Digitalform: <b>Son las tres y quince</b> (Es ist drei Uhr fünfzehn, 3.15), <b>Son las tres y cuarenta y cinco</b> (Es ist drei Uhr fünfundvierzig, 3.45). Alles ist richtig.</p>\n<p>Die Tageszeit sagst du mit <b>de</b> dazu: <b>las ocho de la mañana</b> (8 Uhr morgens), <b>las cuatro de la tarde</b> (16 Uhr), <b>las diez de la noche</b> (22 Uhr).</p>\n<h2>¿A qué hora? Um wie viel Uhr?</h2>\n<p>Für «um … Uhr» steht <b>a</b>: <b>a la una</b>, <b>a las cinco</b>. Nie «en». Für einen Termin brauchst du <b>es</b> (ist).</p>\n<table><tr><td><b>¿A qué hora es la clase?</b></td><td>Um wie viel Uhr ist der Kurs?</td></tr><tr><td><b>La clase es a las cinco.</b></td><td>Der Kurs ist um fünf Uhr.</td></tr><tr><td><b>La fiesta es a las nueve de la noche.</b></td><td>Das Fest ist um neun Uhr abends.</td></tr></table>\n<p>Unterschied: <b>Son las cinco.</b> (Es ist jetzt fünf Uhr.) <b>a las cinco</b> (um fünf Uhr).</p>\n<h2>Wochentage und Tageszeiten</h2>\n<p>Die Wochentage sind männlich und werden <b>klein</b> geschrieben. Für «am Montag» brauchst du kein «en», nur den Artikel:</p>\n<table><tr><td><b>el lunes</b></td><td>am Montag (einmal)</td></tr><tr><td><b>los lunes</b></td><td>montags (jeden Montag)</td></tr><tr><td><b>el fin de semana</b></td><td>am Wochenende</td></tr><tr><td><b>Hoy es lunes.</b></td><td>Heute ist Montag. (nach «hoy es» ohne Artikel)</td></tr></table>\n<p>Montag bis Freitag bleiben in der Mehrzahl gleich: <b>los lunes, los viernes</b>. Nur Samstag und Sonntag bekommen ein s: <b>los sábados, los domingos</b>.</p>\n<p><b>mañana</b> oder <b>la mañana</b>? Ohne Artikel heisst es «morgen», mit Artikel «der Morgen». <b>Mañana por la mañana</b> heisst «morgen früh».</p>\n<p>«Am Morgen, am Nachmittag, am Abend» heisst <b>por la mañana, por la tarde, por la noche</b>. In Lateinamerika sagt man sehr oft auch <b>en la mañana, en la tarde, en la noche</b>. Beides ist richtig. Mit einer Uhrzeit steht aber immer <b>de</b>: a las ocho <b>de</b> la mañana.</p>\n<p><b>temprano</b> heisst «früh», <b>tarde</b> ohne Artikel heisst «spät»: <b>Es temprano.</b> (Es ist früh.) <b>Es tarde.</b> (Es ist spät.)</p>",
+ "tags": {
+  "hora": [
+   "Uhrzeit",
+   "Es la una, aber son las dos. Halb vier = las tres y media. Viertel vor vier = quince para las cuatro oder las cuatro menos cuarto. Um … Uhr = a las …"
+  ],
+  "dias": [
+   "Wochentage",
+   "Klein geschrieben und ohne «en»: el lunes = am Montag, los lunes = montags."
+  ],
+  "manana": [
+   "mañana oder la mañana",
+   "mañana = morgen; la mañana = der Morgen. Morgen früh = mañana por la mañana."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-noche"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "La noche",
+   "opts": [
+    "es-la-manana",
+    "es-la-tarde",
+    "es-la-noche",
+    "es-el-fin-de-semana"
+   ],
+   "a": 2,
+   "explain": "«la noche» ist der Abend und die Nacht, also die Zeit nach dem Eindunkeln."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Es ist halb vier (3.30 Uhr). Was sagst du?",
+   "opts": [
+    "Son las tres y media.",
+    "Son las cuatro y media.",
+    "Son las tres y cuarto.",
+    "Son las tres menos cuarto."
+   ],
+   "optsDe": [
+    "Es ist halb vier.",
+    "Es ist halb fünf.",
+    "Es ist Viertel nach drei.",
+    "Es ist Viertel vor drei."
+   ],
+   "a": 0,
+   "explain": "Spanisch zählt von der vollen Stunde weiter: drei Uhr und eine halbe Stunde = «las tres y media». «las cuatro y media» wäre halb fünf."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-lunes",
+    "es-el-martes",
+    "es-el-miercoles",
+    "es-el-jueves",
+    "es-el-viernes"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el lunes",
+     "der Montag"
+    ],
+    [
+     "el martes",
+     "der Dienstag"
+    ],
+    [
+     "el miércoles",
+     "der Mittwoch"
+    ],
+    [
+     "el jueves",
+     "der Donnerstag"
+    ],
+    [
+     "el viernes",
+     "der Freitag"
+    ]
+   ],
+   "explain": "lunes (Montag), martes (Dienstag), miércoles (Mittwoch), jueves (Donnerstag), viernes (Freitag). Alle klein geschrieben."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-fin-de-semana",
+    "es-el-sabado",
+    "es-el-domingo"
+   ],
+   "q": "Welche Tage sind «el fin de semana»?",
+   "opts": [
+    "el sábado y el domingo",
+    "el lunes y el martes",
+    "el jueves y el viernes",
+    "el miércoles y el jueves"
+   ],
+   "optsDe": [
+    "Samstag und Sonntag",
+    "Montag und Dienstag",
+    "Donnerstag und Freitag",
+    "Mittwoch und Donnerstag"
+   ],
+   "a": 0,
+   "explain": "«el fin de semana» ist das Wochenende: el sábado (Samstag) und el domingo (Sonntag)."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Es ist 1 Uhr. Ergänze:",
+   "before": "¿Qué hora es?",
+   "after": "la una.",
+   "de": "Wie spät ist es? Es ist ein Uhr.",
+   "answers": [
+    "Es"
+   ],
+   "wrongs": {
+    "son": "«son» steht ab zwei Uhr: «Son las dos». Bei ein Uhr steht die Einzahl: «Es la una».",
+    "esta": "Die Uhrzeit sagst du mit «ser», nicht mit «estar»: «Es la una»."
+   },
+   "explain": "Ein Uhr ist Einzahl: «Es la una». Ab zwei Uhr: «Son las dos, son las tres …»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "dias",
+   "words": [
+    "es-el-lunes"
+   ],
+   "q": "Ergänze «am Montag» (einmal, nicht jede Woche):",
+   "before": "Tengo clase",
+   "after": "lunes.",
+   "de": "Ich habe am Montag Kurs.",
+   "answers": [
+    "el"
+   ],
+   "wrongs": {
+    "en": "Vor Wochentagen steht kein «en». «am Montag» heisst einfach «el lunes».",
+    "en el": "Vor Wochentagen steht kein «en». «am Montag» heisst einfach «el lunes».",
+    "los": "«los lunes» heisst «montags», also jeden Montag. Für einen bestimmten Montag: «el lunes».",
+    "al": "«am Montag» heisst einfach «el lunes», ohne «a»."
+   },
+   "explain": "Für «am Montag» brauchst du nur den Artikel: «el lunes». Kein «en» wie im Deutschen «am»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "hora",
+   "words": [
+    "es-la-manana"
+   ],
+   "q": "Ergänze «um»:",
+   "before": "La clase es",
+   "after": "las nueve de la mañana.",
+   "de": "Der Kurs ist um neun Uhr morgens.",
+   "answers": [
+    "a"
+   ],
+   "wrongs": {
+    "en": "Für «um … Uhr» steht im Spanischen «a»: «a las nueve». «en» passt hier nicht.",
+    "por": "«por» steht vor der Tageszeit ohne Uhrzeit (por la mañana). Vor der Uhrzeit steht «a»: «a las nueve».",
+    "de": "«de» verbindet Uhrzeit und Tageszeit (las nueve de la mañana). Für «um» brauchst du «a»."
+   },
+   "explain": "«um neun Uhr» heisst «a las nueve». «de la mañana» sagt, dass es morgens ist."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "dias",
+   "words": [
+    "es-hoy",
+    "es-manana",
+    "es-el-viernes",
+    "es-el-sabado"
+   ],
+   "q": "Bilde den Satz: «Heute ist Freitag und morgen ist Samstag.»",
+   "tokens": [
+    "Hoy",
+    "es",
+    "viernes",
+    "y",
+    "mañana",
+    "es",
+    "sábado",
+    "el"
+   ],
+   "answers": [
+    "Hoy es viernes y mañana es sábado.",
+    "Mañana es sábado y hoy es viernes."
+   ],
+   "de": "Heute ist Freitag und morgen ist Samstag.",
+   "explain": "Nach «hoy es» und «mañana es» steht der Wochentag ohne Artikel. «el» bleibt übrig."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "dias",
+   "words": [
+    "es-el-martes",
+    "es-la-tarde"
+   ],
+   "q": "Bilde den Satz: «Ich habe dienstags am Nachmittag Kurs.»",
+   "tokens": [
+    "Tengo",
+    "clase",
+    "los",
+    "martes",
+    "por",
+    "la",
+    "tarde",
+    "el"
+   ],
+   "answers": [
+    "Tengo clase los martes por la tarde.",
+    "Los martes por la tarde tengo clase.",
+    "Los martes tengo clase por la tarde.",
+    "Tengo clase por la tarde los martes.",
+    "Por la tarde tengo clase los martes."
+   ],
+   "de": "Ich habe dienstags am Nachmittag Kurs.",
+   "explain": "«dienstags» (jeden Dienstag) heisst «los martes». «el martes» wäre nur ein bestimmter Dienstag. «am Nachmittag» heisst «por la tarde»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie spät ist es?",
+   "answers": [
+    "¿Qué hora es?",
+    "¿Qué horas son?"
+   ],
+   "wrongs": {
+    "que tarde es": "Wörtlich übersetzt passt das nicht. Nach der Uhrzeit fragt man mit «hora»: «¿Qué hora es?».",
+    "como tarde es": "Wörtlich übersetzt passt das nicht. Nach der Uhrzeit fragt man mit «hora»: «¿Qué hora es?».",
+    "que hora son": "Entweder «¿Qué hora es?» (Einzahl) oder, in Lateinamerika oft, «¿Qué horas son?» (Mehrzahl)."
+   },
+   "explain": "«¿Qué hora es?» heisst wörtlich «Welche Stunde ist es?». In Mexiko und anderen Ländern hört man auch «¿Qué horas son?»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "dias",
+   "words": [
+    "es-hoy",
+    "es-el-jueves"
+   ],
+   "q": "Übersetze:",
+   "de": "Heute ist Donnerstag. Bis morgen!",
+   "answers": [
+    "Hoy es jueves. ¡Hasta mañana!",
+    "Hoy es jueves. ¡Nos vemos mañana!"
+   ],
+   "wrongs": {
+    "hoy es el jueves hasta manana": "Nach «hoy es» steht der Wochentag ohne Artikel: «Hoy es jueves».",
+    "hoy es jueves hasta la manana": "«la mañana» ist «der Morgen». «Bis morgen» heisst «hasta mañana», ohne Artikel."
+   },
+   "explain": "«Hoy es jueves» ohne Artikel. «Bis morgen» heisst «¡Hasta mañana!», wie «hasta luego» aus Lektion 1."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "manana",
+   "words": [
+    "es-manana",
+    "es-el-domingo"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Mañana es domingo.",
+   "toDe": true,
+   "answers": [
+    "Morgen ist Sonntag.",
+    "Morgen ist es Sonntag."
+   ],
+   "wrongs": {
+    "der morgen ist sonntag": "«mañana» ohne Artikel heisst «morgen» (der nächste Tag). «la mañana» wäre «der Morgen»."
+   },
+   "explain": "«mañana» ohne Artikel heisst «morgen». «domingo» ist Sonntag."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Hör zu. Wie spät ist es?",
+   "say": "Son quince para las ocho.",
+   "opts": [
+    "Son quince para las ocho.",
+    "Son las ocho y cuarto.",
+    "Son las siete y cuarto.",
+    "Son las ocho y media."
+   ],
+   "optsDe": [
+    "Es ist Viertel vor acht.",
+    "Es ist Viertel nach acht.",
+    "Es ist Viertel nach sieben.",
+    "Es ist halb neun."
+   ],
+   "a": 0,
+   "explain": "«quince para las ocho» heisst wörtlich «fünfzehn bis acht», also Viertel vor acht (7.45 Uhr). So sagt man es oft in Lateinamerika. Gleich viel bedeutet «las ocho menos cuarto»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "dias",
+   "words": [
+    "es-el-miercoles",
+    "es-la-tarde"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "El miércoles por la tarde.",
+   "opts": [
+    "El miércoles por la tarde.",
+    "El martes por la tarde.",
+    "El miércoles por la noche.",
+    "Los miércoles por la mañana."
+   ],
+   "optsDe": [
+    "Am Mittwochnachmittag.",
+    "Am Dienstagnachmittag.",
+    "Am Mittwochabend.",
+    "Mittwochs am Morgen."
+   ],
+   "a": 0,
+   "explain": "Du hast «el miércoles por la tarde» gehört: am Mittwochnachmittag."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-fin-de-semana",
+    "es-el-sabado",
+    "es-la-manana"
+   ],
+   "q": "Carlos will dich sehr früh treffen. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "¿Tienes tiempo el fin de semana?",
+     "de": "Hast du am Wochenende Zeit?"
+    },
+    {
+     "who": "Pietro",
+     "text": "Sí, el sábado.",
+     "de": "Ja, am Samstag."
+    },
+    {
+     "who": "Carlos",
+     "text": "¿A las siete de la mañana?",
+     "de": "Um sieben Uhr morgens?"
+    }
+   ],
+   "opts": [
+    "Uf, es muy temprano. ¿A las diez?",
+    "Son las siete y media.",
+    "Buenas noches, Carlos."
+   ],
+   "optsDe": [
+    "Puh, das ist sehr früh. Um zehn?",
+    "Es ist halb acht.",
+    "Guten Abend, Carlos."
+   ],
+   "a": 0,
+   "explain": "Carlos schlägt eine Uhrzeit vor. «es muy temprano» heisst «das ist sehr früh», und mit «¿A las diez?» schlägst du eine andere Zeit vor."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Hola,",
+    "Carlos.",
+    "Es",
+    "las",
+    "cuatro",
+    "y",
+    "media."
+   ],
+   "a": 2,
+   "fix": "Son",
+   "de": "Hallo, Carlos. Es ist halb fünf.",
+   "explain": "Ab zwei Uhr steht die Mehrzahl: «Son las cuatro y media». Nur bei ein Uhr heisst es «Es la una»."
+  },
+  {
+   "id": "t16",
+   "type": "translate",
+   "tag": "hora",
+   "words": [
+    "es-la-hora"
+   ],
+   "q": "Übersetze:",
+   "de": "Es ist Viertel vor vier.",
+   "answers": [
+    "Son quince para las cuatro.",
+    "Es un cuarto para las cuatro.",
+    "Son un cuarto para las cuatro.",
+    "Es cuarto para las cuatro.",
+    "Faltan quince para las cuatro.",
+    "Falta un cuarto para las cuatro.",
+    "Son las cuatro menos cuarto.",
+    "Son las cuatro menos quince.",
+    "Son las tres y cuarenta y cinco."
+   ],
+   "wrongs": {
+    "son las tres menos cuarto": "Das wäre Viertel vor drei (2.45 Uhr). Spanisch nennt die nächste Stunde: «las cuatro menos cuarto».",
+    "son quince para las tres": "Das wäre Viertel vor drei (2.45 Uhr). Spanisch nennt die nächste Stunde: «quince para las cuatro».",
+    "son las tres y cuarto": "«y cuarto» heisst «Viertel nach»: Das wäre 3.15 Uhr. Viertel vor vier: «quince para las cuatro» oder «las cuatro menos cuarto».",
+    "son las cuatro y cuarto": "«y cuarto» heisst «Viertel nach»: Das wäre 4.15 Uhr. Viertel vor vier: «quince para las cuatro» oder «las cuatro menos cuarto».",
+    "es las cuatro menos cuarto": "Ab zwei Uhr steht die Mehrzahl: «Son las cuatro menos cuarto».",
+    "es quince para las cuatro": "Bei «quince» (Mehrzahl) steht «son»: «Son quince para las cuatro». Mit «un cuarto» geht auch «es»: «Es un cuarto para las cuatro»."
+   },
+   "explain": "In Lateinamerika sagt man meist «Son quince para las cuatro» oder «Es un cuarto para las cuatro» (wörtlich: fünfzehn bis vier). Ebenso richtig ist «Son las cuatro menos cuarto», und auch die Digitalform «Son las tres y cuarenta y cinco» stimmt."
+  }
+ ]
+}

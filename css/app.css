@@ -90,7 +90,7 @@ textarea{font-size:14px;font-family:ui-monospace,Menlo,monospace;min-height:120p
 .dlg .card{max-width:440px;width:100%;margin:0}
 .note{font-size:14px;color:var(--mute)}
 .gram b{color:var(--acc)}.gram table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:16px}.gram td{padding:8px 6px;border-top:1px solid var(--line)}
-.brand{white-space:nowrap}@media (max-width:440px){#langEn{display:none}}
+.brand{white-space:nowrap}.top .chip:disabled{display:none}.top .ls{display:none}@media (max-width:440px){.top .lf{display:none}.top .ls{display:inline}}
 .brand .logo{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:#fff;font-size:12.5px;font-weight:800;margin-right:9px;vertical-align:-6px;letter-spacing:0}
 .card{border:1px solid var(--cb);box-shadow:0 1px 2px var(--sh1),0 8px 24px var(--sh2);border-radius:20px}
 .btn{box-shadow:0 4px 14px color-mix(in srgb,var(--acc) 28%,transparent);letter-spacing:-.005em}.btn.sec{box-shadow:none}

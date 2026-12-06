@@ -1,7 +1,8 @@
 /* ---------- Lektion ---------- */
 const xp = x => x ? `<span class="xp">${esc(x)}</span>` : '';
 const PICKS = ['mc', 'listen', 'pic', 'reply', 'error'];
-const fixed = t => { const k = [...t.tokens]; k[t.a] = t.fix; return k.join(' ').replace(/ ([?!.,;:])/g, '$1').replace(/([¿¡]) /g, '$1'); };
+const fixWord = t => { const w = t.tokens[t.a], pre = (w.match(/^[¿¡«]+/) || [''])[0], post = (w.match(/[.,;:!?…»]+$/) || [''])[0]; let f = t.fix; if (pre && !f.startsWith(pre)) f = pre + f; if (post && !f.endsWith(post)) f += post; return f; };
+const fixed = t => { const k = [...t.tokens]; k[t.a] = fixWord(t); return k.join(' ').replace(/ ([?!.,;:])/g, '$1').replace(/([¿¡]) /g, '$1'); };
 /* Deutsche Übersetzung einer Auswahlmöglichkeit, nur nach dem Antworten (sonst verriete sie die Lösung). */
 const optDe = (t, i) => { const o = t.opts[i]; if (t.type === 'pic') return ''; const d = (t.optsDe && t.optsDe[i]) || deOf(o); return d && norm(d) !== norm(o) ? d : ''; };
 const wordInfo = w => { const x = [w.type, w.gender === 'm' ? 'männlich' : w.gender === 'f' ? 'weiblich' : '', w.plural ? 'Mehrzahl: ' + w.plural : ''].filter(Boolean); return x.length ? `<div class="note" style="margin-top:2px">${esc(x.join(' · '))}</div>` : ''; };

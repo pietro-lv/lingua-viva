@@ -1,0 +1,637 @@
+{
+ "id": "en-a1-04",
+ "lang": "en",
+ "level": "A1",
+ "nr": 4,
+ "title": "Family",
+ "de": "Familie",
+ "minutes": 15,
+ "can": [
+  "Kann die Mitglieder der eigenen Familie nennen und in einfachen Sätzen vorstellen.",
+  "Kann einfache Fragen zur Familie verstehen und beantworten, zum Beispiel, ob man Kinder hat.",
+  "Kann mit his, her, our, their und dem 's sagen, zu wem jemand gehört, zum Beispiel «Emma's brother».",
+  "Kann Personen mit «young» und «old» und mit ihrem Alter beschreiben."
+ ],
+ "goal": "Du kannst deine Familie vorstellen, mit «have» und «has» sagen, wer Kinder oder Geschwister hat, und mit his, her, our, their und dem 's über die Familie von anderen sprechen.",
+ "intro": "Pietro ist in Chicago bei seiner älteren Nachbarin Mrs. Miller zum Kaffee. Sie fragt nach seiner Familie und zeigt ihm Fotos von ihrer eigenen.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Pietro, do you have family in Switzerland?",
+   "de": "Pietro, haben Sie Familie in der Schweiz?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, my parents and my sister, Giulia.",
+   "de": "Ja, meine Eltern und meine Schwester Giulia."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Do you have children?",
+   "de": "Haben Sie Kinder?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, I don't. But Giulia has two children, a son and a daughter.",
+   "de": "Nein. Aber Giulia hat zwei Kinder, einen Sohn und eine Tochter."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Oh, how old are they?",
+   "de": "Oh, wie alt sind sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Her son is eight, and her daughter is five.",
+   "de": "Ihr Sohn ist acht, und ihre Tochter ist fünf."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Look, this is my husband, Frank. He's eighty, but he isn't old!",
+   "de": "Schauen Sie, das ist mein Mann, Frank. Er ist achtzig, aber er ist nicht alt!"
+  },
+  {
+   "who": "Pietro",
+   "text": "And this young man? Is he your son?",
+   "de": "Und dieser junge Mann? Ist er Ihr Sohn?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Yes, that's our son, Mike. And this is Mike's wife, Anna, and their daughter, Lily.",
+   "de": "Ja, das ist unser Sohn, Mike. Und das ist Mikes Frau, Anna, und ihre Tochter, Lily."
+  },
+  {
+   "who": "Pietro",
+   "text": "You have a very nice family, Mrs. Miller!",
+   "de": "Sie haben eine sehr schöne Familie, Mrs. Miller!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-mother",
+   "text": "mother",
+   "de": "die Mutter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹mader›, das th weich: Zungenspitze leicht zwischen die Zähne, nicht ‹d›. Im Alltag sagt man oft mom ‹mam› (britisch: mum).",
+   "ex": "Her mother is from Chicago.",
+   "exde": "Ihre Mutter ist aus Chicago.",
+   "emoji": "👩",
+   "photoHint": "mother holding baby hand close-up"
+  },
+  {
+   "id": "en-father",
+   "text": "father",
+   "de": "der Vater",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹faader›, das th weich wie bei mother. Im Alltag sagt man oft dad ‹däd›.",
+   "ex": "My father is seventy.",
+   "exde": "Mein Vater ist siebzig.",
+   "emoji": "👨",
+   "photoHint": "father carrying child on shoulders silhouette at sunset"
+  },
+  {
+   "id": "en-parents",
+   "text": "parents",
+   "de": "die Eltern",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹pärents›. Heisst nur «die Eltern» (Vater und Mutter). Die Verwandten heissen relatives.",
+   "ex": "My parents are from Lugano.",
+   "exde": "Meine Eltern sind aus Lugano.",
+   "emoji": "👫",
+   "photoHint": "elderly couple holding hands close-up"
+  },
+  {
+   "id": "en-brother",
+   "text": "brother",
+   "de": "der Bruder",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹brader›, das th weich. Für «Geschwister» sagt man brothers and sisters.",
+   "ex": "Emma has a brother in Seattle.",
+   "exde": "Emma hat einen Bruder in Seattle.",
+   "emoji": "👬"
+  },
+  {
+   "id": "en-sister",
+   "text": "sister",
+   "de": "die Schwester",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹sister›, das s am Anfang scharf wie in «Bus», nicht summend wie in «Sonne».",
+   "ex": "My sister's name is Giulia.",
+   "exde": "Meine Schwester heisst Giulia.",
+   "emoji": "👭"
+  },
+  {
+   "id": "en-son",
+   "text": "son",
+   "de": "der Sohn",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹san›, klingt genau gleich wie sun (die Sonne).",
+   "ex": "Mike is Mrs. Miller's son.",
+   "exde": "Mike ist der Sohn von Mrs. Miller.",
+   "emoji": "👦"
+  },
+  {
+   "id": "en-daughter",
+   "text": "daughter",
+   "de": "die Tochter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹daater›, ein offener Laut zwischen a und o wie in father. Das gh ist stumm.",
+   "ex": "Their daughter is two years old.",
+   "exde": "Ihre Tochter ist zwei Jahre alt.",
+   "emoji": "👧"
+  },
+  {
+   "id": "en-husband",
+   "text": "husband",
+   "de": "der Ehemann",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹hasbend›. Für «mein Mann» sagt man my husband, nicht «my man».",
+   "ex": "Mrs. Miller's husband is eighty.",
+   "exde": "Der Mann von Mrs. Miller ist achtzig.",
+   "emoji": "🤵",
+   "photoHint": "groom figurine on wedding cake"
+  },
+  {
+   "id": "en-wife",
+   "text": "wife",
+   "de": "die Ehefrau",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹waif›, Mehrzahl wives ‹waivs›. woman ist eine Frau allgemein, wife die Ehefrau: my wife = meine Frau.",
+   "ex": "Mike's wife is from Boston.",
+   "exde": "Mikes Frau ist aus Boston.",
+   "emoji": "👰",
+   "photoHint": "bride figurine on wedding cake"
+  },
+  {
+   "id": "en-grandmother",
+   "text": "grandmother",
+   "de": "die Grossmutter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹grändmader›. Im Alltag sagt man grandma ‹grändma›. Der Grossvater heisst grandfather, im Alltag grandpa.",
+   "ex": "Mrs. Miller is a grandmother.",
+   "exde": "Mrs. Miller ist Grossmutter.",
+   "emoji": "👵",
+   "photoHint": "grandmother hands knitting close-up"
+  },
+  {
+   "id": "en-children",
+   "text": "children",
+   "de": "die Kinder",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹tschildren›. Einzahl: child ‹tschaild›. Unregelmässige Mehrzahl, nie «childs». Im Alltag sagt man oft kids.",
+   "ex": "Do you have children?",
+   "exde": "Hast du Kinder?",
+   "emoji": "🧒",
+   "photoHint": "small children's shoes in a row"
+  },
+  {
+   "id": "en-friend",
+   "text": "friend",
+   "de": "der Freund, die Freundin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fränd›, das i ist stumm. friend gilt für Mann und Frau. Für eine Liebesbeziehung sagt man boyfriend oder girlfriend.",
+   "ex": "Emma is a friend from Chicago.",
+   "exde": "Emma ist eine Freundin aus Chicago.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "en-young",
+   "text": "young",
+   "de": "jung",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹jang›. Das Gegenteil bei Personen ist old.",
+   "ex": "Your parents are very young!",
+   "exde": "Deine Eltern sind sehr jung!",
+   "emoji": "🌱"
+  },
+  {
+   "id": "en-old",
+   "text": "old",
+   "de": "alt",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹ould›. Auch in der Frage nach dem Alter: How old are you? Bei Sachen ist das Gegenteil new (neu).",
+   "ex": "How old is your son?",
+   "exde": "Wie alt ist dein Sohn?",
+   "emoji": "🧓"
+  }
+ ],
+ "grammar": "<h2>have und has</h2>\n<p>Mit <b>have</b> sagst du, wen oder was jemand hat. Bei he, she, it heisst es <b>has</b>, bei allen anderen <b>have</b>.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr><tr><td>I <b>have</b> a sister.</td><td>Ich habe eine Schwester.</td></tr><tr><td>You <b>have</b> a nice family.</td><td>Du hast eine schöne Familie. / Sie haben eine schöne Familie.</td></tr><tr><td>He <b>has</b> a son. / She <b>has</b> a son.</td><td>Er hat einen Sohn. / Sie hat einen Sohn.</td></tr><tr><td>We <b>have</b> two children.</td><td>Wir haben zwei Kinder.</td></tr><tr><td>They <b>have</b> a daughter.</td><td>Sie haben eine Tochter.</td></tr></table>\n<p>Ein Name oder «my sister» zählt wie he oder she: <b>Giulia has two children.</b> (Giulia hat zwei Kinder.) Zwei Personen zählen wie they: <b>Mike and Anna have a daughter.</b> (Mike und Anna haben eine Tochter.) Ein häufiger Fehler ist «she have». Richtig ist <b>she has</b>.</p>\n<p>Die Frage lernst du vorerst als feste Wendung (mehr dazu in Lektion 7):</p>\n<table><tr><td><b>Do you have children?</b></td><td>Hast du Kinder? / Haben Sie Kinder?</td></tr><tr><td><b>Yes, I do.</b></td><td>Ja.</td></tr><tr><td><b>No, I don't.</b></td><td>Nein.</td></tr></table>\n<p>Achtung, typischer Fehler: Das Alter sagst du mit «be», nie mit «have»: <b>I'm 40.</b> oder <b>I'm 40 years old.</b> (Ich bin 40 Jahre alt.), nicht «I have 40 years».</p>\n<p>Im britischen Englisch hörst du oft <b>have got</b>: <b>I've got a sister.</b> (Ich habe eine Schwester.) Das ist auch richtig. In den USA sagt man meist einfach <b>I have a sister.</b></p>\n<h2>his, her, our, their und Emma's</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>Beispiel</th></tr><tr><td><b>my</b></td><td>mein, meine</td><td>my parents (meine Eltern)</td></tr><tr><td><b>your</b></td><td>dein, deine / Ihr, Ihre</td><td>your son (dein Sohn / Ihr Sohn)</td></tr><tr><td><b>his</b></td><td>sein, seine (von einem Mann)</td><td>his wife (seine Frau)</td></tr><tr><td><b>her</b></td><td>ihr, ihre (von einer Frau)</td><td>her husband (ihr Mann)</td></tr><tr><td><b>our</b></td><td>unser, unsere</td><td>our son (unser Sohn)</td></tr><tr><td><b>their</b></td><td>ihr, ihre (von mehreren)</td><td>their daughter (ihre Tochter)</td></tr></table>\n<p>Gute Nachricht: Diese Wörter ändern sich nie, es gibt keine Endungen: <b>my brother, my sister, my parents</b> (mein Bruder, meine Schwester, meine Eltern).</p>\n<p><b>his</b> oder <b>her</b> richtet sich nach dem Besitzer, wie im Deutschen: <b>Jake and his sister</b> (Jake und seine Schwester), <b>Emma and her brother</b> (Emma und ihr Bruder).</p>\n<p>Achtung: Das deutsche «ihr, ihre» hat im Englischen drei Formen. Von einer Frau: <b>Mrs. Miller and her husband</b> (Mrs. Miller und ihr Mann). Von mehreren: <b>Mike and Anna and their daughter</b> (Mike und Anna und ihre Tochter). Höflich «Ihr»: <b>Is he your son?</b> (Ist er Ihr Sohn?)</p>\n<p>Verwechsle <b>his</b> nicht mit <b>he's</b>: he's heisst «he is» (er ist). <b>He's my brother.</b> (Er ist mein Bruder.) <b>His brother is in Seattle.</b> (Sein Bruder ist in Seattle.)</p>\n<p>Bei Personen und Namen hängst du <b>'s</b> an. Das ist wie das deutsche «Emmas», aber mit Apostroph, und davor steht kein «the»:</p>\n<table><tr><td><b>Emma's brother</b></td><td>Emmas Bruder</td></tr><tr><td><b>Mrs. Miller's son</b></td><td>der Sohn von Mrs. Miller</td></tr><tr><td><b>my sister's son</b></td><td>der Sohn meiner Schwester</td></tr></table>\n<p>Sag also <b>Jake is Emma's brother.</b> (Jake ist Emmas Bruder.). «Jake is the brother of Emma» versteht man zwar, aber so spricht man im Englischen nicht.</p>\n<h2>a oder an, besondere Mehrzahl</h2>\n<p><b>a</b> und <b>an</b> heissen «ein, eine». Ob männlich oder weiblich, ist egal. Es zählt nur der Laut am Anfang des nächsten Worts: vor einem Vokal-Laut <b>an</b>, sonst <b>a</b>.</p>\n<table><tr><th>a</th><th>an</th></tr><tr><td><b>a</b> son<br>ein Sohn</td><td><b>an</b> old friend<br>ein alter Freund</td></tr><tr><td><b>a</b> daughter<br>eine Tochter</td><td><b>an</b> American friend<br>ein amerikanischer Freund</td></tr><tr><td><b>a</b> young friend<br>ein junger Freund</td><td><b>an</b> email address<br>eine E-Mail-Adresse</td></tr></table>\n<p>«a» sprichst du meist kurz und schwach, etwa wie das e in «bitte». Wenn du nicht zählst, steht a oder an, nicht «one»: <b>I have a sister.</b> (Ich habe eine Schwester.)</p>\n<p>Die meisten Wörter bekommen in der Mehrzahl ein -s (Lektion 3): brother, brothers. Einige Wörter sind unregelmässig. Die lernst du einzeln:</p>\n<table><tr><th>Einzahl</th><th>Mehrzahl</th><th>Deutsch</th></tr><tr><td>child</td><td><b>children</b></td><td>Kind, Kinder</td></tr><tr><td>man</td><td><b>men</b></td><td>Mann, Männer</td></tr><tr><td>woman</td><td><b>women</b> ‹wimin›</td><td>Frau, Frauen</td></tr><tr><td>person</td><td><b>people</b></td><td>Person, Leute</td></tr><tr><td>wife</td><td><b>wives</b></td><td>Ehefrau, Ehefrauen</td></tr></table>\n<p>«children» ist schon Mehrzahl: nie «childs» oder «childrens». Im Alltag sagen Amerikaner oft <b>kids</b>: <b>Do you have kids?</b> (Hast du Kinder?)</p>",
+ "tags": {
+  "en-have-has": [
+   "have und has",
+   "I, you, we, they have. He, she, it has, auch nach einem Namen: Emma has a brother. Das Alter sagst du mit be: I'm 40."
+  ],
+  "en-possessive-04": [
+   "his, her, our, their",
+   "his = sein (von einem Mann), her = ihr (von einer Frau), our = unser, their = ihr (von mehreren). Die Wörter ändern sich nie."
+  ],
+  "en-genitive-s": [
+   "Emma's brother",
+   "Bei Personen 's anhängen: Emma's brother, Mrs. Miller's son. Mit Apostroph, und davor steht kein «the»."
+  ],
+  "en-a-an-04": [
+   "a oder an",
+   "Vor einem Vokal-Laut an (an old friend, an American friend), sonst a (a son, a daughter)."
+  ],
+  "en-plural-irregular": [
+   "Besondere Mehrzahl",
+   "child, children; man, men; woman, women; person, people. Nie «childs» oder «childrens»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-grandmother"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "grandmother",
+   "opts": [
+    "en-mother",
+    "en-grandmother",
+    "en-daughter",
+    "en-sister"
+   ],
+   "a": 1,
+   "explain": "«grandmother» ist die Grossmutter: grand + mother. «mother» ist die Mutter, «daughter» die Tochter, «sister» die Schwester."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-parents"
+   ],
+   "q": "Was heisst «parents»?",
+   "opts": [
+    "die Eltern",
+    "die Verwandten",
+    "die Grosseltern",
+    "die Kinder"
+   ],
+   "a": 0,
+   "explain": "«parents» sind nur Vater und Mutter zusammen: die Eltern. Die Verwandten heissen «relatives», die Grosseltern «grandparents», die Kinder «children»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-brother",
+    "en-sister",
+    "en-son",
+    "en-daughter",
+    "en-husband"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "brother",
+     "der Bruder"
+    ],
+    [
+     "sister",
+     "die Schwester"
+    ],
+    [
+     "son",
+     "der Sohn"
+    ],
+    [
+     "daughter",
+     "die Tochter"
+    ],
+    [
+     "husband",
+     "der Ehemann"
+    ]
+   ],
+   "explain": "Im Englischen gibt es keinen Artikel nach Geschlecht: «the brother», «the sister», «the son». Darum lernst du hier nur das Wort selbst."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-have-has",
+   "words": [
+    "en-brother"
+   ],
+   "q": "Ergänze die Form von «have»:",
+   "before": "Emma",
+   "after": "a brother in Seattle.",
+   "de": "Emma hat einen Bruder in Seattle.",
+   "answers": [
+    "has",
+    "has got"
+   ],
+   "wrongs": {
+    "have": "Emma ist eine Person, wie «she». Darum «has», nicht «have».",
+    "haves": "Die Form für he, she, it ist unregelmässig: «has», nicht «haves».",
+    "is": "«is» heisst «ist». Hier geht es um «hat»: Emma has a brother.",
+    "had": "«had» ist die Vergangenheit (hatte). Für «hat» brauchst du «has».",
+    "have got": "Emma ist eine Person, wie «she». Darum «has» oder «has got», nicht «have got»."
+   },
+   "explain": "Nach einem Namen steht dieselbe Form wie nach «she»: Emma has. «have» passt zu I, you, we und they."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-possessive-04",
+   "words": [
+    "en-husband"
+   ],
+   "q": "Ergänze «ihr»:",
+   "before": "This is Mrs. Miller and",
+   "after": "husband, Frank.",
+   "de": "Das ist Mrs. Miller und ihr Mann, Frank.",
+   "answers": [
+    "her"
+   ],
+   "wrongs": {
+    "his": "«his» heisst «sein» und gehört zu einem Mann. Mrs. Miller ist eine Frau: her husband.",
+    "she": "«she» heisst «sie». Für «ihr» (Besitz) brauchst du «her».",
+    "their": "«their» heisst «ihr» bei mehreren Besitzern. Hier ist es eine Person, Mrs. Miller: her.",
+    "your": "«your» heisst «dein» oder höflich «Ihr». Hier sprichst du über Mrs. Miller: her."
+   },
+   "explain": "Der Mann gehört zu Mrs. Miller, einer Frau. Darum «her husband», ihr Mann. Wie im Deutschen richtet sich das Wort nach dem Besitzer."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a-an-04",
+   "words": [
+    "en-friend"
+   ],
+   "q": "Ergänze «a» oder «an»:",
+   "before": "Pietro has",
+   "after": "American friend in Chicago.",
+   "de": "Pietro hat einen amerikanischen Freund in Chicago.",
+   "answers": [
+    "an"
+   ],
+   "wrongs": {
+    "a": "«American» beginnt mit einem Vokal-Laut ‹ä›. Darum «an», nicht «a».",
+    "one": "«one» heisst «eins» und zählt. Hier geht es nur um «einen»: an American friend.",
+    "the": "«the» heisst «der, die, das». Für «einen» brauchst du «an»."
+   },
+   "explain": "Vor einem Vokal-Laut steht «an»: an American friend, an old friend. Vor einem Konsonanten-Laut «a»: a friend, a young friend."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-plural-irregular",
+   "words": [
+    "en-sister",
+    "en-children"
+   ],
+   "q": "Bilde den Satz: «Meine Schwester hat zwei Kinder.»",
+   "tokens": [
+    "My",
+    "sister",
+    "has",
+    "two",
+    "children.",
+    "childs"
+   ],
+   "answers": [
+    "My sister has two children."
+   ],
+   "de": "Meine Schwester hat zwei Kinder.",
+   "explain": "«child» hat eine unregelmässige Mehrzahl: «children». «childs» gibt es nicht. Und «my sister» zählt wie «she», darum «has»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-have-has",
+   "words": [
+    "en-daughter"
+   ],
+   "q": "Bilde den Satz: «Mike und Anna haben eine Tochter.»",
+   "tokens": [
+    "Mike",
+    "and",
+    "Anna",
+    "have",
+    "a",
+    "daughter.",
+    "has"
+   ],
+   "answers": [
+    "Mike and Anna have a daughter.",
+    "Anna and Mike have a daughter."
+   ],
+   "de": "Mike und Anna haben eine Tochter.",
+   "explain": "Mike und Anna sind zwei Personen, sie zählen wie «they». Darum «have», nicht «has»."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-possessive-04",
+   "words": [
+    "en-wife"
+   ],
+   "q": "Übersetze:",
+   "de": "Seine Frau ist aus Boston.",
+   "answers": [
+    "His wife is from Boston.",
+    "His wife's from Boston.",
+    "His wife comes from Boston."
+   ],
+   "wrongs": {
+    "her wife is from boston": "«seine» gehört zu einem Mann als Besitzer. Darum «his», nicht «her».",
+    "his woman is from boston": "«woman» ist eine Frau allgemein. Die Ehefrau heisst «wife»: his wife.",
+    "he's wife is from boston": "«he's» heisst «he is» (er ist). Für «seine» schreibst du «his».",
+    "his wife are from boston": "Eine Person, also «is»: His wife is from Boston.",
+    "his wife is of boston": "Die Herkunft sagst du mit «from»: from Boston."
+   },
+   "explain": "«sein, seine» heisst «his», egal ob danach ein Mann oder eine Frau kommt. «my wife, his wife» = meine Frau, seine Frau."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-plural-irregular",
+   "words": [
+    "en-children"
+   ],
+   "q": "Übersetze:",
+   "de": "Giulia hat zwei Kinder.",
+   "answers": [
+    "Giulia has two children.",
+    "Giulia has 2 children.",
+    "Giulia has two kids.",
+    "Giulia has 2 kids.",
+    "Giulia has got two children.",
+    "Giulia has got 2 children.",
+    "Giulia has got two kids.",
+    "Giulia has got 2 kids.",
+    "Giulia's got two children.",
+    "Giulia's got two kids.",
+    "Giulia's got 2 children.",
+    "Giulia's got 2 kids."
+   ],
+   "wrongs": {
+    "giulia has two childs": "«child» hat eine unregelmässige Mehrzahl: «children», nicht «childs».",
+    "giulia has two childrens": "«children» ist schon die Mehrzahl. Ohne -s: two children.",
+    "giulia has two child": "Nach «two» braucht es die Mehrzahl: «children».",
+    "giulia have two children": "Giulia zählt wie «she». Darum «has», nicht «have».",
+    "giulia have two childs": "Zwei Fehler: Giulia zählt wie «she» (has), und die Mehrzahl von «child» ist «children»."
+   },
+   "explain": "«child» (Kind) hat die besondere Mehrzahl «children». Nach einem Namen steht «has». Im Alltag geht auch «kids»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-possessive-04",
+   "words": [
+    "en-son"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Their son is ten years old.",
+   "toDe": true,
+   "answers": [
+    "Ihr Sohn ist zehn Jahre alt.",
+    "Ihr Sohn ist 10 Jahre alt.",
+    "Ihr Sohn ist zehn.",
+    "Ihr Sohn ist 10.",
+    "Ihr Sohn ist zehnjährig.",
+    "Ihr Sohn ist 10-jährig.",
+    "Deren Sohn ist zehn Jahre alt.",
+    "Deren Sohn ist 10 Jahre alt.",
+    "Deren Sohn ist zehn.",
+    "Deren Sohn ist 10."
+   ],
+   "wrongs": {
+    "sein sohn ist zehn jahre alt": "«sein» wäre «his». «their» heisst «ihr» bei mehreren Besitzern: Ihr Sohn.",
+    "unser sohn ist zehn jahre alt": "«unser» wäre «our». «their» heisst «ihr» (von mehreren).",
+    "ihr sohn hat zehn jahre": "Auf Deutsch sagst du «ist zehn Jahre alt», genau wie im Englischen mit «is»."
+   },
+   "explain": "«their» heisst «ihr, ihre», wenn mehrere Personen die Besitzer sind, zum Beispiel ein Ehepaar. Das Alter steht mit «is», wie im Deutschen mit «ist»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-genitive-s",
+   "words": [
+    "en-grandmother",
+    "en-old"
+   ],
+   "q": "Übersetze:",
+   "de": "Annas Grossmutter ist sehr alt.",
+   "answers": [
+    "Anna's grandmother is very old.",
+    "Anna's grandma is very old.",
+    "Anna's grandmother is really old.",
+    "Anna's grandma is really old.",
+    "Anna's grandmother's very old.",
+    "Anna's grandma's very old."
+   ],
+   "wrongs": {
+    "anna grandmother is very old": "Es fehlt das 's: Anna's grandmother.",
+    "the grandmother of anna is very old": "Das versteht man, aber bei Personen sagt man im Englischen «Anna's grandmother».",
+    "anna's grandmother has very old": "Mit «be», nicht mit «have»: Anna's grandmother is very old.",
+    "anna's grandmother is very young": "«young» heisst «jung». «alt» heisst «old».",
+    "anna's grandmother very old": "Es fehlt «is»: Anna's grandmother is very old.",
+    "annas grandmother is very old": "Im Englischen steht ein Apostroph vor dem s: Anna's grandmother, nicht «Annas».",
+    "annas grandma is very old": "Im Englischen steht ein Apostroph vor dem s: Anna's grandma, nicht «Annas»."
+   },
+   "explain": "Bei Personen hängst du 's an den Namen: Anna's grandmother (Annas Grossmutter). Anders als im Deutschen mit Apostroph."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-father",
+    "en-mother"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Her father is seventy, and her mother is sixty-eight.",
+   "opts": [
+    "His father is seventy, and his mother is sixty-eight.",
+    "Her father is seventeen, and her mother is sixty-eight.",
+    "Her father is seventy, and her mother is sixty-eight.",
+    "Her mother is seventy, and her father is sixty-eight."
+   ],
+   "optsDe": [
+    "Sein Vater ist siebzig, und seine Mutter ist achtundsechzig.",
+    "Ihr Vater ist siebzehn, und ihre Mutter ist achtundsechzig.",
+    "Ihr Vater ist siebzig, und ihre Mutter ist achtundsechzig.",
+    "Ihre Mutter ist siebzig, und ihr Vater ist achtundsechzig."
+   ],
+   "a": 2,
+   "explain": "Du hast «her father» (ihr Vater) und «seventy» (siebzig) gehört. «seventeen» (siebzehn) ist betont auf «teen», «seventy» auf «se»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "en-have-has",
+   "words": [
+    "en-children"
+   ],
+   "q": "Mrs. Miller fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "Pietro, do you have children?",
+     "de": "Pietro, haben Sie Kinder?"
+    }
+   ],
+   "opts": [
+    "No, I don't. But my sister has two.",
+    "No, I'm not. But my sister is two.",
+    "Yes, I'm forty."
+   ],
+   "optsDe": [
+    "Nein. Aber meine Schwester hat zwei.",
+    "Nein, bin ich nicht. Aber meine Schwester ist zwei.",
+    "Ja, ich bin vierzig."
+   ],
+   "a": 0,
+   "explain": "Auf «Do you have …?» antwortest du kurz mit «Yes, I do.» oder «No, I don't.». «I'm not» passt zu Fragen mit «Are you …?»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "en-genitive-s",
+   "words": [
+    "en-brother"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Jake",
+    "is",
+    "Emma",
+    "brother."
+   ],
+   "a": 2,
+   "fix": "Emma's",
+   "de": "Jake ist Emmas Bruder.",
+   "explain": "Jake gehört zu Emma. Darum hängst du 's an ihren Namen: Emma's brother (Emmas Bruder)."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-young",
+    "en-old"
+   ],
+   "q": "Was ist bei Personen das Gegenteil von «old»?",
+   "opts": [
+    "nice",
+    "new",
+    "young",
+    "small"
+   ],
+   "optsDe": [
+    "nett",
+    "neu",
+    "jung",
+    "klein"
+   ],
+   "a": 2,
+   "explain": "Bei Personen: old (alt) und young (jung). Bei Sachen ist das Gegenteil von old «new» (neu)."
+  }
+ ]
+}

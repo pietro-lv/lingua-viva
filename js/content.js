@@ -54,7 +54,7 @@ function indexLesson(l, lang){
   if (t.type === 'order' && t.answers) for (const a of t.answers) add(a, t.de);
   if (t.type === 'translate' && !t.toDe) for (const a of t.answers) add(a, t.de);
   if (t.type === 'translate' && t.toDe) add(t.de, t.answers[0]);
-  if (t.type === 'error' && t.tokens) { const tk = [...t.tokens]; tk[t.a] = t.fix; add(tk.join(' '), t.de); }
+  if (t.type === 'error' && t.tokens) { const tk = [...t.tokens], w = tk[t.a]; tk[t.a] = (w.match(/^[¿¡«]+/) || [''])[0] + t.fix.replace(/^[¿¡«]+|[.,;:!?…»]+$/g, '') + (w.match(/[.,;:!?…»]+$/) || [''])[0]; add(tk.join(' '), t.de); }
  }
 }
 /* Deutsche Übersetzung eines Satzes oder Worts der Lernsprache ('' wenn unbekannt). */

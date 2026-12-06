@@ -1,0 +1,626 @@
+{
+ "id": "en-a1-05",
+ "lang": "en",
+ "level": "A1",
+ "nr": 5,
+ "title": "What time is it?",
+ "de": "Uhrzeit und Wochentage",
+ "minutes": 15,
+ "can": [
+  "Kann nach der Uhrzeit fragen und die Uhrzeit auf einfache Weise angeben, zum Beispiel «It's ten thirty» oder «It's half past ten».",
+  "Kann die Wochentage und Tageszeiten nennen und sagen, welcher Tag heute und morgen ist.",
+  "Kann einfache Zeitangaben mit at, on und in machen, zum Beispiel «on Monday at nine».",
+  "Kann mit einfachen Worten einen Tag und eine Uhrzeit für ein Treffen abmachen."
+ ],
+ "goal": "Du kannst nach der Uhrzeit fragen, die Uhrzeit sagen und mit Wochentag und Uhrzeit ein Treffen abmachen.",
+ "intro": "Pietro trifft Emma in Chicago kurz vor seinem Englischkurs. Emmas Bruder Jake kommt aus Seattle zu Besuch, und die beiden suchen einen Tag und eine Uhrzeit für ein Treffen.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "Emma, what time is it?",
+   "de": "Emma, wie spät ist es?"
+  },
+  {
+   "who": "Emma",
+   "text": "It's ten thirty.",
+   "de": "Es ist halb elf."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good. My English class is at eleven o'clock.",
+   "de": "Gut. Mein Englischkurs ist um elf Uhr."
+  },
+  {
+   "who": "Emma",
+   "text": "My brother Jake is in Chicago this weekend. Are you free on Saturday?",
+   "de": "Mein Bruder Jake ist dieses Wochenende in Chicago. Hast du am Samstag Zeit?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I have a class in the morning, but I'm free in the afternoon.",
+   "de": "Am Vormittag habe ich Unterricht, aber am Nachmittag habe ich Zeit."
+  },
+  {
+   "who": "Emma",
+   "text": "Great! Saturday at two thirty, at my apartment?",
+   "de": "Super! Am Samstag um halb drei, bei mir?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfect! Is Jake in Chicago on Sunday too?",
+   "de": "Perfekt! Ist Jake am Sonntag auch in Chicago?"
+  },
+  {
+   "who": "Emma",
+   "text": "Only in the morning. On Sunday evening, he's back in Seattle.",
+   "de": "Nur am Vormittag. Am Sonntagabend ist er wieder in Seattle."
+  },
+  {
+   "who": "Pietro",
+   "text": "OK. See you on Saturday, Emma!",
+   "de": "Okay. Bis Samstag, Emma!"
+  },
+  {
+   "who": "Emma",
+   "text": "See you! Have a nice day!",
+   "de": "Bis dann! Einen schönen Tag noch!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-o-clock",
+   "text": "o'clock",
+   "de": "Uhr (bei vollen Stunden)",
+   "type": "Wendung",
+   "note": "Aussprache: ‹e-klak›. Nur bei vollen Stunden: «nine o'clock», nie mit Minuten.",
+   "ex": "It's nine o'clock.",
+   "exde": "Es ist neun Uhr.",
+   "emoji": "🕘",
+   "photoHint": "analog wall clock showing nine o'clock"
+  },
+  {
+   "id": "en-monday",
+   "text": "Monday",
+   "de": "Montag",
+   "type": "Substantiv",
+   "note": "Wochentage schreibt man im Englischen immer gross. Aussprache: ‹mandei›.",
+   "ex": "My English class is on Monday.",
+   "exde": "Mein Englischkurs ist am Montag.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-tuesday",
+   "text": "Tuesday",
+   "de": "Dienstag",
+   "type": "Substantiv",
+   "note": "Aussprache amerikanisch: ‹tuusdei›, britisch eher ‹tjuusdei›.",
+   "ex": "Today is Tuesday.",
+   "exde": "Heute ist Dienstag.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-wednesday",
+   "text": "Wednesday",
+   "de": "Mittwoch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹wensdei›. Das erste d und das zweite e hört man nicht. Schreiben hilft: Wed-nes-day.",
+   "ex": "Emma is in Seattle on Wednesday.",
+   "exde": "Emma ist am Mittwoch in Seattle.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-thursday",
+   "text": "Thursday",
+   "de": "Donnerstag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹thörsdei›. Beim th liegt die Zungenspitze leicht zwischen den Zähnen, wie ein gelispeltes s.",
+   "ex": "Tomorrow is Thursday.",
+   "exde": "Morgen ist Donnerstag.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-friday",
+   "text": "Friday",
+   "de": "Freitag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹fraidei›.",
+   "ex": "See you on Friday!",
+   "exde": "Bis Freitag!",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-saturday",
+   "text": "Saturday",
+   "de": "Samstag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹säterdei›. In Amerika klingt das t in der Mitte fast wie ein weiches d: ‹säderdei›.",
+   "ex": "Are you free on Saturday?",
+   "exde": "Hast du am Samstag Zeit?",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-sunday",
+   "text": "Sunday",
+   "de": "Sonntag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹sandei›. In amerikanischen Kalendern beginnt die Woche meist mit Sunday.",
+   "ex": "On Sunday evening, Jake is in Seattle.",
+   "exde": "Am Sonntagabend ist Jake in Seattle.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-today",
+   "text": "today",
+   "de": "heute",
+   "type": "Adverb",
+   "note": "Aussprache: ‹tudei›. Ohne Präposition: «today», nie «on today».",
+   "ex": "What day is it today?",
+   "exde": "Welcher Tag ist heute?",
+   "emoji": "📆"
+  },
+  {
+   "id": "en-tomorrow",
+   "text": "tomorrow",
+   "de": "morgen (der nächste Tag)",
+   "type": "Adverb",
+   "note": "Aussprache: ‹tumarou›. Ohne Präposition. Nicht verwechseln mit «morning» (der Morgen). «tomorrow morning» = morgen früh.",
+   "ex": "See you tomorrow!",
+   "exde": "Bis morgen!",
+   "emoji": "⏭️"
+  },
+  {
+   "id": "en-morning",
+   "text": "morning",
+   "de": "der Morgen, der Vormittag",
+   "type": "Substantiv",
+   "note": "Vom Aufstehen bis Mittag. «in the morning» = am Morgen. Falscher Freund: «morning» heisst nie «morgen» (der nächste Tag), das ist «tomorrow».",
+   "ex": "It's eight in the morning.",
+   "exde": "Es ist acht Uhr morgens.",
+   "emoji": "🌅",
+   "photoHint": "sunrise over a city skyline"
+  },
+  {
+   "id": "en-afternoon",
+   "text": "afternoon",
+   "de": "der Nachmittag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹äfternuun›, betont am Schluss. Von Mittag bis etwa 6 Uhr abends. «in the afternoon» = am Nachmittag.",
+   "ex": "I'm free in the afternoon.",
+   "exde": "Am Nachmittag habe ich Zeit.",
+   "emoji": "☀️",
+   "photoHint": "city street in afternoon sunlight"
+  },
+  {
+   "id": "en-evening",
+   "text": "evening",
+   "de": "der Abend",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹iivning›. Etwa ab 6 Uhr bis zum Schlafengehen. «in the evening» = am Abend, aber «at night» = in der Nacht.",
+   "ex": "It's nine in the evening.",
+   "exde": "Es ist neun Uhr abends.",
+   "emoji": "🌆",
+   "photoHint": "city skyline at dusk"
+  },
+  {
+   "id": "en-weekend",
+   "text": "weekend",
+   "de": "das Wochenende",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹wiikend›. Amerikanisch «on the weekend» (am Wochenende), britisch «at the weekend». «this weekend» = dieses Wochenende.",
+   "ex": "Jake is in Chicago this weekend.",
+   "exde": "Jake ist dieses Wochenende in Chicago.",
+   "emoji": "🛋️"
+  }
+ ],
+ "grammar": "<h2>What time is it? Die Uhrzeit</h2>\n<p>Nach der Uhrzeit fragst du mit <b>What time is it?</b> (Wie spät ist es?) Nicht wörtlich «How late is it?», so fragt man auf Englisch nicht.</p>\n<p>Die Antwort beginnt mit <b>It's</b> (es ist). Das «it» darf nicht fehlen: <b>It's nine.</b> (Es ist neun.), nicht «Is nine».</p>\n<p>Es gibt zwei Arten, die Uhrzeit zu sagen. In den USA hört man meistens die erste: Stunde und Minuten, wie auf einer Digitaluhr. Die zweite mit <b>past</b> und <b>to</b> ist ebenso richtig.</p>\n<table><tr><th>Uhr</th><th>Digitalform (sehr häufig)</th><th>mit past / to</th><th>Deutsch</th></tr><tr><td>9:00</td><td><b>It's nine.</b></td><td><b>It's nine o'clock.</b></td><td>Es ist neun Uhr.</td></tr><tr><td>9:05</td><td><b>It's nine oh five.</b></td><td><b>It's five past nine.</b></td><td>Es ist fünf nach neun.</td></tr><tr><td>9:15</td><td><b>It's nine fifteen.</b></td><td><b>It's a quarter past nine.</b></td><td>Es ist Viertel nach neun.</td></tr><tr><td>9:30</td><td><b>It's nine thirty.</b></td><td><b>It's half past nine.</b></td><td>Es ist halb zehn.</td></tr><tr><td>9:45</td><td><b>It's nine forty-five.</b></td><td><b>It's a quarter to ten.</b></td><td>Es ist Viertel vor zehn.</td></tr></table>\n<p><b>past</b> heisst «nach», <b>to</b> heisst «vor», <b>a quarter</b> heisst «ein Viertel» (das «a» darfst du auch weglassen). Die Null bei 9:05 sagt man wie den Buchstaben O: <b>oh</b>. In den USA hörst du statt «past» oft <b>after</b>: <b>a quarter after nine</b> (Viertel nach neun).</p>\n<p><b>o'clock</b> steht nur bei vollen Stunden: <b>It's nine o'clock.</b> (Es ist neun Uhr.) Nie mit Minuten, also nicht «nine thirty o'clock».</p>\n<p><b>Achtung, Falle:</b> «halb zehn» heisst <b>half past nine</b> (eine halbe Stunde nach neun), nicht «half past ten». Deutsch schaut schon auf die nächste Stunde, Englisch zählt von der vollen Stunde weiter. Am sichersten ist die Digitalform: <b>It's nine thirty.</b> (Es ist halb zehn.) In England hört man auch «half ten». Das heisst dort 10:30, nicht 9:30! In den USA sagt man das nicht.</p>\n<p>In den USA zählt man die Stunden nur bis 12. Statt «15 Uhr» sagst du <b>three o'clock</b> (drei Uhr), <b>three in the afternoon</b> (drei Uhr nachmittags) oder <b>3 p.m.</b> ‹pi em›. Nie «fifteen o'clock». <b>a.m.</b> ‹ei em› gilt von Mitternacht bis Mittag, <b>p.m.</b> von Mittag bis Mitternacht. Geschrieben wird mit Doppelpunkt: <b>3:15 p.m.</b> (15.15 Uhr).</p>\n<h2>at, on, in: um, am, an</h2>\n<p>Für Zeitangaben brauchst du drei kleine Wörter. Welches richtig ist, hängt davon ab, was folgt:</p>\n<table><tr><th></th><th>Englisch</th><th>Deutsch</th></tr><tr><td><b>at</b> + Uhrzeit</td><td>at nine, at ten thirty, at noon</td><td>um neun, um zehn Uhr dreissig, um 12 Uhr mittags</td></tr><tr><td><b>on</b> + Tag</td><td>on Monday, on Friday evening, on the weekend</td><td>am Montag, am Freitagabend, am Wochenende</td></tr><tr><td><b>in</b> + Tageszeit</td><td>in the morning, in the afternoon, in the evening</td><td>am Morgen, am Nachmittag, am Abend</td></tr><tr><td>Ausnahme</td><td>at night</td><td>in der Nacht</td></tr><tr><td>ohne Präposition</td><td>today, tomorrow, tomorrow morning, this weekend, this evening</td><td>heute, morgen, morgen früh, dieses Wochenende, heute Abend</td></tr></table>\n<p>Das deutsche «am» wird also zu zwei verschiedenen Wörtern: <b>on Monday</b> (am Montag), aber <b>in the morning</b> (am Morgen). Typische Fehler sind «in Monday», «at Monday» und «on the morning».</p>\n<p>Stehen Tag und Tageszeit zusammen, gewinnt der Tag: <b>on Saturday afternoon</b> (am Samstagnachmittag).</p>\n<p>Mit einem s am Ende heisst es «jeden …»: <b>on Mondays</b> (montags, jeden Montag).</p>\n<p><b>on the weekend</b> ist amerikanisch, in England sagt man <b>at the weekend</b>. Beides ist richtig.</p>\n<p>Nach einem Termin fragst du mit <b>What time …?</b> (Um wie viel Uhr …?): <b>What time is your class?</b> (Um wie viel Uhr ist dein Kurs?) <b>It's at eleven.</b> (Er ist um elf.)</p>\n<h2>Wochentage, today und tomorrow</h2>\n<p>Wochentage schreibt man im Englischen immer gross, auch mitten im Satz. Alle enden auf <b>-day</b> ‹dei›.</p>\n<table><tr><th>Englisch</th><th>Aussprache</th><th>Deutsch</th></tr><tr><td><b>Monday</b></td><td>‹mandei›</td><td>Montag</td></tr><tr><td><b>Tuesday</b></td><td>‹tuusdei›</td><td>Dienstag</td></tr><tr><td><b>Wednesday</b></td><td>‹wensdei›</td><td>Mittwoch</td></tr><tr><td><b>Thursday</b></td><td>‹thörsdei›</td><td>Donnerstag</td></tr><tr><td><b>Friday</b></td><td>‹fraidei›</td><td>Freitag</td></tr><tr><td><b>Saturday</b></td><td>‹säterdei›</td><td>Samstag</td></tr><tr><td><b>Sunday</b></td><td>‹sandei›</td><td>Sonntag</td></tr></table>\n<p>Nach dem Tag fragst du mit <b>What day is it today?</b> (Welcher Tag ist heute?) Die Antwort: <b>It's Wednesday.</b> (Es ist Mittwoch.) oder <b>Today is Wednesday.</b> (Heute ist Mittwoch.)</p>\n<p><b>Achtung, falscher Freund:</b> <b>morning</b> ist «der Morgen» (die Tageszeit). «morgen» im Sinn von «am nächsten Tag» heisst <b>tomorrow</b>. Also: <b>tomorrow morning</b> (morgen früh), <b>this morning</b> (heute Morgen).</p>\n<p>Zum Verabschieden: <b>See you on Friday!</b> (Bis Freitag!) Aber <b>See you tomorrow!</b> (Bis morgen!), ohne «on».</p>\n<p>Noch zwei nützliche Wörter: <b>early</b> (früh) und <b>late</b> (spät). <b>It's late!</b> (Es ist spät!) <b>Seven o'clock? That's early!</b> (Sieben Uhr? Das ist früh!)</p>",
+ "tags": {
+  "en-time-05": [
+   "Uhrzeit: It's …",
+   "It's nine thirty = It's half past nine = halb zehn! past = nach, to = vor. o'clock nur bei vollen Stunden. In den USA bis 12 zählen: 3 p.m., nie «fifteen o'clock»."
+  ],
+  "en-at-on-in-05": [
+   "at, on, in bei Zeitangaben",
+   "at + Uhrzeit (at nine), on + Tag (on Monday), in + Tageszeit (in the morning), aber at night. Ohne Präposition: today, tomorrow, this weekend."
+  ],
+  "en-days-05": [
+   "Wochentage, today, tomorrow",
+   "Wochentage immer gross: Monday. today = heute, tomorrow = morgen. Achtung: morning = der Morgen, nicht «morgen»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-evening"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "evening",
+   "opts": [
+    "en-morning",
+    "en-afternoon",
+    "en-evening",
+    "en-weekend"
+   ],
+   "a": 2,
+   "explain": "«evening» ist der Abend, etwa ab 6 Uhr bis zum Schlafengehen. «morning» ist der Morgen, «afternoon» der Nachmittag, «weekend» das Wochenende."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-time-05",
+   "words": [],
+   "q": "Es ist halb zehn (9:30 Uhr). Was sagst du?",
+   "opts": [
+    "It's half past nine.",
+    "It's half past ten.",
+    "It's nine fifteen.",
+    "It's ten thirty."
+   ],
+   "optsDe": [
+    "Es ist halb zehn.",
+    "Es ist halb elf.",
+    "Es ist Viertel nach neun.",
+    "Es ist halb elf."
+   ],
+   "a": 0,
+   "explain": "Englisch zählt von der vollen Stunde weiter: 9:30 ist eine halbe Stunde nach neun, also «half past nine». Genauso richtig: «It's nine thirty». «half past ten» wäre 10:30, also halb elf."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-monday",
+    "en-tuesday",
+    "en-wednesday",
+    "en-thursday",
+    "en-friday"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "Monday",
+     "Montag"
+    ],
+    [
+     "Tuesday",
+     "Dienstag"
+    ],
+    [
+     "Wednesday",
+     "Mittwoch"
+    ],
+    [
+     "Thursday",
+     "Donnerstag"
+    ],
+    [
+     "Friday",
+     "Freitag"
+    ]
+   ],
+   "explain": "Achtung bei den ähnlichen Tagen: Tuesday (Dienstag) und Thursday (Donnerstag, mit th). Wednesday spricht man ‹wensdei›."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "en-days-05",
+   "words": [
+    "en-tomorrow",
+    "en-morning"
+   ],
+   "q": "Was heisst «tomorrow morning»?",
+   "opts": [
+    "morgen früh",
+    "heute Morgen",
+    "am Morgen",
+    "übermorgen"
+   ],
+   "a": 0,
+   "explain": "«tomorrow» heisst «morgen» (der nächste Tag), «morning» heisst «der Morgen». Zusammen: morgen früh. «heute Morgen» wäre «this morning», «am Morgen» wäre «in the morning»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-at-on-in-05",
+   "words": [
+    "en-friday",
+    "en-o-clock"
+   ],
+   "q": "Ergänze «um»:",
+   "before": "See you on Friday",
+   "after": "seven o'clock!",
+   "de": "Bis Freitag um sieben Uhr!",
+   "answers": [
+    "at"
+   ],
+   "wrongs": {
+    "on": "«on» steht vor einem Tag (on Friday). Vor einer Uhrzeit steht «at»: at seven o'clock.",
+    "in": "«in» steht vor Tageszeiten (in the morning). Vor einer Uhrzeit steht «at»: at seven o'clock.",
+    "um": "«um» ist Deutsch. Auf Englisch heisst es «at»: at seven o'clock."
+   },
+   "explain": "Vor einer Uhrzeit steht immer «at»: at seven o'clock (um sieben Uhr)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-at-on-in-05",
+   "words": [
+    "en-afternoon"
+   ],
+   "q": "Ergänze:",
+   "before": "I'm free",
+   "after": "the afternoon.",
+   "de": "Am Nachmittag habe ich Zeit.",
+   "answers": [
+    "in",
+    "during"
+   ],
+   "wrongs": {
+    "on": "«on» steht vor einem Tag (on Monday). Vor einer Tageszeit steht «in»: in the afternoon.",
+    "at": "«at» steht vor einer Uhrzeit (at three) und in «at night». Am Nachmittag heisst «in the afternoon».",
+    "am": "«am» ist Deutsch. Vor einer Tageszeit steht auf Englisch «in»: in the afternoon."
+   },
+   "explain": "Vor den Tageszeiten steht «in»: in the morning, in the afternoon, in the evening. Ausnahme: at night (in der Nacht). «I'm free» heisst wörtlich «ich bin frei», also «ich habe Zeit»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-time-05",
+   "words": [
+    "en-o-clock"
+   ],
+   "q": "Es ist genau 8 Uhr. Ergänze das englische Wort für «Uhr»:",
+   "before": "It's eight",
+   "after": ".",
+   "de": "Es ist acht Uhr.",
+   "answers": [
+    "o'clock"
+   ],
+   "wrongs": {
+    "clock": "«clock» ist die Uhr als Gegenstand (an der Wand). Bei der Uhrzeit heisst es «o'clock», mit o und Apostroph.",
+    "hours": "«hours» heisst «Stunden». Für «Uhr» bei der Uhrzeit sagst du «o'clock».",
+    "hour": "«hour» heisst «Stunde». Für «Uhr» bei der Uhrzeit sagst du «o'clock».",
+    "uhr": "Auf Englisch heisst «Uhr» bei der Uhrzeit «o'clock»."
+   },
+   "explain": "Bei vollen Stunden sagst du «o'clock»: It's eight o'clock. Du kannst es auch weglassen: It's eight. Mit Minuten nie: «eight thirty», nicht «eight thirty o'clock»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-at-on-in-05",
+   "words": [
+    "en-saturday",
+    "en-evening"
+   ],
+   "q": "Bilde den Satz: «Jake ist am Samstagabend in Chicago.»",
+   "tokens": [
+    "Jake",
+    "is",
+    "in",
+    "Chicago",
+    "on",
+    "Saturday",
+    "evening.",
+    "at"
+   ],
+   "answers": [
+    "Jake is in Chicago on Saturday evening.",
+    "On Saturday evening, Jake is in Chicago."
+   ],
+   "de": "Jake ist am Samstagabend in Chicago.",
+   "explain": "Stehen Tag und Tageszeit zusammen, bestimmt der Tag die Präposition: on Saturday evening. Die Zeitangabe steht im Englischen meist am Satzende, nach dem Ort."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-time-05",
+   "words": [],
+   "q": "Bilde den Satz: «Es ist Viertel vor elf.»",
+   "tokens": [
+    "It's",
+    "a",
+    "quarter",
+    "to",
+    "eleven.",
+    "past"
+   ],
+   "answers": [
+    "It's a quarter to eleven.",
+    "It's quarter to eleven."
+   ],
+   "de": "Es ist Viertel vor elf.",
+   "explain": "«to» heisst hier «vor», «past» heisst «nach». Viertel vor elf (10:45) ist also «a quarter to eleven», das «a» darfst du auch weglassen. Digital: «It's ten forty-five»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-time-05",
+   "words": [],
+   "q": "Übersetze:",
+   "de": "Es ist halb elf.",
+   "answers": [
+    "It's half past ten.",
+    "It's ten thirty.",
+    "It's ten-thirty.",
+    "It's 10:30.",
+    "It's half ten."
+   ],
+   "wrongs": {
+    "it is half past eleven": "«halb elf» ist 10:30, eine halbe Stunde nach zehn. Darum «half past ten». Englisch zählt von der vollen Stunde weiter.",
+    "it is half eleven": "«half eleven» heisst in England 11:30, nicht 10:30. Sag «half past ten» oder einfach «ten thirty».",
+    "it is eleven thirty": "«eleven thirty» ist 11:30 (halb zwölf). Halb elf ist 10:30: «ten thirty».",
+    "is half past ten": "Das «it» darf nicht fehlen: «It's half past ten».",
+    "it is half past ten o'clock": "«o'clock» steht nur bei vollen Stunden. Also nur: «It's half past ten».",
+    "it is ten thirty o'clock": "«o'clock» steht nur bei vollen Stunden. Also nur: «It's ten thirty»."
+   },
+   "explain": "Halb elf ist 10:30, also eine halbe Stunde nach zehn: «It's half past ten» oder, in den USA am häufigsten, «It's ten thirty». In England hört man auch «half ten», das heisst dort ebenfalls 10:30."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-days-05",
+   "words": [
+    "en-today",
+    "en-tomorrow",
+    "en-wednesday",
+    "en-thursday"
+   ],
+   "q": "Übersetze:",
+   "de": "Heute ist Mittwoch und morgen ist Donnerstag.",
+   "answers": [
+    "Today is Wednesday and tomorrow is Thursday.",
+    "Today's Wednesday and tomorrow's Thursday.",
+    "Today's Wednesday and tomorrow is Thursday.",
+    "Today is Wednesday and tomorrow's Thursday.",
+    "It's Wednesday today and tomorrow is Thursday.",
+    "It's Wednesday today and tomorrow's Thursday.",
+    "It's Wednesday today and it's Thursday tomorrow.",
+    "Today it's Wednesday and tomorrow it's Thursday.",
+    "Today is Wednesday, tomorrow is Thursday."
+   ],
+   "wrongs": {
+    "today is wednesday and morning is thursday": "«morning» ist der Morgen (Tageszeit). «morgen» im Sinn von «am nächsten Tag» heisst «tomorrow».",
+    "today is wednesday and tomorrow is tuesday": "«Tuesday» ist Dienstag. Donnerstag heisst «Thursday», mit th.",
+    "today is thursday and tomorrow is wednesday": "Umgekehrt: heute Mittwoch = today is Wednesday, morgen Donnerstag = tomorrow is Thursday.",
+    "today is wednesday and tomorrow is friday": "«Friday» ist Freitag. Donnerstag heisst «Thursday»."
+   },
+   "explain": "«today» = heute, «tomorrow» = morgen, beide ohne Präposition. Wochentage schreibt man gross: Wednesday, Thursday."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-at-on-in-05",
+   "words": [
+    "en-sunday",
+    "en-evening"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "See you on Sunday evening!",
+   "toDe": true,
+   "answers": [
+    "Bis Sonntagabend!",
+    "Bis am Sonntagabend!",
+    "Bis zum Sonntagabend!",
+    "Wir sehen uns am Sonntagabend!",
+    "Wir sehen uns Sonntagabend!",
+    "Bis Sonntag am Abend!",
+    "Bis am Sonntag am Abend!",
+    "Wir sehen uns am Sonntag am Abend!",
+    "Man sieht sich am Sonntagabend!"
+   ],
+   "explain": "«See you …» heisst «Bis …» oder «Wir sehen uns …». «on Sunday evening» heisst «am Sonntagabend»: Weil der Tag dabei ist, steht «on»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [],
+   "q": "Hör zu. Wie spät ist es?",
+   "say": "It's seven fifteen.",
+   "opts": [
+    "It's seven fifteen.",
+    "It's seven fifty.",
+    "It's eleven fifteen.",
+    "It's seven fifty-five."
+   ],
+   "optsDe": [
+    "Es ist sieben Uhr fünfzehn (Viertel nach sieben).",
+    "Es ist sieben Uhr fünfzig.",
+    "Es ist elf Uhr fünfzehn.",
+    "Es ist sieben Uhr fünfundfünfzig."
+   ],
+   "a": 0,
+   "explain": "«fifteen» (15) wird hinten betont: ‹fif-TIIN›. «fifty» (50) wird vorne betont: ‹FIF-ti›. Du hast «seven fifteen» gehört: 7:15, Viertel nach sieben."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-weekend"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Jake is in Chicago this weekend.",
+   "opts": [
+    "Jake is in Chicago this weekend.",
+    "Jake is in Seattle this weekend.",
+    "Jake is in Chicago this Wednesday.",
+    "Jake is in Chicago this evening."
+   ],
+   "optsDe": [
+    "Jake ist dieses Wochenende in Chicago.",
+    "Jake ist dieses Wochenende in Seattle.",
+    "Jake ist diesen Mittwoch in Chicago.",
+    "Jake ist heute Abend in Chicago."
+   ],
+   "a": 0,
+   "explain": "Du hast «this weekend» gehört: dieses Wochenende. Mit «this» steht keine Präposition: this weekend, this evening (heute Abend)."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "en-o-clock",
+    "en-tomorrow",
+    "en-evening"
+   ],
+   "q": "Mrs. Miller trifft dich spät am Abend im Treppenhaus. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "Good evening, Pietro! What time is it?",
+     "de": "Guten Abend, Pietro! Wie spät ist es?"
+    },
+    {
+     "who": "Pietro",
+     "text": "It's eleven o'clock.",
+     "de": "Es ist elf Uhr."
+    },
+    {
+     "who": "Mrs. Miller",
+     "text": "Oh, it's late! Good night, Pietro.",
+     "de": "Oh, es ist spät! Gute Nacht, Pietro."
+    }
+   ],
+   "opts": [
+    "Good night, Mrs. Miller! See you tomorrow.",
+    "Good morning, Mrs. Miller!",
+    "Yes, it's early."
+   ],
+   "optsDe": [
+    "Gute Nacht, Mrs. Miller! Bis morgen.",
+    "Guten Morgen, Mrs. Miller!",
+    "Ja, es ist früh."
+   ],
+   "a": 0,
+   "explain": "Mrs. Miller verabschiedet sich spät am Abend mit «Good night». Du antwortest gleich und sagst «See you tomorrow» (bis morgen). «late» heisst «spät», «early» heisst «früh»."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-at-on-in-05",
+   "words": [
+    "en-tuesday"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "My",
+    "English",
+    "class",
+    "is",
+    "in",
+    "Tuesday",
+    "at",
+    "nine."
+   ],
+   "a": 4,
+   "fix": "on",
+   "de": "Mein Englischkurs ist am Dienstag um neun.",
+   "explain": "Vor einem Tag steht «on»: on Tuesday (am Dienstag). «in» steht vor Tageszeiten (in the morning), «at» vor Uhrzeiten (at nine)."
+  }
+ ]
+}

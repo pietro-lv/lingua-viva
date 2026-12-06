@@ -1,0 +1,633 @@
+{
+ "id": "en-a1-03",
+ "lang": "en",
+ "level": "A1",
+ "nr": 3,
+ "title": "Numbers",
+ "de": "Zahlen, Alter, Telefonnummer",
+ "minutes": 15,
+ "can": [
+  "Kann Zahlen von 0 bis 100 verstehen, sagen und schreiben.",
+  "Kann nach dem Alter fragen und das eigene Alter angeben.",
+  "Kann die eigene Telefonnummer und E-Mail-Adresse angeben und eine Telefonnummer verstehen, wenn langsam und deutlich gesprochen wird.",
+  "Kann mit «there is», «there are» und «How many?» einfach sagen und fragen, wie viele es von etwas gibt."
+ ],
+ "goal": "Du kannst auf Englisch bis hundert zählen, dein Alter sagen und nach dem Alter fragen, deine Telefonnummer und E-Mail-Adresse angeben und fragen, wie viele es von etwas gibt.",
+ "intro": "Pietro wohnt für einige Wochen in einer Wohnung in Chicago und hat jetzt eine amerikanische Handynummer. Am Morgen trifft er im Treppenhaus seine ältere Nachbarin Mrs. Miller.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Good morning, Pietro! What's your cell phone number, please?",
+   "de": "Guten Morgen, Pietro! Wie ist bitte Ihre Handynummer?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Good morning! It's three-one-two, five-five-five, oh-one-four-seven.",
+   "de": "Guten Morgen! Sie lautet 312-555-0147."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Three-one-two, five-five-five, oh-one-four-seven. And your email address?",
+   "de": "312-555-0147. Und Ihre E-Mail-Adresse?"
+  },
+  {
+   "who": "Pietro",
+   "text": "It's pietro forty at zmail dot com.",
+   "de": "Sie lautet pietro40@zmail.com."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Thanks! How old are you, Pietro?",
+   "de": "Danke! Wie alt sind Sie, Pietro?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I'm forty. And you?",
+   "de": "Ich bin vierzig. Und Sie?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "I'm eighty-one! And there are three cats in my apartment.",
+   "de": "Ich bin einundachtzig! Und in meiner Wohnung gibt es drei Katzen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Three cats? How old are they?",
+   "de": "Drei Katzen? Wie alt sind sie?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "They're twelve, thirteen, and nineteen.",
+   "de": "Sie sind zwölf, dreizehn und neunzehn."
+  },
+  {
+   "who": "Pietro",
+   "text": "Nineteen? Wow!",
+   "de": "Neunzehn? Wow!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-zero",
+   "text": "zero",
+   "de": "null",
+   "type": "Zahl",
+   "note": "Aussprache: ‹sirou›, das z summend wie ein weiches s. In Telefonnummern sagen Amerikaner für die 0 meist «oh», wie der Buchstabe O.",
+   "ex": "Zero, one, two, three, four, five.",
+   "exde": "Null, eins, zwei, drei, vier, fünf.",
+   "emoji": "0️⃣"
+  },
+  {
+   "id": "en-three",
+   "text": "three",
+   "de": "drei",
+   "type": "Zahl",
+   "note": "Aussprache: ‹thri›. Beim th liegt die Zungenspitze leicht zwischen den Zähnen. Nicht wie s («sri») und nicht wie f («fri»).",
+   "ex": "There are three cats in my apartment.",
+   "exde": "In meiner Wohnung gibt es drei Katzen.",
+   "emoji": "3️⃣"
+  },
+  {
+   "id": "en-twelve",
+   "text": "twelve",
+   "de": "zwölf",
+   "type": "Zahl",
+   "note": "Aussprache: ‹tuelv›. Wie eleven (11) ein eigenes Wort, ohne -teen.",
+   "ex": "The cat is twelve years old.",
+   "exde": "Die Katze ist zwölf Jahre alt.",
+   "emoji": "🕛"
+  },
+  {
+   "id": "en-thirteen",
+   "text": "thirteen",
+   "de": "dreizehn",
+   "type": "Zahl",
+   "note": "Aussprache: ‹thörtiin›, betont hinten: thir-TEEN. So hörst du den Unterschied zu thirty (30), das vorne betont ist.",
+   "ex": "My apartment is number thirteen.",
+   "exde": "Meine Wohnung ist Nummer dreizehn.",
+   "emoji": "🔢"
+  },
+  {
+   "id": "en-twenty",
+   "text": "twenty",
+   "de": "zwanzig",
+   "type": "Zahl",
+   "note": "21 bis 29 mit Bindestrich, der Zehner zuerst: twenty-one, twenty-two. Amerikaner sagen oft ‹tweni›.",
+   "ex": "Twenty-one, twenty-two, twenty-three.",
+   "exde": "Einundzwanzig, zweiundzwanzig, dreiundzwanzig.",
+   "emoji": "🧮"
+  },
+  {
+   "id": "en-thirty",
+   "text": "thirty",
+   "de": "dreissig",
+   "type": "Zahl",
+   "note": "Amerikanische Aussprache: ‹thördi›, betont vorne: THIR-ty. Nicht verwechseln mit thirteen (13).",
+   "ex": "Jake is thirty years old.",
+   "exde": "Jake ist dreissig Jahre alt.",
+   "emoji": "📅"
+  },
+  {
+   "id": "en-forty",
+   "text": "forty",
+   "de": "vierzig",
+   "type": "Zahl",
+   "note": "Achtung Schreibung: forty ohne u, obwohl four (4) und fourteen (14) ein u haben. Aussprache: ‹fordi›.",
+   "ex": "Pietro is forty.",
+   "exde": "Pietro ist vierzig.",
+   "emoji": "🎈"
+  },
+  {
+   "id": "en-a-hundred",
+   "text": "a hundred",
+   "de": "hundert",
+   "type": "Zahl",
+   "note": "Man sagt «a hundred» oder «one hundred», nie nur «hundred». Das h spricht man aus: ‹handred›.",
+   "ex": "Ninety-eight, ninety-nine, a hundred!",
+   "exde": "Achtundneunzig, neunundneunzig, hundert!",
+   "emoji": "💯"
+  },
+  {
+   "id": "en-how-old-are-you",
+   "text": "How old are you?",
+   "de": "Wie alt bist du? Wie alt sind Sie?",
+   "type": "Frage",
+   "note": "Antwort mit be: «I'm forty.» oder «I'm forty years old.» Nie «I have forty years».",
+   "ex": "Pietro, how old are you?",
+   "exde": "Pietro, wie alt bist du?",
+   "emoji": "🎂",
+   "photoHint": "birthday cake with lit candles"
+  },
+  {
+   "id": "en-age",
+   "text": "age",
+   "de": "das Alter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹eidsch›. Steht oft in Formularen. Im Gespräch fragt man lieber «How old are you?».",
+   "ex": "Name: Pietro. Age: 40. Country: Switzerland.",
+   "exde": "Name: Pietro. Alter: 40. Land: Schweiz.",
+   "emoji": "📋"
+  },
+  {
+   "id": "en-how-many",
+   "text": "How many …?",
+   "de": "Wie viele …?",
+   "type": "Frage",
+   "note": "Danach kommt die Mehrzahl: How many cats? How many languages? Die Antwort beginnt oft mit «There are …».",
+   "ex": "How many languages are there in Switzerland?",
+   "exde": "Wie viele Sprachen gibt es in der Schweiz?",
+   "emoji": "❓"
+  },
+  {
+   "id": "en-phone-number",
+   "text": "phone number",
+   "de": "die Telefonnummer",
+   "type": "Substantiv",
+   "note": "Zwei Wörter, Reihenfolge wie im Deutschen. Die Ziffern sagt man einzeln: three-one-two …",
+   "ex": "My phone number is three-one-two, five-five-five, oh-one-four-seven.",
+   "exde": "Meine Telefonnummer ist 312-555-0147.",
+   "emoji": "☎️",
+   "photoHint": "telephone keypad buttons"
+  },
+  {
+   "id": "en-cell-phone",
+   "text": "cell phone",
+   "de": "das Handy",
+   "type": "Substantiv",
+   "note": "Amerikanisch, oft kurz «cell» oder «phone». Britisch: mobile phone. Achtung: Das englische Wort «handy» heisst «praktisch».",
+   "ex": "Where's my cell phone?",
+   "exde": "Wo ist mein Handy?",
+   "emoji": "📱",
+   "photoHint": "smartphone lying on a wooden table"
+  },
+  {
+   "id": "en-email-address",
+   "text": "email address",
+   "de": "die E-Mail-Adresse",
+   "type": "Substantiv",
+   "note": "address mit dd und ss. Das Zeichen @ heisst «at», der Punkt «dot»: pietro40@zmail.com = «pietro forty at zmail dot com».",
+   "ex": "What's your email address?",
+   "exde": "Wie ist deine E-Mail-Adresse?",
+   "emoji": "📧",
+   "photoHint": "computer keyboard at sign key"
+  }
+ ],
+ "grammar": "<h2>Zahlen von 0 bis 100</h2>\n<p>Die Zahlen bis 20 lernst du einzeln:</p><table><tr><td>0</td><td><b>zero</b></td><td>1</td><td><b>one</b></td><td>2</td><td><b>two</b></td></tr><tr><td>3</td><td><b>three</b></td><td>4</td><td><b>four</b></td><td>5</td><td><b>five</b></td></tr><tr><td>6</td><td><b>six</b></td><td>7</td><td><b>seven</b></td><td>8</td><td><b>eight</b></td></tr><tr><td>9</td><td><b>nine</b></td><td>10</td><td><b>ten</b></td><td>11</td><td><b>eleven</b></td></tr><tr><td>12</td><td><b>twelve</b></td><td>13</td><td><b>thirteen</b></td><td>14</td><td><b>fourteen</b></td></tr><tr><td>15</td><td><b>fifteen</b></td><td>16</td><td><b>sixteen</b></td><td>17</td><td><b>seventeen</b></td></tr><tr><td>18</td><td><b>eighteen</b></td><td>19</td><td><b>nineteen</b></td><td>20</td><td><b>twenty</b></td></tr></table>\n<p>13 bis 19 enden auf <b>-teen</b>, die Zehner auf <b>-ty</b>:</p><table><tr><td>30</td><td><b>thirty</b></td><td>40</td><td><b>forty</b></td></tr><tr><td>50</td><td><b>fifty</b></td><td>60</td><td><b>sixty</b></td></tr><tr><td>70</td><td><b>seventy</b></td><td>80</td><td><b>eighty</b></td></tr><tr><td>90</td><td><b>ninety</b></td><td>100</td><td><b>a hundred</b></td></tr></table>\n<p>Von 21 bis 99 kommt zuerst der Zehner, dann ein Bindestrich, dann die Einer. Also umgekehrt als im Deutschen und ohne «und»: <b>twenty-one</b> (einundzwanzig), <b>forty-five</b> (fünfundvierzig), <b>ninety-nine</b> (neunundneunzig).</p>\n<p><b>Achtung, typische Fehler:</b></p><ul><li><b>-teen</b> oder <b>-ty</b>? <b>thirteen</b> (13) betonst du hinten: thir-TEEN. <b>thirty</b> (30) betonst du vorne: THIR-ty. Genauso fourteen (14) und forty (40), fifteen (15) und fifty (50). Bei Zahlen genau hinhören!</li><li>Schreibung: <b>four</b> (4) und <b>fourteen</b> (14) mit u, aber <b>forty</b> (40) ohne u. Aus five wird <b>fifteen</b> (15) und <b>fifty</b> (50), aus three wird <b>thirteen</b> (13) und <b>thirty</b> (30), aus eight wird <b>eighteen</b> (18, nur ein t).</li><li>Das <b>th</b> in three, thirteen, thirty: Zungenspitze leicht zwischen die Zähne legen und Luft vorbeiblasen. Nicht «sri» und nicht «fri».</li><li>Amerikaner sprechen das t in solchen Zahlen weich, fast wie d: thirty klingt wie ‹thördi›, forty wie ‹fordi›. Bei twenty fällt das t oft ganz weg: ‹tweni›.</li><li>100 heisst <b>a hundred</b> oder <b>one hundred</b>, nie nur «hundred».</li></ul>\n<p><b>Telefonnummern:</b> Amerikanische Nummern haben zehn Ziffern: drei für die Vorwahl (312 ist Chicago, 206 ist Seattle), dann drei und vier. Man sagt jede Ziffer einzeln und macht kleine Pausen. Die 0 heisst dabei meist <b>oh</b>, wie der Buchstabe O. <b>zero</b> ist auch richtig.</p><table><tr><td><b>312-555-0147</b></td><td><b>three-one-two, five-five-five, oh-one-four-seven</b><br>drei-eins-zwei, fünf-fünf-fünf, null-eins-vier-sieben</td></tr></table>\n<p><b>E-Mail-Adressen:</b> Das Zeichen @ heisst <b>at</b>, der Punkt heisst <b>dot</b>.</p><table><tr><td><b>pietro40@zmail.com</b></td><td><b>pietro forty at zmail dot com</b><br>pietro vierzig at zmail punkt com</td></tr></table>\n<p>So fragst du danach. «What's …?» kennst du aus Lektion 2.</p><table><tr><td><b>What's your phone number?</b></td><td>Wie ist deine Telefonnummer?</td></tr><tr><td><b>What's your cell phone number?</b></td><td>Wie ist deine Handynummer?</td></tr><tr><td><b>What's your email address?</b></td><td>Wie ist deine E-Mail-Adresse?</td></tr></table>\n<p>Falscher Freund: Das deutsche «Handy» heisst in den USA <b>cell phone</b> (britisch: mobile phone). Das englische Wort <b>handy</b> heisst «praktisch».</p>\n<h2>Alter und be: we are, they are</h2>\n<p>Das Alter sagst du wie im Deutschen mit <b>be</b> (sein), nicht mit «have» (haben). Achtung, im Italienischen und Spanischen ist es anders: «ho quarant'anni», «tengo cuarenta años».</p><table><tr><td><b>How old are you?</b></td><td>Wie alt bist du? / Wie alt sind Sie?</td></tr><tr><td><b>I'm forty.</b></td><td>Ich bin vierzig.</td></tr><tr><td><b>I'm forty years old.</b></td><td>Ich bin vierzig Jahre alt.</td></tr><tr><td><b>How old is Jake?</b></td><td>Wie alt ist Jake?</td></tr><tr><td><b>He's thirty.</b></td><td>Er ist dreissig.</td></tr></table>\n<p>Falsch sind «I have forty years» und «I'm forty years» (ohne old). Entweder kurz <b>I'm forty.</b> oder ganz <b>I'm forty years old.</b></p>\n<p>Neu sind <b>we</b> (wir) und <b>they</b> (sie, Mehrzahl). Hier alle Formen von be. «you» gilt für du, Sie und ihr.</p><table><tr><th>Langform</th><th>Kurzform</th><th>Deutsch</th></tr><tr><td><b>I am</b></td><td><b>I'm</b></td><td>ich bin</td></tr><tr><td><b>you are</b></td><td><b>you're</b></td><td>du bist, Sie sind, ihr seid</td></tr><tr><td><b>he is</b> / <b>she is</b> / <b>it is</b></td><td><b>he's</b> / <b>she's</b> / <b>it's</b></td><td>er ist / sie ist / es ist</td></tr><tr><td><b>we are</b></td><td><b>we're</b></td><td>wir sind</td></tr><tr><td><b>they are</b></td><td><b>they're</b></td><td>sie sind</td></tr></table>\n<p><b>they</b> steht für Personen und für Dinge oder Tiere: <b>My cats? They're twelve and thirteen.</b> (Meine Katzen? Sie sind zwölf und dreizehn.) <b>Emma and Jake are American. They're from the United States.</b> (Emma und Jake sind Amerikaner. Sie sind aus den USA.) <b>We're in Chicago.</b> (Wir sind in Chicago.)</p>\n<h2>Mehrzahl und there is, there are</h2>\n<p>Die Mehrzahl bildest du meist mit <b>-s</b>. Nach s, sh, ch und x kommt <b>-es</b>. Nach Konsonant + y wird aus y <b>-ies</b>.</p><table><tr><th>Einzahl</th><th>Mehrzahl</th></tr><tr><td><b>one year</b><br>ein Jahr</td><td><b>forty years</b><br>vierzig Jahre</td></tr><tr><td><b>one cat</b><br>eine Katze</td><td><b>three cats</b><br>drei Katzen</td></tr><tr><td><b>one address</b><br>eine Adresse</td><td><b>two addresses</b><br>zwei Adressen</td></tr><tr><td><b>one city</b><br>eine Stadt</td><td><b>two cities</b><br>zwei Städte</td></tr><tr><td><b>one country</b><br>ein Land</td><td><b>twenty countries</b><br>zwanzig Länder</td></tr></table>\n<p>Nach einer Zahl ab two steht immer die Mehrzahl: <b>thirty years old</b> (dreissig Jahre alt), nicht «thirty year old». Die Endung -es ist eine eigene Silbe: addresses klingt wie ‹ädressis›.</p>\n<p><b>there is</b> und <b>there are</b> heissen «es gibt» oder, wie man in der Schweiz sagt, «es hat». <b>there is</b> (kurz <b>there's</b>) steht vor einer Sache, einem Tier oder einer Person (Einzahl), <b>there are</b> vor mehreren (Mehrzahl).</p><table><tr><td><b>There's one cat in the apartment.</b></td><td>In der Wohnung gibt es eine Katze.</td></tr><tr><td><b>There are three cats in the apartment.</b></td><td>In der Wohnung gibt es drei Katzen.</td></tr><tr><td><b>There are fifty states in the United States.</b></td><td>In den USA gibt es fünfzig Bundesstaaten.</td></tr><tr><td><b>There are twenty-six cantons in Switzerland.</b></td><td>In der Schweiz gibt es sechsundzwanzig Kantone.</td></tr></table>\n<p>Falsch sind «it gives» und «it has». Für «es gibt» und «es hat» sagst du immer <b>there is</b> oder <b>there are</b>.</p>\n<p>Mit <b>How many …?</b> (wie viele?) fragst du nach der Anzahl. Danach kommt die Mehrzahl, und in der Frage tauschen <b>are</b> und <b>there</b> die Plätze:</p><table><tr><td><b>How many cats are there?</b></td><td>Wie viele Katzen gibt es?</td></tr><tr><td><b>How many languages are there in Switzerland?</b></td><td>Wie viele Sprachen gibt es in der Schweiz?</td></tr><tr><td><b>There are four.</b></td><td>Es gibt vier.</td></tr></table>",
+ "tags": {
+  "en-numbers-03": [
+   "Zahlen",
+   "21 bis 99 mit Bindestrich, Zehner zuerst: twenty-one. forty ohne u. -teen (13 bis 19) hinten betont, -ty (30, 40 …) vorne. th mit der Zunge zwischen den Zähnen."
+  ],
+  "en-age-03": [
+   "Alter mit be",
+   "I'm forty oder I'm forty years old. Nie «I have forty years» und nie «I'm forty years» ohne old."
+  ],
+  "en-be-03": [
+   "be: we are, they are",
+   "I am, you are, he/she/it is, we are, they are. Für mehrere Personen, Dinge oder Tiere: are."
+  ],
+  "en-plural-03": [
+   "Mehrzahl mit -s",
+   "Nach Zahlen ab two die Mehrzahl: thirty years, three cats. Nach s, sh, ch, x: -es (addresses)."
+  ],
+  "en-there-is-03": [
+   "there is, there are",
+   "«es gibt» oder «es hat» heisst there is (eins) oder there are (mehrere). Nicht «it gives», nicht «it has». Frage: How many … are there?"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-cell-phone"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "cell phone",
+   "opts": [
+    "en-email-address",
+    "en-cell-phone",
+    "en-how-old-are-you",
+    "en-a-hundred"
+   ],
+   "a": 1,
+   "explain": "«cell phone» ist das Handy. Amerikaner sagen oft kurz «cell» oder «phone», Briten sagen «mobile phone»."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-numbers-03",
+   "words": [
+    "en-forty"
+   ],
+   "q": "Wie heisst 40 auf Englisch?",
+   "opts": [
+    "fourteen",
+    "forty",
+    "four",
+    "fourty"
+   ],
+   "optsDe": [
+    "vierzehn",
+    "vierzig",
+    "vier",
+    "falsch geschrieben (richtig: forty)"
+   ],
+   "a": 1,
+   "explain": "40 heisst «forty», ohne u. Nur four (4) und fourteen (14) schreibt man mit u."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-zero",
+    "en-twelve",
+    "en-thirty",
+    "en-a-hundred",
+    "en-age"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "zero",
+     "null"
+    ],
+    [
+     "twelve",
+     "zwölf"
+    ],
+    [
+     "thirty",
+     "dreissig"
+    ],
+    [
+     "a hundred",
+     "hundert"
+    ],
+    [
+     "age",
+     "das Alter"
+    ]
+   ],
+   "explain": "zero (0), twelve (12), thirty (30, vorne betont), a hundred (100) und age (das Alter)."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "en-numbers-03",
+   "words": [
+    "en-three"
+   ],
+   "q": "Wie sprichst du das th in «three» aus?",
+   "opts": [
+    "Zungenspitze leicht zwischen den Zähnen",
+    "wie s: «sri»",
+    "wie f: «fri»",
+    "wie t: «tri»"
+   ],
+   "a": 0,
+   "explain": "Beim th liegt die Zungenspitze leicht zwischen den Zähnen, und die Luft streicht vorbei. Mit s, f oder t klingt es nach einem anderen Wort."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-age-03",
+   "words": [
+    "en-how-old-are-you"
+   ],
+   "q": "Ergänze:",
+   "before": "Emma",
+   "after": "thirty-five years old.",
+   "de": "Emma ist fünfunddreissig Jahre alt.",
+   "answers": [
+    "is"
+   ],
+   "wrongs": {
+    "has": "Das Alter sagst du auf Englisch mit be, wie im Deutschen: «Emma is …». «has» (hat) passt nicht.",
+    "have": "Das Alter sagst du mit be, nicht mit have. Für Emma (sie): «is».",
+    "are": "«are» passt zu you, we und they. Für Emma (sie) brauchst du «is».",
+    "am": "«am» gehört nur zu I. Für Emma (sie) brauchst du «is».",
+    "be": "«be» ist die Grundform. Für Emma (sie) heisst die Form «is»."
+   },
+   "explain": "Das Alter sagst du mit be: «Emma is thirty-five years old.» Für er, sie und es heisst die Form «is»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-be-03",
+   "words": [
+    "en-twelve",
+    "en-thirteen"
+   ],
+   "q": "Mrs. Miller spricht über ihre Katzen. Ergänze:",
+   "before": "My cats",
+   "after": "twelve, thirteen, and nineteen.",
+   "de": "Meine Katzen sind zwölf, dreizehn und neunzehn.",
+   "answers": [
+    "are"
+   ],
+   "wrongs": {
+    "is": "«My cats» ist Mehrzahl, also «they». Darum «are».",
+    "has": "Das Alter sagst du mit be, nicht mit have. Für mehrere Katzen (they): «are».",
+    "have": "Das Alter sagst du mit be, nicht mit have. Für mehrere Katzen (they): «are».",
+    "am": "«am» gehört nur zu I. Für mehrere Katzen (they): «are».",
+    "be": "«be» ist die Grundform. Für mehrere Katzen (they) heisst die Form «are»."
+   },
+   "explain": "«My cats» sind mehrere, also «they». Die Form von be dazu ist «are»: My cats are twelve, thirteen, and nineteen."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-there-is-03",
+   "words": [
+    "en-zero",
+    "en-phone-number"
+   ],
+   "q": "Ergänze:",
+   "before": "There",
+   "after": "one zero in my phone number.",
+   "de": "In meiner Telefonnummer gibt es eine Null.",
+   "answers": [
+    "is"
+   ],
+   "wrongs": {
+    "are": "«one zero» ist eins, also Einzahl: «there is». «there are» steht vor der Mehrzahl.",
+    "has": "«es hat» heisst auf Englisch «there is», nicht «there has».",
+    "gives": "«es gibt» heisst auf Englisch «there is», nicht «there gives».",
+    "be": "«be» ist die Grundform. Vor einem Ding heisst es «there is»."
+   },
+   "explain": "Vor einer Sache (Einzahl) steht «there is» (kurz: there's), vor mehreren «there are». Hier ist es eine Null: There is one zero."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-there-is-03",
+   "words": [
+    "en-twenty"
+   ],
+   "q": "Bilde den Satz: «In der Schweiz gibt es sechsundzwanzig Kantone.»",
+   "tokens": [
+    "There",
+    "are",
+    "twenty-six",
+    "cantons",
+    "in",
+    "Switzerland.",
+    "is"
+   ],
+   "answers": [
+    "There are twenty-six cantons in Switzerland.",
+    "In Switzerland there are twenty-six cantons."
+   ],
+   "de": "In der Schweiz gibt es sechsundzwanzig Kantone.",
+   "explain": "«es gibt» vor mehreren Dingen heisst «there are». «is» passt hier nicht, weil «twenty-six cantons» Mehrzahl ist. 26 schreibt man mit Bindestrich: twenty-six."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-plural-03",
+   "words": [
+    "en-thirty"
+   ],
+   "q": "Bilde den Satz: «Jake ist dreissig Jahre alt.»",
+   "tokens": [
+    "Jake",
+    "is",
+    "thirty",
+    "years",
+    "old.",
+    "year"
+   ],
+   "answers": [
+    "Jake is thirty years old."
+   ],
+   "de": "Jake ist dreissig Jahre alt.",
+   "explain": "Nach thirty steht die Mehrzahl: thirty years. Das Alter sagst du mit be: Jake is …"
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-age-03",
+   "words": [
+    "en-forty"
+   ],
+   "q": "Übersetze und schreib die Zahl als Wort:",
+   "de": "Ich bin vierzig Jahre alt.",
+   "answers": [
+    "I'm forty years old.",
+    "I'm forty."
+   ],
+   "wrongs": {
+    "i have forty years": "Auf Englisch sagst du das Alter mit be: «I'm forty years old.» «I have forty years» ist ein typischer Fehler, wie italienisch «ho quarant'anni».",
+    "i have forty years old": "Das Alter sagst du mit be, nicht mit have: «I'm forty years old.»",
+    "i'm forty years": "Entweder kurz «I'm forty» oder ganz «I'm forty years old». «years» ohne «old» geht nicht.",
+    "i'm fourty years old": "forty schreibt man ohne u: «I'm forty years old.»",
+    "i'm fourty": "forty schreibt man ohne u: «I'm forty.»",
+    "i'm fourty years": "forty schreibt man ohne u, und nach «years» braucht es «old»: «I'm forty years old.»",
+    "i'm 40 years old": "Das ist sprachlich richtig, aber hier sollst du die Zahl als Wort schreiben: «forty».",
+    "i'm 40": "Das ist sprachlich richtig, aber hier sollst du die Zahl als Wort schreiben: «forty».",
+    "i'm fourteen years old": "«fourteen» ist 14. Für 40 schreibst du «forty».",
+    "i'm fourteen": "«fourteen» ist 14. Für 40 schreibst du «forty».",
+    "i'm forty year old": "Nach forty steht die Mehrzahl: «forty years old», nicht «year»."
+   },
+   "explain": "Das Alter mit be: «I'm forty years old.» oder kurz «I'm forty.» Achtung: forty ohne u."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-be-03",
+   "words": [
+    "en-how-old-are-you"
+   ],
+   "q": "Übersetze ins Deutsche (Pietro fragt nach den Katzen):",
+   "de": "How old are they?",
+   "toDe": true,
+   "answers": [
+    "Wie alt sind sie?",
+    "Wie alt sind die?"
+   ],
+   "wrongs": {
+    "wie alt bist du": "«they» heisst «sie» (mehrere). «Wie alt bist du?» wäre «How old are you?».",
+    "wie alt ist sie": "«they are» ist Mehrzahl: «Wie alt sind sie?». «Wie alt ist sie?» wäre «How old is she?».",
+    "wie alt seid ihr": "«ihr» heisst auf Englisch «you». «they» heisst «sie» (mehrere): Wie alt sind sie?"
+   },
+   "explain": "«they» heisst «sie» (mehrere Personen, Tiere oder Dinge), die Form von be dazu ist «are»: Wie alt sind sie?"
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-there-is-03",
+   "words": [
+    "en-how-many"
+   ],
+   "q": "Übersetze (Pietro fragt Mrs. Miller):",
+   "de": "Wie viele Katzen gibt es in Ihrer Wohnung?",
+   "answers": [
+    "How many cats are there in your apartment?",
+    "How many cats are in your apartment?",
+    "How many cats are there in your flat?",
+    "How many cats are in your flat?",
+    "How many cats do you have in your apartment?",
+    "How many cats do you have in your flat?",
+    "How many cats live in your apartment?",
+    "How many cats live in your flat?",
+    "How many cats have you got in your apartment?",
+    "How many cats have you got in your flat?"
+   ],
+   "wrongs": {
+    "how many cats is there in your apartment": "«cats» ist Mehrzahl, darum «are there».",
+    "how many cats there are in your apartment": "In der Frage tauschen die Wörter die Plätze: «How many cats are there …?»",
+    "how many cats gives it in your apartment": "«es gibt» heisst nicht «it gives», sondern «there are»: How many cats are there …?",
+    "how many cats has it in your apartment": "«es hat» heisst auf Englisch «there are»: How many cats are there …?",
+    "how many cats are it in your apartment": "«es gibt» heisst «there are», nicht «it are»: How many cats are there …?",
+    "how much cats are there in your apartment": "Katzen kann man zählen, darum «how many». «much» brauchst du später für Dinge, die man nicht zählt."
+   },
+   "explain": "«Wie viele?» heisst «How many?», danach die Mehrzahl: cats. «es gibt» in der Frage: are there. «Ihre Wohnung» heisst «your apartment», britisch «your flat»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-numbers-03",
+   "words": [
+    "en-thirty",
+    "en-thirteen",
+    "en-three"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Jake is thirty.",
+   "opts": [
+    "Jake is thirteen.",
+    "Jake is thirty.",
+    "Jake is three.",
+    "Jake is thirty-three."
+   ],
+   "optsDe": [
+    "Jake ist dreizehn.",
+    "Jake ist dreissig.",
+    "Jake ist drei.",
+    "Jake ist dreiunddreissig."
+   ],
+   "a": 1,
+   "explain": "Du hast «thirty» gehört, vorne betont: THIR-ty. thirteen (13) ist hinten betont: thir-TEEN."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-phone-number",
+    "en-zero"
+   ],
+   "q": "Jake sagt seine Handynummer. Was hörst du?",
+   "say": "My number is two-oh-six, five-five-five, oh-one-nine-three.",
+   "opts": [
+    "My number is two-six-oh, five-five-five, oh-one-nine-three.",
+    "My number is two-oh-six, five-five-five, oh-one-three-nine.",
+    "My number is two-oh-six, five-five-five, oh-one-nine-three.",
+    "My number is two-oh-six, five-five-five, one-oh-nine-three."
+   ],
+   "optsDe": [
+    "Meine Nummer ist 260-555-0193.",
+    "Meine Nummer ist 206-555-0139.",
+    "Meine Nummer ist 206-555-0193.",
+    "Meine Nummer ist 206-555-1093."
+   ],
+   "a": 2,
+   "explain": "Jakes Nummer ist 206-555-0193. Die Ziffern sagt man einzeln, die 0 meist als «oh». 206 ist die Vorwahl von Seattle."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "en-email-address"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Pietro, what's your email address?",
+     "de": "Pietro, wie ist deine E-Mail-Adresse?"
+    }
+   ],
+   "opts": [
+    "It's three-one-two, five-five-five, oh-one-four-seven.",
+    "It's pietro forty at zmail dot com.",
+    "I'm forty years old."
+   ],
+   "optsDe": [
+    "Sie lautet 312-555-0147.",
+    "Sie lautet pietro40@zmail.com.",
+    "Ich bin vierzig Jahre alt."
+   ],
+   "a": 1,
+   "explain": "Emma fragt nach der E-Mail-Adresse. @ sagst du «at», den Punkt «dot»: pietro forty at zmail dot com. Die erste Antwort ist eine Telefonnummer."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-age-03",
+   "words": [
+    "en-forty"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Hi,",
+    "I'm",
+    "Pietro,",
+    "and",
+    "I",
+    "have",
+    "forty",
+    "years",
+    "old."
+   ],
+   "a": 5,
+   "fix": "am",
+   "de": "Hallo, ich bin Pietro und ich bin vierzig Jahre alt.",
+   "explain": "Das Alter sagst du auf Englisch mit be, wie im Deutschen: «I am forty years old.» «I have forty years» ist ein typischer Fehler, wie italienisch «ho quarant'anni»."
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+ "id": "en-a1-01",
+ "lang": "en",
+ "level": "A1",
+ "nr": 1,
+ "title": "Hello!",
+ "de": "Begrüssen und verabschieden",
+ "minutes": 14,
+ "can": [
+  "Kann Leute zu verschiedenen Tageszeiten mit einfachen Wendungen begrüssen und sich verabschieden.",
+  "Kann fragen, wie es jemandem geht, und kurz und freundlich darauf antworten.",
+  "Kann beim ersten Kennenlernen mit einer festen Wendung wie «Nice to meet you» reagieren.",
+  "Kann die Formen «I am» und «you are» mit ihren Kurzformen «I'm» und «you're» verstehen und verwenden."
+ ],
+ "goal": "Du kannst Leute auf Englisch begrüssen, fragen, wie es ihnen geht, und dich verabschieden. Du weisst, wann du «good evening» und wann «good night» sagst.",
+ "intro": "Pietro ist für einige Wochen in Chicago und arbeitet dort in einem Büro. Am Abend kommt er an. Vor dem Haus, in dem er wohnt, wartet seine Kollegin Emma. Die beiden kennen sich bisher nur aus E-Mails.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Good evening! I'm Emma.",
+   "de": "Guten Abend! Ich bin Emma."
+  },
+  {
+   "who": "Pietro",
+   "text": "Hi, Emma! I'm Pietro. Nice to meet you.",
+   "de": "Hallo, Emma! Ich bin Pietro. Freut mich."
+  },
+  {
+   "who": "Emma",
+   "text": "Nice to meet you, too. How are you?",
+   "de": "Freut mich auch. Wie geht es dir?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I'm fine, thank you. And you?",
+   "de": "Mir geht es gut, danke. Und dir?"
+  },
+  {
+   "who": "Emma",
+   "text": "I'm good, thanks.",
+   "de": "Mir geht es gut, danke."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thank you, Emma. Good night!",
+   "de": "Danke, Emma. Gute Nacht!"
+  },
+  {
+   "who": "Emma",
+   "text": "Bye, Pietro! See you later!",
+   "de": "Tschüss, Pietro! Bis dann!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-hello",
+   "text": "hello",
+   "de": "hallo",
+   "type": "Gruss",
+   "note": "Aussprache: ‹helou›. Passt immer: zu allen Leuten und zu jeder Tageszeit.",
+   "ex": "Hello, Mrs. Miller!",
+   "exde": "Hallo, Mrs. Miller!",
+   "emoji": "👋",
+   "photoHint": "hand waving hello close-up"
+  },
+  {
+   "id": "en-hi",
+   "text": "hi",
+   "de": "hallo (locker)",
+   "type": "Gruss",
+   "note": "Aussprache: ‹hai›. In den USA sehr häufig, auch zu Fremden, im Laden oder bei der Arbeit.",
+   "ex": "Hi, Emma!",
+   "exde": "Hallo, Emma!",
+   "emoji": "🙋"
+  },
+  {
+   "id": "en-good-morning",
+   "text": "good morning",
+   "de": "guten Morgen",
+   "type": "Wendung",
+   "note": "Bis etwa Mittag. Aussprache: ‹gud morning›.",
+   "ex": "Good morning, Mrs. Miller!",
+   "exde": "Guten Morgen, Mrs. Miller!",
+   "emoji": "🌅",
+   "photoHint": "sunrise over Chicago skyline"
+  },
+  {
+   "id": "en-good-afternoon",
+   "text": "good afternoon",
+   "de": "guten Tag (am Nachmittag)",
+   "type": "Wendung",
+   "note": "Von Mittag bis etwa 18 Uhr. Klingt eher förmlich, im Alltag sagen viele einfach «hi». «Good day» sagt man in den USA kaum.",
+   "ex": "Good afternoon! How are you?",
+   "exde": "Guten Tag! Wie geht es Ihnen?",
+   "emoji": "☀️",
+   "photoHint": "sunny afternoon in a city park"
+  },
+  {
+   "id": "en-good-evening",
+   "text": "good evening",
+   "de": "guten Abend",
+   "type": "Wendung",
+   "note": "Zur Begrüssung am Abend, etwa ab 18 Uhr. Aussprache: ‹gud iwning›.",
+   "ex": "Good evening! How are you?",
+   "exde": "Guten Abend! Wie geht es dir?",
+   "emoji": "🌆",
+   "photoHint": "Chicago skyline at dusk"
+  },
+  {
+   "id": "en-good-night",
+   "text": "good night",
+   "de": "gute Nacht",
+   "type": "Wendung",
+   "note": "Nur zum Abschied am Abend oder vor dem Schlafen, nie zur Begrüssung. Zur Begrüssung am Abend sagst du «good evening».",
+   "ex": "Good night, Pietro!",
+   "exde": "Gute Nacht, Pietro!",
+   "emoji": "🌙",
+   "photoHint": "crescent moon in night sky"
+  },
+  {
+   "id": "en-how-are-you",
+   "text": "How are you?",
+   "de": "Wie geht es dir? Wie geht es Ihnen?",
+   "type": "Frage",
+   "note": "Gleich für du und Sie. In den USA oft einfach ein Gruss: Man antwortet kurz und freundlich. Aussprache: ‹hau ar ju›.",
+   "ex": "Hi, Emma! How are you?",
+   "exde": "Hallo, Emma! Wie geht es dir?",
+   "emoji": "🙂"
+  },
+  {
+   "id": "en-im-fine",
+   "text": "I'm fine",
+   "de": "mir geht es gut",
+   "type": "Wendung",
+   "note": "«I'm» ist die Kurzform von «I am», wörtlich «ich bin gut». Amerikaner sagen auch oft «I'm good» oder kurz «Good». Aussprache: ‹aim fain›.",
+   "ex": "I'm fine, thanks.",
+   "exde": "Mir geht es gut, danke.",
+   "emoji": "👍"
+  },
+  {
+   "id": "en-thanks",
+   "text": "thanks",
+   "de": "danke",
+   "type": "Wendung",
+   "note": "Aussprache «th»: Zungenspitze leicht zwischen die Zähne und Luft hinausblasen, nicht ‹s› und nicht ‹t›. «Thank you» ist etwas höflicher.",
+   "ex": "Fine, thanks.",
+   "exde": "Gut, danke.",
+   "emoji": "😊"
+  },
+  {
+   "id": "en-and-you",
+   "text": "And you?",
+   "de": "Und du? Und dir? Und Ihnen?",
+   "type": "Frage",
+   "note": "Damit gibst du die Frage zurück. «you» heisst du, Sie und ihr.",
+   "ex": "I'm fine, thanks. And you?",
+   "exde": "Mir geht es gut, danke. Und dir?",
+   "emoji": "🫵"
+  },
+  {
+   "id": "en-nice-to-meet-you",
+   "text": "Nice to meet you.",
+   "de": "Freut mich (dich/Sie kennenzulernen).",
+   "type": "Wendung",
+   "note": "Nur beim ersten Treffen. Die Antwort: «Nice to meet you, too.» (Freut mich auch.)",
+   "ex": "I'm Pietro. Nice to meet you.",
+   "exde": "Ich bin Pietro. Freut mich.",
+   "emoji": "🤝",
+   "photoHint": "handshake close-up"
+  },
+  {
+   "id": "en-goodbye",
+   "text": "goodbye",
+   "de": "auf Wiedersehen",
+   "type": "Gruss",
+   "note": "Aussprache: ‹gudbai›. Eher förmlich oder für einen längeren Abschied. Im Alltag sagt man meist «bye».",
+   "ex": "Goodbye, Mrs. Miller!",
+   "exde": "Auf Wiedersehen, Mrs. Miller!",
+   "emoji": "🚶"
+  },
+  {
+   "id": "en-bye",
+   "text": "bye",
+   "de": "tschüss",
+   "type": "Gruss",
+   "note": "Aussprache: ‹bai›. Die häufigste Verabschiedung im Alltag, auch zu Fremden. Man hört auch «bye-bye».",
+   "ex": "Bye, Emma!",
+   "exde": "Tschüss, Emma!",
+   "emoji": "👋"
+  },
+  {
+   "id": "en-see-you-later",
+   "text": "See you later!",
+   "de": "Bis später! Bis dann!",
+   "type": "Wendung",
+   "note": "Sagt man auch, wenn man sich nicht am selben Tag wiedersieht. Kurz: «See you!».",
+   "ex": "Bye, Pietro! See you later!",
+   "exde": "Tschüss, Pietro! Bis später!",
+   "emoji": "🔜"
+  }
+ ],
+ "grammar": "<h2>Grüssen zur richtigen Tageszeit</h2>\n<p><b>Hello</b> (hallo) und <b>hi</b> (hallo, locker) passen immer. In den USA sagt man «hi» sehr oft, auch zu Fremden, an der Kasse oder bei der Arbeit.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>wann</th></tr><tr><td><b>Good morning!</b></td><td>Guten Morgen!</td><td>bis etwa Mittag</td></tr><tr><td><b>Good afternoon!</b></td><td>Guten Tag!</td><td>von Mittag bis etwa 18 Uhr</td></tr><tr><td><b>Good evening!</b></td><td>Guten Abend!</td><td>zur Begrüssung am Abend</td></tr><tr><td><b>Good night!</b></td><td>Gute Nacht!</td><td>nur zum Abschied am Abend oder vor dem Schlafen</td></tr></table>\n<p>Achtung, häufiger Fehler: <b>Good night</b> ist nie eine Begrüssung. Kommst du am Abend in ein Restaurant, sagst du <b>Good evening!</b> (Guten Abend!) oder einfach <b>Hi!</b> (Hallo!). Gehst du am Abend nach Hause, sagst du <b>Good night!</b> (Gute Nacht!).</p>\n<p>«Guten Tag» heisst nicht «Good day», das sagt man in den USA kaum. Sag <b>Hello!</b> (Hallo!) oder am Nachmittag <b>Good afternoon!</b> (Guten Tag!).</p>\n<p>Zum Abschied ist <b>Bye!</b> (Tschüss!) am häufigsten. <b>Goodbye!</b> (Auf Wiedersehen!) klingt förmlicher. <b>See you later!</b> (Bis später!) sagt man auch, wenn man sich erst in ein paar Tagen wiedersieht.</p>\n<h2>I am, you are</h2>\n<p>Das Verb «sein» heisst auf Englisch <b>be</b>. In dieser Lektion brauchst du zwei Formen:</p>\n<table><tr><th>Langform</th><th>Kurzform</th><th>Deutsch</th></tr><tr><td><b>I am</b></td><td><b>I'm</b></td><td>ich bin</td></tr><tr><td><b>you are</b></td><td><b>you're</b></td><td>du bist, Sie sind, ihr seid</td></tr></table>\n<p>Im Gespräch sagt man fast immer die Kurzform: <b>I'm Pietro.</b> (Ich bin Pietro.) Der Apostroph (') ersetzt den fehlenden Buchstaben. In den Übungen gelten Lang- und Kurzform gleich.</p>\n<p>Nach <b>I</b> steht immer <b>am</b>, nach <b>you</b> immer <b>are</b>. Also nie «I are» oder «you is». Und <b>I</b> (ich) schreibst du immer gross, auch mitten im Satz: <b>Hi, I'm Emma.</b> (Hallo, ich bin Emma.)</p>\n<p>«Mir geht es gut» übersetzt du nicht Wort für Wort, nicht «It goes me good». Auf Englisch sagst du <b>I'm fine.</b> (Mir geht es gut, wörtlich: Ich bin gut.)</p>\n<p>Ein <b>you</b> für alle: Englisch kennt kein «du» und «Sie». <b>you</b> heisst du, Sie und ihr. Höflich bist du mit dem Namen und mit «thank you»: <b>Good morning, Mrs. Miller!</b> (Guten Morgen, Frau Miller!) <b>Mr.</b> heisst Herr, <b>Mrs.</b> heisst Frau, im amerikanischen Englisch mit Punkt.</p>\n<h2>How are you?</h2>\n<p>In der Frage steht <b>are</b> vor <b>you</b>:</p>\n<table><tr><td>You <b>are</b> fine.</td><td>Dir geht es gut.</td></tr><tr><td>How <b>are</b> you?</td><td>Wie geht es dir? / Wie geht es Ihnen?</td></tr></table>\n<p>Nicht wörtlich aus dem Deutschen übersetzen: «How goes it?» klingt altmodisch. Sag <b>How are you?</b> oder locker <b>How's it going?</b> (Wie läuft's?).</p>\n<p>In den USA ist «How are you?» oft einfach ein Gruss, zum Beispiel an der Kasse. Eine lange Antwort erwartet niemand. Du antwortest kurz und freundlich und fragst zurück: <b>I'm fine, thanks. And you?</b> (Mir geht es gut, danke. Und dir?) Viele Amerikaner sagen auch <b>Good, thanks!</b> (Gut, danke!)</p>\n<p>Beim ersten Treffen sagst du <b>Nice to meet you.</b> (Freut mich.) Die Antwort: <b>Nice to meet you, too.</b> (Freut mich auch.)</p>\n<p><b>Aussprache «th»:</b> Bei <b>thanks</b> und <b>thank you</b> (danke, danke schön) legst du die Zungenspitze leicht zwischen die Zähne und bläst Luft hinaus. Nicht ‹sänks› und nicht ‹tänks›.</p>",
+ "tags": {
+  "en-greetings-01": [
+   "Grüssen nach Tageszeit",
+   "good morning bis Mittag, good afternoon bis etwa 18 Uhr, good evening zur Begrüssung am Abend. good night nur zum Abschied, nie zur Begrüssung."
+  ],
+  "en-be-01": [
+   "I am, you are",
+   "Nach I immer am (I'm), nach you immer are (you're). «Mir geht es gut» heisst I'm fine."
+  ],
+  "en-how-are-you-01": [
+   "How are you?",
+   "Wie geht es dir/Ihnen? heisst How are you? Antwort: I'm fine, thanks. And you? Beim ersten Treffen: Nice to meet you."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "en-greetings-01",
+   "words": [
+    "en-good-night"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "Good night",
+   "opts": [
+    "en-good-morning",
+    "en-good-afternoon",
+    "en-good-evening",
+    "en-good-night"
+   ],
+   "a": 3,
+   "explain": "«Good night» (gute Nacht) sagt man am Abend zum Abschied oder vor dem Schlafen."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-bye"
+   ],
+   "q": "Du verabschiedest dich locker von Emma. Was sagst du?",
+   "opts": [
+    "Bye!",
+    "Hi!",
+    "Good evening!",
+    "Nice to meet you."
+   ],
+   "optsDe": [
+    "Tschüss!",
+    "Hallo!",
+    "Guten Abend!",
+    "Freut mich."
+   ],
+   "a": 0,
+   "explain": "«Bye!» ist die übliche, lockere Verabschiedung. «Hi!» und «Good evening!» sind Begrüssungen, «Nice to meet you» sagt man beim ersten Treffen."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-hello",
+    "en-thanks",
+    "en-goodbye",
+    "en-good-afternoon",
+    "en-nice-to-meet-you"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "hello",
+     "hallo"
+    ],
+    [
+     "thanks",
+     "danke"
+    ],
+    [
+     "goodbye",
+     "auf Wiedersehen"
+    ],
+    [
+     "good afternoon",
+     "guten Tag (am Nachmittag)"
+    ],
+    [
+     "Nice to meet you.",
+     "Freut mich."
+    ]
+   ],
+   "explain": "hello (hallo), thanks (danke), goodbye (auf Wiedersehen), good afternoon (guten Tag am Nachmittag), Nice to meet you (freut mich, beim ersten Treffen)."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "en-greetings-01",
+   "words": [
+    "en-good-evening",
+    "en-good-night"
+   ],
+   "q": "Es ist 20 Uhr. Du kommst in ein Restaurant in Chicago. Wie grüsst du?",
+   "opts": [
+    "Good evening!",
+    "Good night!",
+    "Good morning!",
+    "Goodbye!"
+   ],
+   "optsDe": [
+    "Guten Abend!",
+    "Gute Nacht!",
+    "Guten Morgen!",
+    "Auf Wiedersehen!"
+   ],
+   "a": 0,
+   "explain": "Zur Begrüssung am Abend sagst du «Good evening!». «Good night!» sagt man nur zum Abschied, zum Beispiel beim Hinausgehen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-be-01",
+   "words": [
+    "en-hi",
+    "en-im-fine"
+   ],
+   "q": "Ergänze mit der passenden Form von «be» (sein):",
+   "before": "Hi, Emma! I",
+   "after": "fine, thanks.",
+   "de": "Hallo, Emma! Mir geht es gut, danke.",
+   "answers": [
+    "am"
+   ],
+   "wrongs": {
+    "is": "«is» gehört zu he, she und it. Nach «I» steht immer «am»: I am fine.",
+    "are": "«are» gehört zu «you». Nach «I» steht immer «am»: I am fine.",
+    "have": "Auf Deutsch «mir geht es gut», auf Englisch sagst du es mit «am»: I am fine (wörtlich: ich bin gut).",
+    "be": "«be» ist die Grundform (sein). Nach «I» brauchst du «am»: I am fine.",
+    "bin": "Das ist Deutsch. Auf Englisch heisst «ich bin»: I am."
+   },
+   "explain": "«Mir geht es gut» heisst auf Englisch «I am fine», kurz «I'm fine». Nach «I» steht immer «am»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-be-01",
+   "words": [
+    "en-hi",
+    "en-how-are-you"
+   ],
+   "q": "Ergänze:",
+   "before": "Hi, Emma! How",
+   "after": "you?",
+   "de": "Hallo, Emma! Wie geht es dir?",
+   "answers": [
+    "are"
+   ],
+   "wrongs": {
+    "is": "Zu «you» gehört immer «are»: How are you?",
+    "am": "«am» gehört nur zu «I». Zu «you» gehört «are»: How are you?",
+    "be": "«be» ist die Grundform (sein). Zu «you» gehört «are»: How are you?",
+    "goes": "Das ist wörtlich aus dem Deutschen. Auf Englisch fragst du: How are you?"
+   },
+   "explain": "Zu «you» gehört immer «are». In der Frage steht «are» vor «you»: How are you?"
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-how-are-you-01",
+   "words": [
+    "en-nice-to-meet-you"
+   ],
+   "q": "Du lernst Mrs. Miller kennen. Ergänze:",
+   "before": "Nice to",
+   "after": "you.",
+   "de": "Freut mich (Sie kennenzulernen).",
+   "answers": [
+    "meet"
+   ],
+   "wrongs": {
+    "see": "«Nice to see you» sagt man, wenn man sich schon kennt. Beim ersten Treffen heisst es: Nice to meet you.",
+    "know": "«know» heisst «kennen». Die feste Wendung beim ersten Treffen lautet: Nice to meet you.",
+    "met": "«met» ist die Vergangenheit. Die feste Wendung lautet: Nice to meet you."
+   },
+   "explain": "Beim ersten Treffen sagst du «Nice to meet you». Wenn ihr euch schon kennt, heisst es «Nice to see you»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "en-how-are-you"
+   ],
+   "q": "Bilde den Satz: «Wie geht es Ihnen, Mrs. Miller?»",
+   "tokens": [
+    "How",
+    "are",
+    "you,",
+    "Mrs.",
+    "Miller?",
+    "is"
+   ],
+   "answers": [
+    "How are you, Mrs. Miller?",
+    "Mrs. Miller, how are you?"
+   ],
+   "de": "Wie geht es Ihnen, Mrs. Miller?",
+   "explain": "Zu «you» gehört «are», nicht «is». «How are you?» passt für du und Sie, höflich wirst du mit «Mrs. Miller»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-be-01",
+   "words": [
+    "en-im-fine",
+    "en-thanks",
+    "en-and-you"
+   ],
+   "q": "Bilde den Satz: «Mir geht es gut, danke. Und dir?»",
+   "tokens": [
+    "I'm",
+    "fine,",
+    "thanks.",
+    "And",
+    "you?",
+    "me"
+   ],
+   "answers": [
+    "I'm fine, thanks. And you?",
+    "Thanks, I'm fine. And you?"
+   ],
+   "de": "Mir geht es gut, danke. Und dir?",
+   "explain": "«Mir geht es gut» heisst auf Englisch «I'm fine», wörtlich «ich bin gut». «me» (mir, mich) brauchst du hier nicht."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-how-are-you-01",
+   "words": [
+    "en-how-are-you"
+   ],
+   "q": "Übersetze (du fragst Emma):",
+   "de": "Wie geht es dir?",
+   "answers": [
+    "How are you?",
+    "How are you doing?",
+    "How's it going?",
+    "How are things?"
+   ],
+   "wrongs": {
+    "how goes it": "«How goes it?» ist wörtlich aus dem Deutschen und klingt altmodisch. Sag «How are you?» oder locker «How's it going?».",
+    "how does it go": "So fragt man nicht nach dem Befinden. Sag «How are you?».",
+    "how is you": "Zu «you» gehört immer «are»: How are you?",
+    "how you are": "In der Frage steht «are» vor «you»: How are you?"
+   },
+   "explain": "«How are you?» heisst «Wie geht es dir?» und auch «Wie geht es Ihnen?». Locker geht auch «How's it going?»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-see-you-later"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "See you later, Emma!",
+   "toDe": true,
+   "answers": [
+    "Bis später, Emma!",
+    "Bis dann, Emma!",
+    "Bis nachher, Emma!",
+    "Bis bald, Emma!",
+    "Wir sehen uns später, Emma!",
+    "Wir sehen uns, Emma!",
+    "Man sieht sich, Emma!",
+    "Tschüss, Emma!",
+    "Tschüs, Emma!",
+    "Tschau, Emma!",
+    "Ciao, Emma!"
+   ],
+   "explain": "«See you later!» heisst «Bis später!» oder einfach «Tschüss!». Man sagt es auch, wenn man sich erst in ein paar Tagen wiedersieht."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-good-morning",
+    "en-how-are-you"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Good morning! How are you?",
+   "opts": [
+    "Good morning! How are you?",
+    "Good evening! How are you?",
+    "Good morning! And you?"
+   ],
+   "optsDe": [
+    "Guten Morgen! Wie geht es dir?",
+    "Guten Abend! Wie geht es dir?",
+    "Guten Morgen! Und dir?"
+   ],
+   "a": 0,
+   "explain": "Du hast «Good morning! How are you?» gehört: Guten Morgen! Wie geht es dir?"
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-thanks",
+    "en-and-you"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I'm fine, thanks. And you?",
+   "opts": [
+    "I'm fine, thanks. And you?",
+    "I'm fine, thanks. Bye!",
+    "I'm fine. And you?"
+   ],
+   "optsDe": [
+    "Mir geht es gut, danke. Und dir?",
+    "Mir geht es gut, danke. Tschüss!",
+    "Mir geht es gut. Und dir?"
+   ],
+   "a": 0,
+   "explain": "Du hast «thanks» und «And you?» gehört. Achte auf das «th» in «thanks»: Die Zunge liegt leicht zwischen den Zähnen."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-how-are-you-01",
+   "words": [
+    "en-im-fine",
+    "en-and-you",
+    "en-how-are-you"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Hi, Pietro! How are you?",
+     "de": "Hallo, Pietro! Wie geht es dir?"
+    }
+   ],
+   "opts": [
+    "I'm fine, thanks. And you?",
+    "I'm Pietro. And you?",
+    "Nice to meet you, too.",
+    "Good night!"
+   ],
+   "optsDe": [
+    "Mir geht es gut, danke. Und dir?",
+    "Ich bin Pietro. Und du?",
+    "Freut mich auch.",
+    "Gute Nacht!"
+   ],
+   "a": 0,
+   "explain": "Auf «How are you?» antwortest du kurz, zum Beispiel «I'm fine, thanks», und fragst zurück: «And you?». Ihr kennt euch schon, darum passt «Nice to meet you, too» nicht."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-greetings-01",
+   "words": [
+    "en-good-evening",
+    "en-good-night"
+   ],
+   "q": "Es ist 20 Uhr. Du triffst Mrs. Miller vor dem Haus. Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Good",
+    "night,",
+    "Mrs.",
+    "Miller!",
+    "How",
+    "are",
+    "you?"
+   ],
+   "a": 1,
+   "fix": "evening",
+   "de": "Guten Abend, Mrs. Miller! Wie geht es Ihnen?",
+   "explain": "Zur Begrüssung am Abend sagst du «Good evening». «Good night» ist nur ein Abschiedsgruss, zum Beispiel vor dem Schlafen."
+  },
+  {
+   "id": "t16",
+   "type": "translate",
+   "tag": "en-be-01",
+   "words": [
+    "en-hello"
+   ],
+   "q": "Übersetze:",
+   "de": "Hallo! Ich bin Pietro.",
+   "answers": [
+    "Hello! I'm Pietro.",
+    "Hi! I'm Pietro.",
+    "Hey! I'm Pietro.",
+    "Hello! My name is Pietro.",
+    "Hi! My name is Pietro.",
+    "Hey! My name is Pietro."
+   ],
+   "wrongs": {
+    "hello i is pietro": "Nach «I» steht immer «am»: I am Pietro, kurz I'm Pietro.",
+    "hello i are pietro": "«are» gehört zu «you». Nach «I» steht «am»: I'm Pietro.",
+    "hello i pietro": "Das Verb fehlt. Auf Englisch braucht es «am»: I'm Pietro.",
+    "hello me pietro": "«ich bin» heisst «I am», kurz «I'm»: Hello! I'm Pietro.",
+    "hello im pietro": "Fast! Schreib «I'm» mit Apostroph ('): Hello! I'm Pietro.",
+    "hi im pietro": "Fast! Schreib «I'm» mit Apostroph ('): Hi! I'm Pietro.",
+    "hey im pietro": "Fast! Schreib «I'm» mit Apostroph ('): Hey! I'm Pietro."
+   },
+   "explain": "«Ich bin» heisst «I am», im Gespräch meist kurz «I'm». «I» schreibst du immer gross."
+  }
+ ]
+}

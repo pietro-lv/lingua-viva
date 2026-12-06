@@ -1,0 +1,626 @@
+{
+ "id": "en-a1-07",
+ "lang": "en",
+ "level": "A1",
+ "nr": 7,
+ "title": "Free time",
+ "de": "Freizeit und Vorlieben",
+ "minutes": 15,
+ "can": [
+  "Kann in einfachen Sätzen sagen, was er in der Freizeit gern macht und was nicht.",
+  "Kann andere mit einfachen Fragen nach ihren Hobbys und Vorlieben fragen.",
+  "Kann kurze Fragen mit «Yes, I do» oder «No, I don't» beantworten.",
+  "Kann mit «always», «sometimes» und «never» sagen, wie oft er etwas tut."
+ ],
+ "goal": "Du kannst sagen, was du in deiner Freizeit gern machst, andere danach fragen und sagen, wie oft du etwas tust.",
+ "intro": "Pietro ist in Chicago. Nach der Arbeit sitzt er mit Emma in einem Café, und die beiden erzählen, was sie in ihrer Freizeit machen.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, what do you do in your free time?",
+   "de": "Pietro, was machst du in deiner Freizeit?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I like sports. I swim, and sometimes I play soccer.",
+   "de": "Ich mag Sport. Ich schwimme, und manchmal spiele ich Fussball."
+  },
+  {
+   "who": "Emma",
+   "text": "Do you like the beach? Chicago has beaches, too.",
+   "de": "Magst du den Strand? Chicago hat auch Strände."
+  },
+  {
+   "who": "Pietro",
+   "text": "Really? Yes, I do! In Zurich, I swim in the lake.",
+   "de": "Wirklich? Ja! In Zürich schwimme ich im See."
+  },
+  {
+   "who": "Emma",
+   "text": "I don't swim, but I always walk in the park on Sundays.",
+   "de": "Ich schwimme nicht, aber sonntags gehe ich immer im Park spazieren."
+  },
+  {
+   "who": "Pietro",
+   "text": "Does your brother like sports, too?",
+   "de": "Mag dein Bruder auch Sport?"
+  },
+  {
+   "who": "Emma",
+   "text": "Jake? Yes, he does. He plays soccer every Saturday. But he never reads!",
+   "de": "Jake? Ja. Er spielt jeden Samstag Fussball. Aber er liest nie!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh, I read a lot. And I like movies.",
+   "de": "Oh, ich lese viel. Und ich mag Filme."
+  },
+  {
+   "who": "Emma",
+   "text": "Me too! Let's go to the movie theater on Friday.",
+   "de": "Ich auch! Gehen wir am Freitag ins Kino."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good idea! At seven o'clock?",
+   "de": "Gute Idee! Um sieben Uhr?"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-free-time",
+   "text": "free time",
+   "de": "die Freizeit",
+   "type": "Substantiv",
+   "note": "Zwei Wörter, meist mit «my», «your» usw.: in my free time (in meiner Freizeit). Ebenso richtig: spare time.",
+   "ex": "I read a lot in my free time.",
+   "exde": "In meiner Freizeit lese ich viel.",
+   "emoji": "🛋️"
+  },
+  {
+   "id": "en-like",
+   "text": "like",
+   "de": "mögen, gern haben",
+   "type": "Verb",
+   "note": "Für «gern tun»: like + -ing oder like + to (I like reading / I like to read = ich lese gern). Bei he/she/it: likes. Aussprache: ‹laik›.",
+   "ex": "Pietro likes the beach.",
+   "exde": "Pietro mag den Strand.",
+   "emoji": "👍"
+  },
+  {
+   "id": "en-sports",
+   "text": "sports",
+   "de": "der Sport",
+   "type": "Substantiv",
+   "note": "Amerikanisch in der Mehrzahl und ohne «the»: I like sports. Britisch oft «sport».",
+   "ex": "Do you like sports?",
+   "exde": "Magst du Sport?",
+   "emoji": "🏅",
+   "photoHint": "assorted sports balls on grass"
+  },
+  {
+   "id": "en-soccer",
+   "text": "soccer",
+   "de": "der Fussball (das Spiel)",
+   "type": "Substantiv",
+   "note": "In den USA ist «football» das American Football. Fussball heisst «soccer», gespielt mit «play», ohne «the». Aussprache: ‹saker›.",
+   "ex": "Jake plays soccer on Saturdays.",
+   "exde": "Jake spielt samstags Fussball.",
+   "emoji": "⚽",
+   "photoHint": "soccer ball on grass field"
+  },
+  {
+   "id": "en-swim",
+   "text": "swim",
+   "de": "schwimmen",
+   "type": "Verb",
+   "note": "Das w klingt wie ein kurzes u: ‹suim›. Die -ing-Form hat zwei m: swimming.",
+   "ex": "I swim every morning.",
+   "exde": "Ich schwimme jeden Morgen.",
+   "emoji": "🏊",
+   "photoHint": "empty outdoor swimming pool lanes"
+  },
+  {
+   "id": "en-read",
+   "text": "read",
+   "de": "lesen",
+   "type": "Verb",
+   "note": "Aussprache: ‹riid›, mit langem i. -ing-Form: reading.",
+   "ex": "Mrs. Miller reads in the park.",
+   "exde": "Mrs. Miller liest im Park.",
+   "emoji": "📖",
+   "photoHint": "open book on wooden table"
+  },
+  {
+   "id": "en-listen-to-music",
+   "text": "listen to music",
+   "de": "Musik hören",
+   "type": "Wendung",
+   "note": "Immer mit «to»: listen to music, listen to the radio. Das t in «listen» ist stumm: ‹lissen›. Aussprache «music»: ‹mjusik›.",
+   "ex": "I listen to music on the bus.",
+   "exde": "Im Bus höre ich Musik.",
+   "emoji": "🎧",
+   "photoHint": "headphones on a desk"
+  },
+  {
+   "id": "en-watch-movies",
+   "text": "watch movies",
+   "de": "Filme schauen",
+   "type": "Wendung",
+   "note": "Amerikanisch «movies», britisch auch «films». Zu Hause sagt man «watch». Für einen Film im Kino hört man auch «see a movie».",
+   "ex": "We watch movies on Friday evenings.",
+   "exde": "Am Freitagabend schauen wir Filme.",
+   "emoji": "🎬"
+  },
+  {
+   "id": "en-movie-theater",
+   "text": "movie theater",
+   "de": "das Kino",
+   "type": "Substantiv",
+   "note": "Amerikanisch; britisch: cinema. Amerikanische Schreibweise «theater» (britisch: theatre). Aussprache: ‹muuvi thi-e-ter›, das th mit der Zunge zwischen den Zähnen. Im Alltag oft: go to the movies (ins Kino gehen).",
+   "ex": "Let's go to the movie theater!",
+   "exde": "Gehen wir ins Kino!",
+   "emoji": "🎦",
+   "photoHint": "empty movie theater auditorium red seats"
+  },
+  {
+   "id": "en-beach",
+   "text": "beach",
+   "de": "der Strand",
+   "type": "Substantiv",
+   "note": "Das ea klingt wie ein langes i: ‹biitsch›. «at the beach» = am Strand, «to the beach» = an den Strand.",
+   "ex": "Do you go to the beach on weekends?",
+   "exde": "Gehst du am Wochenende an den Strand?",
+   "emoji": "🏖️",
+   "photoHint": "sandy beach on Lake Michigan Chicago skyline"
+  },
+  {
+   "id": "en-dance",
+   "text": "dance",
+   "de": "tanzen",
+   "type": "Verb",
+   "note": "Amerikanische Aussprache: ‹dänss›. -ing-Form ohne e: dancing.",
+   "ex": "Emma likes dancing.",
+   "exde": "Emma tanzt gern.",
+   "emoji": "💃"
+  },
+  {
+   "id": "en-cook",
+   "text": "cook",
+   "de": "kochen",
+   "type": "Verb",
+   "note": "Aussprache: ‹kuk›, mit kurzem u. «a cook» ist auch der Koch oder die Köchin.",
+   "ex": "I cook on weekends.",
+   "exde": "Am Wochenende koche ich.",
+   "emoji": "🍳",
+   "photoHint": "vegetables cooking in a pan on stove"
+  },
+  {
+   "id": "en-walk",
+   "text": "walk",
+   "de": "zu Fuss gehen, spazieren gehen",
+   "type": "Verb",
+   "note": "Das l ist stumm: ‹wohk›. «walk» heisst immer zu Fuss. Allgemein «gehen, fahren» heisst «go».",
+   "ex": "I walk to work.",
+   "exde": "Ich gehe zu Fuss zur Arbeit.",
+   "emoji": "🚶",
+   "photoHint": "footpath through city park with trees"
+  },
+  {
+   "id": "en-park",
+   "text": "park",
+   "de": "der Park",
+   "type": "Substantiv",
+   "note": "Auch als Verb: «park the car» = das Auto parkieren. Im Park: in the park.",
+   "ex": "Emma walks in the park on Sundays.",
+   "exde": "Emma geht sonntags im Park spazieren.",
+   "emoji": "🌳",
+   "photoHint": "Lincoln Park Chicago path and trees"
+  }
+ ],
+ "grammar": "<h2>like: mögen und gern tun</h2>\n<p>Mit <b>like</b> sagst du, was du magst. Ein eigenes Wort für «gern» gibt es nicht. Aus «Ich schwimme gern» wird «Ich mag schwimmen»: <b>I like swimming.</b></p>\n<table><tr><th>Was magst du?</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>eine Sache</td><td>I like <b>soccer</b>.</td><td>Ich mag Fussball.</td></tr>\n<tr><td>Dinge allgemein (Mehrzahl)</td><td>I like <b>movies</b>.</td><td>Ich mag Filme.</td></tr>\n<tr><td>eine Tätigkeit</td><td>I like <b>reading</b>.</td><td>Ich lese gern.</td></tr>\n<tr><td>eine Tätigkeit</td><td>I like <b>to read</b>.</td><td>Ich lese gern.</td></tr></table>\n<p>Beide Formen mit Verb sind richtig und in Amerika häufig: <b>I like cooking.</b> und <b>I like to cook.</b> (Ich koche gern.) Falsch ist «I like cook», ohne -ing oder «to».</p>\n<p>So bildest du die -ing-Form:</p>\n<table><tr><td>read → <b>reading</b></td><td>lesen</td><td>einfach -ing anhängen</td></tr>\n<tr><td>cook → <b>cooking</b></td><td>kochen</td><td>einfach -ing anhängen</td></tr>\n<tr><td>dance → <b>dancing</b></td><td>tanzen</td><td>das stumme e fällt weg</td></tr>\n<tr><td>swim → <b>swimming</b></td><td>schwimmen</td><td>kurzer Vokal + ein Konsonant: verdoppeln</td></tr></table>\n<p>Sprichst du allgemein über Dinge, steht kein «the»: <b>I like sports.</b> (Ich mag Sport.) Fussball spielen heisst <b>play soccer</b>, ebenfalls ohne «the». Bei Orten steht dagegen meist «the»: <b>I like the beach.</b> (Ich mag den Strand.) Achtung: «football» ist in den USA American Football.</p>\n<p>Bei he, she, it bekommt like wie jedes Verb ein -s (Lektion 6): <b>Emma likes dancing.</b> (Emma tanzt gern.)</p>\n<h2>Fragen und Verneinung mit do und does</h2>\n<p>Im Deutschen stellst du das Verb einfach nach vorne: «Magst du Fussball?». Im Englischen geht das nicht, «Like you soccer?» ist falsch. Du brauchst das Hilfsverb <b>do</b> oder <b>does</b>, auch für die Verneinung.</p>\n<table><tr><th></th><th>Frage</th><th>Verneinung</th></tr>\n<tr><td>I, you, we, they</td><td><b>Do</b> you like soccer?<br>Magst du Fussball?</td><td>I <b>don't</b> like soccer.<br>Ich mag Fussball nicht.</td></tr>\n<tr><td>he, she, it</td><td><b>Does</b> Emma like soccer?<br>Mag Emma Fussball?</td><td>She <b>doesn't</b> like soccer.<br>Sie mag Fussball nicht.</td></tr></table>\n<p>Wichtig: Das -s steckt schon in <b>does</b> und <b>doesn't</b>. Das Verb danach steht ohne -s: <b>Does Jake cook?</b> (Kocht Jake?) <b>Jake doesn't cook.</b> (Jake kocht nicht.) Nicht «doesn't cooks».</p>\n<p>Nie «I not like». Die Verneinung braucht immer don't oder doesn't. <b>don't</b> = do not, <b>doesn't</b> = does not; im Gespräch sagt man fast immer die Kurzform.</p>\n<p>Auf eine Frage mit do oder does antwortest du kurz, ohne das Verb zu wiederholen:</p>\n<table><tr><td>Do you like movies?<br>Magst du Filme?</td><td><b>Yes, I do.</b> / <b>No, I don't.</b><br>Ja. / Nein.</td></tr>\n<tr><td>Does Jake read?<br>Liest Jake?</td><td><b>Yes, he does.</b> / <b>No, he doesn't.</b><br>Ja. / Nein.</td></tr></table>\n<p>Nicht «Yes, I like.» Mit Fragewort: <b>What do you do in your free time?</b> (Was machst du in deiner Freizeit?) Das erste «do» ist das Hilfsverb, das zweite heisst «machen».</p>\n<p>Bei am, is, are brauchst du kein do: <b>Is Emma from Chicago?</b> (Ist Emma aus Chicago?) <b>Yes, she is.</b> (Ja.)</p>\n<h2>Wie oft? always, sometimes, never</h2>\n<table><tr><td><b>always</b></td><td>immer</td><td>I always walk to work.<br>Ich gehe immer zu Fuss zur Arbeit.</td></tr>\n<tr><td><b>sometimes</b></td><td>manchmal</td><td>I sometimes cook.<br>Ich koche manchmal.</td></tr>\n<tr><td><b>never</b></td><td>nie</td><td>I never dance.<br>Ich tanze nie.</td></tr></table>\n<p>Die Stellung ist anders als im Deutschen: always, sometimes und never stehen <b>vor dem Verb</b>. Also <b>I always walk</b>, nicht «I walk always».</p>\n<p>Mit am, is, are ist es umgekehrt, das Wort steht <b>danach</b>: <b>I am never late.</b> (Ich bin nie zu spät.) <b>Emma is always early.</b> (Emma ist immer früh dran.)</p>\n<p><b>sometimes</b> darf auch am Satzanfang stehen: <b>Sometimes I play soccer.</b> (Manchmal spiele ich Fussball.)</p>\n<p><b>never</b> ist schon eine Verneinung, darum kein don't dazu: <b>I never read.</b> (Ich lese nie.), nicht «I don't never read».</p>\n<p>Bei he, she, it bleibt das -s am Verb: <b>Jake never reads.</b> (Jake liest nie.) <b>Emma always walks.</b> (Emma geht immer zu Fuss.)</p>",
+ "tags": {
+  "en-like-ing": [
+   "like + -ing",
+   "«gern tun» heisst like + -ing (I like swimming) oder like + to (I like to swim). Nie «I like swim»."
+  ],
+  "en-do-questions-07": [
+   "Fragen mit do/does",
+   "Do you like …? Does Emma like …? Nach «does» steht das Verb ohne -s. Kurzantwort: Yes, I do. / No, she doesn't."
+  ],
+  "en-negation-07": [
+   "Verneinung mit don't/doesn't",
+   "I don't like …, she doesn't like … (ohne -s). Nie «I not like»."
+  ],
+  "en-frequency-07": [
+   "always, sometimes, never",
+   "Vor dem Verb: I always walk. Nach am/is/are: I am never late. «never» ist schon verneint, kein don't dazu."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-beach"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "beach",
+   "opts": [
+    "en-park",
+    "en-beach",
+    "en-movie-theater",
+    "en-sports"
+   ],
+   "a": 1,
+   "explain": "«beach» ist der Strand. «park» ist der Park, «movie theater» das Kino, «sports» der Sport."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-soccer"
+   ],
+   "q": "Was heisst «soccer»?",
+   "opts": [
+    "Fussball",
+    "American Football",
+    "Handball",
+    "Tennis"
+   ],
+   "a": 0,
+   "explain": "«soccer» ist in den USA der Fussball. «football» meint dort American Football."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-swim",
+    "en-read",
+    "en-dance",
+    "en-cook",
+    "en-walk"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "swim",
+     "schwimmen"
+    ],
+    [
+     "read",
+     "lesen"
+    ],
+    [
+     "dance",
+     "tanzen"
+    ],
+    [
+     "cook",
+     "kochen"
+    ],
+    [
+     "walk",
+     "zu Fuss gehen"
+    ]
+   ],
+   "explain": "swim (schwimmen), read (lesen), dance (tanzen), cook (kochen), walk (zu Fuss gehen, spazieren gehen)."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-do-questions-07",
+   "words": [
+    "en-like",
+    "en-sports"
+   ],
+   "q": "Ergänze:",
+   "before": "",
+   "after": "Emma like sports?",
+   "de": "Mag Emma Sport?",
+   "answers": [
+    "Does"
+   ],
+   "wrongs": {
+    "do": "Emma ist «she». Bei he, she, it heisst es «does»: Does Emma like sports?",
+    "is": "Fragen mit Verben wie «like» bildest du mit do oder does, nicht mit «is»: Does Emma like sports?",
+    "are": "Fragen mit «like» bildest du mit do oder does. Für Emma (she): Does Emma like sports?",
+    "does not": "Das hiesse «Mag Emma keinen Sport?». Gefragt ist einfach «Mag Emma Sport?»: Does Emma like sports?",
+    "likes": "Das Verb «like» steht schon im Satz. Vorne fehlt das Hilfsverb: Does Emma like sports?"
+   },
+   "explain": "Fragen mit Verben wie «like» brauchen do oder does. Emma ist «she», also «does». Das -s steckt in «does», darum «like» ohne -s."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-like-ing",
+   "words": [
+    "en-swim",
+    "en-like"
+   ],
+   "q": "Ergänze «swim» in der richtigen Form:",
+   "before": "I like",
+   "after": "in the morning.",
+   "de": "Ich schwimme gern am Morgen.",
+   "answers": [
+    "swimming",
+    "to swim"
+   ],
+   "wrongs": {
+    "swim": "Nach «like» steht die -ing-Form oder «to»: I like swimming / I like to swim.",
+    "swims": "«swims» ist die Form für he/she/it. Nach «like» steht swimming oder to swim.",
+    "swiming": "Bei «swim» wird das m verdoppelt: swimming.",
+    "swimm": "Nach «like» steht die -ing-Form mit zwei m: swimming.",
+    "to swimming": "Entweder «swimming» oder «to swim», nicht beides zusammen."
+   },
+   "explain": "«gern tun» heisst like + -ing oder like + to: I like swimming / I like to swim. Bei swim wird das m verdoppelt."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-frequency-07",
+   "words": [
+    "en-read",
+    "en-park"
+   ],
+   "q": "Ergänze:",
+   "before": "Jake",
+   "after": "reads in the park.",
+   "de": "Jake liest nie im Park.",
+   "answers": [
+    "never"
+   ],
+   "wrongs": {
+    "not": "«Jake not reads» geht nicht. «nie» heisst never: Jake never reads in the park.",
+    "does not": "Mit doesn't hiesse es «Jake doesn't read» (ohne -s), und das bedeutet nur «nicht». Für «nie»: never.",
+    "always": "«always» heisst «immer». Für «nie» brauchst du never.",
+    "sometimes": "«sometimes» heisst «manchmal». Für «nie» brauchst du never.",
+    "no": "«no» heisst «nein» oder «kein». Für «nie» brauchst du never."
+   },
+   "explain": "«never» heisst «nie» und steht vor dem Verb. Das -s bei «reads» bleibt, weil Jake «he» ist."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-frequency-07",
+   "words": [
+    "en-walk",
+    "en-park"
+   ],
+   "q": "Bilde den Satz: «Ich gehe immer im Park spazieren.»",
+   "tokens": [
+    "I",
+    "always",
+    "walk",
+    "in",
+    "the",
+    "park.",
+    "walks"
+   ],
+   "answers": [
+    "I always walk in the park."
+   ],
+   "de": "Ich gehe immer im Park spazieren.",
+   "explain": "«always» steht vor dem Verb, anders als im Deutschen: I always walk. «walks» mit -s gehört zu he, she, it."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-do-questions-07",
+   "words": [
+    "en-listen-to-music",
+    "en-like"
+   ],
+   "q": "Bilde die Frage: «Hörst du gern Musik?»",
+   "tokens": [
+    "Do",
+    "you",
+    "like",
+    "listening",
+    "to",
+    "music?",
+    "Are"
+   ],
+   "answers": [
+    "Do you like listening to music?"
+   ],
+   "de": "Hörst du gern Musik?",
+   "explain": "Fragen mit «like» beginnen mit «Do» (bei he/she/it «Does»), nicht mit «Are». «gern Musik hören» heisst like listening to music, mit «to»."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-like-ing",
+   "words": [
+    "en-cook",
+    "en-like"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich koche gern.",
+   "answers": [
+    "I like cooking.",
+    "I like to cook.",
+    "I enjoy cooking.",
+    "I love cooking.",
+    "I love to cook."
+   ],
+   "wrongs": {
+    "i like cook": "Nach «like» brauchst du die -ing-Form oder «to»: I like cooking / I like to cook.",
+    "i like cooks": "Nach «like» steht cooking oder to cook, nicht «cooks».",
+    "i cook gladly": "«gern tun» heisst auf Englisch like + -ing: I like cooking.",
+    "i cook like": "«like» steht vor der Tätigkeit: I like cooking.",
+    "i likes cooking": "Bei «I» steht «like» ohne -s. Das -s gibt es nur bei he, she, it.",
+    "i like to cooking": "Entweder «cooking» oder «to cook», nicht beides zusammen: I like cooking / I like to cook."
+   },
+   "explain": "Ein Wort für «gern» gibt es nicht. «Ich koche gern» heisst «Ich mag kochen»: I like cooking oder I like to cook. Auch richtig: I love cooking (ich koche sehr gern)."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "toDe": true,
+   "tag": "en-negation-07",
+   "words": [
+    "en-read",
+    "en-free-time"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Jake doesn't read in his free time.",
+   "answers": [
+    "Jake liest in seiner Freizeit nicht.",
+    "In seiner Freizeit liest Jake nicht.",
+    "Jake liest in der Freizeit nicht.",
+    "In der Freizeit liest Jake nicht.",
+    "Jake liest nicht in seiner Freizeit.",
+    "Jake liest nicht in der Freizeit.",
+    "Jake liest in seiner freien Zeit nicht.",
+    "In seiner freien Zeit liest Jake nicht."
+   ],
+   "explain": "«doesn't read» heisst «liest nicht». «in his free time» heisst «in seiner Freizeit». Nach «doesn't» steht «read» ohne -s."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-negation-07",
+   "words": [
+    "en-dance",
+    "en-like"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich tanze nicht gern.",
+   "answers": [
+    "I don't like dancing.",
+    "I don't like to dance.",
+    "I don't enjoy dancing.",
+    "I dislike dancing."
+   ],
+   "wrongs": {
+    "i not like dancing": "Für die Verneinung brauchst du don't: I don't like dancing.",
+    "i not like to dance": "Für die Verneinung brauchst du don't: I don't like to dance.",
+    "i like not dancing": "Die Verneinung kommt vor «like»: I don't like dancing.",
+    "i do not like dance": "Nach «like» steht dancing oder to dance: I don't like dancing.",
+    "i does not like dancing": "Bei «I» heisst es don't (do not). doesn't gehört zu he, she, it.",
+    "i do not dance": "Das heisst «Ich tanze nicht». Für «nicht gern» brauchst du like: I don't like dancing.",
+    "i dance not gladly": "«gern tun» heisst like + -ing, verneint mit don't: I don't like dancing."
+   },
+   "explain": "Verneinung mit don't vor dem Verb: I don't like dancing (oder: to dance). Nie «I not like»."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-watch-movies"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Emma watches movies on Fridays.",
+   "opts": [
+    "Emma watches movies on Fridays.",
+    "Emma watches movies on Sundays.",
+    "Emma never watches movies on Fridays.",
+    "Emma doesn't watch movies on Fridays."
+   ],
+   "optsDe": [
+    "Emma schaut freitags Filme.",
+    "Emma schaut sonntags Filme.",
+    "Emma schaut freitags nie Filme.",
+    "Emma schaut freitags keine Filme."
+   ],
+   "a": 0,
+   "explain": "Du hast «Emma watches movies on Fridays» gehört: Emma schaut freitags Filme. «watch» bekommt bei she die Endung -es: watches."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-movie-theater"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We go to the movie theater on Saturdays.",
+   "opts": [
+    "We go to the park on Saturdays.",
+    "We go to the movie theater on Saturdays.",
+    "We go to the beach on Saturdays.",
+    "We go to the movie theater on Sundays."
+   ],
+   "optsDe": [
+    "Wir gehen samstags in den Park.",
+    "Wir gehen samstags ins Kino.",
+    "Wir gehen samstags an den Strand.",
+    "Wir gehen sonntags ins Kino."
+   ],
+   "a": 1,
+   "explain": "Du hast «movie theater» und «Saturdays» gehört: Wir gehen samstags ins Kino. «on Saturdays» mit -s heisst «samstags», also jeden Samstag. Britisch sagt man für Kino «cinema»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "en-do-questions-07",
+   "words": [
+    "en-sports",
+    "en-soccer"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Do you like sports, Pietro?",
+     "de": "Magst du Sport, Pietro?"
+    }
+   ],
+   "opts": [
+    "Yes, I am. I'm from Switzerland.",
+    "No, he doesn't. He reads.",
+    "Yes, I do. I play soccer on weekends."
+   ],
+   "optsDe": [
+    "Ja, bin ich. Ich bin aus der Schweiz.",
+    "Nein, er nicht. Er liest.",
+    "Ja. Ich spiele am Wochenende Fussball."
+   ],
+   "a": 2,
+   "explain": "Auf «Do you …?» antwortest du mit «Yes, I do» oder «No, I don't». «Yes, I am» passt zu Fragen mit «Are you …?», und «he doesn't» spricht über eine andere Person."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "en-negation-07",
+   "words": [
+    "en-dance",
+    "en-like"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Emma's",
+    "brother",
+    "doesn't",
+    "likes",
+    "dancing."
+   ],
+   "a": 3,
+   "fix": "like",
+   "de": "Emmas Bruder tanzt nicht gern.",
+   "explain": "Nach «doesn't» steht das Verb ohne -s: doesn't like. Das -s steckt schon in «does»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "en-frequency-07",
+   "words": [
+    "en-cook"
+   ],
+   "q": "Emma sagt: «I sometimes cook.» Wie oft kocht Emma?",
+   "opts": [
+    "manchmal",
+    "immer",
+    "nie",
+    "jeden Tag"
+   ],
+   "a": 0,
+   "explain": "«I sometimes cook» heisst «Ich koche manchmal». always = immer, never = nie, every day = jeden Tag."
+  }
+ ]
+}

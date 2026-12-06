@@ -1,0 +1,648 @@
+{
+ "id": "es-a1-08",
+ "lang": "es",
+ "level": "A1",
+ "nr": 8,
+ "title": "Comer y beber",
+ "de": "Essen und Trinken",
+ "minutes": 15,
+ "can": [
+  "Kann einfache Speisen und Getränke benennen und sagen, was er essen oder trinken möchte.",
+  "Kann jemanden fragen, was er essen oder trinken möchte, und auf ein solches Angebot einfach antworten.",
+  "Kann mit «hay» sagen und fragen, was es zu essen und zu trinken gibt.",
+  "Kann die Mahlzeiten des Tages benennen und Wünsche mit «con» und «sin» genauer angeben (zum Beispiel Kaffee mit oder ohne Milch)."
+ ],
+ "goal": "Du kannst sagen, was du essen und trinken möchtest, fragen, was es gibt, und die wichtigsten Speisen, Getränke und Mahlzeiten benennen.",
+ "intro": "Pietro ist bei Ana in Ciudad de México zum Frühstück eingeladen. Ana fragt ihn, was er trinken und essen möchte.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "¡Buenos días, Pietro! ¿Qué quieres tomar? Hay café, jugo, leche y agua.",
+   "de": "Guten Morgen, Pietro! Was möchtest du trinken? Es gibt Kaffee, Saft, Milch und Wasser."
+  },
+  {
+   "who": "Pietro",
+   "text": "Quiero un café, por favor.",
+   "de": "Ich möchte einen Kaffee, bitte."
+  },
+  {
+   "who": "Ana",
+   "text": "¿Con leche o sin leche?",
+   "de": "Mit Milch oder ohne Milch?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Con leche, gracias. ¿Y tú, qué tomas?",
+   "de": "Mit Milch, danke. Und du, was trinkst du?"
+  },
+  {
+   "who": "Ana",
+   "text": "Yo tomo jugo. ¿Quieres pan o tortillas?",
+   "de": "Ich trinke Saft. Möchtest du Brot oder Tortillas?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Tortillas, por favor. ¿También hay frijoles?",
+   "de": "Tortillas, bitte. Gibt es auch Bohnen?"
+  },
+  {
+   "who": "Ana",
+   "text": "Sí, claro. Aquí tienes unas tortillas y unos frijoles.",
+   "de": "Ja, klar. Hier hast du ein paar Tortillas und Bohnen."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Mmm, qué rico! En Suiza, en el desayuno, como pan.",
+   "de": "Mmm, wie lecker! In der Schweiz esse ich zum Frühstück Brot."
+  },
+  {
+   "who": "Ana",
+   "text": "Y hoy, para la comida, hay arroz con pollo. ¿Te gusta?",
+   "de": "Und heute gibt es zum Mittagessen Reis mit Poulet. Magst du das?"
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Sí, me gusta mucho!",
+   "de": "Ja, das mag ich sehr!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-agua",
+   "text": "el agua",
+   "de": "das Wasser",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las aguas",
+   "note": "Weiblich, obwohl «el» davorsteht: Das Wort beginnt mit einem betonten a. Mehrzahl: «las aguas».",
+   "ex": "Quiero agua, por favor.",
+   "exde": "Ich möchte Wasser, bitte.",
+   "emoji": "💧",
+   "photoHint": "glass of water"
+  },
+  {
+   "id": "es-el-cafe",
+   "text": "el café",
+   "de": "der Kaffee",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los cafés",
+   "note": "Akzent auf dem e. «café con leche» ist Milchkaffee. Kolumbien ist bekannt für seinen Kaffee.",
+   "ex": "Carlos siempre toma café en la mañana.",
+   "exde": "Carlos trinkt am Morgen immer Kaffee.",
+   "emoji": "☕",
+   "photoHint": "cup of coffee"
+  },
+  {
+   "id": "es-el-jugo",
+   "text": "el jugo",
+   "de": "der Saft",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los jugos",
+   "note": "In Lateinamerika «jugo», in Spanien «zumo». Das j klingt wie das ch in «Bach».",
+   "ex": "¿Quieres un jugo?",
+   "exde": "Möchtest du einen Saft?",
+   "emoji": "🧃",
+   "photoHint": "glass of fresh orange juice"
+  },
+  {
+   "id": "es-la-leche",
+   "text": "la leche",
+   "de": "die Milch",
+   "type": "Substantiv",
+   "gender": "f",
+   "note": "Das ch spricht man «tsch»: «letsche». Weiblich: «la leche».",
+   "ex": "¿Quieres el café con leche o sin leche?",
+   "exde": "Möchtest du den Kaffee mit Milch oder ohne Milch?",
+   "emoji": "🥛",
+   "photoHint": "glass of milk"
+  },
+  {
+   "id": "es-el-pan",
+   "text": "el pan",
+   "de": "das Brot",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los panes",
+   "note": "Ohne Akzent. Allgemein ohne Artikel: «Quiero pan.» (Ich möchte Brot.)",
+   "ex": "¿Hay pan en casa?",
+   "exde": "Gibt es zu Hause Brot?",
+   "emoji": "🍞",
+   "photoHint": "loaf of bread"
+  },
+  {
+   "id": "es-el-arroz",
+   "text": "el arroz",
+   "de": "der Reis",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Das rr wird gerollt. Das z klingt in Lateinamerika wie ein scharfes s: «arros».",
+   "ex": "Hoy hay arroz con pollo.",
+   "exde": "Heute gibt es Reis mit Poulet.",
+   "emoji": "🍚",
+   "photoHint": "bowl of cooked white rice"
+  },
+  {
+   "id": "es-los-frijoles",
+   "text": "los frijoles",
+   "de": "die Bohnen",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Meist in der Mehrzahl. Gekochte schwarze oder braune Bohnen, in Mexiko und Mittelamerika fast zu jedem Essen. In Chile und Argentinien sagt man «porotos».",
+   "ex": "Ana come tortillas con frijoles.",
+   "exde": "Ana isst Tortillas mit Bohnen.",
+   "emoji": "🫘",
+   "photoHint": "bowl of cooked black beans"
+  },
+  {
+   "id": "es-el-pollo",
+   "text": "el pollo",
+   "de": "das Poulet, das Hähnchen",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pollos",
+   "note": "Das ll klingt in Lateinamerika wie das j in «ja»: «pojo». «arroz con pollo» ist in ganz Lateinamerika beliebt.",
+   "ex": "Lucía quiere arroz con pollo.",
+   "exde": "Lucía möchte Reis mit Poulet.",
+   "emoji": "🍗",
+   "photoHint": "roast chicken on a plate"
+  },
+  {
+   "id": "es-la-tortilla",
+   "text": "la tortilla",
+   "de": "die Tortilla (dünner Maisfladen)",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tortillas",
+   "note": "In Mexiko und Mittelamerika ein dünner Fladen aus Mais. In Spanien ist «tortilla» etwas anderes: ein Omelett mit Kartoffeln.",
+   "ex": "Quiero unas tortillas, por favor.",
+   "exde": "Ich möchte ein paar Tortillas, bitte.",
+   "emoji": "🫓",
+   "photoHint": "stack of corn tortillas"
+  },
+  {
+   "id": "es-el-desayuno",
+   "text": "el desayuno",
+   "de": "das Frühstück",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los desayunos",
+   "note": "Verwandt mit «desayunar» (frühstücken). «en el desayuno» heisst «zum Frühstück».",
+   "ex": "En el desayuno tomo café con leche.",
+   "exde": "Zum Frühstück trinke ich Milchkaffee.",
+   "emoji": "🍳",
+   "photoHint": "breakfast table with coffee and bread"
+  },
+  {
+   "id": "es-la-comida",
+   "text": "la comida",
+   "de": "das Essen; das Mittagessen",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las comidas",
+   "note": "Heisst allgemein «Essen». In Mexiko ist «la comida» auch die Hauptmahlzeit am frühen Nachmittag. In vielen anderen Ländern heisst das Mittagessen «el almuerzo».",
+   "ex": "La comida mexicana es muy rica.",
+   "exde": "Das mexikanische Essen ist sehr lecker.",
+   "emoji": "🍽️",
+   "photoHint": "plate with rice, beans and meat"
+  },
+  {
+   "id": "es-la-cena",
+   "text": "la cena",
+   "de": "das Abendessen",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cenas",
+   "note": "Falscher Freund: nicht «die Szene» (das heisst «la escena»). Verwandt mit «cenar» (zu Abend essen).",
+   "ex": "La cena es a las ocho.",
+   "exde": "Das Abendessen ist um acht Uhr.",
+   "emoji": "🍲",
+   "photoHint": "dinner table set for an evening meal"
+  },
+  {
+   "id": "es-rico",
+   "text": "rico",
+   "de": "lecker (bei Essen); reich",
+   "type": "Adjektiv",
+   "note": "Bei Essen heisst es «lecker». Weiblich «rica»: «La comida es muy rica.» Ausruf: «¡Qué rico!» (Wie lecker!)",
+   "ex": "¡Mmm, qué rico!",
+   "exde": "Mmm, wie lecker!",
+   "emoji": "😋"
+  },
+  {
+   "id": "es-querer",
+   "text": "querer",
+   "de": "wollen, möchten",
+   "type": "Verb",
+   "note": "Das e wird zu ie: quiero, quieres, quiere. «Quiero …, por favor» ist beim Bestellen ganz normal und höflich.",
+   "ex": "¿Qué quieres tomar?",
+   "exde": "Was möchtest du trinken?",
+   "emoji": "🙋"
+  }
+ ],
+ "grammar": "<h2>querer: möchten, wollen</h2>\n<p>Mit <b>querer</b> sagst du, was du möchtest. In den meisten Formen wird das <b>e</b> im Stamm zu <b>ie</b>: quer- wird quier-.</p>\n<table><tr><td><b>(yo) quiero</b></td><td>ich möchte, ich will</td></tr><tr><td><b>(tú) quieres</b></td><td>du möchtest</td></tr><tr><td><b>(él, ella, usted) quiere</b></td><td>er, sie möchte; Sie möchten</td></tr><tr><td>(nosotros) queremos</td><td>wir möchten (ohne ie)</td></tr><tr><td>(ustedes, ellos, ellas) quieren</td><td>ihr möchtet, sie möchten, Sie möchten</td></tr></table>\n<p>Wichtig für jetzt sind die ersten drei Formen. Nach <b>quiero</b> kommt ein Nomen oder ein Verb in der Grundform, ohne «zu»: <b>Quiero un café.</b> (Ich möchte einen Kaffee.) <b>Quiero comer.</b> (Ich möchte essen.)</p>\n<p><b>Achtung, typischer Fehler:</b> «Ich möchte» heisst nicht «me gusta». <b>Me gusta el café.</b> (Ich mag Kaffee, ganz allgemein.) <b>Quiero un café.</b> (Ich möchte jetzt einen Kaffee.) «Quiero …, por favor» ist beim Bestellen ganz normal und nicht unhöflich.</p>\n<p><b>¿Qué quieres tomar?</b> (Was möchtest du trinken?) In Lateinamerika sagt man für «trinken» meistens <b>tomar</b>. Das Wort <b>beber</b> versteht man auch.</p>\n<h2>un, una, unos, unas – oder gar kein Artikel</h2>\n<table><tr><th></th><th>Einzahl</th><th>Mehrzahl</th></tr><tr><td>männlich</td><td><b>un</b> café (ein Kaffee)</td><td><b>unos</b> frijoles (ein paar Bohnen)</td></tr><tr><td>weiblich</td><td><b>una</b> tortilla (eine Tortilla)</td><td><b>unas</b> tortillas (ein paar Tortillas)</td></tr></table>\n<p><b>unos</b> und <b>unas</b> heissen «einige, ein paar». Sprichst du allgemein von Wasser, Milch, Brot oder Reis, steht wie im Deutschen kein Artikel: <b>Quiero agua.</b> (Ich möchte Wasser.) <b>¿Hay pan?</b> (Gibt es Brot?)</p>\n<p><b>Achtung:</b> <b>el agua</b> ist weiblich. Man sagt nur «el», weil das Wort mit einem betonten a beginnt. In der Mehrzahl heisst es <b>las aguas</b>.</p>\n<table><tr><td><b>el desayuno</b></td><td>das Frühstück</td></tr><tr><td><b>la comida</b></td><td>das Mittagessen (in Mexiko), allgemein: das Essen</td></tr><tr><td><b>la cena</b></td><td>das Abendessen (falscher Freund: nicht «die Szene»)</td></tr></table>\n<h2>hay, con und sin</h2>\n<p><b>hay</b> heisst «es gibt». Es bleibt immer gleich, für eine Sache und für mehrere:</p>\n<table><tr><td><b>Hay café.</b></td><td>Es gibt Kaffee.</td></tr><tr><td><b>Hay unas tortillas.</b></td><td>Es gibt ein paar Tortillas.</td></tr><tr><td><b>¿Hay frijoles?</b></td><td>Gibt es Bohnen?</td></tr></table>\n<p><b>Typischer Fehler:</b> Vor hay steht kein «es». Also nicht «es hay», sondern nur <b>hay</b>.</p>\n<p><b>con</b> heisst «mit», <b>sin</b> heisst «ohne». Danach steht meist kein Artikel:</p>\n<table><tr><td><b>café con leche</b></td><td>Milchkaffee, Kaffee mit Milch</td></tr><tr><td><b>café sin leche</b></td><td>Kaffee ohne Milch</td></tr><tr><td><b>arroz con pollo</b></td><td>Reis mit Poulet</td></tr></table>\n<p>Und wenn es schmeckt: <b>¡Qué rico!</b> (Wie lecker!) Bei Essen heisst <b>rico</b> «lecker», bei Menschen «reich».</p>",
+ "tags": {
+  "querer": [
+   "querer",
+   "quiero, quieres, quiere: Das e wird zu ie. «Ich möchte» heisst «quiero», nicht «me gusta»."
+  ],
+  "unbestimmter-artikel": [
+   "un, una, unos, unas",
+   "un/una (ein, eine), unos/unas (ein paar). Vor betontem a: un agua. Allgemein von Wasser, Brot oder Milch: kein Artikel."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-los-frijoles"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "Los frijoles",
+   "opts": [
+    "es-el-arroz",
+    "es-los-frijoles",
+    "es-la-tortilla",
+    "es-el-pan"
+   ],
+   "a": 1,
+   "explain": "«los frijoles» sind die Bohnen. In Mexiko gehören sie fast zu jedem Essen."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-cena"
+   ],
+   "q": "Was heisst «la cena»?",
+   "opts": [
+    "die Szene",
+    "das Frühstück",
+    "das Abendessen",
+    "das Mittagessen"
+   ],
+   "a": 2,
+   "explain": "Falscher Freund: «la cena» ist das Abendessen. Die Szene heisst «la escena». Frühstück ist «el desayuno», Mittagessen «la comida»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-agua",
+    "es-el-pan",
+    "es-el-pollo",
+    "es-el-jugo",
+    "es-el-desayuno"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el agua",
+     "das Wasser"
+    ],
+    [
+     "el pan",
+     "das Brot"
+    ],
+    [
+     "el pollo",
+     "das Poulet"
+    ],
+    [
+     "el jugo",
+     "der Saft"
+    ],
+    [
+     "el desayuno",
+     "das Frühstück"
+    ]
+   ],
+   "explain": "el agua (Wasser), el pan (Brot), el pollo (Poulet, Hähnchen), el jugo (Saft), el desayuno (Frühstück)."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "querer",
+   "words": [
+    "es-querer",
+    "es-el-cafe"
+   ],
+   "q": "Du bist in einem Café. Wie sagst du: «Ich möchte einen Kaffee»?",
+   "opts": [
+    "Me gusta un café.",
+    "Soy un café.",
+    "Quiero un café."
+   ],
+   "optsDe": [
+    "Mir gefällt ein Kaffee.",
+    "Ich bin ein Kaffee.",
+    "Ich möchte einen Kaffee."
+   ],
+   "a": 2,
+   "explain": "Was du jetzt möchtest, sagst du mit «quiero». «Me gusta» heisst «ich mag» oder «mir gefällt» und passt nicht zum Bestellen. «soy» heisst «ich bin»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "querer",
+   "words": [
+    "es-querer",
+    "es-el-jugo"
+   ],
+   "q": "Ergänze die richtige Form von «querer»:",
+   "before": "Ana, ¿tú",
+   "after": "un jugo?",
+   "de": "Ana, möchtest du einen Saft?",
+   "answers": [
+    "quieres"
+   ],
+   "wrongs": {
+    "quiere": "«quiere» gehört zu él, ella und usted. Zu «tú» gehört die Form mit s: «quieres».",
+    "quiero": "«quiero» heisst «ich möchte». Für «du» brauchst du «quieres».",
+    "queres": "Bei «querer» wird das e zu ie: «quieres», nicht «queres».",
+    "quieras": "Die Form für «du möchtest» endet auf -es: «quieres»."
+   },
+   "explain": "«tú quieres» heisst «du möchtest». Das e im Stamm wird zu ie, und die Form für «tú» endet auf s."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "hay",
+   "words": [
+    "es-el-desayuno",
+    "es-el-pan",
+    "es-el-cafe",
+    "es-el-jugo"
+   ],
+   "q": "Ergänze:",
+   "before": "En el desayuno",
+   "after": "pan, café y jugo.",
+   "de": "Zum Frühstück gibt es Brot, Kaffee und Saft.",
+   "answers": [
+    "hay"
+   ],
+   "wrongs": {
+    "es": "«es» heisst «ist». Für «es gibt» sagt man «hay».",
+    "son": "«son» heisst «sind». Für «es gibt» sagt man «hay», auch bei mehreren Dingen.",
+    "es hay": "Vor «hay» steht kein «es». «hay» allein heisst schon «es gibt».",
+    "tengo": "«tengo» heisst «ich habe». Gesucht ist «es gibt»: «hay».",
+    "tomo": "«tomo» heisst «ich trinke, ich nehme». Gesucht ist «es gibt»: «hay»."
+   },
+   "explain": "«hay» heisst «es gibt». Es bleibt immer gleich, egal ob eine Sache oder mehrere."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "unbestimmter-artikel",
+   "words": [
+    "es-la-tortilla",
+    "es-querer"
+   ],
+   "q": "Ergänze den Artikel:",
+   "before": "Quiero",
+   "after": "tortillas, por favor.",
+   "de": "Ich möchte ein paar Tortillas, bitte.",
+   "answers": [
+    "unas"
+   ],
+   "wrongs": {
+    "unos": "«tortilla» ist weiblich (la tortilla). Darum «unas», nicht «unos».",
+    "una": "«una» ist Einzahl. Bei «tortillas» (Mehrzahl) brauchst du «unas».",
+    "las": "«las» heisst «die». Für «ein paar» sagst du «unas».",
+    "los": "«los» ist männlich und heisst «die». Für «ein paar» bei einem weiblichen Wort: «unas»."
+   },
+   "explain": "«la tortilla» ist weiblich. In der Mehrzahl heisst «ein paar» bei weiblichen Wörtern «unas»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-querer",
+    "es-el-cafe",
+    "es-la-leche"
+   ],
+   "q": "Bilde den Satz: «Ich möchte einen Kaffee mit Milch.»",
+   "tokens": [
+    "Quiero",
+    "un",
+    "café",
+    "con",
+    "leche.",
+    "sin"
+   ],
+   "answers": [
+    "Quiero un café con leche."
+   ],
+   "de": "Ich möchte einen Kaffee mit Milch.",
+   "explain": "«con» heisst «mit», «sin» heisst «ohne». Nach «con» steht hier kein Artikel: «con leche»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "hay",
+   "words": [
+    "es-el-arroz",
+    "es-el-pollo"
+   ],
+   "q": "Bilde den Satz: «Gibt es Reis mit Poulet?»",
+   "tokens": [
+    "¿Hay",
+    "arroz",
+    "con",
+    "pollo?",
+    "es"
+   ],
+   "answers": [
+    "¿Hay arroz con pollo?"
+   ],
+   "de": "Gibt es Reis mit Poulet?",
+   "explain": "Die Frage beginnt direkt mit «hay». Ein «es» davor gibt es nicht: «¿Hay arroz con pollo?»"
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-el-agua"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "El agua",
+   "opts": [
+    "es-la-leche",
+    "es-el-jugo",
+    "es-el-cafe",
+    "es-el-agua"
+   ],
+   "a": 3,
+   "explain": "«el agua» ist das Wasser. Das Wort ist weiblich, auch wenn «el» davorsteht."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "unbestimmter-artikel",
+   "words": [
+    "es-el-agua",
+    "es-querer"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich möchte Wasser, bitte.",
+   "answers": [
+    "Quiero agua, por favor.",
+    "Yo quiero agua, por favor.",
+    "Por favor, quiero agua.",
+    "Quiero agua.",
+    "Yo quiero agua.",
+    "Quiero un agua, por favor.",
+    "Yo quiero un agua, por favor.",
+    "Quiero tomar agua, por favor.",
+    "Yo quiero tomar agua, por favor.",
+    "Quisiera agua, por favor.",
+    "Me gustaría agua, por favor."
+   ],
+   "wrongs": {
+    "me gusta agua por favor": "«me gusta» heisst «ich mag». Was du jetzt möchtest, sagst du mit «quiero».",
+    "quiero el agua por favor": "«el agua» ist ein bestimmtes Wasser. Allgemein sagst du wie im Deutschen ohne Artikel: «Quiero agua».",
+    "quiero la agua por favor": "«agua» ist zwar weiblich, aber man sagt «el agua». Hier geht es ohne Artikel: «Quiero agua».",
+    "quiero una agua por favor": "«agua» ist weiblich, aber vor einem betonten a steht «un», nicht «una»: «un agua». Hier geht es auch ganz ohne Artikel: «Quiero agua»."
+   },
+   "explain": "«Quiero agua, por favor.» Wie im Deutschen ohne Artikel, wenn du einfach Wasser möchtest. «Quiero agua.» ohne «por favor» ist auch richtig; mit «por favor» klingt es freundlicher."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "hay",
+   "words": [
+    "es-la-cena",
+    "es-la-tortilla",
+    "es-los-frijoles"
+   ],
+   "q": "Übersetze:",
+   "de": "Zum Abendessen gibt es Tortillas mit Bohnen.",
+   "answers": [
+    "En la cena hay tortillas con frijoles.",
+    "Hay tortillas con frijoles en la cena.",
+    "Para la cena hay tortillas con frijoles.",
+    "Hay tortillas con frijoles para la cena.",
+    "De cena hay tortillas con frijoles.",
+    "Hay tortillas con frijoles de cena."
+   ],
+   "wrongs": {
+    "en la cena es tortillas con frijoles": "Für «es gibt» sagt man «hay», nicht «es».",
+    "en la cena es hay tortillas con frijoles": "«hay» steht allein. Ein «es» davor braucht es nicht.",
+    "en la cena hay tortillas sin frijoles": "«sin» heisst «ohne». «mit» heisst «con».",
+    "en la escena hay tortillas con frijoles": "«la escena» ist die Szene. Das Abendessen heisst «la cena»."
+   },
+   "explain": "«la cena» ist das Abendessen, «hay» heisst «es gibt», «con» heisst «mit»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "toDe": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-la-comida",
+    "es-rico"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "La comida mexicana es muy rica.",
+   "answers": [
+    "Das mexikanische Essen ist sehr lecker.",
+    "Mexikanisches Essen ist sehr lecker.",
+    "Das mexikanische Essen ist sehr fein.",
+    "Mexikanisches Essen ist sehr fein.",
+    "Das mexikanische Essen ist sehr gut.",
+    "Mexikanisches Essen ist sehr gut.",
+    "Das mexikanische Essen schmeckt sehr gut.",
+    "Mexikanisches Essen schmeckt sehr gut.",
+    "Die mexikanische Küche ist sehr lecker.",
+    "Die mexikanische Küche ist sehr fein.",
+    "Das mexikanische Essen schmeckt sehr fein.",
+    "Mexikanisches Essen schmeckt sehr fein.",
+    "Die mexikanische Küche ist sehr gut.",
+    "Das mexikanische Essen ist sehr köstlich."
+   ],
+   "explain": "«la comida» ist das Essen, «rica» heisst hier «lecker». Weil «comida» weiblich ist, heisst es «rica», nicht «rico»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-cafe",
+    "es-la-leche"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Café sin leche, por favor.",
+   "opts": [
+    "Café con leche, por favor.",
+    "Café sin leche, por favor.",
+    "Jugo y leche, por favor."
+   ],
+   "optsDe": [
+    "Kaffee mit Milch, bitte.",
+    "Kaffee ohne Milch, bitte.",
+    "Saft und Milch, bitte."
+   ],
+   "a": 1,
+   "explain": "Du hast «sin leche» gehört: ohne Milch. «con leche» wäre «mit Milch»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "querer",
+   "words": [
+    "es-querer",
+    "es-el-jugo"
+   ],
+   "q": "Carlos fragt dich in Bogotá. Was antwortest du?",
+   "context": [
+    {
+     "who": "Carlos",
+     "text": "Pietro, ¿qué quieres tomar?",
+     "de": "Pietro, was möchtest du trinken?"
+    }
+   ],
+   "opts": [
+    "Sí, hay pan.",
+    "Tengo cuarenta años.",
+    "Un jugo, por favor."
+   ],
+   "optsDe": [
+    "Ja, es gibt Brot.",
+    "Ich bin vierzig Jahre alt.",
+    "Einen Saft, bitte."
+   ],
+   "a": 2,
+   "explain": "«¿Qué quieres tomar?» heisst «Was möchtest du trinken?». Du antwortest mit einem Getränk, zum Beispiel «Un jugo, por favor»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "querer",
+   "words": [
+    "es-querer",
+    "es-el-cafe"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Señora",
+    "López,",
+    "¿usted",
+    "quieres",
+    "un",
+    "café?"
+   ],
+   "a": 3,
+   "fix": "quiere",
+   "de": "Frau López, möchten Sie einen Kaffee?",
+   "explain": "Zu «usted» gehört die Form ohne s: «¿usted quiere?». «quieres» passt nur zu «tú»."
+  }
+ ]
+}

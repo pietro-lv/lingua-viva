@@ -1,0 +1,635 @@
+{
+ "id": "es-a1-07",
+ "lang": "es",
+ "level": "A1",
+ "nr": 7,
+ "title": "El tiempo libre",
+ "de": "Freizeit",
+ "minutes": 15,
+ "can": [
+  "Kann mit einfachen Worten sagen, was er in der Freizeit gern und nicht gern macht.",
+  "Kann andere nach ihren Vorlieben fragen und mit «ich auch» oder «ich auch nicht» darauf reagieren.",
+  "Kann sagen, wie oft er etwas macht (immer, manchmal, nie).",
+  "Kann sagen, wohin er geht, zum Beispiel ins Kino, in den Park oder an den Strand."
+ ],
+ "goal": "Du kannst sagen, was du in der Freizeit gern machst und wie oft, andere nach ihren Vorlieben fragen und sagen, wohin du gehst.",
+ "intro": "Pietro ist in Bogotá. Am Freitagabend reden er und Carlos über das Wochenende und darüber, was sie gern machen.",
+ "dialog": [
+  {
+   "who": "Carlos",
+   "text": "Pietro, ¿te gusta el fútbol?",
+   "de": "Pietro, magst du Fussball?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, me gusta mucho, pero no juego bien.",
+   "de": "Ja, sehr, aber ich spiele nicht gut."
+  },
+  {
+   "who": "Carlos",
+   "text": "Yo juego los domingos en la mañana en el parque. ¿Vas también?",
+   "de": "Ich spiele sonntags am Morgen im Park. Gehst du auch hin?"
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Sí, claro! ¿Y qué más te gusta hacer?",
+   "de": "Ja, klar! Und was machst du sonst noch gern?"
+  },
+  {
+   "who": "Carlos",
+   "text": "Me gusta ver películas. A veces voy al cine con mi hermana.",
+   "de": "Ich schaue gern Filme. Manchmal gehe ich mit meiner Schwester ins Kino."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡A mí también! Pero no me gusta bailar.",
+   "de": "Ich auch! Aber ich tanze nicht gern."
+  },
+  {
+   "who": "Carlos",
+   "text": "¿No? ¡En Colombia siempre bailamos!",
+   "de": "Nicht? In Kolumbien tanzen wir immer!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yo nunca bailo. Me gusta más cocinar.",
+   "de": "Ich tanze nie. Ich koche lieber."
+  },
+  {
+   "who": "Carlos",
+   "text": "¡Perfecto! Entonces el domingo cocinas tú.",
+   "de": "Perfekt! Dann kochst du am Sonntag."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Claro! Y después, ¡al cine!",
+   "de": "Klar! Und danach ab ins Kino!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-me-gusta",
+   "text": "me gusta",
+   "de": "ich mag, mir gefällt",
+   "type": "Wendung",
+   "note": "Wörtlich «mir gefällt». Bei Mehrzahl: me gustan (Me gustan las películas).",
+   "ex": "Me gusta mucho el fútbol.",
+   "exde": "Ich mag Fussball sehr.",
+   "emoji": "❤️"
+  },
+  {
+   "id": "es-el-deporte",
+   "text": "el deporte",
+   "de": "der Sport, die Sportart",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los deportes",
+   "note": "Mehrzahl «los deportes» heisst «Sportarten», oft einfach «Sport»: Me gustan los deportes (Ich mag Sport).",
+   "ex": "Mi deporte favorito es el fútbol.",
+   "exde": "Mein Lieblingssport ist Fussball.",
+   "emoji": "🏅",
+   "photoHint": "assorted sports balls"
+  },
+  {
+   "id": "es-el-futbol",
+   "text": "el fútbol",
+   "de": "der Fussball (Sport)",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Betont auf «fút». In Mexiko sagt man «futbol», betont auf «bol». «jugar al fútbol» oder einfach «jugar fútbol».",
+   "ex": "Los sábados juego al fútbol en el parque.",
+   "exde": "Samstags spiele ich im Park Fussball.",
+   "emoji": "⚽",
+   "photoHint": "soccer ball on grass field"
+  },
+  {
+   "id": "es-nadar",
+   "text": "nadar",
+   "de": "schwimmen",
+   "type": "Verb",
+   "note": "Regelmässig: nado, nadas, nada.",
+   "ex": "Ana nada los martes.",
+   "exde": "Ana schwimmt dienstags.",
+   "emoji": "🏊",
+   "photoHint": "outdoor swimming pool lanes"
+  },
+  {
+   "id": "es-leer",
+   "text": "leer",
+   "de": "lesen",
+   "type": "Verb",
+   "note": "Regelmässig: leo, lees, lee. Beide e werden gesprochen: le-er.",
+   "ex": "Lucía lee mucho.",
+   "exde": "Lucía liest viel.",
+   "emoji": "📖",
+   "photoHint": "open book on a wooden table"
+  },
+  {
+   "id": "es-escuchar-musica",
+   "text": "escuchar música",
+   "de": "Musik hören",
+   "type": "Wendung",
+   "note": "Ohne «a» und ohne Artikel: escuchar música. «música» ist auf dem u betont.",
+   "ex": "Siempre escucho música en el autobús.",
+   "exde": "Im Bus höre ich immer Musik.",
+   "emoji": "🎧",
+   "photoHint": "headphones on a desk"
+  },
+  {
+   "id": "es-ver-peliculas",
+   "text": "ver películas",
+   "de": "Filme schauen",
+   "type": "Wendung",
+   "note": "ver (sehen, schauen): veo, ves, ve. «película» ist auf «lí» betont.",
+   "ex": "Los viernes vemos películas en casa.",
+   "exde": "Freitags schauen wir zu Hause Filme.",
+   "emoji": "🎬"
+  },
+  {
+   "id": "es-el-cine",
+   "text": "el cine",
+   "de": "das Kino",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los cines",
+   "note": "«ins Kino gehen» heisst «ir al cine» (a + el = al).",
+   "ex": "A veces voy al cine con Ana.",
+   "exde": "Manchmal gehe ich mit Ana ins Kino.",
+   "emoji": "🍿",
+   "photoHint": "cinema auditorium with empty red seats"
+  },
+  {
+   "id": "es-la-playa",
+   "text": "la playa",
+   "de": "der Strand",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las playas",
+   "note": "«an den Strand» heisst «a la playa», «am Strand» heisst «en la playa».",
+   "ex": "Lucía va a la playa los domingos.",
+   "exde": "Lucía geht sonntags an den Strand.",
+   "emoji": "🏖️",
+   "photoHint": "sandy beach with ocean waves"
+  },
+  {
+   "id": "es-bailar",
+   "text": "bailar",
+   "de": "tanzen",
+   "type": "Verb",
+   "note": "Regelmässig: bailo, bailas, baila. In Kolumbien tanzt man gern Salsa und Cumbia.",
+   "ex": "¿Te gusta bailar salsa?",
+   "exde": "Tanzt du gern Salsa?",
+   "emoji": "💃"
+  },
+  {
+   "id": "es-cocinar",
+   "text": "cocinar",
+   "de": "kochen",
+   "type": "Verb",
+   "note": "Regelmässig: cocino, cocinas, cocina. «la cocina» heisst die Küche.",
+   "ex": "Mi padre cocina muy bien.",
+   "exde": "Mein Vater kocht sehr gut.",
+   "emoji": "🍳",
+   "photoHint": "cooking pot on a kitchen stove"
+  },
+  {
+   "id": "es-caminar",
+   "text": "caminar",
+   "de": "zu Fuss gehen, spazieren",
+   "type": "Verb",
+   "note": "Nur für «zu Fuss gehen». Für «irgendwohin gehen» brauchst du ir: voy al cine.",
+   "ex": "Me gusta caminar en el parque.",
+   "exde": "Ich gehe gern im Park spazieren.",
+   "emoji": "🚶",
+   "photoHint": "footpath through a city park"
+  },
+  {
+   "id": "es-el-parque",
+   "text": "el parque",
+   "de": "der Park",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los parques",
+   "note": "«in den Park gehen» heisst «ir al parque», «im Park» heisst «en el parque».",
+   "ex": "Carlos juega al fútbol en el parque.",
+   "exde": "Carlos spielt im Park Fussball.",
+   "emoji": "🌳",
+   "photoHint": "green city park with trees and benches"
+  },
+  {
+   "id": "es-a-veces",
+   "text": "a veces",
+   "de": "manchmal",
+   "type": "Adverb",
+   "note": "Zwei Wörter, «veces» mit c. Steht am Satzanfang oder am Satzende.",
+   "ex": "A veces cocino con mi madre.",
+   "exde": "Manchmal koche ich mit meiner Mutter.",
+   "emoji": "🔄"
+  }
+ ],
+ "grammar": "<h2>gustar: was dir gefällt</h2>\n<p>Für «etwas gern machen» oder «etwas mögen» sagt man auf Spanisch <b>gustar</b>. Es funktioniert wie das deutsche «gefallen»: <b>Me gusta el fútbol.</b> heisst wörtlich «Mir gefällt der Fussball», also: Ich mag Fussball.</p>\n<table><tr><td><b>me gusta</b></td><td>mir gefällt, ich mag</td></tr><tr><td><b>te gusta</b></td><td>dir gefällt, du magst</td></tr><tr><td><b>le gusta</b></td><td>ihm, ihr gefällt; Ihnen gefällt (él, ella, usted)</td></tr></table>\n<p>Ob <b>gusta</b> oder <b>gustan</b>, hängt davon ab, <i>was</i> gefällt, nicht davon, wem:</p>\n<table><tr><th>Was gefällt?</th><th>Spanisch</th><th>Deutsch</th></tr><tr><td>ein Verb</td><td><b>Me gusta</b> nadar.</td><td>Ich schwimme gern.</td></tr><tr><td>mehrere Verben</td><td><b>Me gusta</b> nadar y leer.</td><td>Ich schwimme und lese gern.</td></tr><tr><td>eine Sache</td><td><b>Me gusta</b> el cine.</td><td>Ich mag Kino.</td></tr><tr><td>mehrere Sachen</td><td><b>Me gustan</b> las películas.</td><td>Ich mag Filme.</td></tr></table>\n<p>Verneinen: <b>no</b> steht ganz vorne: <b>No me gusta bailar.</b> (Ich tanze nicht gern.) Fragen: <b>¿Te gusta leer?</b> (Liest du gern?) Höflich: <b>¿Le gusta caminar, señora?</b> (Gehen Sie gern spazieren?)</p>\n<p><b>Typische Fehler:</b> Nicht «yo gusto», das hiesse «ich gefalle». Richtig ist <b>me gusta</b>. Und vor Sachen steht der Artikel: <b>Me gusta el fútbol.</b>, nicht «Me gusta fútbol».</p>\n<h2>ir und jugar</h2>\n<p><b>ir</b> (gehen, fahren) ist unregelmässig. Wohin? Mit <b>a</b>. Aus <b>a + el</b> wird <b>al</b>.</p>\n<table><tr><td><b>(yo) voy</b></td><td>ich gehe</td></tr><tr><td><b>(tú) vas</b></td><td>du gehst</td></tr><tr><td><b>(él, ella, usted) va</b></td><td>er, sie geht; Sie gehen</td></tr></table>\n<table><tr><td>Voy <b>al</b> cine.</td><td>Ich gehe ins Kino.</td></tr><tr><td>Carlos va <b>al</b> parque.</td><td>Carlos geht in den Park.</td></tr><tr><td>¿Vas <b>a la</b> playa?</td><td>Gehst du an den Strand?</td></tr></table>\n<p>Achtung: «ins Kino» heisst <b>al cine</b>, nicht «en el cine». <b>en</b> sagt, wo du bist: <b>en el cine</b> (im Kino). Und <b>caminar</b> heisst «zu Fuss gehen, spazieren», nicht einfach «hingehen».</p>\n<p><b>jugar</b> (spielen): Im Wortstamm wird das u zu <b>ue</b>.</p>\n<table><tr><td><b>(yo) juego</b></td><td>ich spiele</td></tr><tr><td><b>(tú) juegas</b></td><td>du spielst</td></tr><tr><td><b>(él, ella, usted) juega</b></td><td>er, sie spielt; Sie spielen</td></tr></table>\n<p><b>Juego al fútbol.</b> oder, in Mexiko und Kolumbien sehr häufig, <b>Juego fútbol.</b> (beides: Ich spiele Fussball.) Ein Instrument «spielt» man nicht mit jugar: <b>Toco la guitarra.</b> (Ich spiele Gitarre.)</p>\n<h2>Wie oft? Ich auch, ich auch nicht</h2>\n<table><tr><td><b>siempre</b></td><td>immer</td><td>Siempre camino.</td><td>Ich gehe immer zu Fuss.</td></tr><tr><td><b>a veces</b></td><td>manchmal</td><td>A veces cocino.</td><td>Manchmal koche ich.</td></tr><tr><td><b>nunca</b></td><td>nie</td><td>Nunca bailo. / No bailo nunca.</td><td>Ich tanze nie.</td></tr></table>\n<p>Steht <b>nunca</b> vor dem Verb, braucht es kein no: <b>Nunca bailo.</b> Steht es nach dem Verb, kommt <b>no</b> vor das Verb: <b>No bailo nunca.</b> Falsch ist «Nunca no bailo».</p>\n<p>Gleicher Meinung sein: auf einen bejahten Satz <b>también</b> (auch), auf einen verneinten Satz <b>tampoco</b> (auch nicht). Bei gustar mit <b>a mí</b>, bei anderen Verben mit <b>yo</b>:</p>\n<table><tr><th>Jemand sagt</th><th>Du sagst</th><th>Deutsch</th></tr><tr><td>Me gusta leer. (Ich lese gern.)</td><td><b>A mí también.</b></td><td>Ich auch.</td></tr><tr><td>No me gusta nadar. (Ich schwimme nicht gern.)</td><td><b>A mí tampoco.</b></td><td>Ich auch nicht.</td></tr><tr><td>Juego al fútbol. (Ich spiele Fussball.)</td><td><b>Yo también.</b></td><td>Ich auch.</td></tr><tr><td>No voy al cine. (Ich gehe nicht ins Kino.)</td><td><b>Yo tampoco.</b></td><td>Ich auch nicht.</td></tr></table>\n<p>Achtung: Auf Deutsch steckt in «ich auch nicht» das Wort «auch». Auf Spanisch heisst es trotzdem nicht «también no», sondern <b>tampoco</b>. Zurückfragen kannst du nach gustar mit <b>¿Y a ti?</b> (Und dir? Und du?), sonst mit <b>¿Y tú?</b></p>",
+ "tags": {
+  "gustar": [
+   "gustar",
+   "me gusta + Verb oder eine Sache, me gustan + mehrere Sachen. Nie «yo gusto»."
+  ],
+  "ir": [
+   "ir und al",
+   "voy, vas, va. Wohin? Mit a; a + el = al: voy al cine."
+  ],
+  "haeufigkeit": [
+   "Wie oft?",
+   "siempre, a veces, nunca. Nunca vor dem Verb ohne no, nach dem Verb mit no: no bailo nunca."
+  ],
+  "tambien": [
+   "también und tampoco",
+   "Auf ja: también, auf nein: tampoco. Bei gustar: a mí también, a mí tampoco."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-playa"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "la playa",
+   "opts": [
+    "es-el-parque",
+    "es-la-playa",
+    "es-el-cine",
+    "es-el-futbol"
+   ],
+   "a": 1,
+   "explain": "«la playa» ist der Strand. Der Park heisst «el parque», das Kino «el cine»."
+  },
+  {
+   "id": "t1",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-nadar",
+    "es-leer",
+    "es-bailar",
+    "es-cocinar",
+    "es-caminar"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "nadar",
+     "schwimmen"
+    ],
+    [
+     "leer",
+     "lesen"
+    ],
+    [
+     "bailar",
+     "tanzen"
+    ],
+    [
+     "cocinar",
+     "kochen"
+    ],
+    [
+     "caminar",
+     "spazieren gehen"
+    ]
+   ],
+   "explain": "nadar (schwimmen), leer (lesen), bailar (tanzen), cocinar (kochen), caminar (zu Fuss gehen, spazieren)."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "haeufigkeit",
+   "words": [
+    "es-a-veces"
+   ],
+   "q": "Was heisst «a veces»?",
+   "opts": [
+    "immer",
+    "manchmal",
+    "nie",
+    "heute"
+   ],
+   "a": 1,
+   "explain": "«a veces» heisst manchmal. Immer heisst «siempre», nie heisst «nunca», heute heisst «hoy»."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "gustar",
+   "words": [
+    "es-caminar",
+    "es-me-gusta"
+   ],
+   "q": "Pietro fragt Señora López höflich, ob sie gern spazieren geht. Was sagt er?",
+   "opts": [
+    "¿Te gusta caminar?",
+    "¿Le gusta caminar?",
+    "¿Me gusta caminar?"
+   ],
+   "optsDe": [
+    "Gehst du gern spazieren?",
+    "Gehen Sie gern spazieren?",
+    "Gehe ich gern spazieren?"
+   ],
+   "a": 1,
+   "explain": "Mit «usted» heisst es «le gusta»: ¿Le gusta caminar? «te gusta» ist für tú, «me gusta» für dich selbst."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "gustar",
+   "words": [
+    "es-me-gusta",
+    "es-el-deporte"
+   ],
+   "q": "Ergänze:",
+   "before": "Me",
+   "after": "los deportes.",
+   "de": "Ich mag Sport.",
+   "answers": [
+    "gustan"
+   ],
+   "wrongs": {
+    "gusta": "«los deportes» ist Mehrzahl. Darum «gustan», mit n.",
+    "gusto": "«me gusto» heisst «ich gefalle mir». Hier gefallen die Sportarten: me gustan.",
+    "gustas": "«gustas» passt nicht. Mehrere Sachen gefallen: me gustan."
+   },
+   "explain": "Was gefällt, bestimmt die Form: los deportes (Mehrzahl) → me gustan."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "ir",
+   "words": [
+    "es-el-cine"
+   ],
+   "q": "Ergänze die Form von «ir»:",
+   "before": "Los sábados yo",
+   "after": "al cine con mi hermana.",
+   "de": "Samstags gehe ich mit meiner Schwester ins Kino.",
+   "answers": [
+    "voy"
+   ],
+   "wrongs": {
+    "vas": "«vas» heisst «du gehst». Mit «yo» heisst es «voy».",
+    "va": "«va» heisst «er, sie geht». Mit «yo» heisst es «voy».",
+    "ir": "«ir» ist die Grundform. Mit «yo» brauchst du «voy».",
+    "vo": "Die Form endet auf y: voy."
+   },
+   "explain": "ir ist unregelmässig: yo voy, tú vas, él/ella/usted va."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "ir",
+   "words": [
+    "es-el-parque"
+   ],
+   "q": "Ergänze:",
+   "before": "Pietro va",
+   "after": "parque con Carlos.",
+   "de": "Pietro geht mit Carlos in den Park.",
+   "answers": [
+    "al"
+   ],
+   "wrongs": {
+    "a el": "a + el wird immer zu «al».",
+    "a": "Vor «parque» steht noch «el». a + el = al.",
+    "en el": "Wohin? Nach «ir» steht «a», nicht «en». a + el = al.",
+    "en": "Wohin? Nach «ir» steht «a», nicht «en». a + el = al.",
+    "el": "Es fehlt das «a» (wohin?). a + el = al."
+   },
+   "explain": "Wohin man geht, sagt man mit «a». Vor «el» verschmilzt es: a + el parque = al parque."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "haeufigkeit",
+   "words": [
+    "es-la-playa"
+   ],
+   "q": "Bilde den Satz: «Ich gehe nie an den Strand.»",
+   "tokens": [
+    "Yo",
+    "nunca",
+    "voy",
+    "va",
+    "a",
+    "la",
+    "playa."
+   ],
+   "answers": [
+    "Yo nunca voy a la playa.",
+    "Nunca voy a la playa."
+   ],
+   "de": "Ich gehe nie an den Strand.",
+   "explain": "«nunca» steht vor dem Verb, dann braucht es kein «no». «va» heisst «er, sie geht» und passt nicht zu «yo»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "gustar",
+   "words": [
+    "es-escuchar-musica",
+    "es-me-gusta"
+   ],
+   "q": "Bilde den Satz: «Hörst du gern Musik?»",
+   "tokens": [
+    "¿Te",
+    "gusta",
+    "gustan",
+    "escuchar",
+    "música?"
+   ],
+   "answers": [
+    "¿Te gusta escuchar música?"
+   ],
+   "de": "Hörst du gern Musik?",
+   "explain": "Vor einem Verb (escuchar) steht immer «gusta», nicht «gustan». «te» heisst hier «dir»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "gustar",
+   "words": [
+    "es-leer",
+    "es-me-gusta"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich lese gern.",
+   "answers": [
+    "Me gusta leer.",
+    "A mí me gusta leer."
+   ],
+   "wrongs": {
+    "yo gusto leer": "«yo gusto» heisst «ich gefalle». Richtig: Me gusta leer (wörtlich: mir gefällt lesen).",
+    "me gusto leer": "«gusto» passt nicht. Das Lesen gefällt dir: Me gusta leer.",
+    "me gustan leer": "Vor einem Verb steht «gusta», nicht «gustan»: Me gusta leer.",
+    "me gusta leo": "Nach «me gusta» steht die Grundform des Verbs: Me gusta leer.",
+    "yo gusta leer": "Nicht «yo», sondern «me» (mir): Me gusta leer."
+   },
+   "explain": "«etwas gern machen» heisst «me gusta» + Grundform des Verbs: Me gusta leer."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "konjugation",
+   "words": [
+    "es-el-futbol"
+   ],
+   "q": "Übersetze (zu Ana):",
+   "de": "Spielst du am Samstag Fussball?",
+   "answers": [
+    "¿Juegas al fútbol el sábado?",
+    "¿Juegas fútbol el sábado?",
+    "¿Tú juegas al fútbol el sábado?",
+    "¿Tú juegas fútbol el sábado?",
+    "¿El sábado juegas al fútbol?",
+    "¿El sábado juegas fútbol?",
+    "¿Juegas al futbol el sábado?",
+    "¿Juegas futbol el sábado?",
+    "¿Tú juegas al futbol el sábado?",
+    "¿Tú juegas futbol el sábado?",
+    "¿El sábado juegas al futbol?",
+    "¿El sábado juegas futbol?",
+    "¿Juegas tú al fútbol el sábado?",
+    "¿Juegas tú fútbol el sábado?"
+   ],
+   "wrongs": {
+    "jugas al futbol el sabado": "Bei jugar wird u zu ue: juegas.",
+    "jugas futbol el sabado": "Bei jugar wird u zu ue: juegas.",
+    "juegas el futbol el sabado": "Man sagt «jugar al fútbol» oder «jugar fútbol», aber nicht «jugar el fútbol».",
+    "juegas al futbol en el sabado": "«am Samstag» heisst «el sábado», ohne «en».",
+    "juegas al futbol los sabados": "«los sábados» heisst «samstags», also jeden Samstag. «am Samstag» heisst «el sábado».",
+    "juega al futbol el sabado": "«juega» heisst «er, sie spielt». Zu Ana (tú): juegas."
+   },
+   "explain": "jugar: juego, juegas, juega. «am Samstag» heisst «el sábado», ohne Präposition."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "tambien",
+   "toDe": true,
+   "words": [
+    "es-bailar"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "A mí también me gusta bailar.",
+   "answers": [
+    "Ich tanze auch gern.",
+    "Ich tanze auch gerne.",
+    "Auch ich tanze gern.",
+    "Auch ich tanze gerne.",
+    "Ich mag auch tanzen.",
+    "Mir gefällt es auch zu tanzen.",
+    "Mir gefällt Tanzen auch.",
+    "Ich mag Tanzen auch.",
+    "Ich mag es auch zu tanzen.",
+    "Auch ich mag Tanzen.",
+    "Auch mir gefällt Tanzen.",
+    "Auch mir gefällt es zu tanzen."
+   ],
+   "explain": "«A mí también» heisst «ich auch» (wörtlich: mir auch). «me gusta bailar» heisst «ich tanze gern»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "haeufigkeit",
+   "words": [
+    "es-caminar",
+    "es-el-parque"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Siempre camino en el parque.",
+   "opts": [
+    "Nunca camino en el parque.",
+    "Siempre camino en el parque.",
+    "A veces camino en el parque.",
+    "Siempre camino en la playa."
+   ],
+   "optsDe": [
+    "Ich gehe nie im Park spazieren.",
+    "Ich gehe immer im Park spazieren.",
+    "Ich gehe manchmal im Park spazieren.",
+    "Ich gehe immer am Strand spazieren."
+   ],
+   "a": 1,
+   "explain": "Du hast «siempre» (immer) und «camino» (ich gehe spazieren) gehört."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "tambien",
+   "words": [
+    "es-ver-peliculas",
+    "es-leer"
+   ],
+   "q": "Ana sagt etwas. Du schaust auch nicht gern Filme. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "No me gusta ver películas. ¿Y a ti?",
+     "de": "Ich schaue nicht gern Filme. Und du?"
+    }
+   ],
+   "opts": [
+    "A mí tampoco. Me gusta más leer.",
+    "A mí sí. Me gusta mucho el cine.",
+    "Yo también."
+   ],
+   "optsDe": [
+    "Ich auch nicht. Ich lese lieber.",
+    "Ich schon. Ich mag Kino sehr.",
+    "Ich auch."
+   ],
+   "a": 0,
+   "explain": "Ana verneint (no me gusta). Wenn du gleicher Meinung bist, sagst du «a mí tampoco» (ich auch nicht). «A mí sí» (ich schon) heisst, dass du Filme magst. «Yo también» ist doppelt falsch: auf ein Nein antwortet man mit «tampoco», und bei gustar sagt man «a mí», nicht «yo»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "gustar",
+   "words": [
+    "es-nadar",
+    "es-leer"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Me",
+    "gustan",
+    "nadar",
+    "y",
+    "leer."
+   ],
+   "a": 1,
+   "fix": "gusta",
+   "de": "Ich schwimme und lese gern.",
+   "explain": "Vor Verben steht immer «gusta», auch wenn es mehrere sind: Me gusta nadar y leer. «gustan» nur bei mehreren Sachen (Me gustan las películas)."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-cocinar"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "Me gusta cocinar.",
+   "opts": [
+    "es-bailar",
+    "es-cocinar",
+    "es-nadar",
+    "es-ver-peliculas"
+   ],
+   "a": 1,
+   "explain": "«Me gusta cocinar» heisst «Ich koche gern»."
+  }
+ ]
+}

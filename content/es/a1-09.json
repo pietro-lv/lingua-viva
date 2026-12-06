@@ -1,0 +1,618 @@
+{
+ "id": "es-a1-09",
+ "lang": "es",
+ "level": "A1",
+ "nr": 9,
+ "title": "De compras",
+ "de": "Einkaufen",
+ "minutes": 15,
+ "can": [
+  "Kann in einem Geschäft oder auf dem Markt nach dem Preis fragen und Preise bis 1000 verstehen.",
+  "Kann Kleidungsstücke mit Farbe und Grösse einfach beschreiben.",
+  "Kann mit «este, esta, estos, estas» auf Dinge zeigen und sagen, was ihm gefällt.",
+  "Kann beim Kleiderkauf nach einer Grösse fragen und einfache Fragen des Verkaufspersonals beantworten."
+ ],
+ "goal": "Du kannst auf dem Markt nach Preisen fragen, Zahlen bis 1000 verstehen und Kleider mit Farbe und Grösse beschreiben.",
+ "intro": "Pietro ist auf einem Markt in Ciudad de México. Er sucht ein Hemd und fragt eine Verkäuferin nach den Preisen.",
+ "dialog": [
+  {
+   "who": "Vendedora",
+   "text": "Buenas tardes. ¿Qué busca?",
+   "de": "Guten Tag. Was suchen Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenas tardes. Busco una camisa. ¿Cuánto cuesta esta camisa azul?",
+   "de": "Guten Tag. Ich suche ein Hemd. Wie viel kostet dieses blaue Hemd?"
+  },
+  {
+   "who": "Vendedora",
+   "text": "Cuesta trescientos cincuenta pesos.",
+   "de": "Es kostet dreihundertfünfzig Pesos."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Tiene esta camisa en talla grande?",
+   "de": "Haben Sie dieses Hemd in Grösse L?"
+  },
+  {
+   "who": "Vendedora",
+   "text": "Sí, claro. Aquí tiene.",
+   "de": "Ja, natürlich. Bitte sehr."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias. ¿Y cuánto cuestan estos zapatos negros?",
+   "de": "Danke. Und wie viel kosten diese schwarzen Schuhe?"
+  },
+  {
+   "who": "Vendedora",
+   "text": "Cuestan ochocientos pesos.",
+   "de": "Sie kosten achthundert Pesos."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Uy, son muy caros!",
+   "de": "Oh, die sind sehr teuer!"
+  },
+  {
+   "who": "Vendedora",
+   "text": "Estos zapatos rojos son baratos. Cuestan doscientos pesos.",
+   "de": "Diese roten Schuhe sind billig. Sie kosten zweihundert Pesos."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias, pero no me gustan los zapatos rojos. Quiero la camisa.",
+   "de": "Danke, aber die roten Schuhe gefallen mir nicht. Ich möchte das Hemd."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-tienda",
+   "text": "la tienda",
+   "de": "der Laden, das Geschäft",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tiendas",
+   "note": "Achtung: «la tienda» heisst auch «das Zelt». Ein Kleidergeschäft ist «la tienda de ropa».",
+   "ex": "Busco una tienda de ropa.",
+   "exde": "Ich suche ein Kleidergeschäft.",
+   "emoji": "🏪",
+   "photoHint": "small clothing store front Mexico City"
+  },
+  {
+   "id": "es-el-mercado",
+   "text": "el mercado",
+   "de": "der Markt",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los mercados",
+   "note": "In Mexiko hat fast jedes Quartier seinen Markt mit Obst, Essen und Kleidern.",
+   "ex": "Los sábados voy al mercado.",
+   "exde": "Am Samstag gehe ich jeweils auf den Markt.",
+   "emoji": "🧺",
+   "photoHint": "traditional market stalls Mexico City"
+  },
+  {
+   "id": "es-la-camisa",
+   "text": "la camisa",
+   "de": "das Hemd",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las camisas",
+   "note": "Ein Hemd mit Knöpfen. Ein T-Shirt heisst «la camiseta», in Mexiko auch «la playera». Achtung: «la camisa» ist weiblich.",
+   "ex": "Busco una camisa azul.",
+   "exde": "Ich suche ein blaues Hemd.",
+   "emoji": "👔",
+   "photoHint": "blue button-up shirt on hanger"
+  },
+  {
+   "id": "es-los-pantalones",
+   "text": "los pantalones",
+   "de": "die Hose",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Spanisch sagt meist die Mehrzahl: «los pantalones» ist eine Hose. «el pantalón» ist auch richtig.",
+   "ex": "Estos pantalones son muy caros.",
+   "exde": "Diese Hose ist sehr teuer.",
+   "emoji": "👖",
+   "photoHint": "folded trousers on shop shelf"
+  },
+  {
+   "id": "es-los-zapatos",
+   "text": "los zapatos",
+   "de": "die Schuhe",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Ein Schuh: «el zapato». Das z klingt in Lateinamerika wie ein scharfes s: «sapatos».",
+   "ex": "Me gustan tus zapatos negros.",
+   "exde": "Mir gefallen deine schwarzen Schuhe.",
+   "emoji": "👞",
+   "photoHint": "pair of black leather shoes"
+  },
+  {
+   "id": "es-rojo",
+   "text": "rojo",
+   "de": "rot",
+   "type": "Adjektiv",
+   "note": "Passt sich an: rojo, roja, rojos, rojas. Das j klingt wie «ch» in «Bach».",
+   "ex": "Ana tiene un carro rojo.",
+   "exde": "Ana hat ein rotes Auto.",
+   "emoji": "🔴"
+  },
+  {
+   "id": "es-azul",
+   "text": "azul",
+   "de": "blau",
+   "type": "Adjektiv",
+   "note": "Gleich für männlich und weiblich: el carro azul, la camisa azul. Mehrzahl: azules.",
+   "ex": "Me gusta la camisa azul.",
+   "exde": "Mir gefällt das blaue Hemd.",
+   "emoji": "🔵"
+  },
+  {
+   "id": "es-negro",
+   "text": "negro",
+   "de": "schwarz",
+   "type": "Adjektiv",
+   "note": "Passt sich an: negro, negra, negros, negras. Die Farbe steht nach dem Nomen.",
+   "ex": "Busco unos pantalones negros.",
+   "exde": "Ich suche eine schwarze Hose.",
+   "emoji": "⚫"
+  },
+  {
+   "id": "es-grande",
+   "text": "grande",
+   "de": "gross",
+   "type": "Adjektiv",
+   "note": "Gleich für männlich und weiblich, Mehrzahl: grandes. «talla grande» ist Grösse L.",
+   "ex": "El mercado es muy grande.",
+   "exde": "Der Markt ist sehr gross.",
+   "emoji": "🐘"
+  },
+  {
+   "id": "es-pequeno",
+   "text": "pequeño",
+   "de": "klein",
+   "type": "Adjektiv",
+   "note": "Passt sich an: pequeño, pequeña, pequeños, pequeñas. In Mexiko sagt man oft «chico»: «talla chica» ist Grösse S.",
+   "ex": "Vivo en una casa pequeña.",
+   "exde": "Ich wohne in einem kleinen Haus.",
+   "emoji": "🐭"
+  },
+  {
+   "id": "es-caro",
+   "text": "caro",
+   "de": "teuer",
+   "type": "Adjektiv",
+   "note": "Passt sich an: caro, cara, caros, caras. «muy caro» heisst «sehr teuer».",
+   "ex": "Los zapatos son muy caros.",
+   "exde": "Die Schuhe sind sehr teuer.",
+   "emoji": "💎"
+  },
+  {
+   "id": "es-barato",
+   "text": "barato",
+   "de": "billig, günstig",
+   "type": "Adjektiv",
+   "note": "Passt sich an: barato, barata, baratos, baratas. Das Gegenteil ist «caro».",
+   "ex": "En el mercado, la fruta es barata.",
+   "exde": "Auf dem Markt ist das Obst billig.",
+   "emoji": "🪙"
+  },
+  {
+   "id": "es-la-talla",
+   "text": "la talla",
+   "de": "die Grösse (bei Kleidern)",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las tallas",
+   "note": "Nicht mit der deutschen «Taille» verwechseln! Bei Schuhen fragt man nach «el número».",
+   "ex": "¿Tiene esta camisa en talla grande?",
+   "exde": "Haben Sie dieses Hemd in Grösse L?",
+   "emoji": "📏",
+   "photoHint": "clothing size label tag"
+  },
+  {
+   "id": "es-cuanto-cuesta",
+   "text": "¿Cuánto cuesta?",
+   "de": "Wie viel kostet es?",
+   "type": "Frage",
+   "note": "Für mehrere Dinge: «¿Cuánto cuestan?». «cuánto» mit Akzent auf dem a.",
+   "ex": "¿Cuánto cuesta esta camisa?",
+   "exde": "Wie viel kostet dieses Hemd?",
+   "emoji": "🏷️"
+  }
+ ],
+ "grammar": "<h2>¿Cuánto cuesta? Preise und Zahlen bis 1000</h2>\n<p>Für <b>eine</b> Sache fragst du <b>¿Cuánto cuesta?</b>, für <b>mehrere</b> Sachen <b>¿Cuánto cuestan?</b>. Achtung: Auf Deutsch sagt man «die Hose kostet», aber «los pantalones» ist Mehrzahl, also <b>cuestan</b>.</p>\n<table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>¿Cuánto cuesta</b> la camisa?</td><td>Wie viel kostet das Hemd?</td></tr><tr><td><b>Cuesta</b> trescientos pesos.</td><td>Es kostet 300 Pesos.</td></tr><tr><td><b>¿Cuánto cuestan</b> los zapatos?</td><td>Wie viel kosten die Schuhe?</td></tr><tr><td><b>Cuestan</b> ochocientos pesos.</td><td>Sie kosten 800 Pesos.</td></tr></table>\n<p>Das Verb heisst <b>costar</b>. In diesen Formen wird aus o ein <b>ue</b>: cuesta, cuestan. «costa» oder «costan» gibt es nicht.</p>\n<table><tr><th>Zahl</th><th>Spanisch</th></tr><tr><td>100</td><td><b>cien</b></td></tr><tr><td>120</td><td>ciento veinte</td></tr><tr><td>200</td><td>doscientos</td></tr><tr><td>300</td><td>trescientos</td></tr><tr><td>400</td><td>cuatrocientos</td></tr><tr><td>500</td><td><b>quinientos</b> (unregelmässig)</td></tr><tr><td>600</td><td>seiscientos</td></tr><tr><td>700</td><td><b>setecientos</b> (unregelmässig)</td></tr><tr><td>800</td><td>ochocientos</td></tr><tr><td>900</td><td><b>novecientos</b> (unregelmässig)</td></tr><tr><td>1000</td><td><b>mil</b></td></tr></table>\n<p>Merke: <b>cien</b> nur für genau 100 (cien pesos: 100 Pesos). Ab 101 heisst es <b>ciento</b>: ciento veinte (120). Zwischen Hunderter und Zehner steht <b>kein</b> «y»: trescientos cincuenta (350). Das «y» kommt nur zwischen Zehner und Einer: trescientos cincuenta y cinco (355). 1000 heisst einfach <b>mil</b>, ohne «un». Vor weiblichen Wörtern endet der Hunderter auf -as: doscientas camisas (200 Hemden).</p>\n<p>In Mexiko steht vor Preisen ein $-Zeichen: <b>$350</b> heisst 350 Pesos, nicht Dollar.</p>\n<h2>este, esta, estos, estas</h2>\n<p>Mit diesen Wörtern zeigst du auf Dinge in deiner Nähe: dieser, diese, dieses.</p>\n<table><tr><th></th><th>Spanisch</th><th>Deutsch</th></tr><tr><td>männlich</td><td><b>este</b> mercado</td><td>dieser Markt</td></tr><tr><td>weiblich</td><td><b>esta</b> camisa</td><td>dieses Hemd</td></tr><tr><td>männlich Mehrzahl</td><td><b>estos</b> zapatos</td><td>diese Schuhe</td></tr><tr><td>weiblich Mehrzahl</td><td><b>estas</b> tiendas</td><td>diese Läden</td></tr></table>\n<p>Es zählt das Geschlecht des <b>spanischen</b> Wortes: «das Hemd» ist sächlich, aber <b>la camisa</b> ist weiblich, also <b>esta camisa</b>. Ein sächliches Geschlecht gibt es im Spanischen nicht.</p>\n<p>Achte auf den Akzent: <b>esta</b> (diese, dieses) hat keinen. <b>está</b> mit Akzent ist eine Form von «sein», wie in «¿Cómo está usted?».</p>\n<h2>Farben und andere Adjektive</h2>\n<p>Das Adjektiv steht im Spanischen meist <b>nach</b> dem Nomen. Und es passt sich an: männlich oder weiblich, Einzahl oder Mehrzahl.</p>\n<table><tr><th>Endung</th><th>männlich</th><th>weiblich</th><th>Mehrzahl männlich</th><th>Mehrzahl weiblich</th></tr><tr><td>-o</td><td>rojo</td><td>roja</td><td>rojos</td><td>rojas</td></tr><tr><td>-e</td><td>grande</td><td>grande</td><td>grandes</td><td>grandes</td></tr><tr><td>Konsonant</td><td>azul</td><td>azul</td><td>azules</td><td>azules</td></tr></table>\n<table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>el carro <b>rojo</b></td><td>das rote Auto</td></tr><tr><td>la camisa <b>roja</b></td><td>das rote Hemd</td></tr><tr><td>los zapatos <b>negros</b></td><td>die schwarzen Schuhe</td></tr><tr><td>las camisas <b>azules</b></td><td>die blauen Hemden</td></tr><tr><td>Los zapatos son <b>caros</b>.</td><td>Die Schuhe sind teuer.</td></tr></table>\n<p>Typische Fehler: «la roja camisa» (falsche Stellung) und «la camisa rojo» (nicht angepasst). Richtig ist <b>la camisa roja</b>. Anders als im Deutschen passt sich das Adjektiv auch nach «es» und «son» an: «Die Schuhe sind teuer» heisst <b>Los zapatos son caros</b>, nicht «caro».</p>",
+ "tags": {
+  "preis": [
+   "cuesta / cuestan",
+   "Eine Sache: «¿Cuánto cuesta?». Mehrere Sachen: «¿Cuánto cuestan?». Nie «costa»."
+  ],
+  "demonstrativ": [
+   "este, esta, estos, estas",
+   "Es zählt das spanische Geschlecht: esta camisa, este mercado, estos zapatos. «esta» ohne Akzent."
+  ],
+  "adjektiv": [
+   "Adjektive anpassen",
+   "Das Adjektiv steht nach dem Nomen und passt sich an: la camisa roja, los zapatos rojos. Auch nach «es/son»: son caros."
+  ],
+  "hunderter": [
+   "Zahlen bis 1000",
+   "cien (100), ciento veinte (120), quinientos (500), setecientos (700), novecientos (900), mil (1000). Kein «y» nach dem Hunderter."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-barato"
+   ],
+   "q": "Was heisst «barato»?",
+   "opts": [
+    "billig, günstig",
+    "teuer",
+    "gross",
+    "schwarz"
+   ],
+   "a": 0,
+   "explain": "«barato» heisst billig oder günstig. Das Gegenteil ist «caro» (teuer)."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-tienda",
+    "es-el-mercado",
+    "es-la-camisa",
+    "es-los-pantalones",
+    "es-la-talla"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la tienda",
+     "der Laden"
+    ],
+    [
+     "el mercado",
+     "der Markt"
+    ],
+    [
+     "la camisa",
+     "das Hemd"
+    ],
+    [
+     "los pantalones",
+     "die Hose"
+    ],
+    [
+     "la talla",
+     "die Kleidergrösse"
+    ]
+   ],
+   "explain": "la tienda (Laden), el mercado (Markt), la camisa (Hemd), los pantalones (Hose, auf Spanisch Mehrzahl), la talla (Kleidergrösse, nicht «Taille»)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-los-zapatos"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "los zapatos",
+   "opts": [
+    "es-la-camisa",
+    "es-los-pantalones",
+    "es-los-zapatos",
+    "es-la-tienda"
+   ],
+   "a": 2,
+   "explain": "«los zapatos» sind die Schuhe. Ein Schuh heisst «el zapato»."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "preis",
+   "words": [
+    "es-cuanto-cuesta",
+    "es-los-pantalones"
+   ],
+   "q": "Ergänze die Form von «kosten»:",
+   "before": "¿Cuánto",
+   "after": "los pantalones?",
+   "de": "Wie viel kostet die Hose?",
+   "answers": [
+    "cuestan"
+   ],
+   "wrongs": {
+    "cuesta": "«los pantalones» ist auf Spanisch Mehrzahl, auch wenn es auf Deutsch «die Hose» heisst. Darum «cuestan».",
+    "costan": "Bei «costar» wird aus o ein ue: «cuestan».",
+    "cuestas": "«cuestas» ist die du-Form. Für mehrere Dinge brauchst du «cuestan»."
+   },
+   "explain": "«los pantalones» ist Mehrzahl, darum «¿Cuánto cuestan?». Für eine Sache sagst du «¿Cuánto cuesta?»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "demonstrativ",
+   "words": [
+    "es-la-camisa"
+   ],
+   "q": "Ergänze «dieses»:",
+   "before": "Me gusta",
+   "after": "camisa.",
+   "de": "Mir gefällt dieses Hemd.",
+   "answers": [
+    "esta",
+    "esa"
+   ],
+   "wrongs": {
+    "este": "«camisa» ist weiblich (la camisa), darum «esta». Auf Deutsch heisst es «das Hemd», aber im Spanischen gibt es kein sächliches Geschlecht.",
+    "estas": "«estas» ist Mehrzahl. Für ein Hemd brauchst du «esta».",
+    "estos": "«estos» ist männlich und Mehrzahl. Für ein Hemd brauchst du «esta».",
+    "ese": "«camisa» ist weiblich (la camisa), darum «esta» mit a."
+   },
+   "explain": "«la camisa» ist weiblich, darum «esta camisa». Schreibe «esta» ohne Akzent: «está» ist eine Form von «sein»."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "hunderter",
+   "words": [
+    "es-cuanto-cuesta"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Cuesta quinientos pesos.",
+   "opts": [
+    "Cuesta cincuenta pesos.",
+    "Cuesta quinientos pesos.",
+    "Cuesta quince pesos.",
+    "Cuesta cien pesos."
+   ],
+   "optsDe": [
+    "Es kostet 50 Pesos.",
+    "Es kostet 500 Pesos.",
+    "Es kostet 15 Pesos.",
+    "Es kostet 100 Pesos."
+   ],
+   "a": 1,
+   "explain": "«quinientos» heisst 500. Nicht verwechseln mit «cincuenta» (50) und «quince» (15)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "adjektiv",
+   "words": [
+    "es-rojo",
+    "es-los-zapatos"
+   ],
+   "q": "Ergänze «rot»:",
+   "before": "Busco unos zapatos",
+   "after": ".",
+   "de": "Ich suche rote Schuhe.",
+   "answers": [
+    "rojos"
+   ],
+   "wrongs": {
+    "rojo": "«zapatos» ist Mehrzahl, darum braucht auch die Farbe ein s: «rojos».",
+    "rojas": "«zapatos» ist männlich (los zapatos), darum «rojos» mit o.",
+    "roja": "«zapatos» ist männlich und Mehrzahl: «rojos»."
+   },
+   "explain": "Das Adjektiv passt sich an: los zapatos (männlich, Mehrzahl) → rojos."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-la-camisa",
+    "es-azul"
+   ],
+   "q": "Bilde den Satz: «Mir gefällt dieses blaue Hemd.»",
+   "tokens": [
+    "Me",
+    "gusta",
+    "esta",
+    "camisa",
+    "azul.",
+    "este"
+   ],
+   "answers": [
+    "Me gusta esta camisa azul.",
+    "Esta camisa azul me gusta."
+   ],
+   "de": "Mir gefällt dieses blaue Hemd.",
+   "explain": "Die Farbe steht nach dem Nomen: «camisa azul». Und «esta», weil «la camisa» weiblich ist."
+  },
+  {
+   "id": "t12",
+   "type": "mc",
+   "tag": "hunderter",
+   "words": [],
+   "q": "Wie heisst 700 auf Spanisch?",
+   "opts": [
+    "sietecientos",
+    "setecientos",
+    "setenta",
+    "siete mil"
+   ],
+   "optsDe": [
+    "(diese Form gibt es nicht)",
+    "700",
+    "70",
+    "7000"
+   ],
+   "a": 1,
+   "explain": "700 heisst «setecientos», ohne i. Auch 500 (quinientos) und 900 (novecientos) sind unregelmässig."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "preis",
+   "words": [
+    "es-cuanto-cuesta",
+    "es-los-zapatos",
+    "es-negro"
+   ],
+   "q": "Bilde die Frage: «Wie viel kosten diese schwarzen Schuhe?»",
+   "tokens": [
+    "¿Cuánto",
+    "cuestan",
+    "estos",
+    "zapatos",
+    "negros?",
+    "cuesta"
+   ],
+   "answers": [
+    "¿Cuánto cuestan estos zapatos negros?",
+    "¿Estos zapatos negros cuánto cuestan?"
+   ],
+   "de": "Wie viel kosten diese schwarzen Schuhe?",
+   "explain": "Mehrere Schuhe, darum «cuestan» (nicht «cuesta»). Die Farbe kommt nach «zapatos» und bekommt auch ein s: «negros»."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-azul"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "azul",
+   "opts": [
+    "es-rojo",
+    "es-azul",
+    "es-negro"
+   ],
+   "a": 1,
+   "explain": "«azul» heisst blau. «rojo» ist rot, «negro» schwarz."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-talla",
+    "es-grande"
+   ],
+   "q": "Die Verkäuferin fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Vendedora",
+     "text": "Buenas tardes. ¿Qué talla busca?",
+     "de": "Guten Tag. Welche Grösse suchen Sie?"
+    }
+   ],
+   "opts": [
+    "Talla grande, por favor.",
+    "Trescientos pesos, por favor.",
+    "Sí, me gustan los zapatos."
+   ],
+   "optsDe": [
+    "Grösse L, bitte.",
+    "Dreihundert Pesos, bitte.",
+    "Ja, die Schuhe gefallen mir."
+   ],
+   "a": 0,
+   "explain": "Sie fragt nach der Grösse («talla»). «talla grande» ist Grösse L."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "preis",
+   "words": [
+    "es-cuanto-cuesta",
+    "es-la-camisa"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie viel kostet das Hemd?",
+   "answers": [
+    "¿Cuánto cuesta la camisa?",
+    "¿La camisa cuánto cuesta?",
+    "¿Cuánto vale la camisa?",
+    "¿Cuánto cuesta esta camisa?",
+    "¿Qué precio tiene la camisa?",
+    "¿Cuánto es la camisa?"
+   ],
+   "wrongs": {
+    "cuanto cuestan la camisa": "Ein Hemd ist eine Sache, darum «cuesta», nicht «cuestan».",
+    "cuanto costa la camisa": "Bei «costar» wird aus o ein ue: «cuesta».",
+    "cuanto cuesta el camisa": "«camisa» ist weiblich: «la camisa»."
+   },
+   "explain": "Für eine Sache: «¿Cuánto cuesta…?». «cuánto» hat in der Frage einen Akzent auf dem a."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "adjektiv",
+   "words": [
+    "es-los-zapatos",
+    "es-negro",
+    "es-caro"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Los",
+    "zapatos",
+    "negros",
+    "son",
+    "muy",
+    "caro."
+   ],
+   "a": 5,
+   "fix": "caros",
+   "de": "Die schwarzen Schuhe sind sehr teuer.",
+   "explain": "Auf Deutsch bleibt «teuer» nach «sind» gleich. Auf Spanisch passt sich das Adjektiv auch hier an: los zapatos → caros."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "adjektiv",
+   "words": [
+    "es-pequeno",
+    "es-la-camisa"
+   ],
+   "q": "Übersetze:",
+   "de": "Das Hemd ist klein.",
+   "answers": [
+    "La camisa es pequeña.",
+    "La camisa es chica.",
+    "La camisa está pequeña.",
+    "La camisa está chica."
+   ],
+   "wrongs": {
+    "la camisa es pequeno": "«camisa» ist weiblich, darum «pequeña» mit a.",
+    "el camisa es pequeno": "«camisa» ist weiblich: «la camisa es pequeña».",
+    "la camisa es chico": "«camisa» ist weiblich, darum «chica» mit a.",
+    "la camisa es pequenos": "Es ist ein Hemd, also Einzahl und weiblich: «pequeña»."
+   },
+   "explain": "«la camisa» ist weiblich, also «pequeña» (oder in Mexiko «chica»). Das ñ klingt wie «nj»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "toDe": true,
+   "tag": "adjektiv",
+   "words": [
+    "es-los-pantalones",
+    "es-negro",
+    "es-caro"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Los pantalones negros son caros.",
+   "answers": [
+    "Die schwarze Hose ist teuer.",
+    "Die schwarzen Hosen sind teuer.",
+    "Schwarze Hosen sind teuer."
+   ],
+   "explain": "«los pantalones» ist auf Spanisch Mehrzahl, meint aber meist eine Hose. Darum auch «negros» und «caros» mit s."
+  }
+ ]
+}

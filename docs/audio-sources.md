@@ -28,7 +28,17 @@ Nicht verwendet: Piper es_MX-claude-high (Tonhöhe 204 Hz, klingt nicht männlic
 
 Ob die Stimme wirklich warm und natürlich klingt, kann nur Pietro beim Anhören beurteilen. Ein Wechsel ist einfach: in `tools/make_audio.py` die Stimme ändern und das Skript erneut laufen lassen.
 
-**Englisch: Kokoro «am_michael», Lautung en-us, Tempo 0.92.** Vorläufig: männlich, amerikanisch, in der Bewertung des Modells (VOICES.md) mit C+ gleichauf mit fenrir und puck an der Spitze der männlichen Stimmen. Endgültige Wahl beim Englischkurs nach Vergleich dieser drei.
+**Englisch: Kokoro «am_michael», Lautung en-us, Tempo 0.92** (Entscheid 6.12.2026, nach Vergleich). Verglichen wurden die männlichen amerikanischen Kokoro-Stimmen michael, fenrir, puck, echo, eric, liam und onyx mit 10 Sätzen aus dem Kurs (automatische Rückschrift mit Whisper «small», Tonhöhe mit Praat/parselmouth):
+
+| Stimme | nicht erkannte Wörter (von 73) | Grundton | Bemerkung |
+|---|---|---|---|
+| michael | 4 (nur Zahlen als Ziffern geschrieben) | 118 Hz | ruhig, lebendige Satzmelodie |
+| puck | 4 (Zahlen als Ziffern) | 119 Hz | ähnlich wie michael |
+| fenrir | 5 (Zahlen als Ziffern) | 137 Hz | heller, gleichförmiger |
+| echo, onyx | 4 | 110 Hz, 91 Hz | tiefer; in der Modellbewertung schwächer |
+| eric, liam | 4–6 | 158 Hz, 122 Hz | heller bzw. weniger deutlich |
+
+Gründe für michael: so gut verstanden wie die besten, tiefe und warme Lage, natürliche Satzmelodie, in der Bewertung des Modells (VOICES.md) an der Spitze der männlichen amerikanischen Stimmen. Hörproben in `docs/hoerproben/englisch-michael.mp3`, `englisch-puck.mp3`, `englisch-fenrir.mp3` («Hi, how are you? Nice to meet you.»). Den Klang beurteilt nur Pietro; ein Wechsel ist einfach (Stimme in `tools/make_audio.py` ändern, Skript erneut laufen lassen).
 
 ## Technik
 

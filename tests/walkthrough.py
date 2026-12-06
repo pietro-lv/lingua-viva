@@ -50,7 +50,7 @@ async def lesson(pg, lid, fails, first=False):
         ts = await pg.evaluate("id => LV_TEST.COURSE[id.split('-')[0]].lessons.find(l => l.id === id).tasks", lid)
         import unicodedata
         plain = lambda x: ''.join(c for c in unicodedata.normalize('NFD', x) if unicodedata.category(c) != 'Mn')
-        acc = next((t for t in ts if t['type'] == 'translate' and not t.get('toDe') and t['answers'][0] != plain(t['answers'][0])), None)
+        acc = next((t for t in ts if t['type'] == 'translate' and not t.get('toDe') and t['answers'][0] != plain(t['answers'][0]) and all(plain(a).lower() != plain(t['answers'][0]).lower() or a == t['answers'][0] for a in t['answers'] if a == plain(a))), None)
         pic = next((t for t in ts if t['type'] == 'pic'), None)
         if acc: sabotage[acc['id']] = 'accent'
         if pic: sabotage[pic['id']] = 'wrong'

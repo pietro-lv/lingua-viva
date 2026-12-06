@@ -1,0 +1,677 @@
+{
+ "id": "es-a1-10",
+ "lang": "es",
+ "level": "A1",
+ "nr": 10,
+ "title": "En el restaurante",
+ "de": "Im Restaurant",
+ "minutes": 15,
+ "can": [
+  "Kann in einem Restaurant mit einfachen, höflichen Wendungen Essen und Getränke bestellen.",
+  "Kann nach der Speisekarte, der Toilette und der Rechnung fragen.",
+  "Kann in einfachen Worten sagen, wie das Essen schmeckt.",
+  "Kann nach dem Preis eines Gerichts fragen und einfache Angaben dazu verstehen."
+ ],
+ "goal": "Du kannst im Restaurant einen Tisch verlangen, höflich bestellen, sagen, wie es schmeckt, nach der Toilette fragen und die Rechnung verlangen.",
+ "intro": "Pietro und Ana essen in einem kleinen Restaurant in Ciudad de México zu Mittag. Der Kellner bringt die Speisekarte.",
+ "dialog": [
+  {
+   "who": "Mesero",
+   "text": "¡Buenas tardes! Aquí está el menú. ¿Qué desean tomar?",
+   "de": "Guten Tag! Hier ist die Speisekarte. Was möchten Sie trinken?"
+  },
+  {
+   "who": "Ana",
+   "text": "Para mí, un jugo de mango, por favor.",
+   "de": "Für mich einen Mangosaft, bitte."
+  },
+  {
+   "who": "Pietro",
+   "text": "Yo quisiera un agua. ¿Y me trae la sopa y el pescado, por favor?",
+   "de": "Ich hätte gern ein Wasser. Und bringen Sie mir bitte die Suppe und den Fisch?"
+  },
+  {
+   "who": "Mesero",
+   "text": "Claro. ¿Y para usted?",
+   "de": "Natürlich. Und für Sie?"
+  },
+  {
+   "who": "Ana",
+   "text": "Una ensalada con pollo, por favor.",
+   "de": "Einen Salat mit Poulet, bitte."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Mmm! El pescado está delicioso.",
+   "de": "Mmm! Der Fisch ist köstlich."
+  },
+  {
+   "who": "Ana",
+   "text": "Sí, y la ensalada también está muy rica.",
+   "de": "Ja, und der Salat ist auch sehr lecker."
+  },
+  {
+   "who": "Pietro",
+   "text": "Disculpe, ¿dónde está el baño?",
+   "de": "Entschuldigung, wo ist die Toilette?"
+  },
+  {
+   "who": "Mesero",
+   "text": "Allá, a la derecha.",
+   "de": "Dort drüben, rechts."
+  },
+  {
+   "who": "Pietro",
+   "text": "Gracias. ¿Y me trae la cuenta, por favor?",
+   "de": "Danke. Und bringen Sie mir bitte die Rechnung?"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-restaurante",
+   "text": "el restaurante",
+   "de": "das Restaurant",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los restaurantes",
+   "note": "Betonung auf «ran»: res-tau-RAN-te. Am Ende steht ein e.",
+   "ex": "Me gusta mucho este restaurante.",
+   "exde": "Dieses Restaurant gefällt mir sehr.",
+   "emoji": "🍽️",
+   "photoHint": "small restaurant dining room with tables"
+  },
+  {
+   "id": "es-la-mesa",
+   "text": "la mesa",
+   "de": "der Tisch",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las mesas",
+   "note": "Beim Eintreten sagst du: «Una mesa para dos, por favor.»",
+   "ex": "Una mesa para dos, por favor.",
+   "exde": "Einen Tisch für zwei, bitte.",
+   "emoji": "🪑",
+   "photoHint": "restaurant table set for two"
+  },
+  {
+   "id": "es-el-menu",
+   "text": "el menú",
+   "de": "die Speisekarte",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los menús",
+   "note": "Akzent auf dem u. In Mexiko hört man meist «el menú», in vielen Ländern auch «la carta». «el menú del día» ist das Tagesmenü.",
+   "ex": "¿Me trae el menú, por favor?",
+   "exde": "Bringen Sie mir bitte die Speisekarte?",
+   "emoji": "📖",
+   "photoHint": "restaurant menu card on a table"
+  },
+  {
+   "id": "es-el-mesero",
+   "text": "el mesero / la mesera",
+   "de": "der Kellner / die Kellnerin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los meseros / las meseras",
+   "note": "So sagt man in Mexiko und Kolumbien. In Peru hörst du «el mozo», in Spanien «el camarero». Den Kellner rufst du höflich mit «¡Disculpe!».",
+   "ex": "El mesero es muy simpático.",
+   "exde": "Der Kellner ist sehr nett.",
+   "emoji": "🤵",
+   "photoHint": "waiter carrying a tray with plates in a restaurant"
+  },
+  {
+   "id": "es-la-sopa",
+   "text": "la sopa",
+   "de": "die Suppe",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las sopas",
+   "note": "Typisch für Mexiko ist «la sopa de tortilla», eine Suppe mit Tortilla-Streifen.",
+   "ex": "La sopa de tortilla es muy rica.",
+   "exde": "Die Tortillasuppe ist sehr lecker.",
+   "emoji": "🍲",
+   "photoHint": "bowl of mexican tortilla soup"
+  },
+  {
+   "id": "es-la-carne",
+   "text": "la carne",
+   "de": "das Fleisch",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las carnes",
+   "note": "Oft ist Rindfleisch gemeint. «la carne asada» ist gegrilltes Rindfleisch, sehr beliebt in Mexiko.",
+   "ex": "No como carne.",
+   "exde": "Ich esse kein Fleisch.",
+   "emoji": "🥩",
+   "photoHint": "grilled beef on a plate"
+  },
+  {
+   "id": "es-el-pescado",
+   "text": "el pescado",
+   "de": "der Fisch (als Essen)",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pescados",
+   "note": "Achtung: Der lebende Fisch im Wasser heisst «el pez». Auf dem Teller ist es «el pescado».",
+   "ex": "Quisiera el pescado con arroz.",
+   "exde": "Ich hätte gern den Fisch mit Reis.",
+   "emoji": "🐟",
+   "photoHint": "grilled fish on a plate with rice and lemon"
+  },
+  {
+   "id": "es-la-ensalada",
+   "text": "la ensalada",
+   "de": "der Salat (als Gericht)",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ensaladas",
+   "note": "Achtung: «la ensalada» ist das Gericht. Der Kopfsalat als Pflanze heisst «la lechuga».",
+   "ex": "Para mí, una ensalada, por favor.",
+   "exde": "Für mich einen Salat, bitte.",
+   "emoji": "🥗",
+   "photoHint": "fresh mixed salad in a bowl"
+  },
+  {
+   "id": "es-el-postre",
+   "text": "el postre",
+   "de": "das Dessert, die Nachspeise",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los postres",
+   "note": "Falscher Freund: hat nichts mit «Post» zu tun. «de postre» heisst «zum Dessert».",
+   "ex": "¿Qué hay de postre?",
+   "exde": "Was gibt es zum Dessert?",
+   "emoji": "🍮",
+   "photoHint": "flan caramel dessert on a plate"
+  },
+  {
+   "id": "es-la-cuenta",
+   "text": "la cuenta",
+   "de": "die Rechnung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cuentas",
+   "note": "Am Schluss sagst du: «La cuenta, por favor.» Bei der Bank heisst «la cuenta» auch «das Konto».",
+   "ex": "La cuenta, por favor.",
+   "exde": "Die Rechnung, bitte.",
+   "emoji": "🧾",
+   "photoHint": "restaurant bill on a small tray"
+  },
+  {
+   "id": "es-la-propina",
+   "text": "la propina",
+   "de": "das Trinkgeld",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las propinas",
+   "note": "In Mexiko gibt man im Restaurant meist 10 bis 15 Prozent Trinkgeld.",
+   "ex": "La propina es para el mesero.",
+   "exde": "Das Trinkgeld ist für den Kellner.",
+   "emoji": "💵",
+   "photoHint": "coins and banknote left as a tip on a restaurant table"
+  },
+  {
+   "id": "es-el-bano",
+   "text": "el baño",
+   "de": "die Toilette, das Badezimmer",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los baños",
+   "note": "Das ñ klingt wie «nj»: «banjo». Im Restaurant fragst du: «¿Dónde está el baño?»",
+   "ex": "¿Dónde está el baño, por favor?",
+   "exde": "Wo ist die Toilette, bitte?",
+   "emoji": "🚻",
+   "photoHint": "restroom sign on a door"
+  },
+  {
+   "id": "es-delicioso",
+   "text": "delicioso, deliciosa",
+   "de": "köstlich, sehr lecker",
+   "type": "Adjektiv",
+   "note": "Passt sich an: el pescado delicioso, la sopa deliciosa. «¡Está delicioso!» heisst «Es schmeckt sehr gut!».",
+   "ex": "La sopa está deliciosa.",
+   "exde": "Die Suppe ist köstlich.",
+   "emoji": "😋"
+  },
+  {
+   "id": "es-quisiera",
+   "text": "quisiera",
+   "de": "ich hätte gern, ich möchte",
+   "type": "Verb",
+   "note": "Die höfliche Form von «quiero» (ich will). Am besten mit «por favor».",
+   "ex": "Quisiera una mesa para dos, por favor.",
+   "exde": "Ich hätte gern einen Tisch für zwei, bitte.",
+   "emoji": "🙏"
+  }
+ ],
+ "grammar": "<h2>Höflich bestellen</h2>\n<p>Im Restaurant kommst du mit vier festen Wendungen weit:</p>\n<table><tr><th>Spanisch</th><th>Deutsch</th><th>Wozu</th></tr>\n<tr><td><b>Quisiera</b> un café, por favor.</td><td>Ich hätte gern einen Kaffee, bitte.</td><td>bestellen</td></tr>\n<tr><td><b>Para mí,</b> la sopa.</td><td>Für mich die Suppe.</td><td>sagen, was du nimmst</td></tr>\n<tr><td><b>¿Me trae</b> el menú, por favor?</td><td>Bringen Sie mir bitte die Speisekarte?</td><td>um etwas bitten</td></tr>\n<tr><td><b>La cuenta,</b> por favor.</td><td>Die Rechnung, bitte.</td><td>bezahlen</td></tr></table>\n<p><b>quisiera</b> ist die höfliche Form von <b>quiero</b> (ich will, ich möchte). «Quiero un café, por favor» ist auch richtig, «quisiera» klingt aber freundlicher. Das «yo» lässt du meist weg.</p>\n<p><b>¿Me trae …?</b> ist eine feste Frage an den Kellner, in der Sie-Form (usted). Wörtlich: «Bringen Sie mir …?». Vergiss das <b>me</b> (mir) nicht.</p>\n<p>Typische Fehler:</p>\n<ul><li>Nach <b>para</b> steht <b>mí</b>, nicht «yo»: <b>para mí</b> (für mich), nicht <s>para yo</s>.</li>\n<li><b>mí</b> mit Akzent heisst «mich». <b>mi</b> ohne Akzent heisst «mein»: mi mesa (mein Tisch).</li>\n<li>«Ich bekomme einen Salat» sagt man nicht wörtlich. Sag: <b>Para mí, una ensalada.</b> (Für mich einen Salat.) oder <b>Quisiera una ensalada.</b> (Ich hätte gern einen Salat.)</li></ul>\n<h2>estar: wo etwas ist und wie es schmeckt</h2>\n<p>Für «sein» hat Spanisch zwei Verben. <b>ser</b> kennst du schon: wer jemand ist, woher er kommt. <b>estar</b> brauchst du für den <b>Ort</b> und für den <b>Zustand im Moment</b>: wie es dir geht oder wie das Essen gerade schmeckt.</p>\n<table><tr><td>(yo) <b>estoy</b></td><td>ich bin</td></tr>\n<tr><td>(tú) <b>estás</b></td><td>du bist</td></tr>\n<tr><td>(él, ella, usted) <b>está</b></td><td>er, sie, es ist; Sie sind</td></tr>\n<tr><td>(nosotros) <b>estamos</b></td><td>wir sind</td></tr>\n<tr><td>(ellos, ellas, ustedes) <b>están</b></td><td>sie sind; ihr seid; Sie sind (mehrere)</td></tr></table>\n<table><tr><th>Spanisch</th><th>Deutsch</th><th>Wozu</th></tr>\n<tr><td>¿Dónde <b>está</b> el baño?</td><td>Wo ist die Toilette?</td><td>Ort</td></tr>\n<tr><td>El restaurante <b>está</b> en el centro.</td><td>Das Restaurant ist im Zentrum.</td><td>Ort</td></tr>\n<tr><td>El pescado <b>está</b> delicioso.</td><td>Der Fisch ist köstlich (schmeckt sehr gut).</td><td>Geschmack jetzt</td></tr>\n<tr><td>La sopa <b>está</b> deliciosa.</td><td>Die Suppe ist köstlich.</td><td>Geschmack jetzt</td></tr>\n<tr><td><b>Estoy</b> bien, gracias.</td><td>Mir geht es gut, danke.</td><td>Befinden</td></tr></table>\n<p>Typische Fehler: <s>¿Dónde es el baño?</s> Für den Ort immer <b>está</b>. Und: <b>está</b> (ist) hat einen Akzent auf dem a. <b>esta</b> ohne Akzent heisst «diese»: esta mesa (dieser Tisch). Das Adjektiv passt sich an wie in Lektion 9:</p>\n<table><tr><td>El pescado está delicios<b>o</b>.</td><td>Der Fisch ist köstlich.</td></tr>\n<tr><td>La sopa está delicios<b>a</b>.</td><td>Die Suppe ist köstlich.</td></tr>\n<tr><td>Los postres están delicios<b>os</b>.</td><td>Die Desserts sind köstlich.</td></tr></table>\n<p>Gut zu wissen: «La sopa de tortilla <b>es</b> muy rica» (Tortillasuppe ist sehr lecker, ganz allgemein als Gericht) ist auch richtig. Für das Essen, das gerade vor dir steht, nimmst du <b>está</b>: «¡Está muy rica!» (Sie ist sehr lecker!)</p>\n<h2>Wörter mit Tücken und Wiederholung</h2>\n<table><tr><th>Spanisch</th><th>heisst</th><th>Achtung</th></tr>\n<tr><td>el postre</td><td>das Dessert</td><td>nicht «die Post»</td></tr>\n<tr><td>el pescado</td><td>der Fisch auf dem Teller</td><td>der lebende Fisch: el pez</td></tr>\n<tr><td>la carta</td><td>die Speisekarte (auch: der Brief)</td><td>die Bankkarte: la tarjeta</td></tr>\n<tr><td>la ensalada</td><td>der Salat (Gericht)</td><td>der Kopfsalat: la lechuga</td></tr>\n<tr><td>el baño</td><td>die Toilette, das Bad</td><td>im Restaurant immer: die Toilette</td></tr></table>\n<p>Damit schliesst du A1 ab. Vieles aus den letzten Lektionen brauchst du im Restaurant wieder:</p>\n<table><tr><td>¿Cuánto cuesta el postre?</td><td>Wie viel kostet das Dessert?</td></tr>\n<tr><td>¿Qué hay de postre?</td><td>Was gibt es zum Dessert?</td></tr>\n<tr><td>Me gusta el pescado.</td><td>Ich mag Fisch.</td></tr>\n<tr><td>Un té sin leche, por favor.</td><td>Einen Tee ohne Milch, bitte.</td></tr>\n<tr><td>¿Qué quieres tomar?</td><td>Was möchtest du trinken?</td></tr></table>",
+ "tags": {
+  "bestellen": [
+   "Höflich bestellen",
+   "Quisiera … / Para mí … / ¿Me trae …? / La cuenta, por favor."
+  ],
+  "estar": [
+   "ser oder estar",
+   "Ort und Geschmack mit estar: ¿Dónde está …? Está delicioso."
+  ],
+  "falsche-freunde": [
+   "Falsche Freunde",
+   "postre = Dessert, pescado = Fisch als Essen, carta = Speisekarte."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "falsche-freunde",
+   "words": [
+    "es-el-pescado"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el pescado",
+   "opts": [
+    "es-la-carne",
+    "es-el-pescado",
+    "es-la-sopa",
+    "es-la-ensalada"
+   ],
+   "a": 1,
+   "explain": "«el pescado» ist Fisch als Essen. Der lebende Fisch im Wasser heisst «el pez»."
+  },
+  {
+   "id": "t1",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-sopa",
+    "es-la-carne",
+    "es-el-postre",
+    "es-el-mesero",
+    "es-la-propina"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la sopa",
+     "die Suppe"
+    ],
+    [
+     "la carne",
+     "das Fleisch"
+    ],
+    [
+     "el postre",
+     "das Dessert"
+    ],
+    [
+     "el mesero",
+     "der Kellner"
+    ],
+    [
+     "la propina",
+     "das Trinkgeld"
+    ]
+   ],
+   "explain": "la sopa (Suppe), la carne (Fleisch), el postre (Dessert, nicht «Post»), el mesero (Kellner), la propina (Trinkgeld)."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-postre",
+    "es-cuanto-cuesta"
+   ],
+   "q": "Du willst wissen, wie viel das Dessert kostet. Was fragst du?",
+   "opts": [
+    "¿Cuánto cuesta el postre?",
+    "¿Qué hay de postre?",
+    "¿Dónde está el postre?"
+   ],
+   "optsDe": [
+    "Wie viel kostet das Dessert?",
+    "Was gibt es zum Dessert?",
+    "Wo ist das Dessert?"
+   ],
+   "a": 0,
+   "explain": "Nach dem Preis fragst du mit «¿Cuánto cuesta …?» (Lektion 9). «¿Qué hay de postre?» fragt, welche Desserts es gibt."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "adjektiv",
+   "words": [
+    "es-delicioso",
+    "es-la-carne"
+   ],
+   "q": "Ergänze die passende Form von «delicioso»:",
+   "before": "La carne está",
+   "after": ".",
+   "de": "Das Fleisch ist köstlich.",
+   "answers": [
+    "deliciosa"
+   ],
+   "wrongs": {
+    "delicioso": "«carne» ist weiblich (la carne), auch wenn es auf Deutsch «das Fleisch» heisst. Darum endet das Adjektiv auf a: deliciosa.",
+    "deliciosos": "«deliciosos» ist männlich und Mehrzahl. «la carne» ist weiblich und Einzahl: deliciosa.",
+    "deliciosas": "«deliciosas» ist Mehrzahl. «la carne» ist Einzahl: deliciosa."
+   },
+   "explain": "Das Adjektiv richtet sich nach dem spanischen Wort, nicht nach dem deutschen: «la carne» ist weiblich und Einzahl, also «La carne está deliciosa.» (Das Fleisch ist köstlich.)"
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "estar",
+   "words": [
+    "es-el-bano"
+   ],
+   "q": "Ergänze:",
+   "before": "Disculpe, ¿dónde",
+   "after": "el baño?",
+   "de": "Entschuldigung, wo ist die Toilette?",
+   "answers": [
+    "está"
+   ],
+   "wrongs": {
+    "es": "«es» kommt von «ser». Für den Ort brauchst du «estar»: «¿Dónde está el baño?»",
+    "son": "«son» kommt von «ser» und ist Mehrzahl. Für den Ort einer Sache: «está».",
+    "estas": "«estás» ist die du-Form. Hier geht es um «el baño» (er/es): «está».",
+    "estan": "«están» ist Mehrzahl. Es gibt hier nur «el baño», also «está»."
+   },
+   "explain": "Wo etwas ist, sagst du mit «estar»: «¿Dónde está …?». Achte auf den Akzent: está."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "bestellen",
+   "words": [
+    "es-el-menu"
+   ],
+   "q": "Du bittest den Kellner um die Speisekarte. Ergänze das Verb «bringen»:",
+   "before": "¿Me",
+   "after": "el menú, por favor?",
+   "de": "Bringen Sie mir bitte die Speisekarte?",
+   "answers": [
+    "trae"
+   ],
+   "wrongs": {
+    "traes": "«traes» ist die du-Form. Den Kellner siezt du: «¿Me trae …?»",
+    "quisiera": "«quisiera» heisst «ich hätte gern» und passt nicht nach «me». Die feste Frage lautet: «¿Me trae …?»",
+    "traer": "«traer» ist die Grundform (bringen). Den Kellner fragst du mit «¿Me trae …?»"
+   },
+   "explain": "«¿Me trae …?» ist die höfliche Bitte an den Kellner (usted): Bringen Sie mir …?"
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "bestellen",
+   "words": [
+    "es-la-ensalada"
+   ],
+   "q": "Ergänze («für mich»):",
+   "before": "Para",
+   "after": ", una ensalada, por favor.",
+   "de": "Für mich einen Salat, bitte.",
+   "answers": [
+    "mí"
+   ],
+   "wrongs": {
+    "yo": "Nach «para» steht nicht «yo», sondern «mí»: «para mí».",
+    "me": "«me» steht vor dem Verb (me gusta). Nach «para» heisst es «mí».",
+    "ti": "«para ti» heisst «für dich». «Für mich» heisst «para mí»."
+   },
+   "explain": "«para mí» heisst «für mich». «mí» mit Akzent, weil «mi» ohne Akzent «mein» heisst."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "bestellen",
+   "words": [
+    "es-quisiera",
+    "es-la-mesa"
+   ],
+   "q": "Bilde den Satz: «Ich hätte gern einen Tisch für zwei, bitte.»",
+   "tokens": [
+    "Quisiera",
+    "una",
+    "mesa",
+    "para",
+    "dos,",
+    "por",
+    "favor.",
+    "un"
+   ],
+   "answers": [
+    "Quisiera una mesa para dos, por favor.",
+    "Por favor, quisiera una mesa para dos."
+   ],
+   "de": "Ich hätte gern einen Tisch für zwei, bitte.",
+   "explain": "«la mesa» ist weiblich, darum «una mesa». «un» passt nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "bestellen",
+   "words": [
+    "es-la-cuenta"
+   ],
+   "q": "Bilde den Satz: «Bringen Sie mir bitte die Rechnung?»",
+   "tokens": [
+    "¿Me",
+    "trae",
+    "la",
+    "cuenta,",
+    "por",
+    "favor?",
+    "el"
+   ],
+   "answers": [
+    "¿Me trae la cuenta, por favor?",
+    "Por favor, ¿me trae la cuenta?"
+   ],
+   "de": "Bringen Sie mir bitte die Rechnung?",
+   "explain": "«la cuenta» ist weiblich, darum «la», nicht «el». «me» steht vor «trae»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "falsche-freunde",
+   "words": [
+    "es-quisiera",
+    "es-el-pescado"
+   ],
+   "q": "Übersetze (zum Kellner):",
+   "de": "Ich hätte gern den Fisch, bitte.",
+   "answers": [
+    "Quisiera el pescado, por favor.",
+    "Yo quisiera el pescado, por favor.",
+    "Por favor, quisiera el pescado.",
+    "Quisiera el pescado.",
+    "Para mí, el pescado, por favor.",
+    "Para mí el pescado.",
+    "Quiero el pescado, por favor.",
+    "Yo quiero el pescado, por favor.",
+    "¿Me trae el pescado, por favor?",
+    "Yo quisiera el pescado.",
+    "Quiero el pescado.",
+    "Yo quiero el pescado.",
+    "Por favor, quiero el pescado."
+   ],
+   "wrongs": {
+    "quisiera el pez por favor": "«el pez» ist der lebende Fisch im Wasser. Auf dem Teller heisst er «el pescado».",
+    "quisiera el pez": "«el pez» ist der lebende Fisch im Wasser. Auf dem Teller heisst er «el pescado».",
+    "quisiera la pescado por favor": "«pescado» ist männlich: «el pescado»."
+   },
+   "explain": "Höflich bestellen: «Quisiera …» oder «Para mí, …». Fisch als Essen heisst «el pescado»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "estar",
+   "words": [
+    "es-el-bano"
+   ],
+   "q": "Übersetze (zum Kellner):",
+   "de": "Wo ist die Toilette?",
+   "answers": [
+    "¿Dónde está el baño?",
+    "¿Dónde está el baño, por favor?",
+    "Disculpe, ¿dónde está el baño?",
+    "Perdón, ¿dónde está el baño?",
+    "¿Dónde están los baños?",
+    "¿Dónde está el sanitario?",
+    "Por favor, ¿dónde está el baño?"
+   ],
+   "wrongs": {
+    "donde es el bano": "Für den Ort brauchst du «estar», nicht «ser»: «¿Dónde está el baño?»",
+    "donde son los banos": "Für den Ort brauchst du «estar», nicht «ser»: «¿Dónde están los baños?»"
+   },
+   "explain": "«¿Dónde está el baño?» Für den Ort immer «estar». In Mexiko hört man auch «el sanitario»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "toDe": true,
+   "tag": "estar",
+   "words": [
+    "es-el-postre",
+    "es-delicioso"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "El postre está delicioso.",
+   "answers": [
+    "Das Dessert ist köstlich.",
+    "Das Dessert ist sehr lecker.",
+    "Das Dessert ist lecker.",
+    "Das Dessert ist sehr fein.",
+    "Das Dessert ist fein.",
+    "Das Dessert schmeckt köstlich.",
+    "Das Dessert schmeckt sehr gut.",
+    "Das Dessert ist sehr gut.",
+    "Die Nachspeise ist köstlich.",
+    "Die Nachspeise ist sehr lecker.",
+    "Die Nachspeise ist lecker.",
+    "Die Nachspeise ist sehr fein.",
+    "Die Nachspeise ist fein.",
+    "Die Nachspeise schmeckt köstlich.",
+    "Die Nachspeise schmeckt sehr gut.",
+    "Die Nachspeise ist sehr gut.",
+    "Der Nachtisch ist köstlich.",
+    "Der Nachtisch ist sehr lecker.",
+    "Der Nachtisch ist lecker.",
+    "Der Nachtisch ist sehr fein.",
+    "Der Nachtisch ist fein.",
+    "Der Nachtisch schmeckt köstlich.",
+    "Der Nachtisch schmeckt sehr gut.",
+    "Der Nachtisch ist sehr gut.",
+    "Das Dessert schmeckt lecker.",
+    "Das Dessert schmeckt sehr lecker.",
+    "Das Dessert schmeckt fein.",
+    "Das Dessert schmeckt sehr fein.",
+    "Die Nachspeise schmeckt lecker.",
+    "Die Nachspeise schmeckt sehr lecker.",
+    "Die Nachspeise schmeckt fein.",
+    "Die Nachspeise schmeckt sehr fein.",
+    "Der Nachtisch schmeckt lecker.",
+    "Der Nachtisch schmeckt sehr lecker.",
+    "Der Nachtisch schmeckt fein.",
+    "Der Nachtisch schmeckt sehr fein."
+   ],
+   "explain": "«el postre» ist das Dessert (nicht die Post). «está delicioso» heisst: Es ist köstlich, es schmeckt sehr gut."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-carne"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "¿Me trae la carne, por favor?",
+   "opts": [
+    "¿Me trae la cuenta, por favor?",
+    "¿Me trae la carta, por favor?",
+    "¿Me trae la carne, por favor?",
+    "¿Me trae la sopa, por favor?"
+   ],
+   "optsDe": [
+    "Bringen Sie mir bitte die Rechnung?",
+    "Bringen Sie mir bitte die Speisekarte?",
+    "Bringen Sie mir bitte das Fleisch?",
+    "Bringen Sie mir bitte die Suppe?"
+   ],
+   "a": 2,
+   "explain": "Du hast «la carne» gehört: das Fleisch. Achte auf den Unterschied: carne (Fleisch), carta (Speisekarte), cuenta (Rechnung)."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "wortschatz",
+   "words": [
+    "es-la-ensalada"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "la ensalada",
+   "opts": [
+    "es-la-sopa",
+    "es-la-ensalada",
+    "es-el-postre",
+    "es-la-carne"
+   ],
+   "a": 1,
+   "explain": "«la ensalada» ist der Salat als Gericht."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "bestellen",
+   "words": [
+    "es-el-menu",
+    "es-quisiera",
+    "es-el-jugo"
+   ],
+   "q": "Der Kellner fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mesero",
+     "text": "¡Buenas noches! Aquí está el menú. ¿Qué desea tomar?",
+     "de": "Guten Abend! Hier ist die Speisekarte. Was möchten Sie trinken?"
+    }
+   ],
+   "opts": [
+    "Quisiera un jugo de mango, por favor.",
+    "La cuenta, por favor.",
+    "Mucho gusto, señor."
+   ],
+   "optsDe": [
+    "Ich hätte gern einen Mangosaft, bitte.",
+    "Die Rechnung, bitte.",
+    "Freut mich, mein Herr."
+   ],
+   "a": 0,
+   "explain": "«tomar» heisst hier «trinken». Du bestellst also ein Getränk. Die Rechnung verlangst du erst am Schluss."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "estar",
+   "words": [
+    "es-el-restaurante"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "El",
+    "restaurante",
+    "es",
+    "en",
+    "el",
+    "centro."
+   ],
+   "a": 2,
+   "fix": "está",
+   "de": "Das Restaurant ist im Zentrum.",
+   "explain": "Wo etwas ist, sagst du mit «estar»: «El restaurante está en el centro.»"
+  }
+ ]
+}

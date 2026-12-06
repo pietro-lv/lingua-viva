@@ -1,0 +1,621 @@
+{
+ "id": "en-a1-02",
+ "lang": "en",
+ "level": "A1",
+ "nr": 2,
+ "title": "Nice to meet you",
+ "de": "Sich vorstellen",
+ "minutes": 14,
+ "can": [
+  "Kann sich mit Namen, Herkunft, Wohnort und Sprachen einfach vorstellen.",
+  "Kann andere nach Namen, Herkunft und Wohnort fragen und die Antworten verstehen.",
+  "Kann eine andere Person mit einem einfachen Satz vorstellen, zum Beispiel «He's from Switzerland».",
+  "Kann sagen, welche Sprachen er spricht, und Länder, Nationalitäten und Sprachen richtig verwenden."
+ ],
+ "goal": "Du kannst auf Englisch sagen, wie du heisst, woher du kommst, wo du wohnst und welche Sprachen du sprichst. Und du kannst andere danach fragen.",
+ "intro": "Am nächsten Morgen lernt Pietro vor dem Haus die ältere Nachbarin Mrs. Miller kennen. Er wohnt in einer Wohnung in ihrem Haus, und seine Kollegin Emma stellt ihn vor.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Good morning, Mrs. Miller! This is Pietro. He's my colleague. He's from Switzerland.",
+   "de": "Guten Morgen, Mrs. Miller! Das ist Pietro. Er ist mein Kollege. Er ist aus der Schweiz."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Nice to meet you, Pietro! Where do you live in Switzerland?",
+   "de": "Freut mich, Pietro! Wo wohnen Sie in der Schweiz?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Nice to meet you, too, Mrs. Miller. I live in Zurich.",
+   "de": "Freut mich auch, Mrs. Miller. Ich wohne in Zürich."
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Zurich! Do you speak German?",
+   "de": "Zürich! Sprechen Sie Deutsch?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, I speak German and Italian. And a little Spanish!",
+   "de": "Ja, ich spreche Deutsch und Italienisch. Und ein bisschen Spanisch!"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "And your English is very good!",
+   "de": "Und Ihr Englisch ist sehr gut!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Thanks! And you, Mrs. Miller? Are you from Chicago?",
+   "de": "Danke! Und Sie, Mrs. Miller? Sind Sie aus Chicago?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Yes, I am. I'm American, and Chicago is my city. Welcome to Chicago, Pietro!",
+   "de": "Ja, bin ich. Ich bin Amerikanerin, und Chicago ist meine Stadt. Willkommen in Chicago, Pietro!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-name",
+   "text": "name",
+   "de": "der Name",
+   "type": "Substantiv",
+   "plural": "names",
+   "note": "Aussprache: ‹neim›. «What's your name?» heisst «Wie heisst du?» oder «Wie heissen Sie?».",
+   "ex": "What's your name?",
+   "exde": "Wie heisst du?",
+   "emoji": "📛",
+   "photoHint": "blank name tag sticker"
+  },
+  {
+   "id": "en-my-name-is",
+   "text": "my name is",
+   "de": "ich heisse, mein Name ist",
+   "type": "Wendung",
+   "note": "Genauso üblich ist einfach «I'm Pietro». Nicht wörtlich «I call me» (wie «mi chiamo» oder «me llamo»).",
+   "ex": "Hi, my name is Pietro.",
+   "exde": "Hallo, ich heisse Pietro.",
+   "emoji": "🙋‍♂️"
+  },
+  {
+   "id": "en-im-from",
+   "text": "I'm from",
+   "de": "ich bin aus, ich komme aus",
+   "type": "Wendung",
+   "note": "Nach «from» steht das Land oder die Stadt: «I'm from Switzerland», aber ohne «from» die Nationalität: «I'm Swiss».",
+   "ex": "I'm from Switzerland.",
+   "exde": "Ich komme aus der Schweiz.",
+   "emoji": "📍"
+  },
+  {
+   "id": "en-switzerland",
+   "text": "Switzerland",
+   "de": "die Schweiz",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹switsserlend›. Ohne «the»: «I'm from Switzerland».",
+   "ex": "Zurich is in Switzerland.",
+   "exde": "Zürich liegt in der Schweiz.",
+   "emoji": "🇨🇭",
+   "photoHint": "Matterhorn mountain Switzerland"
+  },
+  {
+   "id": "en-swiss",
+   "text": "Swiss",
+   "de": "schweizerisch; Schweizer, Schweizerin",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹swiss›. Gleiche Form für Mann und Frau. Nicht verwechseln mit «Swedish» (schwedisch).",
+   "ex": "I'm Swiss.",
+   "exde": "Ich bin Schweizer.",
+   "emoji": "🏔️",
+   "photoHint": "Swiss flag waving"
+  },
+  {
+   "id": "en-american",
+   "text": "American",
+   "de": "amerikanisch; Amerikaner, Amerikanerin",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹emérriken›, betont auf «me». Nationalitäten schreibt man immer gross.",
+   "ex": "Emma is American.",
+   "exde": "Emma ist Amerikanerin.",
+   "emoji": "🇺🇸",
+   "photoHint": "American flag on house porch"
+  },
+  {
+   "id": "en-the-united-states",
+   "text": "the United States",
+   "de": "die Vereinigten Staaten, die USA",
+   "type": "Substantiv",
+   "note": "Immer mit «the». Kurz sagt man auch «the US» oder «the USA». Aussprache: ‹junaitid steits›.",
+   "ex": "Chicago is in the United States.",
+   "exde": "Chicago liegt in den USA.",
+   "emoji": "🗽",
+   "photoHint": "Statue of Liberty New York"
+  },
+  {
+   "id": "en-city",
+   "text": "city",
+   "de": "die Stadt",
+   "type": "Substantiv",
+   "plural": "cities",
+   "note": "Aussprache: ‹ssiti›, amerikanisch oft fast ‹ssidi›. Mehrzahl: cities.",
+   "ex": "Zurich is a city in Switzerland.",
+   "exde": "Zürich ist eine Stadt in der Schweiz.",
+   "emoji": "🏙️",
+   "photoHint": "Chicago skyline from Lake Michigan"
+  },
+  {
+   "id": "en-country",
+   "text": "country",
+   "de": "das Land (Staat)",
+   "type": "Substantiv",
+   "plural": "countries",
+   "note": "Aussprache: ‹kantri›. Gemeint ist ein Staat wie die Schweiz. Mehrzahl: countries.",
+   "ex": "Switzerland is a country in Europe.",
+   "exde": "Die Schweiz ist ein Land in Europa.",
+   "emoji": "🗺️",
+   "photoHint": "world map on a wall"
+  },
+  {
+   "id": "en-language",
+   "text": "language",
+   "de": "die Sprache",
+   "type": "Substantiv",
+   "plural": "languages",
+   "note": "Aussprache: ‹länggwitsch›.",
+   "ex": "German is my first language.",
+   "exde": "Deutsch ist meine Muttersprache.",
+   "emoji": "💬"
+  },
+  {
+   "id": "en-german",
+   "text": "German",
+   "de": "Deutsch (Sprache); deutsch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dschörmen›, mit «dsch» am Anfang. Falscher Freund: «Dutch» heisst holländisch, nicht deutsch!",
+   "ex": "I speak German.",
+   "exde": "Ich spreche Deutsch.",
+   "emoji": "🇩🇪"
+  },
+  {
+   "id": "en-english",
+   "text": "English",
+   "de": "Englisch (Sprache); englisch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ingglisch›, mit i am Anfang. Sprachen schreibt man im Englischen immer gross.",
+   "ex": "Your English is very good!",
+   "exde": "Dein Englisch ist sehr gut!",
+   "emoji": "🔤"
+  },
+  {
+   "id": "en-spanish",
+   "text": "Spanish",
+   "de": "Spanisch (Sprache); spanisch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹spänisch›. In den USA sprechen viele Menschen Spanisch.",
+   "ex": "I speak a little Spanish.",
+   "exde": "Ich spreche ein bisschen Spanisch.",
+   "emoji": "🇪🇸"
+  },
+  {
+   "id": "en-speak",
+   "text": "speak",
+   "de": "sprechen",
+   "type": "Verb",
+   "note": "Aussprache: ‹spiik›, mit langem i. Die Frage «Do you speak English?» lernst du als festen Satz.",
+   "ex": "Do you speak English?",
+   "exde": "Sprichst du Englisch?",
+   "emoji": "🗣️"
+  }
+ ],
+ "grammar": "<h2>be: am, are, is</h2>\n<p>Das Verb <b>be</b> (sein) kennst du aus Lektion 1 mit <b>I am</b> und <b>you are</b>. Neu kommen <b>he is</b> (er ist) und <b>she is</b> (sie ist) dazu. Damit stellst du andere vor.</p>\n<table><tr><th>Langform</th><th>Kurzform</th><th>Deutsch</th></tr><tr><td><b>I am</b></td><td>I'm</td><td>ich bin</td></tr><tr><td><b>you are</b></td><td>you're</td><td>du bist, Sie sind</td></tr><tr><td><b>he is</b></td><td>he's</td><td>er ist</td></tr><tr><td><b>she is</b></td><td>she's</td><td>sie ist</td></tr></table>\n<p>Im Gespräch sagt man fast immer die Kurzform: <b>This is Pietro. He's from Switzerland.</b> (Das ist Pietro. Er ist aus der Schweiz.) Für eine Person wie Emma heisst es immer <b>is</b>: <b>Emma is American.</b> (Emma ist Amerikanerin.) Nicht «Emma are».</p>\n<p>Fragen bildest du wie im Deutschen: Das Verb kommt nach vorne. <b>Are you from Chicago?</b> (Sind Sie aus Chicago?) <b>Is she American?</b> (Ist sie Amerikanerin?) Kurze Antwort: <b>Yes, I am.</b> (Ja, bin ich.)</p>\n<p><b>you</b> heisst «du» und «Sie». Ob du jemanden duzt oder siezt, hört man im Englischen nicht. Höflich bist du mit dem Namen: <b>Mrs. Miller</b> (Frau Miller, gesprochen ‹missis miller›).</p>\n<h2>Fragen zur Person, my und your</h2>\n<table><tr><th>Frage</th><th>Antwort</th></tr><tr><td><b>What's your name?</b><br>Wie heisst du? Wie heissen Sie?</td><td><b>My name is Pietro.</b> / <b>I'm Pietro.</b><br>Ich heisse Pietro. / Ich bin Pietro.</td></tr><tr><td><b>Where are you from?</b><br>Woher kommst du?</td><td><b>I'm from Switzerland.</b><br>Ich komme aus der Schweiz.</td></tr><tr><td><b>Where do you live?</b><br>Wo wohnst du?</td><td><b>I live in Zurich.</b><br>Ich wohne in Zürich.</td></tr><tr><td><b>Do you speak English?</b><br>Sprichst du Englisch?</td><td><b>Yes, a little.</b><br>Ja, ein bisschen.</td></tr></table>\n<p>Lern diese Fragen als feste Sätze. <b>What's</b> ist die Kurzform von <b>what is</b>. Das <b>do</b> in «Where do you live?» und «Do you speak English?» braucht man nur, um die Frage zu bilden; es wird nicht übersetzt. Mehr dazu in einer späteren Lektion.</p>\n<p>Achtung, Wortstellung: Bei <b>Where are you from?</b> steht «from» am Ende. Nicht «From where are you?» und nicht «Where you are from?». Ebenfalls richtig: <b>Where do you come from?</b> (Woher kommst du?) Für «aus» sagst du <b>from</b>, nicht «out of».</p>\n<p>Für den Wohnort steht <b>in</b>: <b>I live in Zurich.</b> (Ich wohne in Zürich.) Nicht «at Zurich». Für «Ich heisse» sagst du <b>My name is</b> oder <b>I'm</b>, nicht wörtlich «I call me».</p>\n<p><b>my</b> heisst «mein, meine», <b>your</b> heisst «dein, deine, Ihr, Ihre». Die Form bleibt immer gleich: <b>my name, my city, my language</b> (mein Name, meine Stadt, meine Sprache). Vorsicht: <b>your</b> (dein) und <b>you're</b> (du bist) klingen gleich, bedeuten aber etwas anderes: <b>You're Emma. Your city is Chicago.</b> (Du bist Emma. Deine Stadt ist Chicago.)</p>\n<h2>Land, Nationalität, Sprache</h2>\n<table><tr><th>Land</th><th>Nationalität</th><th>Sprache</th></tr><tr><td><b>Switzerland</b><br>die Schweiz</td><td><b>Swiss</b><br>Schweizer, Schweizerin</td><td><b>German, French, Italian, Romansh</b><br>Deutsch, Französisch, Italienisch, Rätoromanisch</td></tr><tr><td><b>the United States</b><br>die USA</td><td><b>American</b><br>Amerikaner, Amerikanerin</td><td><b>English</b><br>Englisch</td></tr><tr><td><b>Germany</b><br>Deutschland</td><td><b>German</b><br>Deutscher, Deutsche</td><td><b>German</b><br>Deutsch</td></tr><tr><td><b>Mexico</b><br>Mexiko</td><td><b>Mexican</b><br>Mexikaner, Mexikanerin</td><td><b>Spanish</b><br>Spanisch</td></tr></table>\n<p>Nach <b>from</b> steht das Land: <b>I'm from Switzerland.</b> (Ich komme aus der Schweiz.) Ohne «from» steht die Nationalität: <b>I'm Swiss.</b> (Ich bin Schweizer.) Häufiger Fehler: «I'm from Swiss».</p>\n<p>Die Nationalität hat keine weibliche Form: <b>Emma is American. Pietro is Swiss.</b> (Emma ist Amerikanerin. Pietro ist Schweizer.)</p>\n<p>Sprachen und Nationalitäten schreibt man im Englischen immer gross, auch mitten im Satz: <b>I speak German.</b> (Ich spreche Deutsch.) Schweizerdeutsch heisst <b>Swiss German</b>.</p>\n<p>Die meisten Länder stehen ohne «the»: <b>Switzerland</b>, nicht «the Switzerland». Aber: <b>the United States</b>. <b>I'm in the United States.</b> (Ich bin in den USA.) Das «th» in «the» sprichst du mit der Zunge leicht zwischen den Zähnen, nicht wie «de».</p>\n<p>Falscher Freund: <b>Dutch</b> heisst holländisch (niederländisch), nicht deutsch. Deutsch heisst <b>German</b>, gesprochen ‹dschörmen›. Und Zürich schreibt man auf Englisch meist ohne Pünktchen: <b>Zurich</b>.</p>",
+ "tags": {
+  "en-be-02": [
+   "be: am, are, is",
+   "I am (I'm), you are (you're), he is (he's), she is (she's). Für eine einzelne Person wie Emma oder Jake immer «is»."
+  ],
+  "en-my-your-02": [
+   "my und your",
+   "my = mein, meine. your = dein, deine, Ihr, Ihre. Nicht verwechseln: you (du), your (dein), you're (du bist)."
+  ],
+  "en-questions-02": [
+   "Fragen zur Person",
+   "What's your name? Where are you from? Where do you live? «from» steht am Ende. Antwort mit «in»: I live in Zurich."
+  ],
+  "en-country-nationality-02": [
+   "Land, Nationalität, Sprache",
+   "from + Land: I'm from Switzerland. Ohne from die Nationalität: I'm Swiss. «the United States» immer mit «the». Deutsch heisst German, nicht Dutch."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-the-united-states"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "the United States",
+   "opts": [
+    "en-switzerland",
+    "en-the-united-states",
+    "en-city",
+    "en-country"
+   ],
+   "a": 1,
+   "explain": "«the United States» sind die Vereinigten Staaten, die USA. «Switzerland» ist die Schweiz, «city» die Stadt, «country» das Land."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-switzerland"
+   ],
+   "q": "Was heisst «Switzerland»?",
+   "opts": [
+    "die Schweiz",
+    "Schweden",
+    "schweizerisch",
+    "Spanien"
+   ],
+   "a": 0,
+   "explain": "«Switzerland» ist das Land: die Schweiz. «schweizerisch» heisst «Swiss», Schweden heisst «Sweden», Spanien heisst «Spain»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-name",
+    "en-city",
+    "en-country",
+    "en-language",
+    "en-speak"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "name",
+     "der Name"
+    ],
+    [
+     "city",
+     "die Stadt"
+    ],
+    [
+     "country",
+     "das Land"
+    ],
+    [
+     "language",
+     "die Sprache"
+    ],
+    [
+     "speak",
+     "sprechen"
+    ]
+   ],
+   "explain": "name (Name), city (Stadt), country (Land, Staat), language (Sprache), speak (sprechen)."
+  },
+  {
+   "id": "t3",
+   "type": "mc",
+   "tag": "en-country-nationality-02",
+   "words": [
+    "en-swiss"
+   ],
+   "q": "Pietro sagt seine Nationalität. Welcher Satz stimmt?",
+   "opts": [
+    "I'm Swiss.",
+    "I'm Swedish.",
+    "I'm Dutch.",
+    "I'm American."
+   ],
+   "optsDe": [
+    "Ich bin Schweizer.",
+    "Ich bin Schwede.",
+    "Ich bin Holländer.",
+    "Ich bin Amerikaner."
+   ],
+   "a": 0,
+   "explain": "Schweizer heisst «Swiss». «Swedish» ist schwedisch, und «Dutch» ist holländisch, nicht deutsch."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-be-02",
+   "words": [],
+   "q": "Emma zeigt Pietro ein Foto von ihrem Bruder Jake. Ergänze «er ist»:",
+   "before": "This is Jake.",
+   "after": "in Seattle.",
+   "de": "Das ist Jake. Er ist in Seattle.",
+   "answers": [
+    "He's",
+    "He is"
+   ],
+   "wrongs": {
+    "she is": "«she» heisst «sie». Jake ist ein Mann: «he is» oder «he's».",
+    "he are": "Bei «he» heisst es «is», nicht «are»: he is, he's.",
+    "he am": "«am» gehört nur zu «I». Bei «he» heisst es «is».",
+    "he": "Es fehlt das Verb: «he is» oder kurz «he's».",
+    "is": "Im Englischen braucht der Satz ein Subjekt: «he is» (er ist).",
+    "his": "«his» heisst «sein». Für «er ist» schreibst du «he's» oder «he is».",
+    "hes": "Mit Apostroph: «he's», die Kurzform von «he is».",
+    "it is": "«it» steht für Dinge. Für einen Mann wie Jake: «he is»."
+   },
+   "explain": "«he» heisst «er», und zu «he» gehört «is»: he is, kurz he's."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-my-your-02",
+   "words": [
+    "en-name"
+   ],
+   "q": "Pietro lernt im Büro einen neuen Kollegen kennen und fragt nach seinem Namen. Ergänze:",
+   "before": "Hello! What's",
+   "after": "name?",
+   "de": "Hallo! Wie heisst du?",
+   "answers": [
+    "your"
+   ],
+   "wrongs": {
+    "you": "«you» heisst «du» oder «Sie». Für «dein» oder «Ihr» brauchst du «your».",
+    "you're": "«you're» heisst «du bist» und klingt nur gleich. Für «dein» oder «Ihr»: «your».",
+    "youre": "«you're» heisst «du bist». Für «dein» oder «Ihr»: «your».",
+    "my": "«my» heisst «mein». Pietro fragt nach dem Namen des Kollegen: «your name».",
+    "yours": "«yours» steht allein. Vor einem Nomen heisst es «your»: your name.",
+    "the": "Auf Englisch fragt man nach «deinem Namen»: What's your name?"
+   },
+   "explain": "Wörtlich: «Was ist dein Name?» «your» heisst «dein» oder «Ihr» und passt für du und Sie."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-questions-02",
+   "words": [
+    "en-im-from"
+   ],
+   "q": "Bilde die Frage: «Woher kommst du?»",
+   "tokens": [
+    "Where",
+    "are",
+    "you",
+    "from?",
+    "do"
+   ],
+   "answers": [
+    "Where are you from?"
+   ],
+   "de": "Woher kommst du?",
+   "explain": "Im Englischen steht «from» am Ende: Where are you from? «do» passt nur zu «Where do you come from?»."
+  },
+  {
+   "id": "t7",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "en-my-name-is"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich heisse Pietro.",
+   "answers": [
+    "My name is Pietro.",
+    "My name's Pietro.",
+    "I'm Pietro.",
+    "I'm called Pietro."
+   ],
+   "wrongs": {
+    "i call me pietro": "Das ist wörtlich übersetzt (wie «mi chiamo»). Auf Englisch: «My name is Pietro» oder «I'm Pietro».",
+    "i call myself pietro": "Das sagt man so nicht. Auf Englisch: «My name is Pietro» oder «I'm Pietro».",
+    "me name is pietro": "«me» heisst «mich» oder «mir». «mein» heisst «my»: My name is Pietro.",
+    "my name pietro": "Es fehlt «is»: My name is Pietro.",
+    "i heisse pietro": "«heisse» ist Deutsch. Auf Englisch: «My name is Pietro» oder «I'm Pietro»."
+   },
+   "explain": "Für «ich heisse» sagt man «My name is …» (wörtlich: mein Name ist) oder einfach «I'm …»."
+  },
+  {
+   "id": "t8",
+   "type": "listen",
+   "tag": "en-questions-02",
+   "words": [],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Where do you live?",
+   "opts": [
+    "Where do you live?",
+    "Where are you from?",
+    "What's your name?"
+   ],
+   "optsDe": [
+    "Wo wohnst du?",
+    "Woher kommst du?",
+    "Wie heisst du?"
+   ],
+   "a": 0,
+   "explain": "Du hast «Where do you live?» gehört: Wo wohnst du? Antwort zum Beispiel: «I live in Zurich.»"
+  },
+  {
+   "id": "t9",
+   "type": "gap",
+   "tag": "en-questions-02",
+   "words": [
+    "en-switzerland"
+   ],
+   "q": "Ergänze:",
+   "before": "I live",
+   "after": "Zurich, in Switzerland.",
+   "de": "Ich wohne in Zürich, in der Schweiz.",
+   "answers": [
+    "in"
+   ],
+   "wrongs": {
+    "at": "Bei Städten und Ländern steht «in»: I live in Zurich.",
+    "on": "Bei Städten und Ländern steht «in»: I live in Zurich.",
+    "from": "«from» heisst «aus» (Herkunft). Für den Wohnort: I live in Zurich.",
+    "to": "«to» heisst «nach» (Richtung). Für den Wohnort: I live in Zurich."
+   },
+   "explain": "Für den Wohnort steht «in», wie im Deutschen: I live in Zurich."
+  },
+  {
+   "id": "t10",
+   "type": "reply",
+   "tag": "en-questions-02",
+   "words": [
+    "en-im-from"
+   ],
+   "q": "Du lernst Mrs. Miller kennen. Sie fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Mrs. Miller",
+     "text": "Nice to meet you, Pietro. Where are you from?",
+     "de": "Freut mich, Pietro. Woher kommen Sie?"
+    }
+   ],
+   "opts": [
+    "I'm from Switzerland.",
+    "I live in Chicago.",
+    "My name is Pietro.",
+    "Yes, I speak German."
+   ],
+   "optsDe": [
+    "Ich komme aus der Schweiz.",
+    "Ich wohne in Chicago.",
+    "Ich heisse Pietro.",
+    "Ja, ich spreche Deutsch."
+   ],
+   "a": 0,
+   "explain": "«Where are you from?» fragt nach der Herkunft. Antwort: «I'm from …» und das Land oder die Stadt."
+  },
+  {
+   "id": "t11",
+   "type": "error",
+   "tag": "en-be-02",
+   "words": [
+    "en-american"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Mrs.",
+    "Miller",
+    "is",
+    "from",
+    "Chicago.",
+    "She",
+    "are",
+    "American."
+   ],
+   "a": 6,
+   "fix": "is",
+   "de": "Mrs. Miller ist aus Chicago. Sie ist Amerikanerin.",
+   "explain": "Zu «she» (sie) gehört «is»: She is American. «are» passt zu «you»."
+  },
+  {
+   "id": "t12",
+   "type": "translate",
+   "tag": "en-country-nationality-02",
+   "words": [
+    "en-the-united-states"
+   ],
+   "q": "Übersetze (Pietro spricht über Emma):",
+   "de": "Sie ist aus den USA.",
+   "answers": [
+    "She's from the United States.",
+    "She's from the US.",
+    "She's from the USA.",
+    "She's from the U.S.",
+    "She's from the U.S.A.",
+    "She's from America.",
+    "She comes from the United States.",
+    "She comes from the US.",
+    "She comes from the USA.",
+    "She comes from the U.S.",
+    "She comes from the U.S.A.",
+    "She comes from America.",
+    "She's from the States.",
+    "She comes from the States."
+   ],
+   "wrongs": {
+    "she is from united states": "Vor «United States» steht immer «the»: from the United States.",
+    "she is from usa": "Vor «USA» steht «the»: from the USA.",
+    "she is from us": "Vor «US» steht «the»: from the US.",
+    "she is from the united state": "«States» mit s: the United States (die Vereinigten Staaten).",
+    "he is from the united states": "«he» heisst «er». Für Emma (sie): «she».",
+    "she are from the united states": "Bei «she» heisst es «is»: She's from the United States.",
+    "she is out of the united states": "«aus» heisst bei der Herkunft «from», nicht «out of».",
+    "she is of the united states": "«aus» heisst bei der Herkunft «from»: She's from the United States.",
+    "she is from the america": "«America» steht ohne «the»: She's from America. Oder: from the United States."
+   },
+   "explain": "Herkunft mit «from», und «the United States» immer mit «the». Kürzer: «the US» oder «the USA»."
+  },
+  {
+   "id": "t13",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "en-speak",
+    "en-german",
+    "en-english"
+   ],
+   "q": "Bilde den Satz: «Ich spreche Deutsch und ein bisschen Englisch.»",
+   "tokens": [
+    "I",
+    "speak",
+    "German",
+    "and",
+    "a",
+    "little",
+    "English.",
+    "Dutch"
+   ],
+   "answers": [
+    "I speak German and a little English."
+   ],
+   "de": "Ich spreche Deutsch und ein bisschen Englisch.",
+   "explain": "Deutsch heisst «German». «Dutch» ist ein falscher Freund und heisst holländisch. «a little» heisst «ein bisschen»."
+  },
+  {
+   "id": "t14",
+   "type": "translate",
+   "toDe": true,
+   "tag": "wortschatz",
+   "words": [
+    "en-speak",
+    "en-spanish"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Do you speak Spanish?",
+   "answers": [
+    "Sprichst du Spanisch?",
+    "Sprechen Sie Spanisch?",
+    "Sprecht ihr Spanisch?",
+    "Redest du Spanisch?",
+    "Reden Sie Spanisch?",
+    "Kannst du Spanisch?",
+    "Können Sie Spanisch?"
+   ],
+   "explain": "«speak» heisst «sprechen», «Spanish» heisst «Spanisch». «you» kann du, Sie oder ihr heissen."
+  },
+  {
+   "id": "p2",
+   "type": "pic",
+   "audio": true,
+   "tag": "hoeren",
+   "words": [
+    "en-city"
+   ],
+   "q": "Hör zu. Welches Bild passt?",
+   "say": "city",
+   "opts": [
+    "en-country",
+    "en-city",
+    "en-name",
+    "en-language"
+   ],
+   "a": 1,
+   "explain": "«city» (gesprochen ‹ssiti›) ist die Stadt, zum Beispiel Chicago oder Zurich. «country» ist das Land."
+  }
+ ]
+}

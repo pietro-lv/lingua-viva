@@ -1,0 +1,695 @@
+{
+ "id": "en-a1-09",
+ "lang": "en",
+ "level": "A1",
+ "nr": 9,
+ "title": "Shopping",
+ "de": "Einkaufen",
+ "minutes": 15,
+ "can": [
+  "Kann in einem Geschäft nach dem Preis fragen und einfache Preisangaben in Dollar und Cent verstehen.",
+  "Kann Kleidungsstücke nennen und mit Farbe und Grösse beschreiben.",
+  "Kann mit this, that, these und those auf Dinge in der Nähe und weiter weg zeigen.",
+  "Kann einfach sagen, ob etwas teuer oder günstig ist und was ihm gefällt."
+ ],
+ "goal": "Du kannst in einem Laden nach Preisen fragen, Preise in Dollar verstehen und Kleider mit Farbe und Grösse beschreiben.",
+ "intro": "In Chicago ist es kalt, und Pietro braucht eine warme Jacke. Emma geht mit ihm in einen Kleiderladen.",
+ "dialog": [
+  {
+   "who": "Clerk",
+   "text": "Hi! Can I help you?",
+   "de": "Hallo! Kann ich Ihnen helfen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, please. I'd like a jacket.",
+   "de": "Ja, gern. Ich hätte gern eine Jacke."
+  },
+  {
+   "who": "Clerk",
+   "text": "Sure. What size are you?",
+   "de": "Gern. Welche Grösse haben Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Medium, please.",
+   "de": "M (Medium), bitte."
+  },
+  {
+   "who": "Clerk",
+   "text": "This black jacket is a medium. It's very nice.",
+   "de": "Diese schwarze Jacke ist Grösse M. Sie ist sehr schön."
+  },
+  {
+   "who": "Pietro",
+   "text": "How much is it?",
+   "de": "Wie viel kostet sie?"
+  },
+  {
+   "who": "Clerk",
+   "text": "It's $89.99.",
+   "de": "Sie kostet 89.99 Dollar."
+  },
+  {
+   "who": "Emma",
+   "text": "That's expensive! Those jackets are only $45.",
+   "de": "Das ist teuer! Die Jacken dort kosten nur 45 Dollar."
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh, that's cheap! I like this red jacket.",
+   "de": "Oh, das ist günstig! Diese rote Jacke gefällt mir."
+  },
+  {
+   "who": "Emma",
+   "text": "Red is a great color on you!",
+   "de": "Rot steht dir super!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-store",
+   "text": "store",
+   "de": "der Laden, das Geschäft",
+   "type": "Substantiv",
+   "note": "Aussprache ‹stoor›. Amerikanisch «store», britisch «shop» (beides richtig). Ein grosses Einkaufszentrum heisst «mall».",
+   "ex": "Emma likes this store.",
+   "exde": "Emma mag diesen Laden.",
+   "emoji": "🏬",
+   "photoHint": "clothing store interior with racks"
+  },
+  {
+   "id": "en-shirt",
+   "text": "shirt",
+   "de": "das Hemd",
+   "type": "Substantiv",
+   "note": "Aussprache ‹schört›, das r ganz weich. «T-shirt» ist das T-Shirt.",
+   "ex": "I'd like a white shirt.",
+   "exde": "Ich hätte gern ein weisses Hemd.",
+   "emoji": "👕",
+   "photoHint": "folded shirts on store shelf"
+  },
+  {
+   "id": "en-pants",
+   "text": "pants",
+   "de": "die Hose",
+   "type": "Substantiv",
+   "note": "Immer Mehrzahl, wie «jeans»: «the pants are». Britisch «trousers». Achtung: In England heisst «pants» Unterhose!",
+   "ex": "These pants are $40.",
+   "exde": "Diese Hose kostet 40 Dollar.",
+   "emoji": "👖",
+   "photoHint": "folded pants on store shelf"
+  },
+  {
+   "id": "en-shoes",
+   "text": "shoes",
+   "de": "die Schuhe",
+   "type": "Substantiv",
+   "note": "Aussprache ‹schuus›, mit weichem s am Schluss. Einzahl: shoe ‹schuu›.",
+   "ex": "How much are the shoes?",
+   "exde": "Wie viel kosten die Schuhe?",
+   "emoji": "👞",
+   "photoHint": "pair of leather shoes"
+  },
+  {
+   "id": "en-jacket",
+   "text": "jacket",
+   "de": "die Jacke",
+   "type": "Substantiv",
+   "note": "Aussprache ‹dschäkit›, betont auf «dschä».",
+   "ex": "I'd like a black jacket.",
+   "exde": "Ich hätte gern eine schwarze Jacke.",
+   "emoji": "🧥",
+   "photoHint": "jacket on a hanger"
+  },
+  {
+   "id": "en-red",
+   "text": "red",
+   "de": "rot",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹räd›. Das r wird nicht gerollt: Zunge nach hinten, ohne den Gaumen zu berühren.",
+   "ex": "Emma likes red shoes.",
+   "exde": "Emma mag rote Schuhe.",
+   "emoji": "🔴",
+   "photoHint": "red umbrella"
+  },
+  {
+   "id": "en-blue",
+   "text": "blue",
+   "de": "blau",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹bluu›, mit langem u.",
+   "ex": "Jake has a blue jacket.",
+   "exde": "Jake hat eine blaue Jacke.",
+   "emoji": "🔵",
+   "photoHint": "blue door"
+  },
+  {
+   "id": "en-black",
+   "text": "black",
+   "de": "schwarz",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹bläck›, mit offenem ä wie in «Bär».",
+   "ex": "My cell phone is black.",
+   "exde": "Mein Handy ist schwarz.",
+   "emoji": "⚫",
+   "photoHint": "black umbrella"
+  },
+  {
+   "id": "en-white",
+   "text": "white",
+   "de": "weiss",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹wait›, das h hört man nicht.",
+   "ex": "The shirt is white.",
+   "exde": "Das Hemd ist weiss.",
+   "emoji": "⚪",
+   "photoHint": "stack of white towels"
+  },
+  {
+   "id": "en-big",
+   "text": "big",
+   "de": "gross",
+   "type": "Adjektiv",
+   "note": "Für Kleidergrössen sagt man «large» (L), sonst meistens «big». Für grosse Menschen sagt man «tall».",
+   "ex": "Chicago is a big city.",
+   "exde": "Chicago ist eine grosse Stadt.",
+   "emoji": "🐘"
+  },
+  {
+   "id": "en-small",
+   "text": "small",
+   "de": "klein",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹smool›. Auch die Kleidergrösse S heisst «small».",
+   "ex": "This store is very small.",
+   "exde": "Dieser Laden ist sehr klein.",
+   "emoji": "🐭"
+  },
+  {
+   "id": "en-expensive",
+   "text": "expensive",
+   "de": "teuer",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹ikspénsiv›, betont auf «pen». Vor dem Nomen mit «an»: an expensive jacket.",
+   "ex": "Coffee in Zurich is expensive.",
+   "exde": "Kaffee ist in Zürich teuer.",
+   "emoji": "💰"
+  },
+  {
+   "id": "en-cheap",
+   "text": "cheap",
+   "de": "günstig, billig",
+   "type": "Adjektiv",
+   "note": "Aussprache ‹tschiip›, mit langem i. Kann auch abwertend «billig» heissen. Freundlicher: «not expensive» (nicht teuer).",
+   "ex": "The T-shirts are cheap. They're $10.",
+   "exde": "Die T-Shirts sind günstig. Sie kosten 10 Dollar.",
+   "emoji": "🏷️",
+   "photoHint": "sale price tags on clothes rack"
+  },
+  {
+   "id": "en-size",
+   "text": "size",
+   "de": "die Grösse",
+   "type": "Substantiv",
+   "note": "Aussprache ‹sais›, mit weichem s. Kleider: S, M, L, XL. Schuhgrössen sind anders: EU 43 ist etwa US 10.",
+   "ex": "What size are you?",
+   "exde": "Welche Grösse haben Sie?",
+   "emoji": "📏",
+   "photoHint": "clothing size label tag"
+  }
+ ],
+ "grammar": "<h2>How much is …? Preise in Dollar</h2>\n<p>Nach dem Preis fragst du mit <b>How much</b> (wie viel). Danach kommt eine Form von «be»: <b>is</b> für eine Sache, <b>are</b> für mehrere.</p>\n<table><tr><th>Frage</th><th>Antwort</th></tr><tr><td><b>How much is</b> the jacket?<br>Wie viel kostet die Jacke?</td><td><b>It's</b> $45.<br>Sie kostet 45 Dollar.</td></tr><tr><td><b>How much are</b> the shoes?<br>Wie viel kosten die Schuhe?</td><td><b>They're</b> $60.<br>Sie kosten 60 Dollar.</td></tr><tr><td><b>How much is</b> it?<br>Wie viel kostet das?</td><td><b>It's</b> $9.99.<br>Das kostet 9.99 Dollar.</td></tr></table>\n<p>Typischer Fehler: Auf Deutsch sagst du «Wie viel <i>kostet</i> …?». Auf Englisch ist «How much costs the jacket?» falsch. Richtig ist <b>How much is the jacket?</b> oder mit «does» wie in Lektion 7: <b>How much does the jacket cost?</b> (Wie viel kostet die Jacke?)</p>\n<p><b>pants</b> (Hose) ist immer Mehrzahl, wie «jeans». Darum: <b>How much are the pants?</b> (Wie viel kostet die Hose?) Auf Deutsch ist «die Hose» Einzahl, auf Englisch nicht.</p>\n<p>Das Dollarzeichen steht vor der Zahl, gesprochen wird «dollars» danach. Wie beim Franken trennt ein Punkt Dollar und Cent.</p>\n<table><tr><td><b>$1</b></td><td>one dollar</td><td>1 Dollar</td></tr><tr><td><b>$20</b></td><td>twenty dollars</td><td>20 Dollar</td></tr><tr><td><b>50¢</b></td><td>fifty cents</td><td>50 Cent</td></tr><tr><td><b>$4.50</b></td><td>four fifty<br>four dollars and fifty cents</td><td>4.50 Dollar</td></tr><tr><td><b>$19.99</b></td><td>nineteen ninety-nine</td><td>19.99 Dollar</td></tr></table>\n<p>Im Alltag lässt man «dollars» und «cents» oft weg: <b>It's four fifty.</b> (Das kostet 4.50.) Hör gut hin bei <b>-teen</b> und <b>-ty</b>: thir<b>teen</b> (13) ist hinten betont, <b>thir</b>ty (30) vorne.</p>\n<p>Tipp: In den USA steht auf dem Preisschild meist der Preis ohne Steuer. An der Kasse kommt noch die «sales tax» (Verkaufssteuer) dazu, in Chicago gut 10 Prozent.</p>\n<h2>this, that, these, those</h2>\n<p>Mit diesen Wörtern zeigst du auf Dinge. Die Form hängt davon ab, ob etwas nah oder weiter weg ist und ob es eins oder mehrere sind:</p>\n<table><tr><th></th><th>hier, nah</th><th>dort, weiter weg</th></tr><tr><td>eine Sache</td><td><b>this</b> shirt<br>dieses Hemd (hier)</td><td><b>that</b> shirt<br>das Hemd dort</td></tr><tr><td>mehrere</td><td><b>these</b> shoes<br>diese Schuhe (hier)</td><td><b>those</b> shoes<br>die Schuhe dort</td></tr></table>\n<p>Typischer Fehler: «this shoes». Bei der Mehrzahl immer <b>these</b> oder <b>those</b>: <b>these shoes</b> (diese Schuhe), <b>these pants</b> (diese Hose).</p>\n<p>Die Wörter können auch allein stehen: <b>How much is this?</b> (Wie viel kostet das hier?) <b>I like that.</b> (Das dort gefällt mir.)</p>\n<p>Aussprache: Das «th» klingt weder wie d noch wie z. Leg die Zungenspitze leicht zwischen die Zähne und summ dabei. <b>this</b> hat ein kurzes i, <b>these</b> ein langes ‹ii›.</p>\n<h2>Farbe und Grösse: das Adjektiv vor dem Nomen</h2>\n<p>Wie im Deutschen steht das Adjektiv vor dem Nomen. Aber es bekommt nie eine Endung, auch nicht in der Mehrzahl:</p>\n<table><tr><td>a <b>red</b> shirt</td><td>ein rotes Hemd</td></tr><tr><td>the <b>red</b> jacket</td><td>die rote Jacke</td></tr><tr><td>two <b>red</b> shirts</td><td>zwei rote Hemden</td></tr><tr><td>an <b>expensive</b> store</td><td>ein teurer Laden</td></tr></table>\n<p>Nur das Nomen bekommt das Mehrzahl-s: two red shirt<b>s</b>, nie «two reds shirts». Und das Adjektiv steht nicht hinter dem Nomen wie im Italienischen oder Spanischen: <b>a black jacket</b> (eine schwarze Jacke), nicht «a jacket black».</p>\n<p>Nach «is» oder «are» steht das Adjektiv allein: <b>The jacket is black.</b> (Die Jacke ist schwarz.) <b>The shoes are expensive.</b> (Die Schuhe sind teuer.) Vor einem Vokal-Laut steht «an» (Lektion 4): <b>an expensive jacket</b> (eine teure Jacke).</p>",
+ "tags": {
+  "en-how-much-09": [
+   "How much is/are …?",
+   "Preis: How much is + eine Sache, How much are + mehrere (auch pants, shoes). Nie «How much costs …?»."
+  ],
+  "en-prices-09": [
+   "Preise in Dollar",
+   "$ vor der Zahl, gesprochen danach: $20 = twenty dollars. $19.99 = nineteen ninety-nine. Achte auf -teen (13) und -ty (30)."
+  ],
+  "en-this-these-09": [
+   "this, that, these, those",
+   "Nah: this (eins), these (mehrere). Weiter weg: that (eins), those (mehrere). Nie «this shoes»."
+  ],
+  "en-adjective-09": [
+   "Adjektiv vor dem Nomen",
+   "Das Adjektiv steht vor dem Nomen und bleibt immer gleich: a red shirt, two red shirts. Nie «reds» oder «a shirt red»."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-shoes"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "shoes",
+   "opts": [
+    "en-shirt",
+    "en-jacket",
+    "en-shoes",
+    "en-pants"
+   ],
+   "a": 2,
+   "explain": "«shoes» sind Schuhe. «shirt» ist das Hemd, «jacket» die Jacke, «pants» die Hose."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "en-expensive"
+   ],
+   "q": "Was heisst «expensive»?",
+   "opts": [
+    "teuer",
+    "günstig",
+    "gross",
+    "klein"
+   ],
+   "a": 0,
+   "explain": "«expensive» heisst teuer. Günstig ist «cheap», gross «big», klein «small»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-store",
+    "en-shirt",
+    "en-pants",
+    "en-jacket",
+    "en-small"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "store",
+     "der Laden"
+    ],
+    [
+     "shirt",
+     "das Hemd"
+    ],
+    [
+     "pants",
+     "die Hose"
+    ],
+    [
+     "jacket",
+     "die Jacke"
+    ],
+    [
+     "small",
+     "klein"
+    ]
+   ],
+   "explain": "store (Laden, britisch «shop»), shirt (Hemd), pants (Hose, britisch «trousers»), jacket (Jacke), small (klein)."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-how-much-09",
+   "words": [
+    "en-pants"
+   ],
+   "q": "Ergänze:",
+   "before": "How much",
+   "after": "the pants?",
+   "de": "Wie viel kostet die Hose?",
+   "answers": [
+    "are"
+   ],
+   "wrongs": {
+    "is": "«pants» ist im Englischen immer Mehrzahl, wie «jeans». Darum «are», auch wenn es auf Deutsch «kostet» heisst.",
+    "costs": "Auf Englisch fragst du nicht mit «costs». Du sagst «How much are …?» (mehrere) oder «How much is …?» (eine Sache).",
+    "cost": "Auf Englisch fragst du mit «be»: «How much are the pants?». Mit «cost» bräuchtest du «does»: «How much do the pants cost?».",
+    "does": "Mit «does» fehlt das Verb am Schluss («cost»). Hier passt nur eine Form von «be»: are."
+   },
+   "explain": "Nach dem Preis fragst du mit «How much» und «be». «pants» ist Mehrzahl, darum «are»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-this-these-09",
+   "words": [
+    "en-jacket",
+    "en-cheap"
+   ],
+   "q": "Die Jacken hängen direkt vor dir. Ergänze:",
+   "before": "",
+   "after": "jackets are very cheap.",
+   "de": "Diese Jacken sind sehr günstig.",
+   "answers": [
+    "These"
+   ],
+   "wrongs": {
+    "this": "«this» steht nur vor einer Sache. «jackets» ist Mehrzahl: these.",
+    "those": "«those» zeigt auf Dinge weiter weg. Die Jacken sind direkt vor dir: these.",
+    "that": "«that» steht für eine Sache weiter weg. Hier sind es mehrere Jacken, nah bei dir: these.",
+    "the": "«the» heisst einfach «die». Für «diese» (hier) brauchst du «these»."
+   },
+   "explain": "Mehrere Dinge in der Nähe: «these». «those» wäre für Dinge weiter weg, «this» für eine Sache."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-adjective-09",
+   "words": [
+    "en-white",
+    "en-shirt"
+   ],
+   "q": "Ergänze «weiss»:",
+   "before": "I'd like two",
+   "after": "shirts.",
+   "de": "Ich hätte gern zwei weisse Hemden.",
+   "answers": [
+    "white"
+   ],
+   "wrongs": {
+    "whites": "Englische Adjektive bekommen nie ein -s, auch nicht in der Mehrzahl. Nur das Nomen: two white shirts."
+   },
+   "explain": "Das Adjektiv steht vor dem Nomen und bleibt immer gleich: a white shirt, two white shirts."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-adjective-09",
+   "words": [
+    "en-black",
+    "en-shoes",
+    "en-expensive"
+   ],
+   "q": "Bilde den Satz: «Die schwarzen Schuhe sind sehr teuer.»",
+   "tokens": [
+    "The",
+    "black",
+    "shoes",
+    "are",
+    "very",
+    "expensive.",
+    "is"
+   ],
+   "answers": [
+    "The black shoes are very expensive."
+   ],
+   "de": "Die schwarzen Schuhe sind sehr teuer.",
+   "explain": "Die Farbe steht vor dem Nomen: the black shoes. «shoes» ist Mehrzahl, darum «are», nicht «is»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-how-much-09",
+   "words": [
+    "en-blue",
+    "en-shoes"
+   ],
+   "q": "Bilde den Satz: «Wie viel kosten die blauen Schuhe?»",
+   "tokens": [
+    "How",
+    "much",
+    "are",
+    "the",
+    "blue",
+    "shoes?",
+    "is"
+   ],
+   "answers": [
+    "How much are the blue shoes?"
+   ],
+   "de": "Wie viel kosten die blauen Schuhe?",
+   "explain": "Mehrere Schuhe, also «How much are …?». Das Adjektiv «blue» steht vor «shoes» und bekommt kein -s."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-how-much-09",
+   "words": [
+    "en-red",
+    "en-shirt"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie viel kostet das rote Hemd?",
+   "answers": [
+    "How much is the red shirt?",
+    "How much does the red shirt cost?",
+    "What does the red shirt cost?",
+    "How much is this red shirt?",
+    "How much does this red shirt cost?",
+    "What does this red shirt cost?",
+    "How much is that red shirt?",
+    "How much does that red shirt cost?",
+    "What does that red shirt cost?"
+   ],
+   "wrongs": {
+    "how much costs the red shirt": "Auf Englisch fragst du nicht mit «costs». Richtig: «How much is the red shirt?» oder «How much does the red shirt cost?».",
+    "how much cost the red shirt": "Auf Englisch fragst du nicht so mit «cost». Richtig: «How much is the red shirt?» oder «How much does the red shirt cost?».",
+    "how much is the shirt red": "Das Adjektiv steht vor dem Nomen: the red shirt.",
+    "how much are the red shirt": "«shirt» ist eine Sache, darum «is»: How much is the red shirt?",
+    "how many is the red shirt": "«How many» fragt nach der Anzahl. Für den Preis sagst du «How much»."
+   },
+   "explain": "Nach dem Preis fragst du mit «How much is …?» (eine Sache). Möglich ist auch «How much does … cost?». Die Farbe steht vor dem Nomen: the red shirt."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-adjective-09",
+   "words": [
+    "en-big",
+    "en-store"
+   ],
+   "q": "Übersetze:",
+   "de": "Das ist ein grosser Laden.",
+   "answers": [
+    "That's a big store.",
+    "That's a big shop.",
+    "That's a large store.",
+    "That's a large shop.",
+    "This is a big store.",
+    "This is a big shop.",
+    "This is a large store.",
+    "This is a large shop.",
+    "It's a big store.",
+    "It's a big shop.",
+    "It's a large store.",
+    "It's a large shop."
+   ],
+   "wrongs": {
+    "that is a store big": "Das Adjektiv steht vor dem Nomen: a big store.",
+    "this is a store big": "Das Adjektiv steht vor dem Nomen: a big store.",
+    "it is a store big": "Das Adjektiv steht vor dem Nomen: a big store.",
+    "that is big store": "Vor einem Nomen in der Einzahl braucht es «a»: a big store.",
+    "that is a tall store": "«tall» sagt man für hohe Gebäude oder grosse Menschen. Für einen grossen Laden: big."
+   },
+   "explain": "Das Adjektiv steht wie im Deutschen vor dem Nomen und bekommt keine Endung: a big store. Britisch sagt man auch «shop»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "toDe": true,
+   "tag": "en-this-these-09",
+   "words": [
+    "en-blue",
+    "en-pants",
+    "en-cheap"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Those blue pants are very cheap.",
+   "answers": [
+    "Die blaue Hose dort ist sehr günstig.",
+    "Die blaue Hose dort ist sehr billig.",
+    "Die blaue Hose dort ist sehr preiswert.",
+    "Die blauen Hosen dort sind sehr günstig.",
+    "Die blauen Hosen dort sind sehr billig.",
+    "Die blauen Hosen dort sind sehr preiswert.",
+    "Die blaue Hose da ist sehr günstig.",
+    "Die blaue Hose da ist sehr billig.",
+    "Die blaue Hose da ist sehr preiswert.",
+    "Die blauen Hosen da sind sehr günstig.",
+    "Die blauen Hosen da sind sehr billig.",
+    "Die blauen Hosen da sind sehr preiswert.",
+    "Die blaue Hose da drüben ist sehr günstig.",
+    "Die blaue Hose da drüben ist sehr billig.",
+    "Die blaue Hose da drüben ist sehr preiswert.",
+    "Die blauen Hosen da drüben sind sehr günstig.",
+    "Die blauen Hosen da drüben sind sehr billig.",
+    "Die blauen Hosen da drüben sind sehr preiswert.",
+    "Die blaue Hose dort drüben ist sehr günstig.",
+    "Die blaue Hose dort drüben ist sehr billig.",
+    "Die blaue Hose dort drüben ist sehr preiswert.",
+    "Die blauen Hosen dort drüben sind sehr günstig.",
+    "Die blauen Hosen dort drüben sind sehr billig.",
+    "Die blauen Hosen dort drüben sind sehr preiswert.",
+    "Die blaue Hose ist sehr günstig.",
+    "Die blaue Hose ist sehr billig.",
+    "Die blaue Hose ist sehr preiswert.",
+    "Die blauen Hosen sind sehr günstig.",
+    "Die blauen Hosen sind sehr billig.",
+    "Die blauen Hosen sind sehr preiswert.",
+    "Diese blaue Hose dort ist sehr günstig.",
+    "Diese blaue Hose dort ist sehr billig.",
+    "Diese blaue Hose dort ist sehr preiswert.",
+    "Diese blauen Hosen dort sind sehr günstig.",
+    "Diese blauen Hosen dort sind sehr billig.",
+    "Diese blauen Hosen dort sind sehr preiswert.",
+    "Diese blaue Hose da ist sehr günstig.",
+    "Diese blaue Hose da ist sehr billig.",
+    "Diese blaue Hose da ist sehr preiswert.",
+    "Diese blauen Hosen da sind sehr günstig.",
+    "Diese blauen Hosen da sind sehr billig.",
+    "Diese blauen Hosen da sind sehr preiswert.",
+    "Diese blaue Hose da drüben ist sehr günstig.",
+    "Diese blaue Hose da drüben ist sehr billig.",
+    "Diese blaue Hose da drüben ist sehr preiswert.",
+    "Diese blauen Hosen da drüben sind sehr günstig.",
+    "Diese blauen Hosen da drüben sind sehr billig.",
+    "Diese blauen Hosen da drüben sind sehr preiswert.",
+    "Diese blaue Hose dort drüben ist sehr günstig.",
+    "Diese blaue Hose dort drüben ist sehr billig.",
+    "Diese blaue Hose dort drüben ist sehr preiswert.",
+    "Diese blauen Hosen dort drüben sind sehr günstig.",
+    "Diese blauen Hosen dort drüben sind sehr billig.",
+    "Diese blauen Hosen dort drüben sind sehr preiswert.",
+    "Diese blaue Hose ist sehr günstig.",
+    "Diese blaue Hose ist sehr billig.",
+    "Diese blaue Hose ist sehr preiswert.",
+    "Diese blauen Hosen sind sehr günstig.",
+    "Diese blauen Hosen sind sehr billig.",
+    "Diese blauen Hosen sind sehr preiswert.",
+    "Jene blaue Hose ist sehr günstig.",
+    "Jene blaue Hose ist sehr billig.",
+    "Jene blaue Hose ist sehr preiswert.",
+    "Jene blauen Hosen sind sehr günstig.",
+    "Jene blauen Hosen sind sehr billig.",
+    "Jene blauen Hosen sind sehr preiswert."
+   ],
+   "explain": "«those» zeigt auf etwas weiter weg: die Hose dort. «pants» ist auf Englisch Mehrzahl, auf Deutsch sagst du meist «die Hose» in der Einzahl."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-white",
+    "en-shirt",
+    "en-small"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "This white shirt is small.",
+   "opts": [
+    "This white shirt is small.",
+    "These white shirts are small.",
+    "This white shirt is big.",
+    "This black shirt is small."
+   ],
+   "optsDe": [
+    "Dieses weisse Hemd ist klein.",
+    "Diese weissen Hemden sind klein.",
+    "Dieses weisse Hemd ist gross.",
+    "Dieses schwarze Hemd ist klein."
+   ],
+   "a": 0,
+   "explain": "Du hast «this» mit kurzem i und «is» gehört: eine Sache. Bei «these» ist das i lang, und danach kommt «are»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-prices-09",
+   "words": [],
+   "q": "Hör zu. Was kostet es?",
+   "say": "It's nineteen ninety-nine.",
+   "opts": [
+    "It's $19.99.",
+    "It's $90.99.",
+    "It's $9.99.",
+    "It's $19.90."
+   ],
+   "optsDe": [
+    "Es kostet 19.99 Dollar.",
+    "Es kostet 90.99 Dollar.",
+    "Es kostet 9.99 Dollar.",
+    "Es kostet 19.90 Dollar."
+   ],
+   "a": 0,
+   "explain": "«nineteen» (19) ist hinten betont, «ninety» (90) vorne. $19.99 sagt man «nineteen ninety-nine» oder «nineteen dollars and ninety-nine cents»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "en-size",
+    "en-shoes"
+   ],
+   "q": "Du kaufst Schuhe. Was antwortest du?",
+   "context": [
+    {
+     "who": "Clerk",
+     "text": "These shoes are very nice. What size are you?",
+     "de": "Diese Schuhe sind sehr schön. Welche Grösse haben Sie?"
+    }
+   ],
+   "opts": [
+    "I'm a size 10.",
+    "I'm 40 years old.",
+    "They're $10."
+   ],
+   "optsDe": [
+    "Ich habe Grösse 10.",
+    "Ich bin 40 Jahre alt.",
+    "Sie kosten 10 Dollar."
+   ],
+   "a": 0,
+   "explain": "Nach der Grösse fragt man mit «What size are you?». Du antwortest «I'm a size …». Schuhgrössen sind in den USA anders: EU 43 ist etwa US 10."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "en-this-these-09",
+   "words": [
+    "en-black",
+    "en-shoes"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "This",
+    "black",
+    "shoes",
+    "are",
+    "very",
+    "nice."
+   ],
+   "a": 0,
+   "fix": "These",
+   "de": "Diese schwarzen Schuhe sind sehr schön.",
+   "explain": "«shoes» ist Mehrzahl (darum auch «are»). Darum «these», nicht «this». «this» steht nur vor einer Sache: this shoe."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "en-this-these-09",
+   "words": [
+    "en-jacket"
+   ],
+   "q": "Die Jacke hängt weiter weg im Laden. Wie fragst du nach dem Preis?",
+   "opts": [
+    "How much is that jacket?",
+    "How much is this jacket?",
+    "How much are those jackets?",
+    "How old is that jacket?"
+   ],
+   "optsDe": [
+    "Wie viel kostet die Jacke dort?",
+    "Wie viel kostet diese Jacke hier?",
+    "Wie viel kosten die Jacken dort?",
+    "Wie alt ist die Jacke dort?"
+   ],
+   "a": 0,
+   "explain": "Eine Sache weiter weg: «that». Für mehrere wäre es «those», für eine Sache in deiner Nähe «this»."
+  }
+ ]
+}

@@ -31,3 +31,23 @@ Aufbau nach GER (Companion Volume 2020). Spanisch nach Plan Curricular des Insti
 | 8 | Food and drink | Essen und Trinken | would like (I'd like), a/an/some, countable/uncountable einfach, Can I have…? | water, coffee, tea, juice, milk, bread, fruit, apple, rice, chicken, egg, breakfast, lunch, dinner, delicious |
 | 9 | Shopping | Einkaufen: Preise, Farben, Kleidung | How much is/are…?, this/that/these/those, Adjektiv vor Nomen, Dollar und Cent | store, mall, shirt, pants, shoes, skirt, jacket, red, blue, green, black, white, big, small, expensive, cheap, size |
 | 10 | At the restaurant | Bestellen, Rechnung, Abschluss A1 | I'd like…, Could I have…?, Can I get…? (amerikanisch), for me, Where is…?, Wiederholung A1 | restaurant, table, menu, server, soup, steak, fish, salad, dessert, check, tip, restroom, delicious |
+
+## Abweichungen vom Plan (Stand 6.12.2026)
+
+Jede Lektion hat höchstens 14 Lernwörter mit eigener Karte, damit eine Lektion in etwa 15 Minuten zu schaffen ist. Wörter aus dem Plan ohne eigene Karte kommen trotzdem vor: im Dialog, in der Grammatik oder in Übungen, immer mit deutscher Übersetzung. Sie werden in A2 als Lernwörter wiederholt.
+
+| Sprache | Lektion | ohne eigene Wortkarte |
+|---|---|---|
+| Spanisch | 2 | mexicano/mexicana |
+| Spanisch | 4 | el amigo, la amiga, mayor |
+| Spanisch | 5 | temprano, tarde (Adverb) |
+| Spanisch | 8 | el té, la fruta, la manzana |
+| Spanisch | 9 | la falda, la chaqueta, verde, blanco |
+| Englisch | 3 | Zahlen einzeln nur als Auswahl (zero, three, twelve, thirteen, twenty, thirty, forty, a hundred); alle anderen in Grammatik und Übungen |
+| Englisch | 4 | grandfather, nice |
+| Englisch | 5 | half past, quarter past, quarter to, early, late (in Grammatik und Übungen) |
+| Englisch | 8 | rice |
+| Englisch | 9 | mall, skirt, green |
+| Englisch | 10 | delicious (Karte in Lektion 8) |
+
+Zusätzliche Karten, die im Plan nur unter Grammatik stehen: Spanisch tener, hay, la familia, primero, después, me gusta, a veces, querer, ¿Cuánto cuesta?, quisiera; Englisch then, after that, free time, like, Could I have …?, Can I get …?

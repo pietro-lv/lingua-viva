@@ -1,0 +1,651 @@
+{
+ "id": "en-a1-06",
+ "lang": "en",
+ "level": "A1",
+ "nr": 6,
+ "title": "My day",
+ "de": "Tagesablauf",
+ "minutes": 15,
+ "can": [
+  "Kann den eigenen Tagesablauf mit einfachen Sätzen beschreiben, zum Beispiel aufstehen, zur Arbeit gehen, essen und ins Bett gehen.",
+  "Kann sagen, um wie viel Uhr man etwas macht, und Tätigkeiten mit «first», «then» und «after that» in eine Reihenfolge bringen.",
+  "Kann in einfachen Sätzen erzählen, was eine andere Person jeden Tag macht.",
+  "Kann kurze, langsam gesprochene Aussagen über den Tagesablauf anderer verstehen und einfach darauf reagieren."
+ ],
+ "goal": "Du kannst erzählen, wie dein Tag abläuft und um wie viel Uhr du etwas machst, und du kannst sagen, was andere jeden Tag tun.",
+ "intro": "Pietro ist für ein paar Wochen in Chicago und arbeitet im selben Büro wie Emma. Heute ist er schon früh da, und Emma will wissen, wie sein Tag aussieht.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Good morning, Pietro! You're early today.",
+   "de": "Guten Morgen, Pietro! Du bist heute früh da."
+  },
+  {
+   "who": "Pietro",
+   "text": "Good morning! I get up at six every day.",
+   "de": "Guten Morgen! Ich stehe jeden Tag um sechs auf."
+  },
+  {
+   "who": "Emma",
+   "text": "At six? Wow! And then?",
+   "de": "Um sechs? Wow! Und dann?"
+  },
+  {
+   "who": "Pietro",
+   "text": "First, I take a shower. Then I have breakfast. After that, I go to work by bus.",
+   "de": "Zuerst dusche ich. Dann frühstücke ich. Danach fahre ich mit dem Bus zur Arbeit."
+  },
+  {
+   "who": "Emma",
+   "text": "My brother Jake gets up at five. He works in an office in Seattle.",
+   "de": "Mein Bruder Jake steht um fünf auf. Er arbeitet in Seattle in einem Büro."
+  },
+  {
+   "who": "Pietro",
+   "text": "At five? That's very early!",
+   "de": "Um fünf? Das ist sehr früh!"
+  },
+  {
+   "who": "Emma",
+   "text": "Yes, but he comes home at three.",
+   "de": "Ja, aber er kommt um drei nach Hause."
+  },
+  {
+   "who": "Pietro",
+   "text": "Nice! I have lunch at twelve thirty, and I come home at six.",
+   "de": "Schön! Ich esse um halb eins zu Mittag, und ich komme um sechs nach Hause."
+  },
+  {
+   "who": "Emma",
+   "text": "And in the evening?",
+   "de": "Und am Abend?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I have dinner at seven, and I go to bed at ten thirty.",
+   "de": "Ich esse um sieben zu Abend, und ich gehe um halb elf ins Bett."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-get-up",
+   "text": "get up",
+   "de": "aufstehen",
+   "type": "Verb",
+   "note": "Aussprache: ‹gät app›. «get up» bleibt zusammen: I get up at six, nicht «I get at six up». Aufwachen heisst «wake up».",
+   "ex": "I get up at six every day.",
+   "exde": "Ich stehe jeden Tag um sechs auf.",
+   "emoji": "⏰",
+   "photoHint": "alarm clock on bedside table in the morning"
+  },
+  {
+   "id": "en-take-a-shower",
+   "text": "take a shower",
+   "de": "duschen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹schauer›. Amerikanisch «take a shower», britisch auch «have a shower».",
+   "ex": "I take a shower in the morning.",
+   "exde": "Ich dusche am Morgen.",
+   "emoji": "🚿",
+   "photoHint": "shower head with running water"
+  },
+  {
+   "id": "en-have-breakfast",
+   "text": "have breakfast",
+   "de": "frühstücken",
+   "type": "Wendung",
+   "note": "Aussprache: ‹häv bräckfest›. «have» heisst hier essen, nicht haben. Ohne «the». In den USA auch «eat breakfast».",
+   "ex": "We have breakfast at seven.",
+   "exde": "Wir frühstücken um sieben.",
+   "emoji": "🥞",
+   "photoHint": "breakfast table with coffee and toast"
+  },
+  {
+   "id": "en-go-to-work",
+   "text": "go to work",
+   "de": "zur Arbeit gehen, zur Arbeit fahren",
+   "type": "Wendung",
+   "note": "Ohne «the»: go to work. «go» heisst gehen und auch fahren: I go to work by bus.",
+   "ex": "I go to work at eight.",
+   "exde": "Ich gehe um acht zur Arbeit.",
+   "emoji": "🚶",
+   "photoHint": "downtown Chicago street in the morning"
+  },
+  {
+   "id": "en-work",
+   "text": "work",
+   "de": "arbeiten; die Arbeit",
+   "type": "Verb",
+   "note": "Aussprache: ‹wörk›. Bei he/she/it mit -s: she works. Auch Nomen: at work (bei der Arbeit).",
+   "ex": "Emma works in an office.",
+   "exde": "Emma arbeitet in einem Büro.",
+   "emoji": "💼"
+  },
+  {
+   "id": "en-have-lunch",
+   "text": "have lunch",
+   "de": "zu Mittag essen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹häv lantsch›. Ohne «the». In den USA auch «eat lunch».",
+   "ex": "I have lunch at twelve thirty.",
+   "exde": "Ich esse um halb eins zu Mittag.",
+   "emoji": "🥪",
+   "photoHint": "sandwich and salad lunch on a table"
+  },
+  {
+   "id": "en-come-home",
+   "text": "come home",
+   "de": "nach Hause kommen",
+   "type": "Wendung",
+   "note": "Aussprache: ‹kamm houm›. Ohne «to»: come home, nicht «come to home».",
+   "ex": "Jake comes home at three.",
+   "exde": "Jake kommt um drei nach Hause.",
+   "emoji": "🔑",
+   "photoHint": "key in the lock of a front door"
+  },
+  {
+   "id": "en-have-dinner",
+   "text": "have dinner",
+   "de": "zu Abend essen",
+   "type": "Wendung",
+   "note": "In den USA ist «dinner» das Abendessen. Ohne «the». Auch «eat dinner».",
+   "ex": "We have dinner at seven.",
+   "exde": "Wir essen um sieben zu Abend.",
+   "emoji": "🍽️",
+   "photoHint": "dinner table set with plates in the evening"
+  },
+  {
+   "id": "en-go-to-bed",
+   "text": "go to bed",
+   "de": "ins Bett gehen, schlafen gehen",
+   "type": "Wendung",
+   "note": "Ohne «the»: go to bed. «go to sleep» heisst einschlafen.",
+   "ex": "I go to bed at ten thirty.",
+   "exde": "Ich gehe um halb elf ins Bett.",
+   "emoji": "🛏️",
+   "photoHint": "made bed with pillows in a bedroom"
+  },
+  {
+   "id": "en-bus",
+   "text": "bus",
+   "de": "der Bus",
+   "type": "Substantiv",
+   "plural": "buses",
+   "note": "Aussprache: ‹bas›, kurzes a. «mit dem Bus» heisst «by bus», ohne «the».",
+   "ex": "The bus comes at seven thirty.",
+   "exde": "Der Bus kommt um halb acht.",
+   "emoji": "🚌",
+   "photoHint": "Chicago city bus on a street"
+  },
+  {
+   "id": "en-office",
+   "text": "office",
+   "de": "das Büro",
+   "type": "Substantiv",
+   "plural": "offices",
+   "note": "Aussprache: ‹offis›, amerikanisch fast ‹ahfis›, betont vorne. Im Büro: in the office oder at the office.",
+   "ex": "My office is in Chicago.",
+   "exde": "Mein Büro ist in Chicago.",
+   "emoji": "🏢",
+   "photoHint": "office desk with computer"
+  },
+  {
+   "id": "en-home",
+   "text": "home",
+   "de": "das Zuhause; nach Hause",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹houm›. «at home» heisst zu Hause, «come home» nach Hause kommen (ohne «to»).",
+   "ex": "Emma is at home today.",
+   "exde": "Emma ist heute zu Hause.",
+   "emoji": "🏡",
+   "photoHint": "house with front porch"
+  },
+  {
+   "id": "en-then",
+   "text": "then",
+   "de": "dann",
+   "type": "Adverb",
+   "note": "Aussprache: weiches th, Zungenspitze leicht zwischen die Zähne, ‹dhen›. Nach «then» kommt die Person: Then I have breakfast.",
+   "ex": "First I get up. Then I take a shower.",
+   "exde": "Zuerst stehe ich auf. Dann dusche ich.",
+   "emoji": "➡️"
+  },
+  {
+   "id": "en-after-that",
+   "text": "after that",
+   "de": "danach",
+   "type": "Wendung",
+   "note": "Meist am Satzanfang, oft mit Komma. «that» mit weichem th wie bei «then».",
+   "ex": "After that, I go to work.",
+   "exde": "Danach gehe ich zur Arbeit.",
+   "emoji": "⏭️"
+  }
+ ],
+ "grammar": "<h2>Present simple: was du jeden Tag machst</h2>\n<p>Für Gewohnheiten und alles, was regelmässig passiert, brauchst du das <b>present simple</b>. Das ist einfach die Grundform des Verbs: <b>I work.</b> (Ich arbeite.) Oft steht dabei <b>every day</b> (jeden Tag).</p>\n<table><tr><th>Person</th><th>Englisch</th><th>Deutsch</th></tr><tr><td>I</td><td>I <b>work</b></td><td>ich arbeite</td></tr><tr><td>you</td><td>you <b>work</b></td><td>du arbeitest, Sie arbeiten, ihr arbeitet</td></tr><tr><td>he / she / it</td><td>he <b>works</b>, she <b>works</b></td><td>er arbeitet, sie arbeitet</td></tr><tr><td>we</td><td>we <b>work</b></td><td>wir arbeiten</td></tr><tr><td>they</td><td>they <b>work</b></td><td>sie arbeiten</td></tr></table>\n<p>Nur bei <b>he, she, it</b> bekommt das Verb ein <b>-s</b>. Das gilt auch für Namen und Personen: <b>Emma works.</b> (Emma arbeitet.) <b>My brother works.</b> (Mein Bruder arbeitet.) Dieses -s ist der häufigste Fehler: nicht «Emma work», sondern <b>Emma works</b>.</p>\n<p>Bei Wendungen aus mehreren Wörtern bekommt nur das Verb das -s:</p>\n<table><tr><th>I, you, we, they</th><th>he, she, it</th><th>Deutsch (er/sie)</th></tr><tr><td>get up</td><td><b>gets</b> up</td><td>steht auf</td></tr><tr><td>take a shower</td><td><b>takes</b> a shower</td><td>duscht</td></tr><tr><td>come home</td><td><b>comes</b> home</td><td>kommt nach Hause</td></tr><tr><td>go to work</td><td><b>goes</b> to work</td><td>geht zur Arbeit</td></tr><tr><td>have breakfast</td><td><b>has</b> breakfast</td><td>frühstückt</td></tr></table>\n<p>Zwei Besonderheiten: Nach <b>o</b> kommt <b>-es</b>: go → <b>goes</b> (Aussprache ‹gous›). Und <b>have</b> wird zu <b>has</b>, wie in <b>She has a brother.</b> (Sie hat einen Bruder.)</p>\n<p>Ein «am» oder «is» braucht es nicht: <b>I work in an office.</b> (Ich arbeite in einem Büro.), nicht «I am work». «I am working» heisst «ich arbeite gerade jetzt»; für den Alltag sagst du <b>I work</b>.</p>\n<h2>Wortstellung: zuerst die Person, dann das Verb</h2>\n<p>Im Deutschen rutscht das Verb nach vorn, wenn der Satz mit einer Zeit oder mit «dann» beginnt: «Um sieben <i>stehe ich</i> auf.» Im Englischen nie: Die Person steht immer vor dem Verb.</p>\n<table><tr><th>Deutsch</th><th>Englisch</th><th>nicht</th></tr><tr><td>Um sieben stehe ich auf.</td><td>At seven, <b>I get up</b>.<br>I get up at seven.</td><td>At seven get I up.</td></tr><tr><td>Dann frühstücke ich.</td><td>Then <b>I have</b> breakfast.</td><td>Then have I breakfast.</td></tr><tr><td>Danach geht Emma zur Arbeit.</td><td>After that, <b>Emma goes</b> to work.</td><td>After that goes Emma to work.</td></tr></table>\n<p>Die Zeit steht meistens am Ende: <b>I have lunch at twelve thirty.</b> (Ich esse um halb eins zu Mittag.) Am Anfang geht auch, dann oft mit Komma.</p>\n<p><b>get up</b> bleibt zusammen, anders als «aufstehen» im Deutschen: <b>I get up at six.</b> (Ich stehe um sechs auf.), nicht «I get at six up».</p>\n<h2>first, then, after that und Wendungen ohne «the»</h2>\n<table><tr><td><b>first</b></td><td>zuerst</td></tr><tr><td><b>then</b></td><td>dann</td></tr><tr><td><b>after that</b></td><td>danach</td></tr></table>\n<p><b>First, I take a shower. Then I have breakfast. After that, I go to work.</b> (Zuerst dusche ich. Dann frühstücke ich. Danach gehe ich zur Arbeit.)</p>\n<p>Bei <b>then</b> und <b>that</b> ist das <b>th</b> weich: Zungenspitze leicht zwischen die Zähne und dabei summen. Nicht wie ‹d› und nicht wie ‹s›.</p>\n<p>Diese Wendungen stehen ohne «the», auch wenn das Deutsche einen Artikel hat:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>nicht</th></tr><tr><td>go to <b>work</b></td><td>zur Arbeit gehen</td><td>go to the work</td></tr><tr><td>go to <b>bed</b></td><td>ins Bett gehen</td><td>go to the bed</td></tr><tr><td>come <b>home</b></td><td>nach Hause kommen</td><td>come to home</td></tr><tr><td>at <b>home</b></td><td>zu Hause</td><td>at the home</td></tr><tr><td>have <b>breakfast</b></td><td>frühstücken</td><td>have the breakfast</td></tr><tr><td>by <b>bus</b></td><td>mit dem Bus</td><td>with the bus</td></tr></table>\n<p><b>have</b> heisst hier «essen», nicht «haben»: <b>I have lunch at one.</b> (Ich esse um eins zu Mittag.) In den USA hörst du auch <b>eat breakfast, eat lunch, eat dinner</b>. <b>dinner</b> ist in den USA das Abendessen.</p>\n<p>Wo das Deutsche ein eigenes Verb hat, braucht das Englische oft eine Wendung: frühstücken = <b>have breakfast</b>, duschen = <b>take a shower</b> (britisch auch «have a shower»). Und <b>go</b> heisst gehen und fahren: <b>I go to work by bus.</b> (Ich fahre mit dem Bus zur Arbeit.)</p>",
+ "tags": {
+  "en-present-simple-06": [
+   "Present simple: -s bei he/she/it",
+   "I, you, we, they work; he, she, it works. Auch bei Namen: Emma works. Nach o: goes. have wird zu has."
+  ],
+  "en-word-order-06": [
+   "Person vor dem Verb",
+   "Auch nach «At seven» oder «Then» kommt zuerst die Person, dann das Verb: At seven, I get up. «get up» bleibt zusammen."
+  ],
+  "en-no-article-06": [
+   "Wendungen ohne «the»",
+   "go to work, go to bed, come home (ohne «to»), at home, have breakfast, by bus: ohne «the»."
+  ],
+  "en-sequence-06": [
+   "first, then, after that",
+   "first = zuerst, then = dann, after that = danach. Danach kommen Person und Verb: Then I have breakfast."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-bus"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "bus",
+   "opts": [
+    "en-office",
+    "en-bus",
+    "en-home",
+    "en-go-to-bed"
+   ],
+   "a": 1,
+   "explain": "«bus» ist der Bus (Aussprache ‹bas›). «office» ist das Büro, «home» das Zuhause, «go to bed» heisst ins Bett gehen."
+  },
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "en-sequence-06",
+   "words": [
+    "en-after-that",
+    "en-then"
+   ],
+   "q": "Wie sagst du «danach»?",
+   "opts": [
+    "then",
+    "after that",
+    "first",
+    "early"
+   ],
+   "optsDe": [
+    "dann",
+    "danach",
+    "zuerst",
+    "früh"
+   ],
+   "a": 1,
+   "explain": "«after that» heisst danach. Die Reihenfolge: first (zuerst), then (dann), after that (danach)."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-get-up",
+    "en-take-a-shower",
+    "en-have-lunch",
+    "en-have-dinner",
+    "en-go-to-bed"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "get up",
+     "aufstehen"
+    ],
+    [
+     "take a shower",
+     "duschen"
+    ],
+    [
+     "have lunch",
+     "zu Mittag essen"
+    ],
+    [
+     "have dinner",
+     "zu Abend essen"
+    ],
+    [
+     "go to bed",
+     "ins Bett gehen"
+    ]
+   ],
+   "explain": "Viele deutsche Verben sind im Englischen Wendungen: duschen = take a shower, zu Mittag essen = have lunch. «have» heisst dabei essen."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-work",
+    "en-office"
+   ],
+   "q": "Ergänze «work» in der richtigen Form:",
+   "before": "Emma",
+   "after": "in an office in Chicago.",
+   "de": "Emma arbeitet in Chicago in einem Büro.",
+   "answers": [
+    "works"
+   ],
+   "wrongs": {
+    "work": "Emma ist «she». Bei he/she/it bekommt das Verb ein -s: Emma works.",
+    "is work": "Ein «is» braucht es nicht. Einfach: Emma works.",
+    "is working": "«is working» heisst «arbeitet gerade jetzt». Hier geht es um ihren Alltag: Emma works.",
+    "workes": "Bei «work» kommt nur ein -s dazu: works. -es gibt es nach o, wie bei goes."
+   },
+   "explain": "Emma = she, darum mit -s: works. Für das, was jemand regelmässig macht, steht das present simple."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-come-home",
+    "en-home"
+   ],
+   "q": "Ergänze «come» in der richtigen Form:",
+   "before": "Jake",
+   "after": "home at three.",
+   "de": "Jake kommt um drei nach Hause.",
+   "answers": [
+    "comes"
+   ],
+   "wrongs": {
+    "come": "Jake ist «he». Bei he/she/it bekommt das Verb ein -s: Jake comes home.",
+    "comes to": "Bei «home» steht kein «to»: Jake comes home.",
+    "come to": "Zwei Fehler: Bei Jake (he) braucht es -s, und bei «home» steht kein «to»: Jake comes home.",
+    "is coming": "«is coming» heisst «kommt gerade». Für den Alltag: Jake comes home."
+   },
+   "explain": "Jake = he, darum comes mit -s. Und «nach Hause kommen» heisst «come home», ohne «to»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-have-breakfast"
+   ],
+   "q": "Ergänze «have» in der richtigen Form:",
+   "before": "Mrs. Miller",
+   "after": "breakfast at eight every day.",
+   "de": "Mrs. Miller frühstückt jeden Tag um acht.",
+   "answers": [
+    "has"
+   ],
+   "wrongs": {
+    "have": "Mrs. Miller ist «she». Bei he/she/it wird «have» zu «has».",
+    "haves": "«have» ist unregelmässig: she has, nicht «haves».",
+    "is having": "«is having» heisst «ist gerade beim Frühstück». Für jeden Tag: has."
+   },
+   "explain": "«have» ist unregelmässig: I have, aber he/she/it has. «have breakfast» heisst frühstücken."
+  },
+  {
+   "id": "t6",
+   "type": "order",
+   "tag": "en-word-order-06",
+   "words": [
+    "en-get-up"
+   ],
+   "q": "Bilde den Satz: «Um sieben stehe ich auf.»",
+   "tokens": [
+    "At",
+    "seven,",
+    "I",
+    "get",
+    "up.",
+    "stand"
+   ],
+   "answers": [
+    "At seven, I get up.",
+    "I get up at seven."
+   ],
+   "de": "Um sieben stehe ich auf.",
+   "explain": "Auch wenn der Satz mit der Zeit beginnt, kommt zuerst die Person, dann das Verb: At seven, I get up. «stand up» heisst vom Stuhl aufstehen; am Morgen aus dem Bett heisst es «get up»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-sequence-06",
+   "words": [
+    "en-then",
+    "en-take-a-shower",
+    "en-have-breakfast"
+   ],
+   "q": "Bilde den Satz: «Zuerst dusche ich. Dann frühstücke ich.»",
+   "tokens": [
+    "First,",
+    "I",
+    "take",
+    "a",
+    "shower.",
+    "Then",
+    "I",
+    "have",
+    "breakfast.",
+    "the"
+   ],
+   "answers": [
+    "First, I take a shower. Then I have breakfast."
+   ],
+   "de": "Zuerst dusche ich. Dann frühstücke ich.",
+   "explain": "Nach «First» und «Then» kommt die Person vor dem Verb: Then I have breakfast. «have breakfast» steht ohne «the»."
+  },
+  {
+   "id": "t8",
+   "type": "translate",
+   "tag": "en-no-article-06",
+   "words": [
+    "en-go-to-bed"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich gehe um halb elf ins Bett.",
+   "answers": [
+    "I go to bed at ten thirty.",
+    "I go to bed at half past ten.",
+    "At ten thirty, I go to bed.",
+    "At half past ten, I go to bed.",
+    "I go to bed at 10:30.",
+    "At 10:30, I go to bed.",
+    "I go to bed at 10:30 p.m.",
+    "I go to bed at 10:30 pm",
+    "I go to bed at half ten."
+   ],
+   "wrongs": {
+    "i go to the bed at ten thirty": "Ohne «the»: go to bed. «go to the bed» heisst: zum Bett hingehen.",
+    "i go to bed at half past eleven": "Achtung: «halb elf» ist 10.30 Uhr. Im Englischen zählt man von der vollen Stunde aus: half past ten oder ten thirty.",
+    "i go to bed at eleven thirty": "Achtung: «halb elf» ist 10.30 Uhr, also ten thirty. «eleven thirty» wäre halb zwölf.",
+    "at ten thirty go i to bed": "Im Englischen steht die Person vor dem Verb: At ten thirty, I go to bed.",
+    "i go to sleep at ten thirty": "«go to sleep» heisst einschlafen. Für «ins Bett gehen» sagst du «go to bed».",
+    "i go in bed at ten thirty": "Mit «go» steht «to»: go to bed.",
+    "i go to bed at half eleven": "Achtung: «halb elf» ist 10.30 Uhr. Britisch «half eleven» heisst aber 11.30 Uhr (halb nach elf). Richtig: ten thirty oder half past ten."
+   },
+   "explain": "«ins Bett gehen» heisst «go to bed», ohne «the». «halb elf» ist 10.30 Uhr: ten thirty oder half past ten."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-have-breakfast"
+   ],
+   "q": "Übersetze:",
+   "de": "Emma frühstückt um sieben.",
+   "answers": [
+    "Emma has breakfast at seven.",
+    "Emma eats breakfast at seven.",
+    "At seven, Emma has breakfast.",
+    "At seven, Emma eats breakfast.",
+    "Emma has breakfast at seven o'clock.",
+    "Emma eats breakfast at seven o'clock.",
+    "Emma has breakfast at 7.",
+    "Emma eats breakfast at 7.",
+    "Emma has breakfast at 7:00.",
+    "Emma eats breakfast at 7:00."
+   ],
+   "wrongs": {
+    "emma have breakfast at seven": "Emma ist «she». Bei he/she/it wird «have» zu «has»: Emma has breakfast.",
+    "emma haves breakfast at seven": "«have» ist unregelmässig: she has, nicht «haves».",
+    "emma has the breakfast at seven": "Ohne «the»: have breakfast.",
+    "at seven has emma breakfast": "Im Englischen steht die Person vor dem Verb: At seven, Emma has breakfast.",
+    "emma eat breakfast at seven": "Bei Emma (she) braucht das Verb ein -s: Emma eats breakfast."
+   },
+   "explain": "«frühstücken» heisst «have breakfast», bei she: has breakfast. In den USA sagt man auch «eats breakfast»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "toDe": true,
+   "tag": "en-sequence-06",
+   "words": [
+    "en-after-that",
+    "en-go-to-work",
+    "en-bus"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "After that, Pietro goes to work by bus.",
+   "answers": [
+    "Danach fährt Pietro mit dem Bus zur Arbeit.",
+    "Danach geht Pietro mit dem Bus zur Arbeit.",
+    "Danach fährt Pietro mit dem Bus arbeiten.",
+    "Danach fährt Pietro zur Arbeit mit dem Bus.",
+    "Anschliessend fährt Pietro mit dem Bus zur Arbeit.",
+    "Nachher fährt Pietro mit dem Bus zur Arbeit.",
+    "Danach nimmt Pietro den Bus zur Arbeit.",
+    "Pietro fährt danach mit dem Bus zur Arbeit.",
+    "Danach geht Pietro mit dem Bus arbeiten.",
+    "Danach fährt Pietro mit dem Bus ins Geschäft.",
+    "Nachher geht Pietro mit dem Bus zur Arbeit.",
+    "Anschliessend geht Pietro mit dem Bus zur Arbeit."
+   ],
+   "explain": "«after that» heisst danach. «go» heisst gehen oder fahren; mit dem Bus fährt man: «by bus» = mit dem Bus."
+  },
+  {
+   "id": "t11",
+   "type": "listen",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-go-to-bed"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "She goes to bed at eleven.",
+   "opts": [
+    "She goes to bed at eleven.",
+    "She goes to bed at seven.",
+    "We go to bed at eleven.",
+    "She comes home at eleven."
+   ],
+   "optsDe": [
+    "Sie geht um elf ins Bett.",
+    "Sie geht um sieben ins Bett.",
+    "Wir gehen um elf ins Bett.",
+    "Sie kommt um elf nach Hause."
+   ],
+   "a": 0,
+   "explain": "Du hast «she goes» gehört: bei she mit -es, gesprochen ‹gous›. «we go» hätte kein -es."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-come-home",
+    "en-get-up",
+    "en-have-dinner"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Jake comes home at six thirty.",
+   "opts": [
+    "Jake gets up at six thirty.",
+    "Jake comes home at six thirty.",
+    "Jake has dinner at six thirty."
+   ],
+   "optsDe": [
+    "Jake steht um halb sieben auf.",
+    "Jake kommt um halb sieben nach Hause.",
+    "Jake isst um halb sieben zu Abend."
+   ],
+   "a": 1,
+   "explain": "Du hast «comes home» gehört: Jake kommt nach Hause. «six thirty» ist 6.30 Uhr, also halb sieben."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-have-lunch"
+   ],
+   "q": "Emma fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "I have lunch at twelve thirty. And you?",
+     "de": "Ich esse um halb eins zu Mittag. Und du?"
+    }
+   ],
+   "opts": [
+    "I'm fine, thanks.",
+    "She has lunch at one o'clock.",
+    "I have lunch at one o'clock."
+   ],
+   "optsDe": [
+    "Mir geht es gut, danke.",
+    "Sie isst um ein Uhr zu Mittag.",
+    "Ich esse um ein Uhr zu Mittag."
+   ],
+   "a": 2,
+   "explain": "Emma will wissen, wann du zu Mittag isst. Du sprichst über dich: I have lunch. «She has lunch» wäre eine andere Person."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "en-present-simple-06",
+   "words": [
+    "en-go-to-work",
+    "en-bus"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "My",
+    "brother",
+    "go",
+    "to",
+    "work",
+    "by",
+    "bus."
+   ],
+   "a": 2,
+   "fix": "goes",
+   "de": "Mein Bruder fährt mit dem Bus zur Arbeit.",
+   "explain": "«my brother» ist «he». Darum braucht das Verb die Endung: go → goes (nach o mit -es)."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "en-no-article-06",
+   "words": [
+    "en-come-home",
+    "en-home"
+   ],
+   "q": "Welcher Satz ist richtig?",
+   "opts": [
+    "I come to home at six.",
+    "I come home at six.",
+    "I come the home at six."
+   ],
+   "optsDe": [
+    "(falsch: bei «home» steht kein «to»)",
+    "Ich komme um sechs nach Hause.",
+    "(falsch: bei «home» steht kein «the»)"
+   ],
+   "a": 1,
+   "explain": "«nach Hause kommen» heisst «come home», ohne «to» und ohne «the». Genauso: go home (nach Hause gehen)."
+  }
+ ]
+}

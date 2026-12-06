@@ -4,6 +4,8 @@ const norm = s => String(s).toLowerCase().normalize('NFC').replace(/[’‘`´]/
 /* Englische Kurzformen: I'm = I am, don't = do not, can't = cannot = can not, I'd = I would (gelten gleich). */
 const SHORT = [[/\bcan't\b/g, 'can not'], [/\bcannot\b/g, 'can not'], [/\bwon't\b/g, 'will not'], [/\bshan't\b/g, 'shall not'], [/\bain't\b/g, 'is not'], [/n't\b/g, ' not'],
  [/'m\b/g, ' am'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/'d\b/g, ' would'], [/\b(it|that|what|he|she|there|where|who|here|how|this)'s\b/g, '$1 is'], [/\blet's\b/g, 'let us']];
+const APOS = {im:"i'm", dont:"don't", doesnt:"doesn't", didnt:"didn't", isnt:"isn't", arent:"aren't", wasnt:"wasn't", werent:"weren't", havent:"haven't", hasnt:"hasn't", couldnt:"couldn't", wouldnt:"wouldn't", shouldnt:"shouldn't", youre:"you're", theyre:"they're", ive:"i've", youve:"you've", weve:"we've", theyve:"they've", thats:"that's", whats:"what's", shes:"she's", lets:"let's"};
+const NOAPOS = new RegExp('\\b(' + Object.keys(APOS).join('|') + ')\\b', 'g');
 const canon = s => { let x = norm(s); if (x.includes("'") || /\bcannot\b/.test(x)) for (const [r, t] of SHORT) x = x.replace(r, t); return x.replace(/\s+/g, ' ').trim(); };
 /* Unterscheiden sich zwei Wörter nur in der Endung (o/a, Einzahl/Mehrzahl), ist das ein Grammatikfehler, kein Tippfehler. */
 function endingDiff(a, b){
@@ -32,6 +34,9 @@ function check(input, answers, wrongs){
  }
  const wk = wrongs && Object.entries(wrongs).find(([k]) => strip(canon(k)) === strip(x));
  if (wk) return {kind:'wrong', a:answers[0], why:wk[1]};
+ /* Englische Kurzform ohne Apostroph (im, dont, isnt …): Tippfehler, gilt als richtig. */
+ const xa = x.replace(NOAPOS, m => APOS[m]);
+ if (xa !== x) for (const a of answers) if (canon(a) === canon(xa)) return {kind:'typo', a};
  for (const a of answers) {
   const t = canon(a); if (t.length < 5 || dist(strip(t), strip(x)) > 1) continue;
   const aw = strip(t).split(' '), xw = strip(x).split(' ');

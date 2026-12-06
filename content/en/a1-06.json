@@ -560,19 +560,19 @@
     "en-have-dinner"
    ],
    "q": "Hör zu. Was hörst du?",
-   "say": "Jake comes home at six thirty.",
+   "say": "Jake comes home at three.",
    "opts": [
-    "Jake gets up at six thirty.",
-    "Jake comes home at six thirty.",
-    "Jake has dinner at six thirty."
+    "Jake gets up at three.",
+    "Jake comes home at three.",
+    "Jake has dinner at three."
    ],
    "optsDe": [
-    "Jake steht um halb sieben auf.",
-    "Jake kommt um halb sieben nach Hause.",
-    "Jake isst um halb sieben zu Abend."
+    "Jake steht um drei Uhr auf.",
+    "Jake kommt um drei Uhr nach Hause.",
+    "Jake isst um drei Uhr zu Abend."
    ],
    "a": 1,
-   "explain": "Du hast «comes home» gehört: Jake kommt nach Hause. «six thirty» ist 6.30 Uhr, also halb sieben."
+   "explain": "Du hast «comes home» gehört: Jake kommt nach Hause. «at three» heisst um drei Uhr."
   },
   {
    "id": "t13",

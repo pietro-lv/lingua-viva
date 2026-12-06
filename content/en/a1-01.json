@@ -370,10 +370,10 @@
    "words": [
     "en-nice-to-meet-you"
    ],
-   "q": "Du lernst Mrs. Miller kennen. Ergänze:",
+   "q": "Du lernst Emma kennen. Ergänze:",
    "before": "Nice to",
    "after": "you.",
-   "de": "Freut mich (Sie kennenzulernen).",
+   "de": "Freut mich (dich kennenzulernen).",
    "answers": [
     "meet"
    ],
@@ -566,7 +566,7 @@
     "en-good-evening",
     "en-good-night"
    ],
-   "q": "Es ist 20 Uhr. Du triffst Mrs. Miller vor dem Haus. Ein Wort ist falsch. Tippe es an.",
+   "q": "Es ist 20 Uhr. Du begrüsst Mrs. Miller, die Nachbarin. Ein Wort ist falsch. Tippe es an.",
    "tokens": [
     "Good",
     "night,",

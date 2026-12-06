@@ -1,0 +1,655 @@
+{
+ "id": "en-a2-08",
+ "lang": "en",
+ "level": "A2",
+ "nr": 8,
+ "title": "Home sweet home",
+ "de": "Wohnen",
+ "minutes": 14,
+ "can": [
+  "Kann die eigene Wohnung und Zimmer einfach beschreiben.",
+  "Kann zwei Dinge vergleichen, zum Beispiel Wohnungen, Gegenden oder Preise.",
+  "Kann sagen, was es in einer Wohnung gibt oder nicht gibt, und nach Dingen fragen."
+ ],
+ "goal": "Du kannst deine Wohnung beschreiben, zwei Wohnungen vergleichen und sagen, was es gibt und was nicht.",
+ "intro": "Emma besucht Pietro zum ersten Mal in seiner Wohnung in Chicago. Die beiden vergleichen Wohnungen, Quartiere und Mieten.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Wow, Pietro, your apartment is nice! Is it bigger than your apartment in Zurich?",
+   "de": "Wow, Pietro, deine Wohnung ist schön! Ist sie grösser als deine Wohnung in Zürich?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, it's smaller. But it's quieter. In Zurich I live on a busy street.",
+   "de": "Nein, sie ist kleiner. Aber sie ist ruhiger. In Zürich wohne ich an einer belebten Strasse."
+  },
+  {
+   "who": "Emma",
+   "text": "Is there a balcony?",
+   "de": "Gibt es einen Balkon?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, there's a small balcony. And there are two windows in the kitchen.",
+   "de": "Ja, es gibt einen kleinen Balkon. Und in der Küche gibt es zwei Fenster."
+  },
+  {
+   "who": "Emma",
+   "text": "How much is the rent?",
+   "de": "Wie hoch ist die Miete?"
+  },
+  {
+   "who": "Pietro",
+   "text": "It's twelve hundred dollars a month. It's cheaper than a hotel, and Mrs. Miller is very nice!",
+   "de": "Sie beträgt zwölfhundert Dollar im Monat. Das ist billiger als ein Hotel, und Mrs. Miller ist sehr nett!"
+  },
+  {
+   "who": "Emma",
+   "text": "Mine is cheaper, but it's the noisiest apartment in the building, and there isn't an elevator. I live on the third floor!",
+   "de": "Meine ist billiger, aber es ist die lauteste Wohnung im Haus, und es gibt keinen Aufzug. Ich wohne auf der dritten Etage!"
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh no! Would you like some coffee?",
+   "de": "Oh nein! Möchtest du einen Kaffee?"
+  },
+  {
+   "who": "Emma",
+   "text": "Yes, please! Do you have any milk?",
+   "de": "Ja, bitte! Hast du Milch?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, there's some in the kitchen. But there isn't any sugar.",
+   "de": "Ja, in der Küche hat es etwas. Aber es gibt keinen Zucker."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-apartment",
+   "text": "apartment",
+   "de": "die Wohnung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹e-PART-ment›, Betonung auf der zweiten Silbe. Amerikanisch. Britisch sagt man «flat». Ein Haus mit vielen Wohnungen heisst «apartment building».",
+   "ex": "Pietro lives in an apartment in Chicago.",
+   "exde": "Pietro wohnt in Chicago in einer Wohnung.",
+   "emoji": "🏢",
+   "photoHint": "apartment building exterior"
+  },
+  {
+   "id": "en-kitchen",
+   "text": "kitchen",
+   "de": "die Küche",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KITsch-en›, mit «tch»-Laut wie in «watch». Die Küche ist zum Kochen, nicht der Herd (der heisst «stove»).",
+   "ex": "The kitchen is small, but nice.",
+   "exde": "Die Küche ist klein, aber schön.",
+   "emoji": "🍳",
+   "photoHint": "small kitchen interior"
+  },
+  {
+   "id": "en-bedroom",
+   "text": "bedroom",
+   "de": "das Schlafzimmer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BED-ruum›. Zusammengesetzt aus «bed» (Bett) und «room» (Zimmer). Eine Wohnung hat oft «one bedroom» oder «two bedrooms».",
+   "ex": "My bedroom is bigger than the kitchen.",
+   "exde": "Mein Schlafzimmer ist grösser als die Küche.",
+   "emoji": "🛏️",
+   "photoHint": "bedroom interior with bed"
+  },
+  {
+   "id": "en-bathroom",
+   "text": "bathroom",
+   "de": "das Badezimmer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BÄTH-ruum›, mit weichem th. In den USA oft auch für die Toilette (Lektion 10 A1: «restroom»).",
+   "ex": "There's a window in the bathroom.",
+   "exde": "Im Badezimmer gibt es ein Fenster.",
+   "emoji": "🛁",
+   "photoHint": "bathroom interior"
+  },
+  {
+   "id": "en-living-room",
+   "text": "living room",
+   "de": "das Wohnzimmer",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹LIV-ing ruum›. Der Raum zum Sitzen, Fernsehen und für Gäste.",
+   "ex": "We watched a movie in the living room.",
+   "exde": "Wir haben im Wohnzimmer einen Film angeschaut.",
+   "emoji": "🛋️",
+   "photoHint": "living room interior with sofa"
+  },
+  {
+   "id": "en-rent",
+   "text": "rent",
+   "de": "die Miete; mieten",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹rent›. Die Miete pro Monat: «The rent is $1,200 a month.» Als Verb: rent an apartment (eine Wohnung mieten). «for rent» heisst zu vermieten.",
+   "ex": "The rent is twelve hundred dollars a month.",
+   "exde": "Die Miete beträgt zwölfhundert Dollar im Monat.",
+   "emoji": "💲"
+  },
+  {
+   "id": "en-quiet",
+   "text": "quiet",
+   "de": "ruhig, leise",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹KWAI-et›, zwei Silben. Nicht mit «quite» ‹kwait› (ziemlich) verwechseln. Das Gegenteil ist «noisy».",
+   "ex": "The street is very quiet.",
+   "exde": "Die Strasse ist sehr ruhig.",
+   "emoji": "🤫"
+  },
+  {
+   "id": "en-noisy",
+   "text": "noisy",
+   "de": "laut",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹NOI-si›. Kommt von «noise» ‹nois› (Lärm). Für Orte und Menschen, die viel Lärm machen. Das Gegenteil von «quiet».",
+   "ex": "The neighborhood is noisy at night.",
+   "exde": "Das Quartier ist nachts laut.",
+   "emoji": "📢"
+  },
+  {
+   "id": "en-neighborhood",
+   "text": "neighborhood",
+   "de": "das Viertel, die Gegend, die Nachbarschaft",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹NEJ-ber-hud›. Von «neighbor» (Nachbar) mit der Endung «-hood». Das Wohnviertel, in dem man wohnt.",
+   "ex": "I like my neighborhood.",
+   "exde": "Ich mag mein Viertel.",
+   "emoji": "🏘️"
+  },
+  {
+   "id": "en-balcony",
+   "text": "balcony",
+   "de": "der Balkon",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BÄL-ke-ni›, Betonung auf der ersten Silbe.",
+   "ex": "There's a small balcony.",
+   "exde": "Es gibt einen kleinen Balkon.",
+   "emoji": "🌿",
+   "photoHint": "apartment balcony with plants"
+  },
+  {
+   "id": "en-elevator",
+   "text": "elevator",
+   "de": "der Aufzug, der Lift",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹EL-e-vej-ter›. Amerikanisch. Britisch sagt man «lift».",
+   "ex": "There isn't an elevator in the building.",
+   "exde": "Im Haus gibt es keinen Aufzug.",
+   "emoji": "🛗"
+  },
+  {
+   "id": "en-floor",
+   "text": "floor",
+   "de": "das Stockwerk; der Boden",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹flohr›. In den USA ist «the first floor» das Erdgeschoss, «the second floor» die zweite Etage (bei uns der erste Stock). Auch: der Boden im Zimmer.",
+   "ex": "I live on the third floor.",
+   "exde": "Ich wohne auf der dritten Etage.",
+   "emoji": "🔢"
+  },
+  {
+   "id": "en-window",
+   "text": "window",
+   "de": "das Fenster",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹WIN-dou›. Das «w» am Anfang wie im Deutschen «w» in «Wasser», aber mit gerundeten Lippen.",
+   "ex": "There are two windows in the kitchen.",
+   "exde": "In der Küche gibt es zwei Fenster.",
+   "emoji": "🪟",
+   "photoHint": "apartment window with curtains"
+  }
+ ],
+ "grammar": "<h2>Der Komparativ: grösser als …</h2>\n<p>Um zwei Dinge zu vergleichen, brauchst du den <b>Komparativ</b> und das Wort <b>than</b> (als). Kurze Adjektive bekommen <b>-er</b>, lange Adjektive bekommen <b>more</b> davor.</p>\n<table><tr><th>Regel</th><th>Grundform</th><th>Komparativ</th><th>Deutsch</th></tr>\n<tr><td>kurz: + -er</td><td>small, quiet, cheap</td><td>smaller, quieter, cheaper</td><td>kleiner, ruhiger, billiger</td></tr>\n<tr><td>kurzer Vokal + 1 Konsonant: doppelt</td><td>big</td><td>bigger</td><td>grösser</td></tr>\n<tr><td>Endung -y: -ier</td><td>noisy</td><td>noisier</td><td>lauter</td></tr>\n<tr><td>lang: more + Adjektiv</td><td>expensive</td><td>more expensive</td><td>teurer</td></tr>\n<tr><td>unregelmässig</td><td>good / bad</td><td>better / worse</td><td>besser / schlechter</td></tr></table>\n<p><b>My apartment is smaller than yours.</b> (Meine Wohnung ist kleiner als deine.) Falsch ist «smaller as» und «more cheaper»: Nur eins von beiden, entweder -er oder more.</p>\n<h2>Der Superlativ: am grössten</h2>\n<p>Für «der/die/das … -ste» brauchst du <b>the</b> und <b>-est</b> oder <b>the most</b>. Danach nennst du den Bereich mit <b>in</b> (ein Ort) oder <b>of</b> (eine Gruppe).</p>\n<table><tr><th>Grundform</th><th>Superlativ</th><th>Deutsch</th></tr>\n<tr><td>big, small</td><td>the <b>biggest</b>, the <b>smallest</b></td><td>der grösste, der kleinste</td></tr>\n<tr><td>noisy</td><td>the <b>noisiest</b></td><td>der lauteste</td></tr>\n<tr><td>expensive</td><td>the <b>most expensive</b></td><td>der teuerste</td></tr>\n<tr><td>good</td><td>the <b>best</b></td><td>der beste</td></tr></table>\n<p><b>It's the noisiest apartment in the building.</b> (Es ist die lauteste Wohnung im Haus.) Das «the» gehört immer dazu: «noisiest apartment» allein ist falsch.</p>\n<h2>there is / there are und some / any</h2>\n<p>Mit <b>there is</b> und <b>there are</b> sagst du, dass etwas <b>da ist</b>. Einzahl und nicht zählbar: <b>there is</b> (there's). Mehrzahl: <b>there are</b>.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>There's</b> a small balcony.</td><td>Es gibt einen kleinen Balkon.</td></tr>\n<tr><td><b>There are</b> two windows.</td><td>Es gibt zwei Fenster.</td></tr>\n<tr><td><b>There isn't</b> an elevator.</td><td>Es gibt keinen Aufzug.</td></tr>\n<tr><td><b>Is there</b> a balcony? / <b>Are there</b> any shops?</td><td>Gibt es einen Balkon? / Gibt es Läden?</td></tr></table>\n<p><b>some</b> und <b>any</b> sagen «etwas» oder «ein paar». <b>some</b> steht in Aussagen und in Angeboten (Would you like <b>some</b> coffee?). <b>any</b> steht in Verneinungen und Fragen (Do you have <b>any</b> milk? There isn't <b>any</b> sugar.). Sie stehen vor nicht zählbaren Wörtern (milk) und vor Mehrzahl (windows).</p>",
+ "tags": {
+  "en-a2-comparative": [
+   "Komparativ",
+   "kurz: -er than (smaller than), lang: more … than (more expensive than). Nie «as». Nicht beides: nicht «more cheaper»."
+  ],
+  "en-a2-superlative": [
+   "Superlativ",
+   "the + -est (the biggest, the noisiest) oder the most + Adjektiv (the most expensive). Danach in + Ort: in the building."
+  ],
+  "en-a2-there-is-are": [
+   "there is / there are",
+   "Einzahl: there is / there's. Mehrzahl: there are. Verneinung: there isn't / there aren't. Frage: Is there …? Are there …?"
+  ],
+  "en-a2-some-any": [
+   "some und any",
+   "some: Aussagen und Angebote. any: Verneinungen und Fragen. Beide vor Mehrzahl und nicht zählbaren Wörtern."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-balcony"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "balcony",
+   "opts": [
+    "en-balcony",
+    "en-kitchen",
+    "en-elevator",
+    "en-window"
+   ],
+   "a": 0,
+   "explain": "«balcony» ist der Balkon, gesprochen ‹BÄL-ke-ni›. «kitchen» ist die Küche, «elevator» der Aufzug, «window» das Fenster."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-apartment"
+   ],
+   "q": "Pietros Wohnung in Chicago ist kleiner als die in Zürich. Welcher Satz ist richtig?",
+   "opts": [
+    "It's smaller than my apartment in Zurich.",
+    "It's more small than my apartment in Zurich.",
+    "It's smaller as my apartment in Zurich."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Sie ist kleiner als meine Wohnung in Zürich.",
+    "Sie ist kleiner als meine Wohnung in Zürich.",
+    "Sie ist kleiner als meine Wohnung in Zürich."
+   ],
+   "explain": "Kurze Adjektive bekommen -er, danach steht «than» (nicht «as»). «more small» gibt es nicht."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-kitchen",
+    "en-bedroom",
+    "en-rent",
+    "en-quiet",
+    "en-balcony"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "kitchen",
+     "die Küche"
+    ],
+    [
+     "bedroom",
+     "das Schlafzimmer"
+    ],
+    [
+     "rent",
+     "die Miete"
+    ],
+    [
+     "quiet",
+     "ruhig"
+    ],
+    [
+     "balcony",
+     "der Balkon"
+    ]
+   ],
+   "explain": "kitchen = Küche, bedroom = Schlafzimmer, rent = Miete, quiet = ruhig, balcony = Balkon."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-apartment"
+   ],
+   "q": "Ergänze die richtige Form:",
+   "before": "My apartment is",
+   "after": "than a hotel. (cheap)",
+   "de": "Meine Wohnung ist billiger als ein Hotel.",
+   "answers": [
+    "cheaper"
+   ],
+   "wrongs": {
+    "more cheap": "Kurze Adjektive bekommen -er, kein «more»: «cheaper».",
+    "cheap": "Beim Vergleich brauchst du den Komparativ: «cheaper than».",
+    "cheapper": "Bei «cheap» wird das p nicht verdoppelt (das gibt es nur nach kurzem Vokal, wie bei big → bigger): «cheaper».",
+    "cheapest": "«cheapest» ist der Superlativ (am billigsten). Mit «than» brauchst du «cheaper».",
+    "more cheaper": "Nur eins von beiden: «cheaper», nicht «more cheaper»."
+   },
+   "explain": "cheap ist kurz, darum cheap + er = cheaper. Danach steht «than» (als)."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-superlative",
+   "words": [
+    "en-noisy"
+   ],
+   "q": "Ergänze die richtige Form (zwei Wörter):",
+   "before": "It's",
+   "after": "apartment in the building. (noisy)",
+   "de": "Es ist die lauteste Wohnung im Haus.",
+   "answers": [
+    "the noisiest"
+   ],
+   "wrongs": {
+    "noisiest": "Beim Superlativ gehört «the» dazu: «the noisiest».",
+    "noisier": "«noisier» ist der Komparativ (lauter). Für «die lauteste» brauchst du «the noisiest».",
+    "the noisier": "«the noisier» gibt es nicht. Für «die lauteste»: «the noisiest».",
+    "the most noisy": "Bei -y-Wörtern bildest du den Superlativ mit -iest: «the noisiest».",
+    "most noisy": "Bei -y-Wörtern: «the noisiest»."
+   },
+   "explain": "noisy endet auf -y: noisy → noisiest (y wird zu i). Dazu das «the»: the noisiest."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-some-any",
+   "words": [
+    "en-living-room"
+   ],
+   "q": "Ergänze:",
+   "before": "There aren't",
+   "after": "chairs in the living room.",
+   "de": "Im Wohnzimmer hat es keine Stühle.",
+   "answers": [
+    "any"
+   ],
+   "wrongs": {
+    "some": "In Verneinungen steht «any», nicht «some»: There aren't any chairs.",
+    "no": "«no» wäre doppelt verneint: «There are no chairs» (ohne aren't). Mit «aren't» brauchst du «any».",
+    "a": "«chairs» ist Mehrzahl. Mit «a» geht das nicht. Hier: «any»."
+   },
+   "explain": "Nach einer Verneinung steht «any»: There aren't any chairs. In einer Aussage wäre es «some chairs»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-there-is-are",
+   "words": [
+    "en-balcony"
+   ],
+   "q": "Bilde den Satz: «Gibt es in deiner Wohnung einen Balkon?»",
+   "tokens": [
+    "Is",
+    "there",
+    "a",
+    "balcony",
+    "in",
+    "your",
+    "apartment?",
+    "are"
+   ],
+   "answers": [
+    "Is there a balcony in your apartment?"
+   ],
+   "de": "Gibt es in deiner Wohnung einen Balkon?",
+   "explain": "Frage mit «there»: Is there + a/an + Einzahl. «are» gehört zur Mehrzahl: Are there balconies?"
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-bedroom",
+    "en-kitchen"
+   ],
+   "q": "Bilde den Satz: «Mein Schlafzimmer ist grösser als die Küche.»",
+   "tokens": [
+    "My",
+    "bedroom",
+    "is",
+    "bigger",
+    "than",
+    "the",
+    "kitchen.",
+    "more"
+   ],
+   "answers": [
+    "My bedroom is bigger than the kitchen."
+   ],
+   "de": "Mein Schlafzimmer ist grösser als die Küche.",
+   "explain": "big → bigger (g wird verdoppelt). Danach «than». «more» braucht man nur bei langen Adjektiven."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-apartment"
+   ],
+   "q": "Übersetze:",
+   "de": "Die Wohnung in Chicago ist teurer als meine Wohnung in Zürich.",
+   "answers": [
+    "The apartment in Chicago is more expensive than my apartment in Zurich.",
+    "The apartment in Chicago is more expensive than my flat in Zurich.",
+    "The flat in Chicago is more expensive than my apartment in Zurich.",
+    "The flat in Chicago is more expensive than my flat in Zurich.",
+    "The apartment in Chicago is more expensive than my apartment in Zürich.",
+    "The apartment in Chicago is more expensive than my flat in Zürich.",
+    "The flat in Chicago is more expensive than my apartment in Zürich.",
+    "The flat in Chicago is more expensive than my flat in Zürich.",
+    "The apartment in Chicago is more expensive than the one in Zurich.",
+    "The flat in Chicago is more expensive than the one in Zurich.",
+    "The apartment in Chicago is more expensive than my one in Zurich.",
+    "The apartment in Chicago is more expensive than my place in Zurich.",
+    "The flat in Chicago is more expensive than my one in Zurich.",
+    "The flat in Chicago is more expensive than my place in Zurich."
+   ],
+   "wrongs": {
+    "the apartment in chicago is expensiver than my apartment in zurich": "«expensive» ist lang. Dann nimmst du «more»: more expensive.",
+    "the apartment in chicago is more expensive as my apartment in zurich": "Beim Vergleich steht «than», nicht «as».",
+    "the apartment in chicago is more expensiver than my apartment in zurich": "Nur «more expensive», ohne -er."
+   },
+   "explain": "«expensive» ist lang, darum «more expensive than». «apartment» ist amerikanisch, «flat» britisch."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-there-is-are",
+   "words": [
+    "en-elevator"
+   ],
+   "q": "Übersetze:",
+   "de": "Es gibt keinen Aufzug im Haus.",
+   "answers": [
+    "There isn't an elevator in the building.",
+    "There isn't an elevator in the house.",
+    "There is not an elevator in the building.",
+    "There is not an elevator in the house.",
+    "There is no elevator in the building.",
+    "There is no elevator in the house.",
+    "There's no elevator in the building.",
+    "There's no elevator in the house.",
+    "There isn't a lift in the building.",
+    "There isn't a lift in the house.",
+    "There is not a lift in the building.",
+    "There is not a lift in the house.",
+    "There is no lift in the building.",
+    "There is no lift in the house.",
+    "There's no lift in the building.",
+    "There's no lift in the house."
+   ],
+   "wrongs": {
+    "there not is an elevator in the building": "Die Verneinung steht nach «is»: There isn't an elevator.",
+    "is no elevator in the building": "Dir fehlt «There»: There is no elevator.",
+    "there isn't a elevator in the building": "Vor «elevator» steht «an», weil das Wort mit einem Vokal beginnt.",
+    "there isn't any elevator in the building": "Mit «any» braucht es zählbare Mehrzahl oder nicht zählbare Wörter. Für einen Aufzug: «an elevator» oder «no elevator»."
+   },
+   "explain": "Mit «there isn't an» oder «there is no» sagst du, dass etwas fehlt. «elevator» ist amerikanisch, «lift» britisch."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-neighborhood",
+    "en-rent"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Our neighborhood is quiet, but the rent is expensive.",
+   "answers": [
+    "Unser Viertel ist ruhig, aber die Miete ist teuer.",
+    "Unser Viertel ist ruhig, aber die Miete ist hoch.",
+    "Unser Viertel ist still, aber die Miete ist teuer.",
+    "Unser Viertel ist still, aber die Miete ist hoch.",
+    "Unser Quartier ist ruhig, aber die Miete ist teuer.",
+    "Unser Quartier ist ruhig, aber die Miete ist hoch.",
+    "Unser Quartier ist still, aber die Miete ist teuer.",
+    "Unser Quartier ist still, aber die Miete ist hoch.",
+    "Unser Wohnviertel ist ruhig, aber die Miete ist teuer.",
+    "Unser Wohnviertel ist ruhig, aber die Miete ist hoch.",
+    "Unser Wohnviertel ist still, aber die Miete ist teuer.",
+    "Unser Wohnviertel ist still, aber die Miete ist hoch.",
+    "Unser Stadtviertel ist ruhig, aber die Miete ist teuer.",
+    "Unser Stadtviertel ist ruhig, aber die Miete ist hoch.",
+    "Unser Stadtviertel ist still, aber die Miete ist teuer.",
+    "Unser Stadtviertel ist still, aber die Miete ist hoch.",
+    "Unser Wohnquartier ist ruhig, aber die Miete ist teuer.",
+    "Unser Wohnquartier ist ruhig, aber die Miete ist hoch.",
+    "Unser Wohnquartier ist still, aber die Miete ist teuer.",
+    "Unser Wohnquartier ist still, aber die Miete ist hoch.",
+    "Unser Wohnumfeld ist ruhig, aber die Miete ist teuer.",
+    "Unser Wohnumfeld ist ruhig, aber die Miete ist hoch.",
+    "Unser Wohnumfeld ist still, aber die Miete ist teuer.",
+    "Unser Wohnumfeld ist still, aber die Miete ist hoch.",
+    "Unser Gegend ist ruhig, aber die Miete ist teuer.",
+    "Unser Gegend ist ruhig, aber die Miete ist hoch.",
+    "Unser Gegend ist still, aber die Miete ist teuer.",
+    "Unser Gegend ist still, aber die Miete ist hoch.",
+    "Unser Wohngegend ist ruhig, aber die Miete ist teuer.",
+    "Unser Wohngegend ist ruhig, aber die Miete ist hoch.",
+    "Unser Wohngegend ist still, aber die Miete ist teuer.",
+    "Unser Wohngegend ist still, aber die Miete ist hoch.",
+    "Unsere Nachbarschaft ist ruhig, aber die Miete ist teuer.",
+    "Unsere Nachbarschaft ist ruhig, aber die Miete ist hoch.",
+    "Unsere Nachbarschaft ist still, aber die Miete ist teuer.",
+    "Unsere Nachbarschaft ist still, aber die Miete ist hoch.",
+    "Unsere Gegend ist ruhig, aber die Miete ist teuer.",
+    "Unsere Gegend ist ruhig, aber die Miete ist hoch.",
+    "Unsere Gegend ist still, aber die Miete ist teuer.",
+    "Unsere Gegend ist still, aber die Miete ist hoch.",
+    "Unsere Wohngegend ist ruhig, aber die Miete ist teuer.",
+    "Unsere Wohngegend ist ruhig, aber die Miete ist hoch.",
+    "Unsere Wohngegend ist still, aber die Miete ist teuer.",
+    "Unsere Wohngegend ist still, aber die Miete ist hoch."
+   ],
+   "toDe": true,
+   "explain": "«neighborhood» heisst Viertel oder Gegend. «quiet» heisst ruhig, «expensive» teuer."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-bedroom",
+    "en-kitchen"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "The kitchen is bigger than the bedroom.",
+   "opts": [
+    "The kitchen is bigger than the bedroom.",
+    "The kitchen is smaller than the bedroom.",
+    "The bedroom is bigger than the kitchen."
+   ],
+   "optsDe": [
+    "Die Küche ist grösser als das Schlafzimmer.",
+    "Die Küche ist kleiner als das Schlafzimmer.",
+    "Das Schlafzimmer ist grösser als die Küche."
+   ],
+   "a": 0,
+   "explain": "Du hast «kitchen» zuerst und «bigger than» gehört. Achte auf «bigger» (grösser) und «smaller» (kleiner)."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-bathroom",
+    "en-window"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "There's a window in the bathroom.",
+   "opts": [
+    "There's a window in the bathroom.",
+    "There are two windows in the bathroom.",
+    "There's a window in the bedroom."
+   ],
+   "optsDe": [
+    "Im Badezimmer gibt es ein Fenster.",
+    "Im Badezimmer gibt es zwei Fenster.",
+    "Im Schlafzimmer gibt es ein Fenster."
+   ],
+   "a": 0,
+   "explain": "Du hast «There's a window» (Einzahl) und «bathroom» ‹BÄTH-ruum› gehört. «bedroom» wäre das Schlafzimmer."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-some-any",
+   "words": [
+    "en-kitchen"
+   ],
+   "q": "Emma ist bei dir zu Besuch. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Do you have any milk?",
+     "de": "Hast du Milch?"
+    }
+   ],
+   "opts": [
+    "Yes, there's some in the kitchen.",
+    "Yes, there are any.",
+    "No, it's bigger."
+   ],
+   "optsDe": [
+    "Ja, in der Küche hat es etwas.",
+    "Ja, es gibt irgendwelche.",
+    "Nein, sie ist grösser."
+   ],
+   "a": 0,
+   "explain": "Auf «Do you have any milk?» antwortest du mit «there's some» (Milch ist nicht zählbar). «there are any» gibt es nicht: «any» steht in Aussagen nicht."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-comparative",
+   "words": [
+    "en-neighborhood"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Chicago",
+    "is",
+    "bigger",
+    "as",
+    "Zurich."
+   ],
+   "a": 3,
+   "fix": "than",
+   "de": "Chicago ist grösser als Zürich.",
+   "explain": "Nach dem Komparativ steht «than» (als), nicht «as». Das ist ein typischer Fehler, weil im Deutschen «als» steht."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-there-is-are",
+   "words": [
+    "en-floor"
+   ],
+   "q": "Du kommst in ein Haus in den USA. Welches Stockwerk ist «the first floor»?",
+   "opts": [
+    "das Erdgeschoss",
+    "der erste Stock",
+    "das Untergeschoss"
+   ],
+   "a": 0,
+   "explain": "In den USA ist «the first floor» das Erdgeschoss. «the second floor» ist die zweite Etage, bei uns der erste Stock. In Grossbritannien heisst das Erdgeschoss «ground floor»."
+  }
+ ]
+}

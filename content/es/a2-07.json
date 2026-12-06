@@ -1,0 +1,594 @@
+{
+ "id": "es-a2-07",
+ "lang": "es",
+ "level": "A2",
+ "nr": 7,
+ "title": "Planes y futuro",
+ "de": "Pläne und Zukunft",
+ "minutes": 14,
+ "can": [
+  "Kann einfach sagen, was er in den nächsten Tagen oder im nächsten Jahr vorhat.",
+  "Kann jemanden einladen und eine Einladung annehmen oder höflich ablehnen.",
+  "Kann sich für eine Uhrzeit und einen Treffpunkt verabreden.",
+  "Kann Zeitangaben für die Zukunft wie «mañana» und «la próxima semana» verwenden."
+ ],
+ "goal": "Du kannst Pläne machen, jemanden einladen und dich für eine bestimmte Uhrzeit verabreden.",
+ "intro": "Pietro und Ana planen am Telefon das Wochenende. Ana hat eine Idee für den Abend, und sie reden auch über das nächste Jahr.",
+ "dialog": [
+  {
+   "who": "Ana",
+   "text": "Hola, Pietro. ¿Qué planes tienes para el fin de semana?",
+   "de": "Hallo, Pietro. Was hast du am Wochenende vor?"
+  },
+  {
+   "who": "Pietro",
+   "text": "El sábado voy a visitar el centro. Y el domingo pienso descansar.",
+   "de": "Am Samstag werde ich das Zentrum besuchen. Und am Sonntag habe ich vor, mich auszuruhen."
+  },
+  {
+   "who": "Ana",
+   "text": "Esta noche hay un concierto en el parque. ¿Quieres ir? Te invito.",
+   "de": "Heute Abend gibt es ein Konzert im Park. Möchtest du hingehen? Ich lade dich ein."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Claro, acepto con mucho gusto! ¿A qué hora quedamos?",
+   "de": "Gern, ich nehme mit Vergnügen an! Um wie viel Uhr treffen wir uns?"
+  },
+  {
+   "who": "Ana",
+   "text": "Quedamos a las siete en la esquina del parque.",
+   "de": "Wir treffen uns um sieben Uhr an der Ecke beim Park."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Y tú, ¿qué planes tienes para el año que viene?",
+   "de": "Perfekt. Und du, was hast du nächstes Jahr vor?"
+  },
+  {
+   "who": "Ana",
+   "text": "Quizás viajaré a Suiza. ¡Y visitaré a mi amigo Pietro en Zúrich!",
+   "de": "Vielleicht reise ich in die Schweiz. Und ich werde meinen Freund Pietro in Zürich besuchen!"
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué bien! Te esperaré en la estación.",
+   "de": "Wie schön! Ich werde dich am Bahnhof erwarten."
+  },
+  {
+   "who": "Ana",
+   "text": "Y la próxima semana hablaremos más del viaje.",
+   "de": "Und nächste Woche sprechen wir mehr über die Reise."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-plan",
+   "text": "el plan",
+   "de": "der Plan, das Vorhaben",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los planes",
+   "note": "«¿Tienes planes?» = Hast du etwas vor? «hacer planes» = planen.",
+   "ex": "¿Tienes planes para el sábado?",
+   "exde": "Hast du am Samstag etwas vor?",
+   "emoji": "🗺️"
+  },
+  {
+   "id": "es-la-cita",
+   "text": "la cita",
+   "de": "der Termin, die Verabredung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las citas",
+   "note": "Für einen Arzttermin oder ein Treffen zu zweit. «tener una cita» = einen Termin haben.",
+   "ex": "Tengo una cita con el médico.",
+   "exde": "Ich habe einen Termin beim Arzt.",
+   "emoji": "📅"
+  },
+  {
+   "id": "es-la-proxima-semana",
+   "text": "la próxima semana",
+   "de": "nächste Woche",
+   "type": "Wendung",
+   "note": "«próximo» passt sich an: el próximo mes, la próxima vez. Der Akzent steht auf dem o.",
+   "ex": "La próxima semana viajo a Lima.",
+   "exde": "Nächste Woche reise ich nach Lima.",
+   "emoji": "⏭️"
+  },
+  {
+   "id": "es-el-ano-que-viene",
+   "text": "el año que viene",
+   "de": "nächstes Jahr",
+   "type": "Wendung",
+   "note": "Wörtlich: das Jahr, das kommt. Auch «el próximo año». Das ñ klingt wie «nj».",
+   "ex": "El año que viene visitaré a mi hermana.",
+   "exde": "Nächstes Jahr werde ich meine Schwester besuchen.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "es-pasado-manana",
+   "text": "pasado mañana",
+   "de": "übermorgen",
+   "type": "Wendung",
+   "note": "Wörtlich: «vergangenes Morgen». Die Vergangenheit dazu: «anteayer» (vorgestern).",
+   "ex": "Pasado mañana tengo una cita.",
+   "exde": "Übermorgen habe ich einen Termin.",
+   "emoji": "📆"
+  },
+  {
+   "id": "es-esta-noche",
+   "text": "esta noche",
+   "de": "heute Abend, heute Nacht",
+   "type": "Wendung",
+   "note": "Nicht mit «anoche» (gestern Abend) verwechseln. In Lateinamerika auch «hoy en la noche».",
+   "ex": "Esta noche hay un concierto.",
+   "exde": "Heute Abend gibt es ein Konzert.",
+   "emoji": "🌃"
+  },
+  {
+   "id": "es-invitar",
+   "text": "invitar",
+   "de": "einladen",
+   "type": "Verb",
+   "note": "«Te invito» heisst oft: Ich lade dich ein und zahle. Auch «invitar a + Infinitiv»: Te invito a cenar.",
+   "ex": "Te invito a un café.",
+   "exde": "Ich lade dich zu einem Kaffee ein.",
+   "emoji": "💌"
+  },
+  {
+   "id": "es-aceptar",
+   "text": "aceptar",
+   "de": "annehmen, akzeptieren",
+   "type": "Verb",
+   "note": "Regelmässig. «Acepto con mucho gusto» ist eine höfliche Zusage.",
+   "ex": "¡Claro, acepto con mucho gusto!",
+   "exde": "Gern, ich nehme mit Vergnügen an!",
+   "emoji": "✅"
+  },
+  {
+   "id": "es-rechazar",
+   "text": "rechazar",
+   "de": "ablehnen",
+   "type": "Verb",
+   "note": "Klingt etwas hart. Freundlicher: «Gracias, pero no puedo.» (Danke, aber ich kann nicht.)",
+   "ex": "No quiero rechazar tu invitación.",
+   "exde": "Ich möchte deine Einladung nicht ablehnen.",
+   "emoji": "🚫"
+  },
+  {
+   "id": "es-quedar",
+   "text": "quedar",
+   "de": "sich verabreden, sich treffen",
+   "type": "Verb",
+   "note": "«¿Quedamos a las siete?» = Treffen wir uns um sieben? Nicht mit «quedarse» (bleiben) verwechseln.",
+   "ex": "¿A qué hora quedamos?",
+   "exde": "Um wie viel Uhr treffen wir uns?",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-pensar",
+   "text": "pensar",
+   "de": "denken; vorhaben",
+   "type": "Verb",
+   "note": "Das e wird zu ie: pienso, piensas, piensa, pensamos, piensan. «pensar + Infinitiv» = vorhaben.",
+   "ex": "Pienso viajar el año que viene.",
+   "exde": "Ich habe vor, nächstes Jahr zu reisen.",
+   "emoji": "💭"
+  },
+  {
+   "id": "es-el-concierto",
+   "text": "el concierto",
+   "de": "das Konzert",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los conciertos",
+   "note": "Die Betonung liegt auf «cier»: con-CIER-to.",
+   "ex": "El concierto es esta noche.",
+   "exde": "Das Konzert ist heute Abend.",
+   "emoji": "🎶",
+   "photoHint": "open air concert in a park at dusk"
+  },
+  {
+   "id": "es-quizas",
+   "text": "quizás",
+   "de": "vielleicht",
+   "type": "Adverb",
+   "note": "Auch «quizá» oder «tal vez». Mit Akzent auf dem a.",
+   "ex": "Quizás viajaré a Perú.",
+   "exde": "Vielleicht reise ich nach Peru.",
+   "emoji": "🤔"
+  }
+ ],
+ "grammar": "<h2>Das Nächste: ir a + Infinitiv</h2><p>Für Pläne in der nächsten Zeit sagst du im Alltag <b>ir a + Infinitiv</b>. Das ist wie das deutsche «ich gehe/werde … tun». <b>ir</b> kennst du: voy, vas, va, vamos, van. Danach folgt immer <b>a</b> und der <b>Infinitiv</b>.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Voy a</b> visitar el centro.</td><td>Ich werde das Zentrum besuchen.</td></tr><tr><td>¿<b>Vas a</b> ir al concierto?</td><td>Gehst du zum Konzert?</td></tr><tr><td>Ana <b>va a</b> viajar a Suiza.</td><td>Ana wird in die Schweiz reisen.</td></tr><tr><td><b>Vamos a</b> cenar juntos.</td><td>Wir werden zusammen essen.</td></tr><tr><td>Mis amigos <b>van a</b> llegar mañana.</td><td>Meine Freunde werden morgen ankommen.</td></tr></table><p>Typischer Fehler: das Verb nach «a» konjugieren («voy a visitaré»). Nach «a» bleibt immer der Infinitiv: <b>voy a visitar</b>.</p><h2>Das Futuro: hablaré, comerás, vivirá</h2><p>Das <b>futuro simple</b> ist einfach zu bilden: Du hängst die Endungen an den <b>ganzen Infinitiv</b>. Es gilt für -ar, -er und -ir gleich.</p><table><tr><th>Person</th><th>viajar</th><th>Endung</th><th>Deutsch</th></tr><tr><td>yo</td><td>viajar<b>é</b></td><td>-é</td><td>ich werde reisen</td></tr><tr><td>tú</td><td>viajar<b>ás</b></td><td>-ás</td><td>du wirst reisen</td></tr><tr><td>él, ella, usted</td><td>viajar<b>á</b></td><td>-á</td><td>er, sie, Sie wird/werden reisen</td></tr><tr><td>nosotros</td><td>viajar<b>emos</b></td><td>-emos</td><td>wir werden reisen</td></tr><tr><td>ustedes, ellos</td><td>viajar<b>án</b></td><td>-án</td><td>ihr/Sie, sie werden reisen</td></tr></table><p>Alle Formen ausser <b>nosotros</b> tragen einen Akzent. Weitere Beispiele: <b>comeré</b> (ich werde essen), <b>vivirás</b> (du wirst wohnen), <b>hablaremos</b> (wir werden sprechen). Im Gespräch sagt man für nahe Pläne meist «voy a …». Das futuro hörst du bei weiter entfernten Plänen, bei Versprechen und in Texten: «El año que viene <b>visitaré</b> a Ana.» Für feste Termine reicht oft auch die Gegenwart: «Mañana viajo a Lima.»</p><p>Zeitangaben für die Zukunft: <b>mañana</b> (morgen), <b>pasado mañana</b> (übermorgen), <b>esta noche</b> (heute Abend), <b>la próxima semana</b> (nächste Woche), <b>el año que viene</b> oder <b>el próximo año</b> (nächstes Jahr).</p><h2>Pläne machen: pensar, quedar, einladen</h2><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Pienso</b> viajar el año que viene.</td><td>Ich habe vor, nächstes Jahr zu reisen.</td></tr><tr><td>¿A qué hora <b>quedamos</b>?</td><td>Um wie viel Uhr treffen wir uns?</td></tr><tr><td>¿<b>Quieres ir</b> al concierto? <b>Te invito</b>.</td><td>Möchtest du zum Konzert? Ich lade dich ein.</td></tr><tr><td>¡Claro, <b>acepto</b> con mucho gusto!</td><td>Gern, ich nehme mit Vergnügen an!</td></tr><tr><td><b>Gracias, pero no puedo.</b></td><td>Danke, aber ich kann nicht.</td></tr><tr><td><b>Quizás</b> viajaré a Suiza.</td><td>Vielleicht reise ich in die Schweiz.</td></tr></table><p><b>pensar</b> wird in der Gegenwart zu <b>ie</b>: pienso, piensas, piensa, pensamos, piensan. Mit einem Infinitiv heisst es «vorhaben». <b>quedar</b> bedeutet «sich verabreden»: «Quedamos a las siete.» Nicht verwechseln mit <b>quedarse</b> (bleiben): «Me quedo en casa.» Wenn du eine Einladung ablehnst, bleib freundlich: «Gracias, pero no puedo» ist besser als «rechazo».</p>",
+ "tags": {
+  "ir-a": [
+   "ir a + Infinitiv",
+   "voy, vas, va, vamos, van + a + Infinitiv: was bald geschieht. Nach «a» bleibt der Infinitiv: voy a visitar."
+  ],
+  "futuro": [
+   "futuro simple",
+   "Infinitiv + é, ás, á, emos, án: viajaré, comerás, vivirá. Alle mit Akzent ausser nosotros."
+  ],
+  "plaene": [
+   "pensar, quedar, invitar",
+   "pensar + Infinitiv = vorhaben (pienso). quedar = sich verabreden. Einladung: te invito, acepto, gracias pero no puedo."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-pasado-manana"
+   ],
+   "q": "Was heisst «pasado mañana»?",
+   "opts": [
+    "heute Abend",
+    "vorgestern",
+    "übermorgen",
+    "nächste Woche"
+   ],
+   "a": 2,
+   "explain": "«pasado mañana» heisst übermorgen. Vorgestern heisst «anteayer»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-plan",
+    "es-la-cita",
+    "es-invitar",
+    "es-quizas",
+    "es-el-concierto"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "el plan",
+     "der Plan"
+    ],
+    [
+     "la cita",
+     "der Termin"
+    ],
+    [
+     "invitar",
+     "einladen"
+    ],
+    [
+     "quizás",
+     "vielleicht"
+    ],
+    [
+     "el concierto",
+     "das Konzert"
+    ]
+   ],
+   "explain": "el plan (Plan), la cita (Termin, Verabredung), invitar (einladen), quizás (vielleicht, mit Akzent), el concierto (Konzert)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-concierto"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el concierto",
+   "opts": [
+    "es-el-parque",
+    "es-el-concierto",
+    "es-la-playa",
+    "es-el-cine"
+   ],
+   "a": 1,
+   "explain": "«el concierto» ist das Konzert. «el cine» ist das Kino."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "ir-a",
+   "words": [
+    "es-ir",
+    "es-visitar"
+   ],
+   "q": "Ergänze die Form von «gehen» (ich):",
+   "before": "Mañana yo",
+   "after": "a visitar el centro.",
+   "de": "Morgen werde ich das Zentrum besuchen.",
+   "answers": [
+    "voy"
+   ],
+   "wrongs": {
+    "va": "«va» gehört zu él/ella/usted. Bei «yo» heisst es «voy».",
+    "fui": "«fui» ist die Vergangenheit. «mañana» verlangt «voy a» für die Zukunft.",
+    "iré": "«iré» wäre das futuro: «iré a visitar» gibt es nicht. Für «ir a + Infinitiv» brauchst du «voy»."
+   },
+   "explain": "«ir a + Infinitiv» für Pläne. Bei «yo»: voy."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "plaene",
+   "words": [
+    "es-quedar"
+   ],
+   "q": "Ergänze die Form von «sich verabreden» (wir):",
+   "before": "¿A qué hora",
+   "after": "mañana?",
+   "de": "Um wie viel Uhr treffen wir uns morgen?",
+   "answers": [
+    "quedamos"
+   ],
+   "wrongs": {
+    "quedan": "«quedan» gehört zu ustedes/ellos. Bei «nosotros» heisst es «quedamos».",
+    "quedar": "Das Verb muss konjugiert sein: «quedamos».",
+    "quedo": "«quedo» gehört zu «yo». Bei «nosotros» heisst es «quedamos»."
+   },
+   "explain": "«quedar» heisst sich verabreden. Mit «nosotros»: quedamos."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "futuro",
+   "words": [
+    "es-el-ano-que-viene",
+    "es-viajar"
+   ],
+   "q": "Ergänze das futuro von «reisen» (ich):",
+   "before": "El año que viene yo",
+   "after": "a Perú.",
+   "de": "Nächstes Jahr werde ich nach Peru reisen.",
+   "answers": [
+    "viajaré"
+   ],
+   "wrongs": {
+    "viajo": "«viajo» (Gegenwart) ist im Alltag auch möglich. Hier üben wir aber das futuro: «viajaré».",
+    "viajé": "«viajé» ist die Vergangenheit. «el año que viene» ist Zukunft: «viajaré».",
+    "viajará": "«viajará» gehört zu él/ella/usted. Bei «yo» heisst es «viajaré»."
+   },
+   "explain": "futuro simple: ganzer Infinitiv + é. Also viajar + é = viajaré, mit Akzent."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "futuro",
+   "words": [
+    "es-la-proxima-semana"
+   ],
+   "q": "Ergänze das futuro von «sprechen» (wir):",
+   "before": "Nosotros",
+   "after": "más del viaje la próxima semana.",
+   "de": "Nächste Woche werden wir mehr über die Reise sprechen.",
+   "answers": [
+    "hablaremos"
+   ],
+   "wrongs": {
+    "hablamos": "«hablamos» (Gegenwart) ginge im Alltag auch. Hier üben wir aber das futuro: «hablaremos».",
+    "hablaré": "«hablaré» gehört zu «yo». Bei «nosotros» heisst es «hablaremos».",
+    "hablarán": "«hablarán» gehört zu ustedes/ellos. Bei «nosotros» heisst es «hablaremos»."
+   },
+   "explain": "Infinitiv hablar + emos = hablaremos. Bei nosotros gibt es keinen Akzent."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "ir-a",
+   "words": [
+    "es-ir",
+    "es-visitar",
+    "es-el-centro"
+   ],
+   "q": "Bilde den Satz: «Am Samstag werde ich das Zentrum besuchen.»",
+   "tokens": [
+    "El",
+    "sábado",
+    "voy",
+    "a",
+    "visitar",
+    "el",
+    "centro.",
+    "vas"
+   ],
+   "answers": [
+    "El sábado voy a visitar el centro.",
+    "Voy a visitar el centro el sábado."
+   ],
+   "de": "Am Samstag werde ich das Zentrum besuchen.",
+   "explain": "«voy a» + Infinitiv (visitar). Die Zeitangabe «el sábado» steht vorne oder hinten."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "plaene",
+   "words": [
+    "es-quedar",
+    "es-la-esquina"
+   ],
+   "q": "Bilde den Satz: «Wir treffen uns um sieben Uhr an der Ecke.»",
+   "tokens": [
+    "Quedamos",
+    "a",
+    "las",
+    "siete",
+    "en",
+    "la",
+    "esquina.",
+    "quedan"
+   ],
+   "answers": [
+    "Quedamos a las siete en la esquina.",
+    "A las siete quedamos en la esquina.",
+    "Quedamos en la esquina a las siete."
+   ],
+   "de": "Wir treffen uns um sieben Uhr an der Ecke.",
+   "explain": "«quedamos» ist die nosotros-Form von «quedar». Die Uhrzeit mit «a las»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-esta-noche",
+    "es-el-concierto"
+   ],
+   "q": "Übersetze:",
+   "de": "Heute Abend gibt es ein Konzert im Park.",
+   "answers": [
+    "Esta noche hay un concierto en el parque.",
+    "Hoy en la noche hay un concierto en el parque.",
+    "Hay un concierto en el parque esta noche.",
+    "Hay un concierto esta noche en el parque."
+   ],
+   "wrongs": {
+    "anoche hay un concierto en el parque": "«anoche» ist gestern Abend. Für heute Abend: «esta noche»."
+   },
+   "explain": "«hay» + «un concierto». «esta noche» ist heute Abend, «anoche» wäre gestern Abend."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "futuro",
+   "words": [
+    "es-el-ano-que-viene",
+    "es-viajar",
+    "es-visitar"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "El año que viene viajaré a Perú y visitaré a Lucía.",
+   "answers": [
+    "Nächstes Jahr werde ich nach Peru reisen und Lucía besuchen.",
+    "Nächstes Jahr reise ich nach Peru und besuche Lucía.",
+    "Nächstes Jahr werde ich nach Peru reisen und Lucía besuchen.",
+    "Im nächsten Jahr werde ich nach Peru reisen und Lucía besuchen.",
+    "Im nächsten Jahr reise ich nach Peru und besuche Lucía."
+   ],
+   "toDe": true,
+   "explain": "«viajaré» und «visitaré» sind futuro-Formen für «yo». «visitar a» + Person: «visitaré a Lucía»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "plaene",
+   "words": [
+    "es-pensar",
+    "es-quedarse"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe vor, am Sonntag zu Hause zu bleiben.",
+   "answers": [
+    "Pienso quedarme en casa el domingo.",
+    "El domingo pienso quedarme en casa.",
+    "Pienso quedarme en casa el domingo."
+   ],
+   "wrongs": {
+    "pienso quedo en casa el domingo": "Nach «pensar» steht der Infinitiv: «pienso quedarme»."
+   },
+   "explain": "«pensar» + Infinitiv = vorhaben. «quedarme» (bleiben): «me» wird an den Infinitiv gehängt."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-quedar",
+    "es-esta-noche"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Quedamos esta noche a las siete.",
+   "opts": [
+    "Quedamos esta noche a las siete.",
+    "Quedamos pasado mañana a las siete.",
+    "Quedamos mañana a las siete.",
+    "Quedamos esta noche a las nueve."
+   ],
+   "optsDe": [
+    "Wir treffen uns heute Abend um sieben.",
+    "Wir treffen uns übermorgen um sieben.",
+    "Wir treffen uns morgen um sieben.",
+    "Wir treffen uns heute Abend um neun."
+   ],
+   "a": 0,
+   "explain": "Achte auf die Zeitangabe: «esta noche» (heute Abend), «mañana» (morgen), «pasado mañana» (übermorgen) und die Uhrzeit «siete»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "plaene",
+   "words": [
+    "es-invitar",
+    "es-aceptar"
+   ],
+   "q": "Ana lädt dich ein. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "Esta noche hay un concierto. ¿Quieres ir? Te invito.",
+     "de": "Heute Abend gibt es ein Konzert. Möchtest du hingehen? Ich lade dich ein."
+    }
+   ],
+   "opts": [
+    "Tengo cuarenta años.",
+    "¡Claro, acepto con mucho gusto!",
+    "Ayer fui al concierto."
+   ],
+   "optsDe": [
+    "Ich bin vierzig Jahre alt.",
+    "Gern, ich nehme mit Vergnügen an!",
+    "Gestern bin ich zum Konzert gegangen."
+   ],
+   "a": 1,
+   "explain": "Ana lädt dich ein. Du nimmst an («acepto») oder lehnst höflich ab. Die anderen Antworten passen nicht zur Frage."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "ir-a",
+   "words": [
+    "es-ir",
+    "es-visitar"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Mañana",
+    "yo",
+    "voy",
+    "a",
+    "visitaré",
+    "el",
+    "centro."
+   ],
+   "a": 4,
+   "fix": "visitar",
+   "de": "Morgen werde ich das Zentrum besuchen.",
+   "explain": "Nach «ir a» steht der Infinitiv: «voy a visitar». «visitaré» wäre das futuro und ersetzt «voy a»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "plaene",
+   "words": [
+    "es-rechazar",
+    "es-aceptar"
+   ],
+   "q": "Wie lehnst du eine Einladung höflich ab?",
+   "opts": [
+    "¡Acepto con mucho gusto!",
+    "Te invito yo.",
+    "¿A qué hora quedamos?",
+    "Gracias, pero no puedo."
+   ],
+   "a": 3,
+   "optsDe": [
+    "Gern, ich nehme an!",
+    "Ich lade dich ein.",
+    "Um wie viel Uhr treffen wir uns?",
+    "Danke, aber ich kann nicht."
+   ],
+   "explain": "«Gracias, pero no puedo» ist die freundliche Absage. «Acepto» ist eine Zusage, «Te invito» eine Einladung, «¿A qué hora quedamos?» eine Frage zur Uhrzeit."
+  }
+ ]
+}

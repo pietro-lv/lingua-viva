@@ -1,0 +1,616 @@
+{
+ "id": "es-a2-09",
+ "lang": "es",
+ "level": "A2",
+ "nr": 9,
+ "title": "Ropa, fiestas y costumbres",
+ "de": "Kleidung, Feste und Bräuche",
+ "minutes": 14,
+ "can": [
+  "Kann einfach über Geschenke, Kleidung und Feste sprechen.",
+  "Kann Sachen mit «lo, la, los, las» ersetzen, um Wiederholungen zu vermeiden.",
+  "Kann mit «este» und «ese» auf Dinge zeigen und sie unterscheiden.",
+  "Kann einfach beschreiben, wie ein Fest in Mexiko aussieht (zum Beispiel der Tag der Toten)."
+ ],
+ "goal": "Du kannst über Geschenke, Kleider und Feste sprechen und mit «lo, la, los, las» Wiederholungen vermeiden.",
+ "intro": "Pietro feiert in Ciudad de México Anas Geburtstag. Er bringt ein Geschenk mit und hilft ein wenig bei den Vorbereitungen.",
+ "dialog": [
+  {
+   "who": "Pietro",
+   "text": "¡Feliz cumpleaños, Ana! Este regalo es para ti.",
+   "de": "Alles Gute zum Geburtstag, Ana! Dieses Geschenk ist für dich."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Muchas gracias, Pietro! ¿Qué es?",
+   "de": "Vielen Dank, Pietro! Was ist es?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Es una chaqueta verde. La compré en el mercado.",
+   "de": "Es ist eine grüne Jacke. Ich habe sie auf dem Markt gekauft."
+  },
+  {
+   "who": "Ana",
+   "text": "¡Qué bonita! La llevo esta noche en la fiesta.",
+   "de": "Wie schön! Ich trage sie heute Abend auf dem Fest."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y el pastel? ¿Dónde está?",
+   "de": "Und der Kuchen? Wo ist er?"
+  },
+  {
+   "who": "Ana",
+   "text": "Mi mamá lo compró ayer. Es de chocolate.",
+   "de": "Meine Mama hat ihn gestern gekauft. Er ist aus Schokolade."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y las flores?",
+   "de": "Und die Blumen?"
+  },
+  {
+   "who": "Ana",
+   "text": "Las compré ayer en el mercado. Son para la fiesta.",
+   "de": "Ich habe sie gestern auf dem Markt gekauft. Sie sind für das Fest."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Todo está muy bonito! Y tu vestido blanco es precioso.",
+   "de": "Alles ist sehr schön! Und dein weisses Kleid ist wunderschön."
+  },
+  {
+   "who": "Ana",
+   "text": "Gracias. En noviembre celebramos el Día de Muertos con la familia. ¡Te invito!",
+   "de": "Danke. Im November feiern wir mit der Familie den Tag der Toten. Ich lade dich ein!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-fiesta",
+   "text": "la fiesta",
+   "de": "das Fest, die Party",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las fiestas",
+   "note": "«hacer una fiesta» = ein Fest geben. Auch ein Feiertag: «la fiesta nacional».",
+   "ex": "La fiesta es en mi casa.",
+   "exde": "Die Party ist bei mir zu Hause.",
+   "emoji": "🎉"
+  },
+  {
+   "id": "es-el-cumpleanos",
+   "text": "el cumpleaños",
+   "de": "der Geburtstag",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los cumpleaños",
+   "note": "Einzahl und Mehrzahl sind gleich: el cumpleaños, los cumpleaños. «¡Feliz cumpleaños!» = Alles Gute zum Geburtstag!",
+   "ex": "Mañana es mi cumpleaños.",
+   "exde": "Morgen habe ich Geburtstag.",
+   "emoji": "🎂"
+  },
+  {
+   "id": "es-regalar",
+   "text": "regalar",
+   "de": "schenken",
+   "type": "Verb",
+   "note": "Nicht mit dem deutschen «Regal» verwechseln! Regelmässig: regalé, regalaste, regaló.",
+   "ex": "Ana me regaló un libro.",
+   "exde": "Ana hat mir ein Buch geschenkt.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "es-el-regalo",
+   "text": "el regalo",
+   "de": "das Geschenk",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los regalos",
+   "note": "Falscher Freund: «el regalo» ist ein Geschenk, kein Regal. Ein Regal heisst «el estante».",
+   "ex": "Este regalo es para ti.",
+   "exde": "Dieses Geschenk ist für dich.",
+   "emoji": "🎁"
+  },
+  {
+   "id": "es-la-boda",
+   "text": "la boda",
+   "de": "die Hochzeit",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las bodas",
+   "note": "Gross gefeiert, oft mit Musik und Tanz. Auch «el casamiento» (vor allem in Südamerika).",
+   "ex": "Mañana voy a una boda.",
+   "exde": "Morgen gehe ich zu einer Hochzeit.",
+   "emoji": "💒"
+  },
+  {
+   "id": "es-el-dia-de-muertos",
+   "text": "el Día de Muertos",
+   "de": "der Tag der Toten (Mexiko)",
+   "type": "Substantiv",
+   "gender": "m",
+   "note": "Mexikanische Tradition am 1. und 2. November: Familien erinnern sich an ihre Verstorbenen, mit Blumen, Fotos und Essen. Ein farbiges Fest, kein trauriges.",
+   "ex": "En noviembre celebramos el Día de Muertos.",
+   "exde": "Im November feiern wir den Tag der Toten.",
+   "emoji": "💀",
+   "photoHint": "Day of the Dead altar with marigolds Mexico"
+  },
+  {
+   "id": "es-la-falda",
+   "text": "la falda",
+   "de": "der Rock",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las faldas",
+   "note": "In Argentinien und Uruguay sagt man «la pollera». Bei einem Berg heisst «la falda» auch der Hang.",
+   "ex": "Me gusta tu falda roja.",
+   "exde": "Mir gefällt dein roter Rock.",
+   "emoji": "👗"
+  },
+  {
+   "id": "es-la-chaqueta",
+   "text": "la chaqueta",
+   "de": "die Jacke",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las chaquetas",
+   "note": "In Mexiko auch «la chamarra». Das «qu» klingt wie «k»: cha-KE-ta.",
+   "ex": "Compré una chaqueta verde.",
+   "exde": "Ich habe eine grüne Jacke gekauft.",
+   "emoji": "🧥",
+   "photoHint": "green jacket on hanger"
+  },
+  {
+   "id": "es-verde",
+   "text": "verde",
+   "de": "grün",
+   "type": "Adjektiv",
+   "note": "Gleich für männlich und weiblich: el carro verde, la chaqueta verde. Mehrzahl: verdes.",
+   "ex": "Me gusta la chaqueta verde.",
+   "exde": "Mir gefällt die grüne Jacke.",
+   "emoji": "🟢"
+  },
+  {
+   "id": "es-blanco",
+   "text": "blanco",
+   "de": "weiss",
+   "type": "Adjektiv",
+   "note": "Passt sich an: blanco, blanca, blancos, blancas. Das Adjektiv steht nach dem Nomen.",
+   "ex": "Ana tiene un vestido blanco.",
+   "exde": "Ana hat ein weisses Kleid.",
+   "emoji": "⚪"
+  },
+  {
+   "id": "es-el-vestido",
+   "text": "el vestido",
+   "de": "das Kleid",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los vestidos",
+   "note": "Von «vestir» (kleiden), «vestirse» = sich anziehen. Männlich, obwohl es ein Frauenkleid ist.",
+   "ex": "Tu vestido blanco es precioso.",
+   "exde": "Dein weisses Kleid ist wunderschön.",
+   "emoji": "👗"
+  },
+  {
+   "id": "es-la-flor",
+   "text": "la flor",
+   "de": "die Blume",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las flores",
+   "note": "Mehrzahl: las flores (aus r wird res). Zum Tag der Toten: die orange «flor de cempasúchil».",
+   "ex": "Compré flores en el mercado.",
+   "exde": "Ich habe auf dem Markt Blumen gekauft.",
+   "emoji": "🌸",
+   "photoHint": "bunch of orange marigold flowers market"
+  },
+  {
+   "id": "es-el-pastel",
+   "text": "el pastel",
+   "de": "der Kuchen, die Torte",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los pasteles",
+   "note": "In Mexiko «el pastel». In anderen Ländern «la torta» oder «el queque». Achtung: In Mexiko ist «una torta» ein belegtes Brötchen!",
+   "ex": "El pastel es de chocolate.",
+   "exde": "Der Kuchen ist aus Schokolade.",
+   "emoji": "🍰",
+   "photoHint": "birthday cake with candles"
+  },
+  {
+   "id": "es-celebrar",
+   "text": "celebrar",
+   "de": "feiern",
+   "type": "Verb",
+   "note": "Regelmässig: celebro, celebras, celebra. «Celebramos» ist hier Gegenwart oder Vergangenheit: der Satz zeigt es.",
+   "ex": "Celebramos mi cumpleaños en casa.",
+   "exde": "Wir feiern meinen Geburtstag zu Hause.",
+   "emoji": "🥳"
+  }
+ ],
+ "grammar": "<h2>lo, la, los, las: das Objekt ersetzen</h2><p>Damit du nicht dauernd dasselbe Wort wiederholst, ersetzt du es durch ein kleines Wort: «Compré <b>el pastel</b>.» → «<b>Lo</b> compré.» Es heisst auf Deutsch «ihn, sie, es». Welches Wort du nimmst, hängt vom <b>Nomen</b> ab, das du ersetzt:</p><table><tr><th>Nomen</th><th>Pronomen</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>el pastel (m. Einzahl)</td><td><b>lo</b></td><td><b>Lo</b> compré ayer.</td><td>Ich habe ihn gestern gekauft.</td></tr><tr><td>la chaqueta (w. Einzahl)</td><td><b>la</b></td><td><b>La</b> compré en el mercado.</td><td>Ich habe sie auf dem Markt gekauft.</td></tr><tr><td>los zapatos (m. Mehrzahl)</td><td><b>los</b></td><td><b>Los</b> compré ayer.</td><td>Ich habe sie gestern gekauft.</td></tr><tr><td>las flores (w. Mehrzahl)</td><td><b>las</b></td><td><b>Las</b> compré ayer.</td><td>Ich habe sie gestern gekauft.</td></tr></table><p>Das Pronomen steht <b>vor</b> dem konjugierten Verb: «<b>Lo</b> compré.» Beim Verneinen kommt «no» davor: «<b>No lo</b> compré.» Bei «ir a + Infinitiv» hast du zwei Möglichkeiten: «<b>La</b> voy a llevar» oder «Voy a llevar<b>la</b>» (an den Infinitiv gehängt). Aufgepasst: «lo» gilt für männliche Sachen und für «es» allgemein, auch wenn es auf Deutsch «sie» heisst: «el regalo» → «lo», «la boda» → «la». Typischer Fehler: «Las compré» für «el pastel» (falsches Geschlecht).</p><h2>este oder ese? hier oder da?</h2><p><b>este</b> kennst du: Es zeigt auf etwas, das <b>bei dir</b> ist. <b>ese</b> zeigt auf etwas <b>weiter weg</b> (bei dir, aber nicht gleich hier: «der da»).</p><table><tr><th></th><th>nah (dieser)</th><th>weiter weg (der da)</th></tr><tr><td>m. Einzahl</td><td><b>este</b> regalo</td><td><b>ese</b> regalo</td></tr><tr><td>w. Einzahl</td><td><b>esta</b> falda</td><td><b>esa</b> falda</td></tr><tr><td>m. Mehrzahl</td><td><b>estos</b> zapatos</td><td><b>esos</b> zapatos</td></tr><tr><td>w. Mehrzahl</td><td><b>estas</b> flores</td><td><b>esas</b> flores</td></tr></table><p>Beispiel: «No me gusta <b>esta</b> falda, me gusta <b>esa</b> falda roja.» (Dieser Rock hier gefällt mir nicht, mir gefällt der rote Rock da.) Ohne Nomen: «<b>Este</b> es mejor que <b>ese</b>.» Für unbekannte Dinge: «<b>esto</b>» und «<b>eso</b>» (immer ohne Akzent): «¿Qué es <b>eso</b>?» (Was ist das da?).</p><h2>ser oder estar? Wiederholung</h2><p>Beide Verben heissen «sein». Mit dieser Tabelle behältst du sie auseinander:</p><table><tr><th>ser</th><th>estar</th></tr><tr><td>Wer / was ist es? <b>Ana es</b> mexicana.</td><td>Wo ist es? <b>El pastel está</b> en la mesa.</td></tr><tr><td>Eigenschaft: <b>La falda es</b> roja.</td><td>Zustand, Gefühl: <b>Ana está</b> contenta.</td></tr><tr><td>Material: <b>El pastel es</b> de chocolate.</td><td>Wie schmeckt / sieht es aus? <b>Está</b> rico.</td></tr><tr><td>Wann / wo ein Fest ist: <b>La fiesta es</b> en mi casa.</td><td>Gerade jetzt: <b>Estoy</b> en la fiesta.</td></tr><tr><td>Uhrzeit, Datum: <b>Son</b> las ocho.</td><td>Ort einer Sache oder Person: <b>Mi hermana está</b> en Italia.</td></tr></table><p>Merke: Ein <b>Ereignis</b> wie eine Party oder eine Hochzeit «ist» irgendwo mit <b>ser</b>: «La boda <b>es</b> en junio». Eine <b>Sache oder Person</b> «ist» irgendwo mit <b>estar</b>: «Los regalos <b>están</b> aquí».</p>",
+ "tags": {
+  "pronombres-objeto": [
+   "lo, la, los, las",
+   "Sie ersetzen das Objekt und stehen vor dem konjugierten Verb: Compré el pastel → Lo compré. Geschlecht und Zahl des Objekts bestimmen das Wort."
+  ],
+  "este-ese": [
+   "este oder ese",
+   "este/esta/estos/estas (hier, nah). ese/esa/esos/esas (da, weiter weg). Passt sich dem Nomen an."
+  ],
+  "ser-estar": [
+   "ser oder estar",
+   "ser: Eigenschaft, Herkunft, Material, Veranstaltung (la fiesta es en …). estar: Ort von Sachen, Zustand, Gefühl."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-regalo"
+   ],
+   "q": "Was heisst «el regalo»?",
+   "opts": [
+    "der Kuchen",
+    "das Geschenk",
+    "das Regal",
+    "die Hochzeit"
+   ],
+   "a": 1,
+   "explain": "«el regalo» ist das Geschenk. Falscher Freund: Ein Regal heisst «el estante»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-falda",
+    "es-la-chaqueta",
+    "es-el-vestido",
+    "es-la-flor",
+    "es-el-pastel"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la falda",
+     "der Rock"
+    ],
+    [
+     "la chaqueta",
+     "die Jacke"
+    ],
+    [
+     "el vestido",
+     "das Kleid"
+    ],
+    [
+     "la flor",
+     "die Blume"
+    ],
+    [
+     "el pastel",
+     "der Kuchen"
+    ]
+   ],
+   "explain": "la falda (Rock), la chaqueta (Jacke, qu klingt wie k), el vestido (Kleid, männlich), la flor (Blume, Mehrzahl flores), el pastel (Kuchen)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-pastel"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el pastel",
+   "opts": [
+    "es-el-pastel",
+    "es-el-regalo",
+    "es-el-vestido",
+    "es-la-flor"
+   ],
+   "a": 0,
+   "explain": "«el pastel» ist der Kuchen oder die Torte."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-el-regalo",
+    "es-comprar"
+   ],
+   "q": "Ergänze «es» (das Geschenk):",
+   "before": "¿El regalo?",
+   "after": "compré ayer en el mercado.",
+   "de": "Das Geschenk? Ich habe es gestern auf dem Markt gekauft.",
+   "answers": [
+    "lo"
+   ],
+   "wrongs": {
+    "la": "«regalo» ist männlich (el regalo). Darum «lo», nicht «la».",
+    "le": "«le» ist das Pronomen für das indirekte Objekt (ihm/ihr). Für «es» (el regalo) brauchst du «lo».",
+    "los": "«los» ist Mehrzahl. «el regalo» ist Einzahl: «lo»."
+   },
+   "explain": "«el regalo» ist männlich und Einzahl: «lo». Das Pronomen steht vor dem Verb."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-la-flor",
+    "es-comprar"
+   ],
+   "q": "Ergänze «sie» (die Blumen):",
+   "before": "¿Las flores?",
+   "after": "compré ayer en el mercado.",
+   "de": "Die Blumen? Ich habe sie gestern auf dem Markt gekauft.",
+   "answers": [
+    "las"
+   ],
+   "wrongs": {
+    "los": "«flores» ist weiblich (la flor). Darum «las», nicht «los».",
+    "la": "«la» ist Einzahl. «las flores» sind mehrere: «las».",
+    "lo": "«lo» ist männlich und Einzahl. «las flores» sind weiblich und Mehrzahl: «las»."
+   },
+   "explain": "«las flores» ist weiblich und Mehrzahl: «las»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "este-ese",
+   "words": [
+    "es-la-falda"
+   ],
+   "q": "Ergänze «der da» (weiblich):",
+   "before": "No me gusta esta falda, me gusta",
+   "after": "falda roja.",
+   "de": "Dieser Rock hier gefällt mir nicht, mir gefällt der rote Rock da.",
+   "answers": [
+    "esa"
+   ],
+   "wrongs": {
+    "ese": "«falda» ist weiblich (la falda). Darum «esa», nicht «ese».",
+    "esta": "«esta» zeigt auf etwas Nahes. Hier sprichst du von einem anderen Rock, der weiter weg ist: «esa».",
+    "esas": "«esas» ist Mehrzahl. Hier geht es um einen Rock: «esa»."
+   },
+   "explain": "«falda» ist weiblich. «esta» zeigt auf den Rock hier, «esa» auf den weiter entfernten."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "ser-estar",
+   "words": [
+    "es-la-fiesta"
+   ],
+   "q": "Ergänze «ist»:",
+   "before": "La fiesta",
+   "after": "en mi casa.",
+   "de": "Die Party ist bei mir zu Hause.",
+   "answers": [
+    "es"
+   ],
+   "wrongs": {
+    "esta": "«estar» ist für Orte von Sachen und Personen. Ein Fest «ist» irgendwo mit «ser»: «es».",
+    "son": "«son» ist Mehrzahl. «La fiesta» ist Einzahl: «es»."
+   },
+   "explain": "Ein Ereignis (Party, Hochzeit) «ist» irgendwo mit «ser»: «La fiesta es en mi casa»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-comprar",
+    "es-el-pastel"
+   ],
+   "q": "Bilde den Satz: «Ich habe ihn gestern auf dem Markt gekauft.» (el pastel)",
+   "tokens": [
+    "Lo",
+    "compré",
+    "ayer",
+    "en",
+    "el",
+    "mercado.",
+    "la"
+   ],
+   "answers": [
+    "Lo compré ayer en el mercado.",
+    "Ayer lo compré en el mercado."
+   ],
+   "de": "Ich habe ihn gestern auf dem Markt gekauft.",
+   "explain": "«lo» ersetzt «el pastel» und steht vor dem Verb: «lo compré»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-el-pastel"
+   ],
+   "q": "Bilde den Satz: «Meine Mama hat ihn gestern gekauft.»",
+   "tokens": [
+    "Mi",
+    "mamá",
+    "lo",
+    "compró",
+    "ayer.",
+    "la",
+    "compré"
+   ],
+   "answers": [
+    "Mi mamá lo compró ayer.",
+    "Ayer mi mamá lo compró."
+   ],
+   "de": "Meine Mama hat ihn gestern gekauft.",
+   "explain": "«lo compró»: das Pronomen vor dem Verb, die Verbform für «mi mamá» (ella): «compró»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-la-flor",
+    "es-comprar"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe die Blumen gestern gekauft.",
+   "answers": [
+    "Compré las flores ayer.",
+    "Ayer compré las flores.",
+    "Las compré ayer.",
+    "Ayer las compré.",
+    "Yo compré las flores ayer."
+   ],
+   "wrongs": {
+    "compre las flores ayer": "Beim indefinido von «yo» braucht «compré» einen Akzent."
+   },
+   "explain": "Mit dem Nomen: «las flores». Mit dem Pronomen: «las» vor dem Verb."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-regalar",
+    "es-la-chaqueta",
+    "es-verde",
+    "es-la-falda",
+    "es-blanco"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Regalé una chaqueta verde y una falda blanca a Ana.",
+   "answers": [
+    "Ich habe Ana eine grüne Jacke und einen weissen Rock geschenkt.",
+    "Ich schenkte Ana eine grüne Jacke und einen weissen Rock.",
+    "Ich habe Ana eine grüne Jacke und einen weissen Rock zum Geschenk gemacht."
+   ],
+   "toDe": true,
+   "explain": "«regalé» ist das indefinido von «regalar» (yo). «verde» steht nach «chaqueta», «blanca» nach «falda»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-celebrar",
+    "es-el-dia-de-muertos"
+   ],
+   "q": "Übersetze:",
+   "de": "Im November feiern wir den Tag der Toten.",
+   "answers": [
+    "En noviembre celebramos el Día de Muertos.",
+    "Celebramos el Día de Muertos en noviembre.",
+    "En noviembre celebramos el Día de los Muertos.",
+    "Celebramos el Día de los Muertos en noviembre."
+   ],
+   "explain": "«celebramos» ist hier Gegenwart. «el Día de Muertos» ist der Tag der Toten."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-la-boda",
+    "es-la-fiesta"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Mañana voy a una boda.",
+   "opts": [
+    "Mañana voy a una boda.",
+    "Ayer fui a una boda.",
+    "Mañana voy a un concierto.",
+    "Mañana voy a una fiesta."
+   ],
+   "optsDe": [
+    "Morgen gehe ich zu einer Hochzeit.",
+    "Gestern bin ich zu einer Hochzeit gegangen.",
+    "Morgen gehe ich zu einem Konzert.",
+    "Morgen gehe ich zu einer Party."
+   ],
+   "a": 0,
+   "explain": "«boda» ist die Hochzeit, «fiesta» die Party. «voy a» (Zukunft) und «fui a» (Vergangenheit) klingen unterschiedlich."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-el-cumpleanos",
+    "es-el-regalo",
+    "es-comprar"
+   ],
+   "q": "Ana fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Ana",
+     "text": "Mañana es mi cumpleaños. ¿Compraste el regalo?",
+     "de": "Morgen habe ich Geburtstag. Hast du das Geschenk gekauft?"
+    }
+   ],
+   "opts": [
+    "Sí, lo compré ayer.",
+    "El cumpleaños es en el parque.",
+    "Me llamo Pietro."
+   ],
+   "optsDe": [
+    "Ja, ich habe es gestern gekauft.",
+    "Der Geburtstag ist im Park.",
+    "Ich heisse Pietro."
+   ],
+   "a": 0,
+   "explain": "Ana fragt nach dem Geschenk («el regalo»). Du ersetzt es durch «lo»: «Sí, lo compré ayer»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "pronombres-objeto",
+   "words": [
+    "es-la-flor",
+    "es-comprar"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "¿Las",
+    "flores?",
+    "Lo",
+    "compré",
+    "ayer."
+   ],
+   "a": 2,
+   "fix": "Las",
+   "de": "Die Blumen? Ich habe sie gestern gekauft.",
+   "explain": "«flores» ist weiblich und Mehrzahl: «las». «lo» ist männlich und Einzahl."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "ser-estar",
+   "words": [
+    "es-celebrar"
+   ],
+   "q": "Welches Wort fehlt? «Ana ___ muy contenta hoy.»",
+   "opts": [
+    "es",
+    "tiene",
+    "hace",
+    "está"
+   ],
+   "a": 3,
+   "optsDe": [
+    "ist (Eigenschaft)",
+    "hat",
+    "macht",
+    "ist (Zustand)"
+   ],
+   "explain": "Ein Gefühl oder Zustand wird mit «estar» gesagt: «Ana está contenta». Mit «ser» beschreibst du Eigenschaften, mit «tener» Besitz und Alter."
+  }
+ ]
+}

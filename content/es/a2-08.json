@@ -1,0 +1,629 @@
+{
+ "id": "es-a2-08",
+ "lang": "es",
+ "level": "A2",
+ "nr": 8,
+ "title": "La casa y el hogar",
+ "de": "Wohnen und Zuhause",
+ "minutes": 14,
+ "can": [
+  "Kann eine Wohnung mit einfachen Worten beschreiben (Zimmer, Möbel, Lage).",
+  "Kann zwei Dinge vergleichen («más grande que», «tan cómodo como»).",
+  "Kann sagen, was das Beste oder das Schönste ist.",
+  "Kann bei einer Wohnungsbesichtigung nach Miete und Ausstattung fragen."
+ ],
+ "goal": "Du kannst eine Wohnung beschreiben, Wohnungen vergleichen und bei einer Besichtigung nach der Miete fragen.",
+ "intro": "Pietro bleibt länger in Bogotá, als er geplant hatte. Er sucht eine Wohnung und besichtigt sie mit der Vermieterin, Señora Duarte.",
+ "dialog": [
+  {
+   "who": "Señora Duarte",
+   "text": "Buenos días, Pietro. Bienvenido. Este es el apartamento.",
+   "de": "Guten Tag, Pietro. Willkommen. Das ist die Wohnung."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Qué luminoso! Es más grande que el otro apartamento.",
+   "de": "Wie hell! Sie ist grösser als die andere Wohnung."
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Sí, y tiene un balcón. La cocina está a la izquierda y el dormitorio está a la derecha.",
+   "de": "Ja, und sie hat einen Balkon. Die Küche ist links und das Schlafzimmer ist rechts."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Hay una sala?",
+   "de": "Gibt es ein Wohnzimmer?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Sí, la sala es pequeña, pero muy cómoda.",
+   "de": "Ja, das Wohnzimmer ist klein, aber sehr gemütlich."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Cuánto es el alquiler? ¿Es más caro que el apartamento del centro?",
+   "de": "Wie hoch ist die Miete? Ist sie teurer als die Wohnung im Zentrum?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Son novecientos mil pesos al mes. Es más barato, y el edificio es muy tranquilo.",
+   "de": "Es sind neunhunderttausend Pesos im Monat. Sie ist billiger, und das Gebäude ist sehr ruhig."
+  },
+  {
+   "who": "Pietro",
+   "text": "¿Y la ventana de la cocina?",
+   "de": "Und das Fenster in der Küche?"
+  },
+  {
+   "who": "Señora Duarte",
+   "text": "Es pequeña, pero este es el apartamento más luminoso del edificio.",
+   "de": "Es ist klein, aber das ist die hellste Wohnung im Gebäude."
+  },
+  {
+   "who": "Pietro",
+   "text": "¡Perfecto! Quiero alquilar el apartamento.",
+   "de": "Perfekt! Ich möchte die Wohnung mieten."
+  }
+ ],
+ "words": [
+  {
+   "id": "es-el-apartamento",
+   "text": "el apartamento",
+   "de": "die Wohnung",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los apartamentos",
+   "note": "In Mexiko sagt man meist «el departamento», in Kolumbien und Peru «el apartamento». Beides ist richtig.",
+   "ex": "Mi apartamento está en el centro.",
+   "exde": "Meine Wohnung ist im Zentrum.",
+   "emoji": "🏢",
+   "photoHint": "apartment building balcony Bogotá"
+  },
+  {
+   "id": "es-la-cocina",
+   "text": "la cocina",
+   "de": "die Küche",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las cocinas",
+   "note": "Auch «die Kochkunst»: «la cocina mexicana» ist die mexikanische Küche. Das Verb ist «cocinar».",
+   "ex": "La cocina es pequeña, pero cómoda.",
+   "exde": "Die Küche ist klein, aber gemütlich.",
+   "emoji": "🍳",
+   "photoHint": "small kitchen with window"
+  },
+  {
+   "id": "es-el-dormitorio",
+   "text": "el dormitorio",
+   "de": "das Schlafzimmer",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los dormitorios",
+   "note": "In Mexiko sagt man auch «la recámara», in Kolumbien «la habitación» oder «el cuarto». Von «dormir» (schlafen).",
+   "ex": "El dormitorio está a la derecha.",
+   "exde": "Das Schlafzimmer ist rechts.",
+   "emoji": "🛏️"
+  },
+  {
+   "id": "es-la-sala",
+   "text": "la sala",
+   "de": "das Wohnzimmer",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las salas",
+   "note": "Auch «el salón» oder «la sala de estar». In Lateinamerika meist einfach «la sala».",
+   "ex": "La sala tiene una ventana grande.",
+   "exde": "Das Wohnzimmer hat ein grosses Fenster.",
+   "emoji": "🛋️"
+  },
+  {
+   "id": "es-la-cama",
+   "text": "la cama",
+   "de": "das Bett",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las camas",
+   "note": "Ein Doppelbett: «una cama doble». Auch «hacer la cama» = das Bett machen.",
+   "ex": "La cama es muy cómoda.",
+   "exde": "Das Bett ist sehr bequem.",
+   "emoji": "🛏️"
+  },
+  {
+   "id": "es-la-silla",
+   "text": "la silla",
+   "de": "der Stuhl",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las sillas",
+   "note": "Der Sessel heisst «el sillón». Zum Tisch gehören «la mesa y las sillas».",
+   "ex": "Necesito una silla más.",
+   "exde": "Ich brauche noch einen Stuhl.",
+   "emoji": "🪑",
+   "photoHint": "wooden chair"
+  },
+  {
+   "id": "es-la-ventana",
+   "text": "la ventana",
+   "de": "das Fenster",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las ventanas",
+   "note": "Achtung bei der Aussprache: ven-TA-na. Nicht mit «la puerta» (Tür) verwechseln.",
+   "ex": "La ventana de la sala es grande.",
+   "exde": "Das Fenster im Wohnzimmer ist gross.",
+   "emoji": "🪟"
+  },
+  {
+   "id": "es-el-balcon",
+   "text": "el balcón",
+   "de": "der Balkon",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los balcones",
+   "note": "Betonung auf der letzten Silbe, darum der Akzent: bal-CÓN. Mehrzahl ohne Akzent: los balcones.",
+   "ex": "El apartamento tiene un balcón pequeño.",
+   "exde": "Die Wohnung hat einen kleinen Balkon.",
+   "emoji": "🌇"
+  },
+  {
+   "id": "es-el-alquiler",
+   "text": "el alquiler",
+   "de": "die Miete",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los alquileres",
+   "note": "Die monatliche Miete: «el alquiler». «alquiler» kann auch «Vermietung» heissen: «alquiler de carros».",
+   "ex": "¿Cuánto es el alquiler?",
+   "exde": "Wie hoch ist die Miete?",
+   "emoji": "💰"
+  },
+  {
+   "id": "es-alquilar",
+   "text": "alquilar",
+   "de": "mieten, vermieten",
+   "type": "Verb",
+   "note": "Beides: «alquilo un apartamento» (ich miete) und «alquilo mi casa» (ich vermiete). Im Kontext klar.",
+   "ex": "Quiero alquilar el apartamento.",
+   "exde": "Ich möchte die Wohnung mieten.",
+   "emoji": "🔑"
+  },
+  {
+   "id": "es-comodo",
+   "text": "cómodo",
+   "de": "bequem, gemütlich",
+   "type": "Adjektiv",
+   "note": "Passt sich an: cómodo, cómoda, cómodos, cómodas. Akzent auf dem ersten o: CÓ-mo-do.",
+   "ex": "La sala es muy cómoda.",
+   "exde": "Das Wohnzimmer ist sehr gemütlich.",
+   "emoji": "😌"
+  },
+  {
+   "id": "es-tranquilo",
+   "text": "tranquilo",
+   "de": "ruhig, still",
+   "type": "Adjektiv",
+   "note": "Passt sich an: tranquilo, tranquila. Auch für Personen: «Estoy tranquilo» = Ich bin ruhig/beruhigt.",
+   "ex": "Mi calle es muy tranquila.",
+   "exde": "Meine Strasse ist sehr ruhig.",
+   "emoji": "🤫"
+  },
+  {
+   "id": "es-el-edificio",
+   "text": "el edificio",
+   "de": "das Gebäude, das Haus (Mehrfamilienhaus)",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los edificios",
+   "note": "Für ein Mehrfamilienhaus oder ein Hochhaus. Ein Einfamilienhaus heisst «la casa».",
+   "ex": "El edificio es nuevo.",
+   "exde": "Das Gebäude ist neu.",
+   "emoji": "🏬",
+   "photoHint": "apartment building facade Colombia"
+  },
+  {
+   "id": "es-luminoso",
+   "text": "luminoso",
+   "de": "hell, lichtdurchflutet",
+   "type": "Adjektiv",
+   "note": "Passt sich an: luminoso, luminosa. Von «la luz» (das Licht). Gegenteil: «oscuro» (dunkel).",
+   "ex": "El dormitorio es muy luminoso.",
+   "exde": "Das Schlafzimmer ist sehr hell.",
+   "emoji": "☀️"
+  }
+ ],
+ "grammar": "<h2>Vergleichen: más … que, menos … que, tan … como</h2><p>Wenn du zwei Dinge vergleichst, brauchst du drei Muster. Das Adjektiv bleibt dabei, wie es ist, und passt sich dem ersten Nomen an.</p><table><tr><th>Muster</th><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>más … que</b> (mehr, -er als)</td><td>El apartamento es <b>más grande que</b> el hotel.</td><td>Die Wohnung ist grösser als das Hotel.</td></tr><tr><td><b>menos … que</b> (weniger als)</td><td>La sala es <b>menos grande que</b> la cocina.</td><td>Das Wohnzimmer ist weniger gross als die Küche.</td></tr><tr><td><b>tan … como</b> (so … wie)</td><td>La cama es <b>tan cómoda como</b> el sillón.</td><td>Das Bett ist so bequem wie der Sessel.</td></tr></table><p>Achte auf das Kleinwort: nach «más» und «menos» steht <b>que</b>, nach «tan» steht <b>como</b>. Typischer Fehler: «más grande como». Vor Zahlen sagt man «más <b>de</b>»: «más de dos dormitorios».</p><p>Zwei Wörter sind besonders: <b>bueno → mejor</b> (besser) und <b>malo → peor</b> (schlechter). Nie «más bueno» und nie «más mejor». Beispiel: «Mi cocina es <b>mejor que</b> la tuya.» (Meine Küche ist besser als deine.) Auch «mayor» (älter) und «menor» (jünger) bleiben unverändert: «mi hermana mayor».</p><h2>Der Superlativ: el más …</h2><p>Für «der/die/das … -ste» setzt du den <b>bestimmten Artikel</b> vor «más». Danach folgt <b>de</b> (nicht «en»).</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td>Es <b>el apartamento más luminoso del</b> edificio.</td><td>Es ist die hellste Wohnung im Gebäude.</td></tr><tr><td><b>La sala más cómoda de</b> la casa es esta.</td><td>Das gemütlichste Wohnzimmer des Hauses ist dieses.</td></tr><tr><td>Son <b>los alquileres más baratos de</b> Bogotá.</td><td>Das sind die billigsten Mieten in Bogotá.</td></tr><tr><td>Este es <b>el mejor</b> dormitorio.</td><td>Das ist das beste Schlafzimmer.</td></tr></table><p>Wie immer: «el apartamento» männlich → <b>el</b> más luminoso; «la sala» weiblich → <b>la</b> más cómoda. «mejor» und «peor» haben auch einen Superlativ: <b>el mejor</b>, <b>la peor</b>.</p><h2>hay oder estar? Möbel und Zimmer</h2><p>Du kennst beide Verben schon. Jetzt kommt die wichtige Regel: <b>hay</b> sagt, dass etwas <b>da ist</b> (etwas Unbestimmtes, oft mit «un/una» oder ohne Artikel). <b>estar</b> sagt, <b>wo</b> etwas (Bestimmtes) ist.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Hay</b> una cama en el dormitorio.</td><td>Im Schlafzimmer gibt es ein Bett.</td></tr><tr><td>La cama <b>está</b> en el dormitorio.</td><td>Das Bett ist im Schlafzimmer.</td></tr><tr><td>¿<b>Hay</b> un balcón?</td><td>Gibt es einen Balkon?</td></tr><tr><td>¿Dónde <b>está</b> el balcón?</td><td>Wo ist der Balkon?</td></tr><tr><td>No <b>hay</b> sillas en la cocina.</td><td>In der Küche gibt es keine Stühle.</td></tr></table><p>Merke: «hay» bleibt immer gleich, auch in der Mehrzahl: <b>Hay</b> dos sillas. Und mit «el, la, los, las» (etwas Bestimmtes) steht nie «hay»: «Hay la cama» ist falsch, richtig ist <b>La cama está</b> aquí. Für die Beschreibung (wie ist etwas?) nimmst du <b>ser</b>: «La sala <b>es</b> cómoda.»</p>",
+ "tags": {
+  "comparativo": [
+   "Vergleichen: más … que",
+   "más/menos + Adjektiv + que (grösser als). tan + Adjektiv + como (so … wie). Nie «más … como»."
+  ],
+  "superlativo": [
+   "Superlativ: el más …",
+   "el/la/los/las + más + Adjektiv + de: el más luminoso del edificio. Nach dem Superlativ steht «de», nicht «en»."
+  ],
+  "mejor-peor": [
+   "mejor, peor",
+   "bueno → mejor, malo → peor. Nie «más bueno» oder «más mejor»."
+  ],
+  "hay-estar": [
+   "hay oder estar",
+   "hay + etwas Unbestimmtes: hay una cama. estar + etwas Bestimmtes: la cama está en el dormitorio."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-alquiler"
+   ],
+   "q": "Was heisst «el alquiler»?",
+   "opts": [
+    "das Fenster",
+    "der Balkon",
+    "die Miete",
+    "die Wohnung"
+   ],
+   "a": 2,
+   "explain": "«el alquiler» ist die Miete. Das Verb «alquilar» heisst mieten (oder vermieten)."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-cocina",
+    "es-el-dormitorio",
+    "es-la-sala",
+    "es-la-cama",
+    "es-la-silla"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la cocina",
+     "die Küche"
+    ],
+    [
+     "el dormitorio",
+     "das Schlafzimmer"
+    ],
+    [
+     "la sala",
+     "das Wohnzimmer"
+    ],
+    [
+     "la cama",
+     "das Bett"
+    ],
+    [
+     "la silla",
+     "der Stuhl"
+    ]
+   ],
+   "explain": "la cocina (Küche), el dormitorio (Schlafzimmer, von dormir), la sala (Wohnzimmer), la cama (Bett), la silla (Stuhl)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-balcon"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el balcón",
+   "opts": [
+    "es-la-silla",
+    "es-la-ventana",
+    "es-la-cama",
+    "es-el-balcon"
+   ],
+   "a": 3,
+   "explain": "«el balcón» ist der Balkon. «la ventana» ist das Fenster."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "comparativo",
+   "words": [
+    "es-el-apartamento",
+    "es-el-hotel"
+   ],
+   "q": "Ergänze das Vergleichswort:",
+   "before": "El apartamento es",
+   "after": "grande que el otro.",
+   "de": "Die Wohnung ist grösser als die andere.",
+   "answers": [
+    "más"
+   ],
+   "wrongs": {
+    "tan": "«tan … como» heisst «so … wie» (gleich gross). Für «grösser als» brauchst du «más … que».",
+    "menos": "«menos grande» wäre «weniger gross». Hier ist die Wohnung grösser: «más».",
+    "mejor": "«mejor» heisst besser und wird nicht vor «grande» gesetzt. Für «grösser als»: «más grande que»."
+   },
+   "explain": "«grösser als» heisst «más grande que»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "comparativo",
+   "words": [
+    "es-la-sala",
+    "es-comodo"
+   ],
+   "q": "Ergänze das Vergleichswort:",
+   "before": "La sala es",
+   "after": "cómoda como el dormitorio.",
+   "de": "Das Wohnzimmer ist so gemütlich wie das Schlafzimmer.",
+   "answers": [
+    "tan"
+   ],
+   "wrongs": {
+    "más": "«más» braucht «que» («más cómoda que»). Mit «como» steht «tan»: «tan cómoda como».",
+    "menos": "«menos» braucht «que». Mit «como» steht «tan».",
+    "tanto": "Vor einem Adjektiv heisst es «tan» (ohne -to): «tan cómoda como»."
+   },
+   "explain": "«so … wie» heisst «tan … como»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "superlativo",
+   "words": [
+    "es-luminoso",
+    "es-el-edificio"
+   ],
+   "q": "Ergänze das Wort für den Superlativ:",
+   "before": "Es el apartamento",
+   "after": "luminoso del edificio.",
+   "de": "Es ist die hellste Wohnung im Gebäude.",
+   "answers": [
+    "más"
+   ],
+   "wrongs": {
+    "tan": "«tan» gehört zu «tan … como». Der Superlativ braucht «más».",
+    "menos": "«el menos luminoso» wäre «der am wenigsten helle». Hier ist es die hellste Wohnung: «más».",
+    "mejor": "«mejor» heisst besser. Hier brauchst du «más» vor «luminoso»."
+   },
+   "explain": "Der Superlativ: el + más + Adjektiv + de. «el apartamento más luminoso del edificio»."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "mejor-peor",
+   "words": [
+    "es-la-cocina"
+   ],
+   "q": "Ergänze «besser»:",
+   "before": "Mi cocina es",
+   "after": "que la tuya.",
+   "de": "Meine Küche ist besser als deine.",
+   "answers": [
+    "mejor"
+   ],
+   "wrongs": {
+    "mas bueno": "Bei «bueno» heisst die Steigerung «mejor», nicht «más bueno».",
+    "mas mejor": "«mejor» ist schon «besser». Ein zusätzliches «más» ist falsch.",
+    "peor": "«peor» heisst schlechter. Hier ist die Küche besser: «mejor»."
+   },
+   "explain": "«bueno» wird zu «mejor» (besser). Nie «más bueno»."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "comparativo",
+   "words": [
+    "es-el-dormitorio",
+    "es-la-sala"
+   ],
+   "q": "Bilde den Satz: «Das Schlafzimmer ist kleiner als das Wohnzimmer.»",
+   "tokens": [
+    "El",
+    "dormitorio",
+    "es",
+    "más",
+    "pequeño",
+    "que",
+    "la",
+    "sala.",
+    "tan"
+   ],
+   "answers": [
+    "El dormitorio es más pequeño que la sala."
+   ],
+   "de": "Das Schlafzimmer ist kleiner als das Wohnzimmer.",
+   "explain": "«más pequeño que» heisst kleiner als. «dormitorio» ist männlich, darum «pequeño»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "wortstellung",
+   "words": [
+    "es-el-alquiler",
+    "es-el-apartamento"
+   ],
+   "q": "Bilde die Frage: «Wie hoch ist die Miete der Wohnung?»",
+   "tokens": [
+    "¿Cuánto",
+    "es",
+    "el",
+    "alquiler",
+    "del",
+    "apartamento?",
+    "cuesta"
+   ],
+   "answers": [
+    "¿Cuánto es el alquiler del apartamento?",
+    "¿Cuánto cuesta el alquiler del apartamento?"
+   ],
+   "de": "Wie hoch ist die Miete der Wohnung?",
+   "explain": "«¿Cuánto es el alquiler?» ist die übliche Frage. «de + el» wird zu «del»."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "comparativo",
+   "words": [
+    "es-el-apartamento",
+    "es-el-hotel"
+   ],
+   "q": "Übersetze:",
+   "de": "Die Wohnung ist grösser als das Hotel.",
+   "answers": [
+    "El apartamento es más grande que el hotel.",
+    "El departamento es más grande que el hotel."
+   ],
+   "wrongs": {
+    "el apartamento es mas grande como el hotel": "Nach «más» steht «que», nicht «como»."
+   },
+   "explain": "«más grande que» = grösser als. In Mexiko auch «el departamento»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "superlativo",
+   "words": [
+    "es-luminoso",
+    "es-el-edificio"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Es el apartamento más luminoso del edificio.",
+   "answers": [
+    "Es ist die hellste Wohnung im Gebäude.",
+    "Es ist die hellste Wohnung im Haus.",
+    "Es ist die hellste Wohnung des Gebäudes.",
+    "Das ist die hellste Wohnung im Gebäude.",
+    "Das ist die hellste Wohnung im Haus.",
+    "Es ist die hellste Wohnung des Hauses.",
+    "Das ist die hellste Wohnung des Gebäudes."
+   ],
+   "toDe": true,
+   "explain": "«el más luminoso» ist der Superlativ: die hellste. Nach dem Superlativ steht «de» («del edificio»), im Deutschen «im Gebäude»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "wortschatz",
+   "words": [
+    "es-alquilar",
+    "es-el-apartamento"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich möchte die Wohnung mieten.",
+   "answers": [
+    "Quiero alquilar el apartamento.",
+    "Quisiera alquilar el apartamento.",
+    "Quiero alquilar el departamento.",
+    "Quisiera alquilar el departamento.",
+    "Me gustaría alquilar el apartamento."
+   ],
+   "explain": "«querer» oder höflicher «quisiera» + Infinitiv (alquilar)."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-la-ventana",
+    "es-el-balcon",
+    "es-la-sala"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "La ventana de la sala es más pequeña que el balcón.",
+   "opts": [
+    "La ventana de la sala es más grande que el balcón.",
+    "La ventana de la sala es tan pequeña como el balcón.",
+    "La ventana de la cocina es más pequeña que el balcón.",
+    "La ventana de la sala es más pequeña que el balcón."
+   ],
+   "optsDe": [
+    "Das Fenster im Wohnzimmer ist grösser als der Balkon.",
+    "Das Fenster im Wohnzimmer ist so klein wie der Balkon.",
+    "Das Fenster in der Küche ist kleiner als der Balkon.",
+    "Das Fenster im Wohnzimmer ist kleiner als der Balkon."
+   ],
+   "a": 3,
+   "explain": "Achte auf «más pequeña que» (kleiner als) und auf «sala» (Wohnzimmer) statt «cocina» (Küche)."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "wortschatz",
+   "words": [
+    "es-comodo",
+    "es-tranquilo",
+    "es-luminoso"
+   ],
+   "q": "Die Vermieterin fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Señora Duarte",
+     "text": "¿Le gusta el apartamento, Pietro?",
+     "de": "Gefällt Ihnen die Wohnung, Pietro?"
+    }
+   ],
+   "opts": [
+    "Sí, hay una cama.",
+    "Cuesta trescientos pesos.",
+    "Sí, es muy cómodo y tranquilo."
+   ],
+   "optsDe": [
+    "Ja, es gibt ein Bett.",
+    "Es kostet dreihundert Pesos.",
+    "Ja, sie ist sehr gemütlich und ruhig."
+   ],
+   "a": 2,
+   "explain": "Die Frage «¿Le gusta …?» fragt nach deiner Meinung. Du antwortest mit Adjektiven: «cómodo», «tranquilo»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "comparativo",
+   "words": [
+    "es-la-cocina",
+    "es-la-sala"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "La",
+    "cocina",
+    "es",
+    "más",
+    "grande",
+    "como",
+    "la",
+    "sala."
+   ],
+   "a": 5,
+   "fix": "que",
+   "de": "Die Küche ist grösser als das Wohnzimmer.",
+   "explain": "Nach «más» steht «que». «como» gehört zu «tan … como»."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "hay-estar",
+   "words": [
+    "es-la-silla",
+    "es-la-cocina"
+   ],
+   "q": "Welches Wort fehlt? «___ una silla en la cocina.»",
+   "opts": [
+    "Está",
+    "Es",
+    "Son",
+    "Hay"
+   ],
+   "a": 3,
+   "optsDe": [
+    "Sie befindet sich",
+    "Es ist",
+    "Sie sind",
+    "Es gibt"
+   ],
+   "explain": "Etwas Unbestimmtes («una silla») wird mit «hay» eingeführt: «Hay una silla en la cocina.» Mit dem bestimmten Artikel: «La silla está en la cocina.»"
+  }
+ ]
+}

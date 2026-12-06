@@ -1,0 +1,619 @@
+{
+ "id": "es-a2-10",
+ "lang": "es",
+ "level": "A2",
+ "nr": 10,
+ "title": "Trabajo y estudios",
+ "de": "Beruf und Studium",
+ "minutes": 15,
+ "can": [
+  "Kann einfach über den eigenen Beruf und die Berufserfahrung sprechen.",
+  "Kann sagen, seit wann oder wie lange er etwas tut («llevo cuatro meses estudiando»).",
+  "Kann ein einfaches Telefongespräch führen und eine Nachricht hinterlassen.",
+  "Kann mit dem «pretérito perfecto» sagen, was er bis jetzt getan hat."
+ ],
+ "goal": "Du kannst über deinen Beruf und deine Erfahrung sprechen, ein einfaches Telefongespräch führen und sagen, seit wann du etwas tust.",
+ "intro": "Im Unterricht in Lima üben Pietro und Lucía ein Telefongespräch. Lucía spielt die Sekretärin einer Firma, Pietro bewirbt sich um eine Stelle.",
+ "dialog": [
+  {
+   "who": "Lucía",
+   "text": "Empresa Andina, buenas tardes.",
+   "de": "Firma Andina, guten Tag."
+  },
+  {
+   "who": "Pietro",
+   "text": "Buenas tardes. Quisiera hablar con el jefe, por favor.",
+   "de": "Guten Tag. Ich möchte bitte mit dem Chef sprechen."
+  },
+  {
+   "who": "Lucía",
+   "text": "Un momento. ¿Con quién hablo?",
+   "de": "Einen Moment. Mit wem spreche ich?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Soy Pietro. Llamo por el puesto de asistente.",
+   "de": "Ich bin Pietro. Ich rufe wegen der Stelle als Assistent an."
+  },
+  {
+   "who": "Lucía",
+   "text": "Lo siento, el jefe no está. ¿Quiere dejar un mensaje?",
+   "de": "Es tut mir leid, der Chef ist nicht da. Möchten Sie eine Nachricht hinterlassen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sí, por favor. Envié mi currículum ayer. Quisiera una entrevista.",
+   "de": "Ja, bitte. Ich habe meinen Lebenslauf gestern geschickt. Ich möchte ein Vorstellungsgespräch."
+  },
+  {
+   "who": "Lucía",
+   "text": "¿Qué experiencia tiene?",
+   "de": "Welche Erfahrung haben Sie?"
+  },
+  {
+   "who": "Pietro",
+   "text": "He trabajado doce años en una oficina en Suiza. Llevo cuatro meses estudiando español.",
+   "de": "Ich habe zwölf Jahre in einem Büro in der Schweiz gearbeitet. Ich lerne seit vier Monaten Spanisch."
+  },
+  {
+   "who": "Lucía",
+   "text": "Muy bien. La entrevista es el martes a las diez.",
+   "de": "Sehr gut. Das Vorstellungsgespräch ist am Dienstag um zehn."
+  },
+  {
+   "who": "Pietro",
+   "text": "Perfecto. Muchas gracias. ¡Hasta luego!",
+   "de": "Perfekt. Vielen Dank. Bis bald!"
+  }
+ ],
+ "words": [
+  {
+   "id": "es-la-profesion",
+   "text": "la profesión",
+   "de": "der Beruf",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las profesiones",
+   "note": "«¿Cuál es su profesión?» = Was ist Ihr Beruf? Mit «ser» ohne Artikel: «Soy asistente.» (Ich bin Assistent.) Endung -ión: immer weiblich.",
+   "ex": "¿Cuál es su profesión?",
+   "exde": "Was ist Ihr Beruf?",
+   "emoji": "💼"
+  },
+  {
+   "id": "es-la-empresa",
+   "text": "la empresa",
+   "de": "das Unternehmen, die Firma",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las empresas",
+   "note": "Auch «la compañía». Nicht mit «el empresario» (Unternehmer) verwechseln.",
+   "ex": "Trabajo en una empresa grande.",
+   "exde": "Ich arbeite in einem grossen Unternehmen.",
+   "emoji": "🏢"
+  },
+  {
+   "id": "es-el-curriculum",
+   "text": "el currículum",
+   "de": "der Lebenslauf",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los currículums",
+   "note": "Betonung auf dem í: cu-RRÍ-cu-lum. Auch «el CV» oder in Kolumbien «la hoja de vida».",
+   "ex": "Envié mi currículum ayer.",
+   "exde": "Ich habe meinen Lebenslauf gestern geschickt.",
+   "emoji": "📄"
+  },
+  {
+   "id": "es-la-entrevista",
+   "text": "la entrevista",
+   "de": "das Vorstellungsgespräch, das Interview",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las entrevistas",
+   "note": "Für das Bewerbungsgespräch: «la entrevista de trabajo».",
+   "ex": "La entrevista es el martes.",
+   "exde": "Das Vorstellungsgespräch ist am Dienstag.",
+   "emoji": "🤝"
+  },
+  {
+   "id": "es-el-jefe",
+   "text": "el jefe / la jefa",
+   "de": "der Chef / die Chefin",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los jefes",
+   "note": "Das j klingt wie «ch» in «Bach». Die Frau heisst «la jefa».",
+   "ex": "El jefe no está ahora.",
+   "exde": "Der Chef ist gerade nicht da.",
+   "emoji": "👔"
+  },
+  {
+   "id": "es-llamar",
+   "text": "llamar",
+   "de": "anrufen, rufen",
+   "type": "Verb",
+   "note": "Auch «llamar por teléfono». «llamarse» (heissen) kennst du: me llamo. Regelmässig: llamo, llamas, llama.",
+   "ex": "Mañana te llamo.",
+   "exde": "Morgen rufe ich dich an.",
+   "emoji": "📞"
+  },
+  {
+   "id": "es-la-experiencia",
+   "text": "la experiencia",
+   "de": "die Erfahrung",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las experiencias",
+   "note": "«tener experiencia» = Erfahrung haben. Ein Experiment heisst «el experimento».",
+   "ex": "Tengo experiencia en una oficina.",
+   "exde": "Ich habe Erfahrung im Büro.",
+   "emoji": "🧰"
+  },
+  {
+   "id": "es-el-puesto",
+   "text": "el puesto",
+   "de": "die Stelle, der Posten",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los puestos",
+   "note": "«un puesto de trabajo» = eine Arbeitsstelle. Auch der Marktstand heisst «el puesto».",
+   "ex": "Busco un puesto en una empresa.",
+   "exde": "Ich suche eine Stelle in einer Firma.",
+   "emoji": "📌"
+  },
+  {
+   "id": "es-la-reunion",
+   "text": "la reunión",
+   "de": "die Besprechung, das Treffen",
+   "type": "Substantiv",
+   "gender": "f",
+   "plural": "las reuniones",
+   "note": "Betonung auf der letzten Silbe: re-u-NIÓN. Mehrzahl: las reuniones.",
+   "ex": "Tengo una reunión a las tres.",
+   "exde": "Ich habe um drei Uhr eine Besprechung.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "es-el-mensaje",
+   "text": "el mensaje",
+   "de": "die Nachricht",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los mensajes",
+   "note": "«dejar un mensaje» = eine Nachricht hinterlassen. «un mensaje de texto» = eine SMS. Männlich, obwohl auf -e.",
+   "ex": "¿Quiere dejar un mensaje?",
+   "exde": "Möchten Sie eine Nachricht hinterlassen?",
+   "emoji": "✉️"
+  },
+  {
+   "id": "es-alo",
+   "text": "aló",
+   "de": "hallo (am Telefon)",
+   "type": "Gruss",
+   "note": "So meldet man sich in Kolumbien, Peru und anderen Ländern am Telefon. In Mexiko sagt man meist «bueno», in Argentinien «hola».",
+   "ex": "Aló, buenas tardes.",
+   "exde": "Hallo, guten Tag.",
+   "emoji": "📱"
+  },
+  {
+   "id": "es-con-quien-hablo",
+   "text": "¿Con quién hablo?",
+   "de": "Mit wem spreche ich?",
+   "type": "Frage",
+   "note": "Typische Frage am Telefon. Mit Akzent: «quién» ist ein Fragewort. Die Antwort: «Habla Pietro.» oder «Soy Pietro.»",
+   "ex": "Buenas tardes, ¿con quién hablo?",
+   "exde": "Guten Tag, mit wem spreche ich?",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "es-un-momento",
+   "text": "un momento",
+   "de": "einen Moment",
+   "type": "Wendung",
+   "note": "Freundlicher klingt «un momentito». Nicht «un momente».",
+   "ex": "Un momento, por favor.",
+   "exde": "Einen Moment, bitte.",
+   "emoji": "⏳"
+  },
+  {
+   "id": "es-el-companero",
+   "text": "el compañero / la compañera",
+   "de": "der Kollege / die Kollegin, der Mitschüler",
+   "type": "Substantiv",
+   "gender": "m",
+   "plural": "los compañeros",
+   "note": "«compañero de trabajo» = Arbeitskollege, «compañero de clase» = Mitschüler. Das ñ klingt wie «nj».",
+   "ex": "Mi compañero de trabajo es de Lima.",
+   "exde": "Mein Arbeitskollege ist aus Lima.",
+   "emoji": "🧑‍🤝‍🧑"
+  }
+ ],
+ "grammar": "<h2>Was du bis jetzt getan hast: pretérito perfecto</h2><p>Das <b>pretérito perfecto</b> sagt, was du <b>bis jetzt</b> erlebt oder getan hast. Es wird mit dem Hilfsverb <b>haber</b> und einem <b>Partizip</b> gebildet, wie im Deutschen «ich habe gearbeitet».</p><table><tr><th>Person</th><th>haber</th><th>Beispiel</th><th>Deutsch</th></tr><tr><td>yo</td><td><b>he</b></td><td>he trabajado</td><td>ich habe gearbeitet</td></tr><tr><td>tú</td><td><b>has</b></td><td>has comido</td><td>du hast gegessen</td></tr><tr><td>él, ella, usted</td><td><b>ha</b></td><td>ha vivido</td><td>er, sie, Sie hat/haben gewohnt</td></tr><tr><td>nosotros</td><td><b>hemos</b></td><td>hemos hablado</td><td>wir haben gesprochen</td></tr><tr><td>ustedes, ellos</td><td><b>han</b></td><td>han llegado</td><td>ihr/Sie, sie sind angekommen</td></tr></table><p>Das Partizip bildest du so: <b>-ar → -ado</b> (trabajar → trabajado), <b>-er/-ir → -ido</b> (comer → comido, vivir → vivido). Es bleibt <b>immer gleich</b>, es wird nie angepasst: «Ana ha trabajado», «mis amigos han trabajado». Zwischen «he» und dem Partizip steht nichts: «No he comido» (Ich habe nicht gegessen).</p><p>Gut zu wissen: In Lateinamerika sagt man oft das indefinido, wo man in Spanien das perfecto sagt («Hoy trabajé mucho»). Du verstehst beides. Das perfecto brauchst du, wenn es bis heute gilt oder noch nicht zu Ende ist: «He trabajado doce años en una oficina» (und ich arbeite noch dort). Mit «trabajé doce años» wäre es vorbei. Ein paar Partizipien sind unregelmässig: hecho (von hacer), escrito (von escribir), visto (von ver).</p><h2>Seit wann? llevar, desde, hace</h2><p>Für «seit» gibt es mehrere Möglichkeiten. Die häufigste: <b>llevar</b> + Zeit + <b>Gerundio</b>. Das Gerundio bildest du so: <b>-ar → -ando</b> (estudiar → estudiando), <b>-er/-ir → -iendo</b> (comer → comiendo, vivir → viviendo).</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Llevo</b> cuatro meses <b>estudiando</b> español.</td><td>Ich lerne seit vier Monaten Spanisch.</td></tr><tr><td><b>Llevo</b> doce años <b>trabajando</b> en una oficina.</td><td>Ich arbeite seit zwölf Jahren in einem Büro.</td></tr><tr><td><b>Llevo</b> dos semanas en Bogotá.</td><td>Ich bin seit zwei Wochen in Bogotá.</td></tr><tr><td>Trabajo aquí <b>desde hace</b> doce años.</td><td>Ich arbeite hier seit zwölf Jahren.</td></tr><tr><td>Vivo en Zúrich <b>desde</b> 2010.</td><td>Ich wohne seit 2010 in Zürich.</td></tr><tr><td>Visité Italia <b>hace</b> dos años.</td><td>Ich habe Italien vor zwei Jahren besucht.</td></tr></table><p>Merke den Unterschied: <b>desde hace</b> + Zeitspanne = «seit …» (Gegenwart). <b>desde</b> + Zeitpunkt = «seit» einem Datum, Monat oder Wochentag. <b>hace</b> + Zeit mit dem indefinido = «vor …».</p><h2>Am Telefon und im Bewerbungsgespräch</h2><p>Diese Wendungen helfen dir beim Telefonieren und bei einer Bewerbung:</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Aló</b> (oder in Mexiko «bueno»), buenas tardes.</td><td>Hallo, guten Tag. (am Telefon)</td></tr><tr><td>¿<b>Con quién hablo</b>?</td><td>Mit wem spreche ich?</td></tr><tr><td><b>Habla</b> Pietro. / <b>Soy</b> Pietro.</td><td>Hier spricht Pietro. / Ich bin Pietro.</td></tr><tr><td><b>Quisiera hablar con</b> el jefe.</td><td>Ich möchte mit dem Chef sprechen.</td></tr><tr><td><b>Un momento</b>, por favor.</td><td>Einen Moment, bitte.</td></tr><tr><td>¿<b>Quiere dejar un mensaje</b>?</td><td>Möchten Sie eine Nachricht hinterlassen?</td></tr><tr><td><b>Llamo por</b> el puesto de asistente.</td><td>Ich rufe wegen der Stelle als Assistent an.</td></tr></table><p><b>Wiederholung A2:</b> Das kannst du jetzt erzählen.</p><table><tr><th>Zeit</th><th>Beispiel</th><th>Wofür?</th></tr><tr><td>indefinido</td><td>Ayer <b>compré</b> un libro.</td><td>abgeschlossenes Ereignis</td></tr><tr><td>imperfecto</td><td>De niño <b>jugaba</b> en el parque.</td><td>Gewohnheit, Hintergrund</td></tr><tr><td>perfecto</td><td><b>He trabajado</b> doce años.</td><td>bis jetzt</td></tr><tr><td>ir a + Infinitiv</td><td><b>Voy a</b> visitar el centro.</td><td>nahe Zukunft</td></tr><tr><td>futuro</td><td>El año que viene <b>viajaré</b>.</td><td>Zukunft, Versprechen</td></tr><tr><td>Befehlsform</td><td><b>Doble</b> a la izquierda.</td><td>Aufforderung, Rat</td></tr></table>",
+ "tags": {
+  "perfecto": [
+   "pretérito perfecto",
+   "haber (he, has, ha, hemos, han) + Partizip (-ado, -ido). Das Partizip bleibt immer gleich. Für das, was bis jetzt gilt."
+  ],
+  "llevar-desde": [
+   "llevar, desde, hace",
+   "llevo seis meses estudiando (seit sechs Monaten). desde hace doce años (seit zwölf Jahren). hace dos años + indefinido = vor zwei Jahren."
+  ],
+  "telefon": [
+   "Telefonieren",
+   "aló / bueno, ¿con quién hablo?, un momento, quisiera hablar con …, ¿quiere dejar un mensaje?"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "t1",
+   "type": "mc",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-puesto"
+   ],
+   "q": "Was heisst «el puesto»?",
+   "opts": [
+    "der Chef",
+    "der Lebenslauf",
+    "die Stelle, der Posten",
+    "die Firma"
+   ],
+   "a": 2,
+   "explain": "«el puesto» ist die Stelle (zum Beispiel «un puesto de asistente»). Der Chef ist «el jefe», die Firma «la empresa»."
+  },
+  {
+   "id": "t2",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "es-la-profesion",
+    "es-la-empresa",
+    "es-el-curriculum",
+    "es-la-entrevista",
+    "es-la-reunion",
+    "es-el-companero"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "la profesión",
+     "der Beruf"
+    ],
+    [
+     "la empresa",
+     "die Firma"
+    ],
+    [
+     "el currículum",
+     "der Lebenslauf"
+    ],
+    [
+     "la entrevista",
+     "das Vorstellungsgespräch"
+    ],
+    [
+     "la reunión",
+     "die Besprechung"
+    ],
+    [
+     "el compañero",
+     "der Kollege"
+    ]
+   ],
+   "explain": "la profesión (Beruf), la empresa (Firma), el currículum (Lebenslauf, Akzent auf dem í), la entrevista (Vorstellungsgespräch), la reunión (Besprechung), el compañero (Kollege)."
+  },
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "es-el-mensaje"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "el mensaje",
+   "opts": [
+    "es-la-reunion",
+    "es-el-curriculum",
+    "es-la-entrevista",
+    "es-el-mensaje"
+   ],
+   "a": 3,
+   "explain": "«el mensaje» ist die Nachricht. Mit «dejar» (hinterlassen): «dejar un mensaje»."
+  },
+  {
+   "id": "t3",
+   "type": "gap",
+   "tag": "perfecto",
+   "words": [
+    "es-trabajar",
+    "es-la-empresa"
+   ],
+   "q": "Ergänze die Form «habe gearbeitet» (ich arbeite noch dort):",
+   "before": "Yo",
+   "after": "doce años en una oficina.",
+   "de": "Ich habe zwölf Jahre in einem Büro gearbeitet (und arbeite noch dort).",
+   "answers": [
+    "he trabajado"
+   ],
+   "wrongs": {
+    "trabajé": "«trabajé» (indefinido) heisst: Es ist vorbei. Dein Satz sagt, dass du immer noch dort arbeitest: «he trabajado».",
+    "trabajo": "«trabajo» ist die Gegenwart. Mit «doce años» brauchst du das perfecto: «he trabajado».",
+    "ha trabajado": "«ha» gehört zu él/ella/usted. Bei «yo» heisst es «he trabajado».",
+    "he trabajo": "Nach «he» steht das Partizip auf -ado: «trabajado», nicht «trabajo»."
+   },
+   "explain": "Es gilt bis heute, darum perfecto: «he» + Partizip «trabajado»."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "perfecto",
+   "words": [
+    "es-llamar",
+    "es-la-empresa"
+   ],
+   "q": "Ergänze das Partizip von «anrufen»:",
+   "before": "Hoy he",
+   "after": "a la empresa.",
+   "de": "Heute habe ich bei der Firma angerufen.",
+   "answers": [
+    "llamado"
+   ],
+   "wrongs": {
+    "llamar": "Nach «he» steht das Partizip, nicht der Infinitiv: «llamado».",
+    "llamando": "«llamando» ist das Gerundio (für «llevar … llamando»). Nach «he» brauchst du das Partizip: «llamado».",
+    "llamada": "Das Partizip nach «haber» bleibt immer gleich: «llamado» (nie «llamada»).",
+    "llamó": "«llamó» ist das indefinido. Nach «he» steht das Partizip: «llamado»."
+   },
+   "explain": "-ar-Verben: Partizip auf -ado: llamar → llamado. Das Partizip ändert sich nie."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "llevar-desde",
+   "words": [
+    "es-estudiar"
+   ],
+   "q": "Ergänze das Gerundio von «lernen, studieren»:",
+   "before": "Llevo cuatro meses",
+   "after": "español.",
+   "de": "Ich lerne seit vier Monaten Spanisch.",
+   "answers": [
+    "estudiando"
+   ],
+   "wrongs": {
+    "estudiar": "Nach «llevo cuatro meses» steht das Gerundio, nicht der Infinitiv: «estudiando».",
+    "estudiado": "«estudiado» ist das Partizip (für «he estudiado»). Nach «llevar» + Zeit: «estudiando».",
+    "estudio": "«estudio» ist die Gegenwart. Nach «llevo cuatro meses» steht das Gerundio: «estudiando»."
+   },
+   "explain": "Nach «llevar» + Zeit steht das Gerundio: -ar → -ando: estudiando."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "llevar-desde",
+   "words": [
+    "es-el-trabajo",
+    "es-la-empresa"
+   ],
+   "q": "Ergänze «seit» (mit einer Zeitspanne):",
+   "before": "Trabajo en esta empresa",
+   "after": "doce años.",
+   "de": "Ich arbeite seit zwölf Jahren in dieser Firma.",
+   "answers": [
+    "desde hace"
+   ],
+   "wrongs": {
+    "hace": "«hace doce años» allein heisst «vor zwölf Jahren». Für «seit» brauchst du «desde hace».",
+    "desde": "«desde» braucht einen Zeitpunkt (desde 2013). Mit einer Zeitspanne («doce años»): «desde hace».",
+    "llevo": "«llevo doce años» geht auch, aber dann folgt das Gerundio («llevo doce años trabajando»). Hier fehlt «desde hace»."
+   },
+   "explain": "«desde hace» + Zeitspanne = seit. «hace» allein heisst «vor» und braucht das indefinido."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "perfecto",
+   "words": [
+    "es-trabajar",
+    "es-la-empresa"
+   ],
+   "q": "Bilde den Satz: «Ich habe zwölf Jahre in einer Firma gearbeitet.»",
+   "tokens": [
+    "He",
+    "trabajado",
+    "doce",
+    "años",
+    "en",
+    "una",
+    "empresa.",
+    "trabajó"
+   ],
+   "answers": [
+    "He trabajado doce años en una empresa.",
+    "He trabajado en una empresa doce años."
+   ],
+   "de": "Ich habe zwölf Jahre in einer Firma gearbeitet.",
+   "explain": "«he trabajado»: haber + Partizip, nie getrennt."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "telefon",
+   "words": [
+    "es-el-jefe"
+   ],
+   "q": "Bilde den Satz: «Ich möchte bitte mit dem Chef sprechen.»",
+   "tokens": [
+    "Quisiera",
+    "hablar",
+    "con",
+    "el",
+    "jefe,",
+    "por",
+    "favor.",
+    "hablo"
+   ],
+   "answers": [
+    "Quisiera hablar con el jefe, por favor.",
+    "Por favor, quisiera hablar con el jefe."
+   ],
+   "de": "Ich möchte bitte mit dem Chef sprechen.",
+   "explain": "«Quisiera» + Infinitiv ist die höfliche Bitte. «con el jefe» = mit dem Chef."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "telefon",
+   "words": [
+    "es-con-quien-hablo",
+    "es-un-momento"
+   ],
+   "q": "Übersetze:",
+   "de": "Einen Moment, bitte. Mit wem spreche ich?",
+   "answers": [
+    "Un momento, por favor. ¿Con quién hablo?",
+    "Un momento, por favor. ¿Con quién estoy hablando?",
+    "Un momentito, por favor. ¿Con quién hablo?"
+   ],
+   "explain": "«Un momento, por favor» und die feste Frage «¿Con quién hablo?». «quién» hat einen Akzent, weil es ein Fragewort ist."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "llevar-desde",
+   "words": [
+    "es-estudiar"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Llevo cuatro meses estudiando español.",
+   "answers": [
+    "Ich lerne seit vier Monaten Spanisch.",
+    "Ich lerne Spanisch seit vier Monaten.",
+    "Seit vier Monaten lerne ich Spanisch.",
+    "Ich studiere seit vier Monaten Spanisch.",
+    "Seit vier Monaten studiere ich Spanisch."
+   ],
+   "toDe": true,
+   "explain": "«llevar» + Zeit + Gerundio heisst «seit … (Zeit) etwas tun»."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "llevar-desde",
+   "words": [
+    "es-trabajar",
+    "es-la-experiencia"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich arbeite seit zwölf Jahren in einem Büro.",
+   "answers": [
+    "Trabajo en una oficina desde hace doce años.",
+    "Llevo doce años trabajando en una oficina.",
+    "Hace doce años que trabajo en una oficina.",
+    "Trabajo desde hace doce años en una oficina."
+   ],
+   "wrongs": {
+    "trabajo en una oficina hace doce anos": "Für «seit» brauchst du «desde hace» (nur «hace» heisst «vor»)."
+   },
+   "explain": "Drei Möglichkeiten für «seit»: «desde hace + Zeit», «llevar + Zeit + Gerundio» und «hace + Zeit + que»."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "es-alo",
+    "es-con-quien-hablo"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Aló, buenas tardes. ¿Con quién hablo?",
+   "opts": [
+    "Aló, buenas tardes. ¿Con quién hablo?",
+    "Aló, buenas noches. ¿Con quién hablo?",
+    "Aló, buenos días. ¿Con quién hablo?",
+    "Aló, buenas tardes. ¿Dónde está el jefe?"
+   ],
+   "optsDe": [
+    "Hallo, guten Tag. Mit wem spreche ich?",
+    "Hallo, guten Abend. Mit wem spreche ich?",
+    "Hallo, guten Morgen. Mit wem spreche ich?",
+    "Hallo, guten Tag. Wo ist der Chef?"
+   ],
+   "a": 0,
+   "explain": "Achte auf die Tageszeit: «buenas tardes» (Nachmittag) und auf die Frage «¿Con quién hablo?»."
+  },
+  {
+   "id": "t13",
+   "type": "reply",
+   "tag": "telefon",
+   "words": [
+    "es-el-mensaje",
+    "es-el-jefe",
+    "es-la-entrevista"
+   ],
+   "q": "Die Sekretärin sagt am Telefon: Was antwortest du?",
+   "context": [
+    {
+     "who": "Secretaria",
+     "text": "Lo siento, el jefe no está. ¿Quiere dejar un mensaje?",
+     "de": "Es tut mir leid, der Chef ist nicht da. Möchten Sie eine Nachricht hinterlassen?"
+    }
+   ],
+   "opts": [
+    "No, gracias, no tengo hambre.",
+    "Sí, mi cumpleaños es mañana.",
+    "Sí, por favor. Quisiera una entrevista."
+   ],
+   "optsDe": [
+    "Nein danke, ich habe keinen Hunger.",
+    "Ja, morgen habe ich Geburtstag.",
+    "Ja, bitte. Ich möchte ein Vorstellungsgespräch."
+   ],
+   "a": 2,
+   "explain": "Die Sekretärin fragt, ob du eine Nachricht hinterlassen willst. Du sagst, was du möchtest: «Quisiera una entrevista»."
+  },
+  {
+   "id": "t14",
+   "type": "error",
+   "tag": "perfecto",
+   "words": [
+    "es-llamar",
+    "es-la-empresa"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "Ana",
+    "han",
+    "llamado",
+    "a",
+    "la",
+    "empresa."
+   ],
+   "a": 1,
+   "fix": "ha",
+   "de": "Ana hat bei der Firma angerufen.",
+   "explain": "«Ana» ist eine Person (ella): «ha llamado». «han» gehört zu mehreren Personen."
+  },
+  {
+   "id": "t15",
+   "type": "mc",
+   "tag": "indef-imperf",
+   "words": [],
+   "q": "Welches Verb passt? «Cuando era niño, yo ___ en un pueblo pequeño.»",
+   "opts": [
+    "he vivido",
+    "viví",
+    "vivía",
+    "viviré"
+   ],
+   "a": 2,
+   "optsDe": [
+    "habe gewohnt (bis jetzt)",
+    "wohnte (einmalig, abgeschlossen)",
+    "wohnte",
+    "werde wohnen"
+   ],
+   "explain": "«Cuando era niño» beschreibt, wie es früher war: imperfecto, «vivía». Das indefinido «viví» wäre ein abgeschlossenes Ereignis, das perfecto «he vivido» gilt bis jetzt, das futuro «viviré» ist Zukunft."
+  }
+ ]
+}

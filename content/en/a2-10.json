@@ -1,0 +1,603 @@
+{
+ "id": "en-a2-10",
+ "lang": "en",
+ "level": "A2",
+ "nr": 10,
+ "title": "Work and study",
+ "de": "Beruf, Lebenslauf, Telefonieren",
+ "minutes": 15,
+ "can": [
+  "Kann einfach über Beruf, Firma und Berufserfahrung sprechen.",
+  "Kann sagen, wie lange er etwas schon macht, mit «for» und «since».",
+  "Kann nach Erfahrungen fragen und antworten, zum Beispiel «Have you ever …?».",
+  "Kann die wichtigsten A2-Zeitformen erkennen und im passenden Moment verwenden."
+ ],
+ "goal": "Du kannst über Arbeit und Erfahrungen sprechen, sagen wie lange etwas schon dauert und die A2-Zeitformen sicher unterscheiden.",
+ "intro": "Megan, die neue Kollegin, schreibt einen kurzen Text über Pietro für den Firmen-Newsletter. Dazu stellt sie ihm ein paar Fragen zu seiner Arbeit.",
+ "dialog": [
+  {
+   "who": "Megan",
+   "text": "Hi Pietro! I'm writing a short text about you for our company newsletter. Can I interview you for five minutes?",
+   "de": "Hallo Pietro! Ich schreibe einen kurzen Text über dich für unseren Firmen-Newsletter. Darf ich dich fünf Minuten interviewen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Sure, Megan. Go ahead!",
+   "de": "Klar, Megan. Leg los!"
+  },
+  {
+   "who": "Megan",
+   "text": "How long have you worked for your company in Zurich?",
+   "de": "Wie lange arbeitest du schon für deine Firma in Zürich?"
+  },
+  {
+   "who": "Pietro",
+   "text": "I've worked there for ten years, and I've been in Chicago for three weeks.",
+   "de": "Ich arbeite seit zehn Jahren dort, und ich bin seit drei Wochen in Chicago."
+  },
+  {
+   "who": "Megan",
+   "text": "Have you ever worked in the US before?",
+   "de": "Hast du schon einmal in den USA gearbeitet?"
+  },
+  {
+   "who": "Pietro",
+   "text": "No, I haven't. This is my first time. I've learned a lot, and I've met very nice colleagues, like Emma.",
+   "de": "Nein, noch nie. Es ist das erste Mal. Ich habe viel gelernt und sehr nette Kollegen kennengelernt, zum Beispiel Emma."
+  },
+  {
+   "who": "Megan",
+   "text": "Nice! Do you talk to your boss in Zurich often?",
+   "de": "Schön! Sprichst du oft mit deinem Chef in Zürich?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Yes, we have a phone call every Friday, and we have a team meeting every Monday.",
+   "de": "Ja, wir telefonieren jeden Freitag, und wir haben jeden Montag eine Teambesprechung."
+  },
+  {
+   "who": "Megan",
+   "text": "Thank you! Can you send me your résumé for the newsletter?",
+   "de": "Danke! Kannst du mir deinen Lebenslauf für den Newsletter schicken?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Of course. I'll send it to you this afternoon.",
+   "de": "Natürlich. Ich schicke ihn dir heute Nachmittag."
+  }
+ ],
+ "words": [
+  {
+   "id": "en-job",
+   "text": "job",
+   "de": "die Stelle, die Arbeit, der Job",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹dschob›. Eine konkrete Stelle: a new job. «work» ist die Arbeit allgemein und nicht zählbar: I have a job, aber: I go to work.",
+   "ex": "Emma has a good job in Chicago.",
+   "exde": "Emma hat eine gute Stelle in Chicago.",
+   "emoji": "💼"
+  },
+  {
+   "id": "en-company",
+   "text": "company",
+   "de": "die Firma, das Unternehmen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KAM-pe-ni›, Betonung vorne, mit kurzem a-Laut wie in «but». Auch «Gesellschaft» (bei Freunden): I like his company.",
+   "ex": "I work for a company in Zurich.",
+   "exde": "Ich arbeite für eine Firma in Zürich.",
+   "emoji": "🏢"
+  },
+  {
+   "id": "en-resume",
+   "text": "résumé",
+   "de": "der Lebenslauf",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹REZ-u-mej›, Betonung vorne. Amerikanisch. Britisch heisst der Lebenslauf «CV». Es steht eine Seite mit Ausbildung und Berufserfahrung drin.",
+   "ex": "Can you send me your résumé?",
+   "exde": "Kannst du mir deinen Lebenslauf schicken?",
+   "emoji": "📄"
+  },
+  {
+   "id": "en-interview",
+   "text": "interview",
+   "de": "das Vorstellungsgespräch, das Interview; interviewen",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹IN-ter-vju›, Betonung vorne. Auch Verb: interview someone. Ein «job interview» ist ein Vorstellungsgespräch.",
+   "ex": "Megan has a job interview on Friday.",
+   "exde": "Megan hat am Freitag ein Vorstellungsgespräch.",
+   "emoji": "🎤"
+  },
+  {
+   "id": "en-boss",
+   "text": "boss",
+   "de": "der Chef, die Chefin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹boss›. Der Chef oder die Chefin im Alltag, ohne Geschlecht. Förmlicher: «manager». Man sagt «my boss» (nicht «my chief»).",
+   "ex": "My boss is very nice.",
+   "exde": "Mein Chef ist sehr nett.",
+   "emoji": "👔"
+  },
+  {
+   "id": "en-phone-call",
+   "text": "phone call",
+   "de": "der Anruf, das Telefongespräch",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹foun kool›. «have a phone call» heisst telefonieren, «make a call» heisst anrufen. «Phone call» ist auch der Anruf selbst.",
+   "ex": "We have a phone call every Friday.",
+   "exde": "Wir telefonieren jeden Freitag.",
+   "emoji": "📞"
+  },
+  {
+   "id": "en-experience",
+   "text": "experience",
+   "de": "die Erfahrung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹ik-SPIR-i-ens›. Nicht zählbar, wenn man die Berufserfahrung meint: work experience. Eine einzelne Erfahrung: a good experience.",
+   "ex": "I have a lot of work experience.",
+   "exde": "Ich habe viel Berufserfahrung.",
+   "emoji": "🧠"
+  },
+  {
+   "id": "en-apply",
+   "text": "apply",
+   "de": "sich bewerben, anwenden",
+   "type": "Verb",
+   "note": "Aussprache: ‹e-PLAI›, Betonung hinten. Man bewirbt sich «for a job». Past: applied ‹e-PLAID› (y wird zu ied).",
+   "ex": "I'd like to apply for the job.",
+   "exde": "Ich möchte mich auf die Stelle bewerben.",
+   "emoji": "📝"
+  },
+  {
+   "id": "en-colleague",
+   "text": "colleague",
+   "de": "der Kollege, die Kollegin",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KOL-iig›, Betonung vorne. Das «ue» spricht man nicht. Die Arbeitskollegen: coworkers (amerikanisch, auch «colleagues»).",
+   "ex": "Emma is my colleague.",
+   "exde": "Emma ist meine Kollegin.",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "en-meeting",
+   "text": "meeting",
+   "de": "die Besprechung, das Treffen, die Sitzung",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MII-ting›. Eine Sitzung im Büro: a team meeting. Auch das Treffen mit Freunden.",
+   "ex": "We have a meeting at ten o'clock.",
+   "exde": "Wir haben um zehn Uhr eine Besprechung.",
+   "emoji": "👥",
+   "photoHint": "business meeting room with table"
+  },
+  {
+   "id": "en-manager",
+   "text": "manager",
+   "de": "der Manager, die Managerin, der Leiter",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹MÄ-ni-dscher›, Betonung vorne. Wer ein Team oder ein Geschäft leitet: team manager, store manager. Im Alltag nennt man ihn oft einfach «boss».",
+   "ex": "The manager is on the phone.",
+   "exde": "Die Leiterin telefoniert gerade.",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "en-team",
+   "text": "team",
+   "de": "das Team, die Mannschaft",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹tiim›, mit langem i. Ein Team im Büro oder im Sport: a team meeting, a soccer team. Man arbeitet «in a team» oder «on a team».",
+   "ex": "I work in a small team.",
+   "exde": "Ich arbeite in einem kleinen Team.",
+   "emoji": "🤝"
+  }
+ ],
+ "grammar": "<h2>Present perfect: have/has + Partizip</h2>\n<p>Mit dem <b>present perfect</b> verbindest du die Vergangenheit mit <b>jetzt</b>: Etwas hat früher angefangen und gilt noch, oder eine Erfahrung ist wichtig für heute. Du bildest es mit <b>have / has</b> + <b>past participle</b> (Partizip).</p>\n<table><tr><th>Satzart</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Aussage</td><td>I <b>have worked</b> here. / Emma <b>has worked</b> here.</td><td>Ich habe hier gearbeitet. / Emma hat hier gearbeitet.</td></tr>\n<tr><td>Verneinung</td><td>I <b>haven't</b> worked in the US. / She <b>hasn't</b> worked there.</td><td>Ich habe nicht in den USA gearbeitet.</td></tr>\n<tr><td>Frage</td><td><b>Have</b> you ever worked in the US?</td><td>Hast du schon einmal in den USA gearbeitet?</td></tr>\n<tr><td>Kurzantwort</td><td>Yes, I <b>have</b>. / No, I <b>haven't</b>.</td><td>Ja. / Nein, noch nie.</td></tr></table>\n<p>Das Partizip ist bei regelmässigen Verben gleich wie das past simple: <b>worked, learned, visited</b>. Bei unregelmässigen Verben musst du es lernen:</p>\n<table><tr><th>Grundform</th><th>Past simple</th><th>Partizip</th><th>Deutsch</th></tr>\n<tr><td>be</td><td>was / were</td><td><b>been</b></td><td>gewesen</td></tr>\n<tr><td>have</td><td>had</td><td><b>had</b></td><td>gehabt</td></tr>\n<tr><td>meet</td><td>met</td><td><b>met</b></td><td>getroffen</td></tr>\n<tr><td>see</td><td>saw</td><td><b>seen</b></td><td>gesehen</td></tr>\n<tr><td>make</td><td>made</td><td><b>made</b></td><td>gemacht</td></tr>\n<tr><td>write</td><td>wrote</td><td><b>written</b></td><td>geschrieben</td></tr></table>\n<p><b>ever</b> (jemals) und <b>never</b> (nie) passen oft dazu: <b>Have you ever worked in the US?</b> – <b>No, I've never worked there.</b> Aber: Mit einer genauen Zeit in der Vergangenheit (yesterday, last year, ago) steht das past simple: <b>I worked in Zurich last year.</b></p>\n<h2>for und since</h2>\n<p>Wie lange etwas schon dauert, sagst du mit <b>for</b> (Dauer) oder <b>since</b> (Zeitpunkt). Im Deutschen heisst beides «seit». Das Verb steht im present perfect, <b>nicht</b> im Präsens.</p>\n<table><tr><th>Wort</th><th>Bedeutung</th><th>Beispiel</th></tr>\n<tr><td><b>for</b> + Dauer</td><td>seit (wie lange)</td><td>I've worked here <b>for three weeks</b>. (for ten years, for two hours)</td></tr>\n<tr><td><b>since</b> + Zeitpunkt</td><td>seit (wann)</td><td>She has worked here <b>since March</b>. (since Monday, since last year, since 2020)</td></tr>\n<tr><td><b>How long</b> …?</td><td>wie lange schon?</td><td><b>How long have</b> you worked here?</td></tr></table>\n<p>Falsch ist «I work here since three weeks». Richtig: <b>I've worked here for three weeks.</b> oder <b>I've been here since March.</b></p>\n<h2>Wiederholung A2: alle Zeitformen auf einen Blick</h2>\n<table><tr><th>Zeitform</th><th>Signalwörter</th><th>Beispiel</th></tr>\n<tr><td>present simple</td><td>every day, always, never</td><td>I work in an office.</td></tr>\n<tr><td>past simple</td><td>yesterday, last week, ago</td><td>I visited a museum yesterday.</td></tr>\n<tr><td>past continuous</td><td>while, when, at nine o'clock</td><td>I was cooking when the lights went out.</td></tr>\n<tr><td>present perfect</td><td>for, since, ever, never</td><td>I've worked here for three weeks.</td></tr>\n<tr><td>be going to</td><td>next year, plans</td><td>I'm going to visit Seattle.</td></tr>\n<tr><td>will</td><td>spontan, maybe, probably</td><td>I'll send it to you.</td></tr></table>",
+ "tags": {
+  "en-a2-present-perfect": [
+   "Present perfect",
+   "have/has + Partizip: I've worked, she has met. Frage: Have you ever …? Kurzantwort: Yes, I have. / No, I haven't. Mit genauer Zeit (yesterday, ago) past simple."
+  ],
+  "en-a2-for-since": [
+   "for und since",
+   "for + Dauer (for three weeks), since + Zeitpunkt (since March). Dazu present perfect, nicht Präsens: I've worked here for … Nicht «I work here since …»."
+  ],
+  "en-a2-participles": [
+   "Partizipien",
+   "be → been, have → had, meet → met, see → seen, make → made, write → written. Regelmässige: -ed wie im past simple."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-meeting"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "meeting",
+   "opts": [
+    "en-meeting",
+    "en-party",
+    "en-wedding",
+    "en-school"
+   ],
+   "a": 0,
+   "explain": "«meeting» ist die Besprechung oder das Treffen, gesprochen ‹MII-ting›. «party» ist die Party, «wedding» die Hochzeit, «school» die Schule."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-present-perfect",
+   "words": [
+    "en-company"
+   ],
+   "q": "Pietro arbeitet seit zehn Jahren bei seiner Firma (und arbeitet immer noch dort). Welcher Satz ist richtig?",
+   "opts": [
+    "He has worked there for ten years.",
+    "He worked there for ten years.",
+    "He works there since ten years."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Er arbeitet seit zehn Jahren dort.",
+    "Er hat dort zehn Jahre gearbeitet (und arbeitet nicht mehr dort).",
+    "Er arbeitet seit zehn Jahren dort."
+   ],
+   "explain": "Was noch gilt, sagst du im present perfect: has worked, mit «for ten years». «worked for ten years» wäre abgeschlossen. «works since» ist falsch."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-job",
+    "en-company",
+    "en-boss",
+    "en-interview",
+    "en-experience"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "job",
+     "die Stelle"
+    ],
+    [
+     "company",
+     "die Firma"
+    ],
+    [
+     "boss",
+     "der Chef"
+    ],
+    [
+     "interview",
+     "das Vorstellungsgespräch"
+    ],
+    [
+     "experience",
+     "die Erfahrung"
+    ]
+   ],
+   "explain": "job = Stelle oder Arbeit, company = Firma, boss = Chef, interview = Vorstellungsgespräch, experience = Erfahrung."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-job"
+   ],
+   "q": "Ergänze:",
+   "before": "I've worked here",
+   "after": "three weeks.",
+   "de": "Ich arbeite seit drei Wochen hier.",
+   "answers": [
+    "for"
+   ],
+   "wrongs": {
+    "since": "«since» braucht einen Zeitpunkt (since March). «three weeks» ist eine Dauer: «for three weeks».",
+    "from": "«from» heisst «von». «seit drei Wochen» heisst «for three weeks».",
+    "during": "«during» heisst «während». «seit drei Wochen» heisst «for three weeks».",
+    "in": "«in» passt nicht. «seit drei Wochen» heisst «for three weeks»."
+   },
+   "explain": "for + Dauer: for three weeks, for ten years. since + Zeitpunkt: since March, since Monday."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-colleague"
+   ],
+   "q": "Ergänze:",
+   "before": "Emma has worked here",
+   "after": "March.",
+   "de": "Emma arbeitet seit März hier.",
+   "answers": [
+    "since"
+   ],
+   "wrongs": {
+    "for": "«for» braucht eine Dauer (for two years). «March» ist ein Zeitpunkt: «since March».",
+    "from": "«from» heisst «von». «seit März» heisst «since March».",
+    "at": "«at» passt nicht. «seit März» heisst «since March»."
+   },
+   "explain": "since + Zeitpunkt: since March, since Monday, since last year. Das Verb steht im present perfect: has worked."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-participles",
+   "words": [
+    "en-colleague"
+   ],
+   "q": "Ergänze das Partizip:",
+   "before": "Pietro has",
+   "after": "very nice colleagues. (meet)",
+   "de": "Pietro hat sehr nette Kollegen kennengelernt.",
+   "answers": [
+    "met"
+   ],
+   "wrongs": {
+    "meeted": "«meet» ist unregelmässig: Partizip «met».",
+    "meet": "Nach «has» steht das Partizip: «met».",
+    "meets": "Nach «has» steht das Partizip «met», nicht die Form mit -s.",
+    "meeting": "Nach «has» steht das Partizip «met», nicht die -ing-Form."
+   },
+   "explain": "meet → met → met. Nach has/have steht das Partizip: has met."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-present-perfect",
+   "words": [
+    "en-job"
+   ],
+   "q": "Bilde den Satz: «Hast du schon einmal in den USA gearbeitet?»",
+   "tokens": [
+    "Have",
+    "you",
+    "ever",
+    "worked",
+    "in",
+    "the",
+    "US?",
+    "work"
+   ],
+   "answers": [
+    "Have you ever worked in the US?"
+   ],
+   "de": "Hast du schon einmal in den USA gearbeitet?",
+   "explain": "Present perfect Frage: Have + you + ever + Partizip. «work» (Grundform) passt hier nicht."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-company"
+   ],
+   "q": "Bilde den Satz: «Ich arbeite seit drei Wochen hier.»",
+   "tokens": [
+    "I've",
+    "worked",
+    "here",
+    "for",
+    "three",
+    "weeks.",
+    "since"
+   ],
+   "answers": [
+    "I've worked here for three weeks."
+   ],
+   "de": "Ich arbeite seit drei Wochen hier.",
+   "explain": "«for» passt zu einer Dauer (three weeks). «since» braucht einen Zeitpunkt."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-team"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich arbeite seit zwei Jahren in diesem Team.",
+   "answers": [
+    "I have worked in this team for two years.",
+    "I have worked on this team for two years.",
+    "I've worked in this team for two years.",
+    "I've worked on this team for two years.",
+    "I have been in this team for two years.",
+    "I have been on this team for two years.",
+    "I've been in this team for two years.",
+    "I've been on this team for two years.",
+    "I have been working in this team for two years.",
+    "I have been working on this team for two years.",
+    "I've been working in this team for two years.",
+    "I've been working on this team for two years."
+   ],
+   "wrongs": {
+    "i work in this team since two years": "«seit zwei Jahren» braucht das present perfect (I've worked) und «for», nicht «since».",
+    "i work in this team for two years": "Für «seit zwei Jahren» brauchst du das present perfect: I've worked … for two years.",
+    "i have worked in this team since two years": "«since» braucht einen Zeitpunkt. «two years» ist eine Dauer: «for two years»."
+   },
+   "explain": "«seit» + Dauer heisst «for», und das Verb steht im present perfect: I've worked. Im Deutschen reicht das Präsens, im Englischen nicht."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-job"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie lange wohnst du schon in Chicago?",
+   "answers": [
+    "How long have you lived in Chicago?",
+    "How long have you been living in Chicago?",
+    "How long have you been in Chicago?"
+   ],
+   "wrongs": {
+    "how long do you live in chicago": "Für «wie lange schon» brauchst du das present perfect: How long have you lived …?",
+    "how long you have lived in chicago": "In Fragen kommt «have» vor «you»: How long have you lived …?",
+    "how long are you in chicago": "Für «wie lange schon» brauchst du das present perfect: How long have you been …?"
+   },
+   "explain": "«Wie lange schon» fragst du mit «How long have you …?» und dem Partizip: lived."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-present-perfect",
+   "words": [
+    "en-manager"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "Our manager has never worked in the US.",
+   "answers": [
+    "Unser Manager hat noch nie in den USA gearbeitet.",
+    "Unser Manager hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Leiter hat noch nie in den USA gearbeitet.",
+    "Unser Leiter hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Chef hat noch nie in den USA gearbeitet.",
+    "Unser Chef hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Teamleiter hat noch nie in den USA gearbeitet.",
+    "Unser Teamleiter hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Managerin hat noch nie in den USA gearbeitet.",
+    "Unsere Managerin hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Leiterin hat noch nie in den USA gearbeitet.",
+    "Unsere Leiterin hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Chefin hat noch nie in den USA gearbeitet.",
+    "Unsere Chefin hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Teamleiterin hat noch nie in den USA gearbeitet.",
+    "Unsere Teamleiterin hat noch nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Manager hat nie in den USA gearbeitet.",
+    "Unser Manager hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Leiter hat nie in den USA gearbeitet.",
+    "Unser Leiter hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Chef hat nie in den USA gearbeitet.",
+    "Unser Chef hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unser Teamleiter hat nie in den USA gearbeitet.",
+    "Unser Teamleiter hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Managerin hat nie in den USA gearbeitet.",
+    "Unsere Managerin hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Leiterin hat nie in den USA gearbeitet.",
+    "Unsere Leiterin hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Chefin hat nie in den USA gearbeitet.",
+    "Unsere Chefin hat nie in den Vereinigten Staaten gearbeitet.",
+    "Unsere Teamleiterin hat nie in den USA gearbeitet.",
+    "Unsere Teamleiterin hat nie in den Vereinigten Staaten gearbeitet."
+   ],
+   "toDe": true,
+   "explain": "«has never worked» heisst «hat noch nie gearbeitet». «manager» ist hier der Manager oder die Leiterin des Teams."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-job"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "How long have you worked here?",
+   "opts": [
+    "How long have you worked here?",
+    "How long did you work here?",
+    "How long do you work here?"
+   ],
+   "optsDe": [
+    "Wie lange arbeitest du schon hier?",
+    "Wie lange hast du hier gearbeitet?",
+    "Wie lange arbeitest du hier (jeden Tag)?"
+   ],
+   "a": 0,
+   "explain": "Du hast «have you worked» gehört: wie lange schon. «did you work» wäre eine abgeschlossene Zeit."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-phone-call",
+    "en-meeting"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "We have a phone call every Friday.",
+   "opts": [
+    "We have a phone call every Friday.",
+    "We have a team meeting every Friday.",
+    "We have a phone call every Monday."
+   ],
+   "optsDe": [
+    "Wir telefonieren jeden Freitag.",
+    "Wir haben jeden Freitag eine Teambesprechung.",
+    "Wir telefonieren jeden Montag."
+   ],
+   "a": 0,
+   "explain": "Du hast «phone call» und «every Friday» gehört. «team meeting» wäre die Teambesprechung, «Monday» der Montag."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-present-perfect",
+   "words": [
+    "en-experience"
+   ],
+   "q": "Megan fragt dich. Was antwortest du?",
+   "context": [
+    {
+     "who": "Megan",
+     "text": "Have you ever worked in the US before?",
+     "de": "Hast du schon einmal in den USA gearbeitet?"
+    }
+   ],
+   "opts": [
+    "No, I haven't. This is my first time.",
+    "Yes, I did.",
+    "I worked there yesterday."
+   ],
+   "optsDe": [
+    "Nein, noch nie. Es ist das erste Mal.",
+    "Ja, habe ich.",
+    "Ich habe gestern dort gearbeitet."
+   ],
+   "a": 0,
+   "explain": "Auf «Have you ever …?» antwortest du mit «Yes, I have.» oder «No, I haven't.» «Yes, I did» passt nicht, «yesterday» wäre past simple."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-for-since",
+   "words": [
+    "en-job"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "work",
+    "here",
+    "since",
+    "March."
+   ],
+   "a": 1,
+   "fix": "have worked",
+   "de": "Ich arbeite seit März hier.",
+   "explain": "Für «seit März» brauchst du das present perfect: I have worked here since March (nicht das Präsens «work»)."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-present-perfect",
+   "words": [
+    "en-apply",
+    "en-resume"
+   ],
+   "q": "Du schreibst dein Résumé und möchtest dich um die Stelle bewerben. Welches Verb passt? «I'd like to ___ for the job.»",
+   "opts": [
+    "apply",
+    "answer",
+    "ask"
+   ],
+   "a": 0,
+   "explain": "«apply for a job» heisst sich auf eine Stelle bewerben. «answer» (antworten) und «ask» (fragen) passen nicht."
+  }
+ ]
+}

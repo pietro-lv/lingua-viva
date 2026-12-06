@@ -1,0 +1,580 @@
+{
+ "id": "en-a2-09",
+ "lang": "en",
+ "level": "A2",
+ "nr": 9,
+ "title": "Celebrations",
+ "de": "Feste, Bräuche",
+ "minutes": 14,
+ "can": [
+  "Kann einfach über Feste, Feiertage und Bräuche sprechen und zu einem Fest einladen oder eingeladen werden.",
+  "Kann Glückwünsche aussprechen, zum Beispiel zum Geburtstag und zu guten Nachrichten.",
+  "Kann mit «me», «him», «her», «them» und «many» und «much» über Personen und Mengen sprechen."
+ ],
+ "goal": "Du kannst über Feste und Bräuche sprechen, jemanden einladen, Glückwünsche aussprechen und nach Mengen fragen.",
+ "intro": "Mrs. Miller lädt Pietro zu Thanksgiving ein, einem grossen amerikanischen Familienfest. Pietro fragt, wie das Fest abläuft und was er mitbringen kann.",
+ "dialog": [
+  {
+   "who": "Mrs. Miller",
+   "text": "Pietro, we celebrate Thanksgiving on Thursday. Would you like to come?",
+   "de": "Pietro, wir feiern am Donnerstag Thanksgiving. Möchten Sie kommen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh, thank you! I'd love to. What do you do at Thanksgiving?",
+   "de": "Oh, vielen Dank! Sehr gern. Was macht man an Thanksgiving?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "We eat a big turkey with the family. Mike and Anna are bringing Lily. We love her very much!",
+   "de": "Wir essen mit der Familie einen grossen Truthahn. Mike und Anna bringen Lily mit. Wir haben sie sehr gern!"
+  },
+  {
+   "who": "Pietro",
+   "text": "How many guests are coming?",
+   "de": "Wie viele Gäste kommen?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Ten people. Frank and I, Mike, Anna, Lily, and some friends. You can meet them all.",
+   "de": "Zehn Personen. Frank und ich, Mike, Anna, Lily und ein paar Freunde. Sie können sie alle kennenlernen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Can I bring something? A gift for Lily, maybe?",
+   "de": "Kann ich etwas mitbringen? Vielleicht ein Geschenk für Lily?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "Please don't buy a gift. She has a lot of toys! But you can bring a dessert.",
+   "de": "Bitte kaufen Sie kein Geschenk. Sie hat viele Spielsachen! Aber Sie können ein Dessert mitbringen."
+  },
+  {
+   "who": "Pietro",
+   "text": "Then I'll make a cake. Do you like chocolate?",
+   "de": "Dann backe ich einen Kuchen. Mögen Sie Schokolade?"
+  },
+  {
+   "who": "Mrs. Miller",
+   "text": "I love it, and Frank loves it, too. But don't make a big cake: we have a lot of food!",
+   "de": "Ich liebe sie, und Frank liebt sie auch. Aber backen Sie keinen grossen Kuchen: Wir haben viel zu essen!"
+  },
+  {
+   "who": "Pietro",
+   "text": "OK! Thank you for the invitation, Mrs. Miller. Happy Thanksgiving!",
+   "de": "Gut! Vielen Dank für die Einladung, Mrs. Miller. Frohes Thanksgiving!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-party",
+   "text": "party",
+   "de": "die Party, das Fest",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹PAR-ti›. Mehrzahl: parties. «have a party» heisst eine Party machen, «go to a party» auf eine Party gehen.",
+   "ex": "Emma had a party on Saturday.",
+   "exde": "Emma hat am Samstag eine Party gemacht.",
+   "emoji": "🎉"
+  },
+  {
+   "id": "en-gift",
+   "text": "gift",
+   "de": "das Geschenk",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹gift›, das g wie in «give». Achtung, falscher Freund: «gift» heisst Geschenk, nicht «Gift». Ein anderes Wort für Geschenk ist «present».",
+   "ex": "I bought a gift for Lily.",
+   "exde": "Ich habe ein Geschenk für Lily gekauft.",
+   "emoji": "🎁",
+   "photoHint": "wrapped gift box with ribbon"
+  },
+  {
+   "id": "en-wedding",
+   "text": "wedding",
+   "de": "die Hochzeit",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹WED-ing›, Betonung vorne. Man geht «to a wedding» (zu einer Hochzeit): go to a wedding.",
+   "ex": "We're going to a wedding on Saturday.",
+   "exde": "Wir gehen am Samstag auf eine Hochzeit.",
+   "emoji": "💒",
+   "photoHint": "wedding cake and flowers"
+  },
+  {
+   "id": "en-holiday",
+   "text": "holiday",
+   "de": "der Feiertag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹HOL-i-dej›. In den USA ist «holiday» ein Feiertag (Thanksgiving ist ein holiday). Den Urlaub nennen Amerikaner «vacation»; britisch ist «holiday» der Urlaub.",
+   "ex": "Thanksgiving is a holiday.",
+   "exde": "Thanksgiving ist ein Feiertag.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "en-celebrate",
+   "text": "celebrate",
+   "de": "feiern",
+   "type": "Verb",
+   "note": "Aussprache: ‹SEL-e-brejt›, Betonung auf der ersten Silbe. Man feiert einen Anlass: celebrate Thanksgiving, celebrate a birthday. Das «feiern» einer Party heisst auch «have a party».",
+   "ex": "We celebrate Thanksgiving with the family.",
+   "exde": "Wir feiern Thanksgiving mit der Familie.",
+   "emoji": "🥳"
+  },
+  {
+   "id": "en-birthday",
+   "text": "birthday",
+   "de": "der Geburtstag",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹BÖRTH-dej›, mit weichem th. «My birthday is in May» (Mein Geburtstag ist im Mai). Zum Geburtstag: Happy birthday!",
+   "ex": "Lily's birthday is next week.",
+   "exde": "Lilys Geburtstag ist nächste Woche.",
+   "emoji": "🎂"
+  },
+  {
+   "id": "en-thanksgiving",
+   "text": "Thanksgiving",
+   "de": "Thanksgiving (US-Erntedank- und Familienfest)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹thänks-GIV-ing›. Immer gross geschrieben. Es ist ein Familienfest am vierten Donnerstag im November, mit grossem Essen. Ein ganz wichtiger Feiertag in den USA.",
+   "ex": "Mrs. Miller invited me to Thanksgiving.",
+   "exde": "Mrs. Miller hat mich zu Thanksgiving eingeladen.",
+   "emoji": "🦃"
+  },
+  {
+   "id": "en-turkey",
+   "text": "turkey",
+   "de": "der Truthahn, die Pute",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹TÖR-ki›. Der Vogel und sein Fleisch. Nicht mit «Turkey» (die Türkei) verwechseln: Das Land schreibt man gross, den Vogel klein.",
+   "ex": "We eat a big turkey on Thanksgiving.",
+   "exde": "An Thanksgiving essen wir einen grossen Truthahn.",
+   "emoji": "🦃"
+  },
+  {
+   "id": "en-cake",
+   "text": "cake",
+   "de": "der Kuchen, die Torte",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kejk›. Ein Stück Kuchen: a piece of cake. Geburtstagstorte: birthday cake.",
+   "ex": "I'll make a chocolate cake.",
+   "exde": "Ich backe einen Schokoladenkuchen.",
+   "emoji": "🍰",
+   "photoHint": "birthday cake with candles"
+  },
+  {
+   "id": "en-guest",
+   "text": "guest",
+   "de": "der Gast",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹gest›, das u spricht man nicht. Für Gäste auf einer Party oder im Hotel: How many guests are coming?",
+   "ex": "How many guests are coming?",
+   "exde": "Wie viele Gäste kommen?",
+   "emoji": "🧑‍🤝‍🧑"
+  },
+  {
+   "id": "en-card",
+   "text": "card",
+   "de": "die Karte (Glückwunschkarte)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹kard›. Eine Karte zum Geburtstag: a birthday card. Auch Spielkarte, Kreditkarte, Visitenkarte.",
+   "ex": "I wrote a card for Mrs. Miller.",
+   "exde": "Ich habe eine Karte für Mrs. Miller geschrieben.",
+   "emoji": "💌"
+  },
+  {
+   "id": "en-happy-birthday",
+   "text": "Happy birthday!",
+   "de": "Alles Gute zum Geburtstag!",
+   "type": "Gruss",
+   "note": "Aussprache: ‹HÄ-pi BÖRTH-dej›. Man sagt auch «Happy birthday to you!» Singen gehört dazu: Das Lied «Happy Birthday to You» kennt in den USA jeder.",
+   "ex": "Happy birthday, Lily!",
+   "exde": "Alles Gute zum Geburtstag, Lily!",
+   "emoji": "🎈"
+  },
+  {
+   "id": "en-congratulations",
+   "text": "Congratulations!",
+   "de": "Herzlichen Glückwunsch!",
+   "type": "Gruss",
+   "note": "Aussprache: ‹ken-grä-tschu-LEJ-schens›, Betonung auf «-LEJ-». Das «s» am Ende gehört dazu. Kurz: «Congrats!». Bei Erfolgen, Hochzeiten, Babys.",
+   "ex": "Congratulations on your new job!",
+   "exde": "Herzlichen Glückwunsch zur neuen Stelle!",
+   "emoji": "👏"
+  }
+ ],
+ "grammar": "<h2>Objektpronomen: mich, dich, ihn …</h2>\n<p>Nach einem Verb oder einer Präposition (for, with, to) brauchst du nicht «I, he, she», sondern die <b>Objektpronomen</b>.</p>\n<table><tr><th>Person</th><th>Subjekt</th><th>Objekt</th><th>Beispiel</th></tr>\n<tr><td>ich</td><td>I</td><td><b>me</b></td><td>Mrs. Miller invited <b>me</b>.</td></tr>\n<tr><td>du / Sie / ihr</td><td>you</td><td><b>you</b></td><td>I'll call <b>you</b>.</td></tr>\n<tr><td>er</td><td>he</td><td><b>him</b></td><td>I made a cake for <b>him</b>.</td></tr>\n<tr><td>sie</td><td>she</td><td><b>her</b></td><td>We love <b>her</b>.</td></tr>\n<tr><td>es</td><td>it</td><td><b>it</b></td><td>I love <b>it</b>.</td></tr>\n<tr><td>wir</td><td>we</td><td><b>us</b></td><td>Come with <b>us</b>.</td></tr>\n<tr><td>sie (Mehrzahl)</td><td>they</td><td><b>them</b></td><td>You can meet <b>them</b>.</td></tr></table>\n<p>Falsch ist «Mrs. Miller invited I» oder «a gift for he». Nach for, with, to und nach dem Verb steht <b>me, him, her, us, them</b>. «her» kann auch «ihr» (besitzanzeigend) heissen: <b>her gift</b> (ihr Geschenk). Am Ort erkennst du es.</p>\n<h2>much, many und a lot of</h2>\n<p>«viel» und «viele» sagst du verschieden, je nachdem ob man zählen kann.</p>\n<table><tr><th>Wort</th><th>für</th><th>Beispiel</th></tr>\n<tr><td><b>many</b></td><td>zählbare Mehrzahl</td><td>How <b>many</b> guests are coming? / There aren't <b>many</b> chairs.</td></tr>\n<tr><td><b>much</b></td><td>nicht zählbar</td><td>How <b>much</b> food do we have? / We don't have <b>much</b> time.</td></tr>\n<tr><td><b>a lot of</b></td><td>beides (in Aussagen)</td><td>We have <b>a lot of</b> food. / She has <b>a lot of</b> toys.</td></tr></table>\n<p><b>much</b> hörst du vor allem in Fragen und Verneinungen. In Aussagen sagst du meist <b>a lot of</b> (oder <b>lots of</b>): «We have much food» klingt unnatürlich. Zählbar ist, was du mit Zahlen zählen kannst (guests, toys). Nicht zählbar sind Dinge wie food, money, time, milk.</p>\n<h2>Feste und Glückwünsche</h2>\n<table><tr><th>Anlass</th><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Geburtstag</td><td><b>Happy birthday!</b></td><td>Alles Gute zum Geburtstag!</td></tr>\n<tr><td>Erfolg, Hochzeit</td><td><b>Congratulations!</b></td><td>Herzlichen Glückwunsch!</td></tr>\n<tr><td>Thanksgiving</td><td><b>Happy Thanksgiving!</b></td><td>Frohes Thanksgiving!</td></tr></table>\n<p><b>Thanksgiving</b> ist ein Familienfest am vierten Donnerstag im November. Es gibt Truthahn, viele Beilagen und Dessert. <b>Birthday</b>: Kuchen mit <b>candles</b> (Kerzen), eine <b>card</b> und ein <b>gift</b>. Und Vorsicht: In den USA ist ein <b>holiday</b> ein Feiertag, der Urlaub heisst <b>vacation</b>.</p>",
+ "tags": {
+  "en-a2-object-pronouns": [
+   "Objektpronomen",
+   "Nach Verb und Präposition: me, you, him, her, it, us, them. Nicht «invited I» oder «for he»."
+  ],
+  "en-a2-much-many": [
+   "much, many, a lot of",
+   "many + zählbare Mehrzahl (How many guests?), much + nicht zählbar (How much food?). In Aussagen meist a lot of."
+  ],
+  "en-a2-celebrations": [
+   "Feste und Wünsche",
+   "Happy birthday! (Geburtstag), Congratulations! (Erfolg, Hochzeit), holiday = Feiertag, vacation = Urlaub."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-cake"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "cake",
+   "opts": [
+    "en-cake",
+    "en-candle",
+    "en-turkey",
+    "en-gift"
+   ],
+   "a": 0,
+   "explain": "«cake» ist der Kuchen, gesprochen ‹kejk›. «candle» ist die Kerze, «turkey» der Truthahn, «gift» das Geschenk."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-object-pronouns",
+   "words": [
+    "en-friend"
+   ],
+   "q": "Emma ist meine Freundin. Welches Wort passt? «I call ___ every week.»",
+   "opts": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "a": 0,
+   "explain": "Nach dem Verb «call» steht das Objektpronomen: her. «she» ist das Subjekt (she calls), «hers» heisst «ihrs»."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-party",
+    "en-gift",
+    "en-wedding",
+    "en-guest",
+    "en-card"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "party",
+     "die Party"
+    ],
+    [
+     "gift",
+     "das Geschenk"
+    ],
+    [
+     "wedding",
+     "die Hochzeit"
+    ],
+    [
+     "guest",
+     "der Gast"
+    ],
+    [
+     "card",
+     "die Karte"
+    ]
+   ],
+   "explain": "party = Party oder Fest, gift = Geschenk (nicht Gift!), wedding = Hochzeit, guest = Gast, card = Karte."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-object-pronouns",
+   "words": [
+    "en-thanksgiving"
+   ],
+   "q": "Ergänze:",
+   "before": "Mrs. Miller invited",
+   "after": "to Thanksgiving.",
+   "de": "Mrs. Miller hat mich zu Thanksgiving eingeladen.",
+   "answers": [
+    "me"
+   ],
+   "wrongs": {
+    "i": "Nach dem Verb «invited» steht «me» (mich), nicht «I».",
+    "my": "«my» heisst «mein» und steht vor einem Substantiv. «mich» heisst «me».",
+    "mine": "«mine» heisst «meins». «mich» heisst «me».",
+    "myself": "«myself» heisst «mich selbst». Hier ist nur «me» richtig."
+   },
+   "explain": "Nach einem Verb brauchst du das Objektpronomen: invited me, called him, love her."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-much-many",
+   "words": [
+    "en-guest"
+   ],
+   "q": "Ergänze:",
+   "before": "How",
+   "after": "guests are coming?",
+   "de": "Wie viele Gäste kommen?",
+   "answers": [
+    "many"
+   ],
+   "wrongs": {
+    "much": "«guests» kann man zählen. Dann «many», nicht «much».",
+    "a lot of": "Nach «How» steht «many» oder «much», nicht «a lot of».",
+    "lots": "Nach «How» steht «many» oder «much». «lots» geht nur in Aussagen."
+   },
+   "explain": "How many + zählbare Mehrzahl (guests, toys). How much + nicht zählbar (food, milk)."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-much-many",
+   "words": [
+    "en-turkey"
+   ],
+   "q": "Ergänze:",
+   "before": "We don't have",
+   "after": "food.",
+   "de": "Wir haben nicht viel Essen.",
+   "answers": [
+    "much",
+    "a lot of",
+    "lots of"
+   ],
+   "wrongs": {
+    "many": "«food» ist nicht zählbar (kein «foods»). Dann «much», nicht «many».",
+    "a": "«food» ist nicht zählbar und hat kein «a».",
+    "some": "«some» passt in Aussagen. In Verneinungen: «much», «a lot of» oder «any»."
+   },
+   "explain": "food ist nicht zählbar. In Verneinungen nimmst du «much» oder «a lot of». «many» gilt für Dinge, die du zählen kannst."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-object-pronouns",
+   "words": [
+    "en-cake"
+   ],
+   "q": "Bilde den Satz: «Ich backe einen Kuchen für sie.»",
+   "tokens": [
+    "I'll",
+    "make",
+    "a",
+    "cake",
+    "for",
+    "them.",
+    "they"
+   ],
+   "answers": [
+    "I'll make a cake for them."
+   ],
+   "de": "Ich backe einen Kuchen für sie.",
+   "explain": "Nach «for» steht das Objektpronomen: for them. «they» wäre das Subjekt."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-celebrations",
+   "words": [
+    "en-celebrate",
+    "en-turkey"
+   ],
+   "q": "Bilde den Satz: «Wir feiern Thanksgiving mit einem grossen Truthahn.»",
+   "tokens": [
+    "We",
+    "celebrate",
+    "Thanksgiving",
+    "with",
+    "a",
+    "big",
+    "turkey.",
+    "celebrates"
+   ],
+   "answers": [
+    "We celebrate Thanksgiving with a big turkey."
+   ],
+   "de": "Wir feiern Thanksgiving mit einem grossen Truthahn.",
+   "explain": "«celebrate» (feiern) bleibt nach «we» ohne -s. Thanksgiving schreibst du immer gross."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-object-pronouns",
+   "words": [
+    "en-party",
+    "en-birthday"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe sie zu meiner Geburtstagsparty eingeladen.",
+   "answers": [
+    "I invited her to my birthday party.",
+    "I invited them to my birthday party."
+   ],
+   "wrongs": {
+    "i invited she to my birthday party": "Nach dem Verb steht «her», nicht «she».",
+    "i invited they to my birthday party": "Nach dem Verb steht «them», nicht «they».",
+    "i invited her to my party birthday": "Auf Englisch steht «birthday» vor «party»: birthday party."
+   },
+   "explain": "«sie» kann hier «her» (eine Frau) oder «them» (mehrere Personen) heissen. Nach dem Verb «invited» steht das Objektpronomen. «Geburtstagsparty» heisst «birthday party»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-much-many",
+   "words": [
+    "en-guest"
+   ],
+   "q": "Übersetze:",
+   "de": "Wie viele Gäste kommen zur Hochzeit?",
+   "answers": [
+    "How many guests are coming to the wedding?",
+    "How many guests are going to come to the wedding?",
+    "How many guests will come to the wedding?"
+   ],
+   "wrongs": {
+    "how much guests are coming to the wedding": "Gäste kann man zählen. Dann «how many», nicht «how much».",
+    "how many guest are coming to the wedding": "Nach «how many» steht die Mehrzahl: guests.",
+    "how many guests coming to the wedding": "Dir fehlt «are»: How many guests are coming?"
+   },
+   "explain": "«Wie viele» + zählbare Mehrzahl heisst «How many». Die Gäste: «guests» (Mehrzahl)."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-celebrations",
+   "words": [
+    "en-thanksgiving",
+    "en-turkey"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "We eat a big turkey on Thanksgiving.",
+   "answers": [
+    "An Thanksgiving essen wir einen grossen Truthahn.",
+    "An Thanksgiving essen wir einen grossen Puter.",
+    "Wir essen an Thanksgiving einen grossen Truthahn.",
+    "Wir essen an Thanksgiving einen grossen Puter.",
+    "Zu Thanksgiving essen wir einen grossen Truthahn.",
+    "Zu Thanksgiving essen wir einen grossen Puter.",
+    "Wir essen zu Thanksgiving einen grossen Truthahn.",
+    "Wir essen zu Thanksgiving einen grossen Puter."
+   ],
+   "toDe": true,
+   "explain": "«turkey» ist der Truthahn, in der Schweiz auch «Pute». An Thanksgiving gehört er zum Fest."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-celebrations",
+   "words": [
+    "en-happy-birthday",
+    "en-card"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "Happy birthday! This gift is for you.",
+   "opts": [
+    "Happy birthday! This gift is for you.",
+    "Happy birthday! This card is for you.",
+    "Happy holidays! This gift is for you."
+   ],
+   "optsDe": [
+    "Alles Gute zum Geburtstag! Dieses Geschenk ist für dich.",
+    "Alles Gute zum Geburtstag! Diese Karte ist für dich.",
+    "Schöne Feiertage! Dieses Geschenk ist für dich."
+   ],
+   "a": 0,
+   "explain": "Du hast «gift» ‹gift› gehört (Geschenk), nicht «card» (Karte). «birthday» ist der Geburtstag, «holidays» wären die Feiertage."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-party"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I'll call them tomorrow.",
+   "opts": [
+    "I'll call them tomorrow.",
+    "I'll call him tomorrow.",
+    "I'll call her tomorrow."
+   ],
+   "optsDe": [
+    "Ich rufe sie morgen an (mehrere Personen).",
+    "Ich rufe ihn morgen an.",
+    "Ich rufe sie morgen an (eine Frau)."
+   ],
+   "a": 0,
+   "explain": "Du hast «them» ‹dem› gehört: mehrere Personen. «him» wäre ein Mann, «her» eine Frau."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-celebrations",
+   "words": [
+    "en-wedding",
+    "en-congratulations"
+   ],
+   "q": "Emma erzählt dir etwas. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "I have good news! My brother Jake is getting married next month!",
+     "de": "Ich habe gute Neuigkeiten! Mein Bruder Jake heiratet nächsten Monat!"
+    }
+   ],
+   "opts": [
+    "Congratulations! That is great news.",
+    "Happy birthday! That is great news.",
+    "Thank you! That is great news."
+   ],
+   "optsDe": [
+    "Herzlichen Glückwunsch! Das sind tolle Neuigkeiten.",
+    "Alles Gute zum Geburtstag! Das sind tolle Neuigkeiten.",
+    "Danke! Das sind tolle Neuigkeiten."
+   ],
+   "a": 0,
+   "explain": "Bei guten Nachrichten wie einer Hochzeit sagst du «Congratulations!». «Happy birthday» passt nur zum Geburtstag."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-object-pronouns",
+   "words": [
+    "en-gift"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "I",
+    "bought",
+    "a",
+    "gift",
+    "for",
+    "he."
+   ],
+   "a": 5,
+   "fix": "him",
+   "de": "Ich habe ein Geschenk für ihn gekauft.",
+   "explain": "Nach «for» steht das Objektpronomen: for him. «he» ist das Subjekt (he buys)."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-celebrations",
+   "words": [
+    "en-holiday"
+   ],
+   "q": "Mrs. Miller sagt: «Thanksgiving is a holiday.» Was bedeutet «holiday» in den USA?",
+   "opts": [
+    "der Feiertag",
+    "der Urlaub",
+    "die Reise"
+   ],
+   "a": 0,
+   "explain": "In den USA ist «holiday» ein Feiertag. Den Urlaub nennen Amerikaner «vacation». Britisch ist «holiday» auch der Urlaub."
+  }
+ ]
+}

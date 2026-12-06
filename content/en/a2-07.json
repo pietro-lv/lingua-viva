@@ -1,0 +1,618 @@
+{
+ "id": "en-a2-07",
+ "lang": "en",
+ "level": "A2",
+ "nr": 7,
+ "title": "Plans",
+ "de": "Pläne, Verabredungen",
+ "minutes": 14,
+ "can": [
+  "Kann einfach sagen, was er vorhat, und nach den Plänen anderer fragen.",
+  "Kann eine Einladung höflich annehmen oder absagen.",
+  "Kann einen Termin vereinbaren und mit «will» spontan etwas anbieten."
+ ],
+ "goal": "Du kannst über Pläne sprechen, Einladungen annehmen oder ablehnen und einen Termin nennen.",
+ "intro": "Es ist Mittwoch im Büro in Chicago. Emma fragt Pietro nach seinen Plänen für das Wochenende und lädt ihn zu einem Konzert ein.",
+ "dialog": [
+  {
+   "who": "Emma",
+   "text": "Pietro, what are your plans for the weekend?",
+   "de": "Pietro, was hast du am Wochenende vor?"
+  },
+  {
+   "who": "Pietro",
+   "text": "On Saturday I'm going to clean my apartment, and in the evening I'm going to watch a movie. On Sunday I'm having lunch with Mrs. Miller and Frank.",
+   "de": "Am Samstag werde ich meine Wohnung putzen, und am Abend werde ich einen Film anschauen. Am Sonntag esse ich mit Mrs. Miller und Frank zu Mittag."
+  },
+  {
+   "who": "Emma",
+   "text": "Busy weekend! Would you like to come to a concert with me on Friday evening?",
+   "de": "Ein volles Wochenende! Möchtest du am Freitagabend mit mir zu einem Konzert kommen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Oh, I'd love to! But wait, I have an appointment with Dr. Patel at five.",
+   "de": "Oh, sehr gern! Aber warte, ich habe um fünf einen Termin bei Dr. Patel."
+  },
+  {
+   "who": "Emma",
+   "text": "That's no problem. The concert starts at eight.",
+   "de": "Das ist kein Problem. Das Konzert beginnt um acht."
+  },
+  {
+   "who": "Pietro",
+   "text": "Then I'll come! I'll meet you at the subway station.",
+   "de": "Dann komme ich! Ich treffe dich an der U-Bahn-Station."
+  },
+  {
+   "who": "Emma",
+   "text": "Great. I'll buy the tickets.",
+   "de": "Prima. Ich kaufe die Tickets."
+  },
+  {
+   "who": "Pietro",
+   "text": "Thanks! Then I'll pay for dinner.",
+   "de": "Danke! Dann bezahle ich das Abendessen."
+  },
+  {
+   "who": "Emma",
+   "text": "Deal! And next year? Are you going to come back to Chicago?",
+   "de": "Abgemacht! Und nächstes Jahr? Wirst du nach Chicago zurückkommen?"
+  },
+  {
+   "who": "Pietro",
+   "text": "Maybe. I'll decide later. But you can visit Zurich, and I'll show you the lake!",
+   "de": "Vielleicht. Das entscheide ich später. Aber du kannst Zürich besuchen, und ich zeige dir den See!"
+  }
+ ],
+ "words": [
+  {
+   "id": "en-plan",
+   "text": "plan",
+   "de": "der Plan, die Pläne",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹plän›. Man fragt «What are your plans for the weekend?» (Was hast du am Wochenende vor?). Auch Verb: plan a trip.",
+   "ex": "What are your plans for tonight?",
+   "exde": "Was hast du heute Abend vor?",
+   "emoji": "🗒️"
+  },
+  {
+   "id": "en-appointment",
+   "text": "appointment",
+   "de": "der Termin (beim Arzt, Amt, Friseur)",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹e-POINT-ment›, Betonung auf der zweiten Silbe. Für Arzt, Zahnarzt, Friseur und Ämter. Für Freunde sagst du eher «plans» oder «meeting».",
+   "ex": "I have an appointment with Dr. Patel.",
+   "exde": "Ich habe einen Termin bei Dr. Patel.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "en-next-year",
+   "text": "next year",
+   "de": "nächstes Jahr",
+   "type": "Wendung",
+   "note": "Aussprache: ‹nekst jiir›. Wie «last year» ohne «the» und ohne Präposition: next year, next week, next Monday (nicht «in next year»).",
+   "ex": "Next year I'm going to visit Seattle.",
+   "exde": "Nächstes Jahr werde ich Seattle besuchen.",
+   "emoji": "📆"
+  },
+  {
+   "id": "en-next-week",
+   "text": "next week",
+   "de": "nächste Woche",
+   "type": "Wendung",
+   "note": "Aussprache: ‹nekst wiik›. Ohne «the» und ohne «in»: next week, next month, next weekend.",
+   "ex": "I'll call you next week.",
+   "exde": "Ich rufe dich nächste Woche an.",
+   "emoji": "🗓️"
+  },
+  {
+   "id": "en-invite",
+   "text": "invite",
+   "de": "einladen",
+   "type": "Verb",
+   "note": "Aussprache: ‹in-WAIT›, Betonung hinten. Substantiv: invitation ‹in-vi-TEJ-schen›. Man lädt jemanden zu etwas ein: invite someone to a concert.",
+   "ex": "Emma invited me to a concert.",
+   "exde": "Emma hat mich zu einem Konzert eingeladen.",
+   "emoji": "💌"
+  },
+  {
+   "id": "en-accept",
+   "text": "accept",
+   "de": "annehmen, zusagen",
+   "type": "Verb",
+   "note": "Aussprache: ‹äk-SEPT›. Eine Einladung nimmst du an: accept an invitation. Kürzer und lockerer sagst du «Yes, I'd love to!»",
+   "ex": "I accepted the invitation.",
+   "exde": "Ich habe die Einladung angenommen.",
+   "emoji": "✅"
+  },
+  {
+   "id": "en-decline",
+   "text": "decline",
+   "de": "ablehnen, absagen",
+   "type": "Verb",
+   "note": "Aussprache: ‹di-KLAIN›, Betonung hinten. Höflicher Ausdruck, wenn du nicht kommen kannst. Locker sagst du: «I'm sorry, I can't.»",
+   "ex": "She declined the invitation.",
+   "exde": "Sie hat die Einladung abgelehnt.",
+   "emoji": "❌"
+  },
+  {
+   "id": "en-busy",
+   "text": "busy",
+   "de": "beschäftigt, ausgebucht",
+   "type": "Adjektiv",
+   "note": "Aussprache: ‹BIS-i›, das u klingt wie i. Beschreibt viel Arbeit oder volle Tage: I'm busy on Friday.",
+   "ex": "I'm busy on Friday.",
+   "exde": "Am Freitag bin ich beschäftigt.",
+   "emoji": "📋"
+  },
+  {
+   "id": "en-maybe",
+   "text": "maybe",
+   "de": "vielleicht",
+   "type": "Adverb",
+   "note": "Aussprache: ‹MEJ-bi›. Steht meist am Satzanfang: Maybe I'll come. Nicht mit «may be» (zwei Wörter, «sein könnte») verwechseln.",
+   "ex": "Maybe I'll come to the concert.",
+   "exde": "Vielleicht komme ich zum Konzert.",
+   "emoji": "🤔"
+  },
+  {
+   "id": "en-decide",
+   "text": "decide",
+   "de": "sich entscheiden, entscheiden",
+   "type": "Verb",
+   "note": "Aussprache: ‹di-SAID›, Betonung hinten. Kein «sich» nötig: I decide (ich entscheide mich).",
+   "ex": "I'll decide later.",
+   "exde": "Ich entscheide später.",
+   "emoji": "⚖️"
+  },
+  {
+   "id": "en-calendar",
+   "text": "calendar",
+   "de": "der Kalender",
+   "type": "Substantiv",
+   "note": "Aussprache: ‹KÄL-en-der›. Der Wandkalender oder der Kalender auf dem Handy: check my calendar.",
+   "ex": "I'll check my calendar.",
+   "exde": "Ich schaue in meinen Kalender.",
+   "emoji": "📅",
+   "photoHint": "wall calendar on desk"
+  },
+  {
+   "id": "en-tonight",
+   "text": "tonight",
+   "de": "heute Abend, heute Nacht",
+   "type": "Adverb",
+   "note": "Aussprache: ‹te-NAIT›. Ohne «this» und ohne Präposition: tonight (nicht «this tonight»). Für den heutigen Abend.",
+   "ex": "I'm meeting Mike tonight.",
+   "exde": "Ich treffe Mike heute Abend.",
+   "emoji": "🌙"
+  },
+  {
+   "id": "en-probably",
+   "text": "probably",
+   "de": "wahrscheinlich",
+   "type": "Adverb",
+   "note": "Aussprache: ‹PROB-e-bli›, drei Silben. Steht bei «will» zwischen will und dem Verb: I'll probably go.",
+   "ex": "I'll probably go home early.",
+   "exde": "Ich gehe wahrscheinlich früh nach Hause.",
+   "emoji": "🙂"
+  }
+ ],
+ "grammar": "<h2>be going to: Pläne und Absichten</h2>\n<p>Was du schon <b>geplant oder entschieden</b> hast, sagst du mit <b>am / is / are going to</b> + Grundform. Das passt auch, wenn du etwas Sicheres siehst: <b>It's going to rain.</b> (Es wird gleich regnen.)</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I <b>am going to</b> clean my apartment.</td><td>Ich werde meine Wohnung putzen.</td></tr>\n<tr><td>Emma <b>is going to</b> buy the tickets.</td><td>Emma wird die Tickets kaufen.</td></tr>\n<tr><td>We <b>aren't going to</b> stay long.</td><td>Wir werden nicht lange bleiben.</td></tr>\n<tr><td><b>Are</b> you <b>going to</b> come back next year?</td><td>Wirst du nächstes Jahr zurückkommen?</td></tr></table>\n<p>Im Alltag hörst du oft <b>gonna</b> (‹GO-ne›): «I'm gonna clean.» Das ist Umgangssprache, du schreibst <b>going to</b>.</p>\n<h2>will: spontane Entscheidungen, Angebote, Versprechen</h2>\n<p><b>will</b> brauchst du, wenn du dich <b>in diesem Moment</b> entscheidest oder etwas anbietest oder versprichst. Danach steht die Grundform, für alle Personen gleich. Kurz: <b>I'll</b>, <b>you'll</b>, <b>she'll</b>. Verneint: <b>won't</b> (will not).</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Then <b>I'll</b> come!</td><td>Dann komme ich!</td></tr>\n<tr><td>I'll buy the tickets.</td><td>Ich kaufe die Tickets.</td></tr>\n<tr><td>I <b>won't</b> be late.</td><td>Ich werde nicht zu spät kommen.</td></tr>\n<tr><td><b>Will</b> you help me?</td><td>Hilfst du mir?</td></tr>\n<tr><td>I'll <b>probably</b> go home early.</td><td>Ich gehe wahrscheinlich früh nach Hause.</td></tr>\n<tr><td><b>Maybe</b> I'll decline.</td><td>Vielleicht sage ich ab.</td></tr></table>\n<p>Der Unterschied: Hast du schon gestern entschieden, Seattle zu besuchen, sagst du <b>I'm going to visit Seattle</b>. Entscheidest du dich erst jetzt, sagst du <b>I'll visit Seattle</b>. Nach <b>maybe</b> und <b>probably</b> steht meistens <b>will</b>.</p>\n<h2>Present continuous für feste Verabredungen</h2>\n<p>Für <b>feste Termine</b> mit Zeit und Person nimmst du das <b>present continuous</b> (am/is/are + -ing), zusammen mit einer Zeitangabe wie <b>tonight, tomorrow, next week, on Sunday</b>.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>I'<b>m meeting</b> Mike on Saturday at eleven.</td><td>Ich treffe Mike am Samstag um elf.</td></tr>\n<tr><td>On Sunday I'<b>m having</b> lunch with Mrs. Miller.</td><td>Am Sonntag esse ich mit Mrs. Miller zu Mittag.</td></tr>\n<tr><td>We'<b>re flying</b> to Seattle next week.</td><td>Wir fliegen nächste Woche nach Seattle.</td></tr></table>\n<p>Im Deutschen sagst du dafür einfach das Präsens («ich treffe Mike»). Im Englischen brauchst du hier trotzdem die <b>-ing</b>-Form. Einladungen: <b>Would you like to come?</b> (Möchtest du kommen?) – Zusagen: <b>I'd love to!</b> – Absagen: <b>I'm sorry, I can't. I have an appointment.</b></p>",
+ "tags": {
+  "en-a2-going-to": [
+   "be going to",
+   "Plan oder Absicht: am/is/are going to + Grundform. Frage: Are you going to …? Verneinung: aren't / isn't going to."
+  ],
+  "en-a2-will": [
+   "will",
+   "Spontane Entscheidung, Angebot, Versprechen: I'll help you. will + Grundform, für alle Personen. Verneinung: won't. Nach maybe und probably meist will."
+  ],
+  "en-a2-pres-cont-future": [
+   "Present continuous für Termine",
+   "Feste Verabredung mit Zeit: I'm meeting Mike on Saturday. am/is/are + -ing, mit tonight, tomorrow, next week."
+  ],
+  "en-a2-invitations": [
+   "Einladen, zusagen, absagen",
+   "Would you like to come? – I'd love to! – I'm sorry, I can't. Zusagen = accept, absagen = decline."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "p1",
+   "type": "pic",
+   "tag": "wortschatz",
+   "words": [
+    "en-calendar"
+   ],
+   "q": "Welches Bild passt?",
+   "say": "calendar",
+   "opts": [
+    "en-calendar",
+    "en-candle",
+    "en-toy",
+    "en-bike"
+   ],
+   "a": 0,
+   "explain": "«calendar» ist der Kalender, gesprochen ‹KÄL-en-der›. «candle» ist die Kerze, «toy» das Spielzeug, «bike» das Fahrrad."
+  },
+  {
+   "id": "t2",
+   "type": "mc",
+   "tag": "en-a2-will",
+   "words": [
+    "en-plan"
+   ],
+   "q": "Emma trägt schwere Taschen. Du bietest ihr spontan Hilfe an. Was sagst du?",
+   "opts": [
+    "I'll help you.",
+    "I'm going to help you.",
+    "I helping you."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Ich helfe dir.",
+    "Ich werde dir helfen (schon geplant).",
+    "Ich helfe dir gerade."
+   ],
+   "explain": "Eine spontane Entscheidung oder ein Angebot sagst du mit «will»: I'll help you. Mit «going to» sagst du, was du schon vorher geplant hast. «I helping you» ist kein vollständiger Satz."
+  },
+  {
+   "id": "t3",
+   "type": "match",
+   "tag": "wortschatz",
+   "words": [
+    "en-plan",
+    "en-appointment",
+    "en-invite",
+    "en-accept",
+    "en-decline"
+   ],
+   "q": "Ordne zu.",
+   "pairs": [
+    [
+     "plan",
+     "der Plan"
+    ],
+    [
+     "appointment",
+     "der Termin"
+    ],
+    [
+     "invite",
+     "einladen"
+    ],
+    [
+     "accept",
+     "zusagen"
+    ],
+    [
+     "decline",
+     "absagen"
+    ]
+   ],
+   "explain": "plan = Plan, appointment = Termin (Arzt, Amt), invite = einladen, accept = annehmen oder zusagen, decline = ablehnen oder absagen."
+  },
+  {
+   "id": "t4",
+   "type": "gap",
+   "tag": "en-a2-going-to",
+   "words": [
+    "en-plan"
+   ],
+   "q": "Ergänze:",
+   "before": "Emma",
+   "after": "going to buy the tickets.",
+   "de": "Emma wird die Tickets kaufen.",
+   "answers": [
+    "is"
+   ],
+   "wrongs": {
+    "are": "«are» gehört zu you, we, they. Zu «Emma» (= she) passt «is».",
+    "am": "«am» gehört nur zu «I». Zu «Emma» passt «is».",
+    "be": "Bei «going to» braucht es vorher «am», «is» oder «are»: Emma is going to.",
+    "will": "«will going to» gibt es nicht. Entweder «will buy» oder «is going to buy»."
+   },
+   "explain": "be going to: am / is / are + going to + Grundform. Emma = she, also «is»."
+  },
+  {
+   "id": "t5",
+   "type": "gap",
+   "tag": "en-a2-will",
+   "words": [
+    "en-decide"
+   ],
+   "q": "Ergänze:",
+   "before": "It's cold in here. – OK, I",
+   "after": "close the window.",
+   "de": "Es ist kalt hier. – Okay, ich schliesse das Fenster.",
+   "answers": [
+    "will",
+    "'ll"
+   ],
+   "wrongs": {
+    "going to": "Hier entscheidest du dich in diesem Moment. Dafür nimmst du «will» (I'll), nicht «going to».",
+    "am going to": "Hier entscheidest du dich in diesem Moment. Dafür nimmst du «will» (I'll), nicht «am going to».",
+    "am going": "Hier entscheidest du dich in diesem Moment. Dafür nimmst du «will» (I'll).",
+    "going": "Hier entscheidest du dich in diesem Moment. Dafür nimmst du «will» (I'll).",
+    "wills": "«will» bekommt nie ein -s: I will, she will.",
+    "will to": "Nach «will» kommt direkt die Grundform: I will close."
+   },
+   "explain": "will: spontane Entscheidung und Angebot. «going to» wäre ein Plan von früher."
+  },
+  {
+   "id": "t6",
+   "type": "gap",
+   "tag": "en-a2-pres-cont-future",
+   "words": [
+    "en-plan"
+   ],
+   "q": "Ergänze:",
+   "before": "I'm",
+   "after": "Mike on Saturday at eleven.",
+   "de": "Ich treffe Mike am Samstag um elf.",
+   "answers": [
+    "meeting",
+    "seeing"
+   ],
+   "wrongs": {
+    "meet": "Nach «I'm» (I am) steht die -ing-Form: I'm meeting.",
+    "meets": "Nach «I'm» steht die -ing-Form: I'm meeting.",
+    "met": "«met» ist die Vergangenheit. Hier ist die Zukunft gemeint: I'm meeting.",
+    "will meeting": "«will» und -ing passen nicht zusammen. Nach «I'm» steht die -ing-Form: I'm meeting."
+   },
+   "explain": "Feste Verabredung mit Zeit: present continuous. I'm meeting Mike on Saturday. Wie im Deutschen reicht dort das Präsens, im Englischen brauchst du -ing."
+  },
+  {
+   "id": "t7",
+   "type": "order",
+   "tag": "en-a2-will",
+   "words": [
+    "en-probably",
+    "en-next-year"
+   ],
+   "q": "Bilde den Satz: «Ich werde nächstes Jahr wahrscheinlich Seattle besuchen.»",
+   "tokens": [
+    "I'll",
+    "probably",
+    "visit",
+    "Seattle",
+    "next",
+    "year.",
+    "visiting"
+   ],
+   "answers": [
+    "I'll probably visit Seattle next year."
+   ],
+   "de": "Ich werde nächstes Jahr wahrscheinlich Seattle besuchen.",
+   "explain": "Bei «will» steht «probably» zwischen will und dem Verb: I'll probably visit. «visiting» passt nicht nach «will»."
+  },
+  {
+   "id": "t8",
+   "type": "order",
+   "tag": "en-a2-going-to",
+   "words": [
+    "en-plan"
+   ],
+   "q": "Bilde den Satz: «Wirst du zum Konzert kommen?»",
+   "tokens": [
+    "Are",
+    "you",
+    "going",
+    "to",
+    "come",
+    "to",
+    "the",
+    "concert?",
+    "will"
+   ],
+   "answers": [
+    "Are you going to come to the concert?"
+   ],
+   "de": "Wirst du zum Konzert kommen?",
+   "explain": "Frage mit «be going to»: Are + you + going to + Grundform. «will» gehört zu einer anderen Form."
+  },
+  {
+   "id": "t9",
+   "type": "translate",
+   "tag": "en-a2-pres-cont-future",
+   "words": [
+    "en-appointment"
+   ],
+   "q": "Übersetze:",
+   "de": "Ich habe am Freitag einen Termin bei Dr. Patel.",
+   "answers": [
+    "I have an appointment with Dr. Patel on Friday.",
+    "On Friday I have an appointment with Dr. Patel.",
+    "I have a doctor's appointment on Friday.",
+    "On Friday I have a doctor's appointment."
+   ],
+   "wrongs": {
+    "i have a appointment with dr patel on friday": "Vor «appointment» steht «an», weil das Wort mit einem Vokal beginnt.",
+    "i have an appointment with dr patel at friday": "Vor Wochentagen steht «on»: on Friday.",
+    "i have an appointment by dr patel on friday": "«Termin bei» heisst «appointment with»."
+   },
+   "explain": "«Termin» beim Arzt heisst «appointment». Vor Vokalen: «an appointment». Der Tag mit «on Friday»."
+  },
+  {
+   "id": "t10",
+   "type": "translate",
+   "tag": "en-a2-going-to",
+   "words": [
+    "en-next-year"
+   ],
+   "q": "Übersetze:",
+   "de": "Nächstes Jahr werde ich Seattle wieder besuchen.",
+   "answers": [
+    "Next year I am going to visit Seattle again.",
+    "Next year I will visit Seattle again.",
+    "Next year I'm going to visit Seattle again.",
+    "Next year I'll visit Seattle again.",
+    "I am going to visit Seattle again next year.",
+    "I will visit Seattle again next year.",
+    "I'm going to visit Seattle again next year.",
+    "I'll visit Seattle again next year."
+   ],
+   "wrongs": {
+    "i going to visit seattle again next year": "Vor «going to» fehlt «am»: I'm going to visit.",
+    "i am going to visiting seattle again next year": "Nach «going to» steht die Grundform: going to visit.",
+    "next year i am going visit seattle again": "Dir fehlt das «to»: going to visit.",
+    "in next year i will visit seattle again": "«next year» steht ohne «in»."
+   },
+   "explain": "«next year» steht ohne Präposition. Für einen Plan: I'm going to visit. Für eine spontane Entscheidung: I'll visit."
+  },
+  {
+   "id": "t11",
+   "type": "translate",
+   "tag": "en-a2-will",
+   "words": [
+    "en-decide",
+    "en-next-week"
+   ],
+   "q": "Übersetze ins Deutsche:",
+   "de": "I'll decide next week.",
+   "answers": [
+    "Ich entscheide es nächste Woche.",
+    "Ich entscheide es in der nächsten Woche.",
+    "Ich entscheide mich nächste Woche.",
+    "Ich entscheide mich in der nächsten Woche.",
+    "Ich entscheide nächste Woche.",
+    "Ich entscheide in der nächsten Woche.",
+    "Ich werde es nächste Woche entscheiden.",
+    "Ich werde es in der nächsten Woche entscheiden.",
+    "Ich werde mich nächste Woche entscheiden.",
+    "Ich werde mich in der nächsten Woche entscheiden.",
+    "Ich werde nächste Woche entscheiden.",
+    "Ich werde in der nächsten Woche entscheiden.",
+    "Nächste Woche entscheide ich es.",
+    "Nächste Woche entscheide ich mich.",
+    "In der nächsten Woche entscheide ich es.",
+    "In der nächsten Woche entscheide ich mich.",
+    "Nächste Woche werde ich es entscheiden.",
+    "Nächste Woche werde ich mich entscheiden.",
+    "Nächste Woche werde ich entscheiden.",
+    "In der nächsten Woche werde ich es entscheiden.",
+    "In der nächsten Woche werde ich mich entscheiden.",
+    "In der nächsten Woche werde ich entscheiden."
+   ],
+   "toDe": true,
+   "explain": "«I'll» ist die Kurzform von «I will». «next week» heisst nächste Woche. «decide» heisst entscheiden."
+  },
+  {
+   "id": "t12",
+   "type": "listen",
+   "tag": "en-a2-pres-cont-future",
+   "words": [
+    "en-tonight"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I'm meeting Mike tonight.",
+   "opts": [
+    "I'm meeting Mike tonight.",
+    "I'm meeting Mike tomorrow.",
+    "I'm meeting Emma tonight."
+   ],
+   "optsDe": [
+    "Ich treffe Mike heute Abend.",
+    "Ich treffe Mike morgen.",
+    "Ich treffe Emma heute Abend."
+   ],
+   "a": 0,
+   "explain": "Du hast «Mike» und «tonight» ‹te-NAIT› gehört: heute Abend. Achte auf «tonight» und «tomorrow»."
+  },
+  {
+   "id": "t13",
+   "type": "listen",
+   "tag": "hoeren",
+   "words": [
+    "en-next-week"
+   ],
+   "q": "Hör zu. Was hörst du?",
+   "say": "I'll call you next week.",
+   "opts": [
+    "I'll call you next week.",
+    "I called you last week.",
+    "I'm going to call you tonight."
+   ],
+   "optsDe": [
+    "Ich rufe dich nächste Woche an.",
+    "Ich habe dich letzte Woche angerufen.",
+    "Ich werde dich heute Abend anrufen."
+   ],
+   "a": 0,
+   "explain": "Du hast «I'll call» und «next week» gehört. «next» (nächste) und «last» (letzte) klingen verschieden: ‹nekst› und ‹läst›."
+  },
+  {
+   "id": "t14",
+   "type": "reply",
+   "tag": "en-a2-will",
+   "words": [
+    "en-maybe",
+    "en-decide"
+   ],
+   "q": "Emma fragt dich nach deinen Plänen. Was antwortest du?",
+   "context": [
+    {
+     "who": "Emma",
+     "text": "Are you going to come back to Chicago next year, Pietro?",
+     "de": "Wirst du nächstes Jahr nach Chicago zurückkommen, Pietro?"
+    }
+   ],
+   "opts": [
+    "Maybe. I'll decide later.",
+    "I came back yesterday.",
+    "Yes, I did."
+   ],
+   "optsDe": [
+    "Vielleicht. Das entscheide ich später.",
+    "Ich bin gestern zurückgekommen.",
+    "Ja, habe ich."
+   ],
+   "a": 0,
+   "explain": "Emma fragt nach der Zukunft (next year). «Maybe. I'll decide later.» passt: vielleicht, und die Entscheidung kommt erst später. «yesterday» und «did» sind Vergangenheit."
+  },
+  {
+   "id": "t15",
+   "type": "error",
+   "tag": "en-a2-going-to",
+   "words": [
+    "en-plan"
+   ],
+   "q": "Ein Wort ist falsch. Tippe es an.",
+   "tokens": [
+    "She",
+    "is",
+    "going",
+    "to",
+    "buys",
+    "tickets."
+   ],
+   "a": 4,
+   "fix": "buy",
+   "de": "Sie wird Tickets kaufen.",
+   "explain": "Nach «going to» steht die Grundform ohne -s: going to buy."
+  },
+  {
+   "id": "t16",
+   "type": "mc",
+   "tag": "en-a2-invitations",
+   "words": [
+    "en-busy",
+    "en-decline"
+   ],
+   "q": "Du kannst am Freitag nicht zum Konzert kommen. Wie sagst du höflich ab?",
+   "opts": [
+    "I'm sorry, I can't. I'm busy on Friday.",
+    "I'm sorry, I accepted. I'm busy.",
+    "I decline you on Friday."
+   ],
+   "a": 0,
+   "optsDe": [
+    "Es tut mir leid, ich kann nicht. Am Freitag bin ich beschäftigt.",
+    "Es tut mir leid, ich habe zugesagt. Ich bin beschäftigt.",
+    "Ich lehne dich am Freitag ab."
+   ],
+   "explain": "Eine höfliche Absage: «I'm sorry, I can't.» und kurz der Grund. «decline» heisst eine Einladung ablehnen, aber man lehnt nicht eine Person ab."
+  }
+ ]
+}

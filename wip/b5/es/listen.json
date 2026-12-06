@@ -1,0 +1,779 @@
+{
+ "items": [
+  {
+   "id": "es-hv-01",
+   "level": "A1",
+   "after": "es-a1-01",
+   "title": "Hola, señora López",
+   "de": "Hallo, Frau López",
+   "intro": "Pietro trifft vor dem Haus seine ältere Nachbarin, Señora López.",
+   "lines": [
+    {
+     "who": "Pietro",
+     "text": "¡Buenas noches, señora López!",
+     "de": "Guten Abend, Frau López!"
+    },
+    {
+     "who": "Señora López",
+     "text": "¡Hola, Pietro! Buenas noches.",
+     "de": "Hallo, Pietro! Guten Abend."
+    },
+    {
+     "who": "Pietro",
+     "text": "¿Cómo está usted?",
+     "de": "Wie geht es Ihnen?"
+    },
+    {
+     "who": "Señora López",
+     "text": "Muy bien, gracias. ¿Y usted, Pietro?",
+     "de": "Sehr gut, danke. Und Ihnen, Pietro?"
+    },
+    {
+     "who": "Pietro",
+     "text": "Bien, gracias.",
+     "de": "Gut, danke."
+    },
+    {
+     "who": "Señora López",
+     "text": "¡Hasta luego, Pietro!",
+     "de": "Bis später, Pietro!"
+    },
+    {
+     "who": "Pietro",
+     "text": "¡Adiós, señora!",
+     "de": "Auf Wiedersehen!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Welche Tageszeit ist es?",
+     "opts": [
+      "Morgen",
+      "Nachmittag",
+      "Abend"
+     ],
+     "a": 2,
+     "why": "Beide sagen «Buenas noches». Das sagt man am Abend und in der Nacht."
+    },
+    {
+     "q": "Wie geht es Señora López?",
+     "opts": [
+      "gut",
+      "sehr gut",
+      "nicht so gut"
+     ],
+     "a": 1,
+     "why": "Sie sagt «Muy bien, gracias» (sehr gut, danke). Pietro sagt nur «Bien» (gut)."
+    },
+    {
+     "q": "Wie geht es Pietro?",
+     "opts": [
+      "sehr gut",
+      "nicht so gut",
+      "gut"
+     ],
+     "a": 2,
+     "why": "Pietro sagt «Bien, gracias» (gut, danke). «Muy bien» (sehr gut) sagt Señora López."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-02",
+   "level": "A1",
+   "after": "es-a1-02",
+   "title": "En un café de Bogotá",
+   "de": "In einem Café in Bogotá",
+   "intro": "Pietro sitzt mit Carlos in einem Café in Bogotá. Carlos stellt ihm eine Bekannte vor.",
+   "lines": [
+    {
+     "who": "Carlos",
+     "text": "Pietro, ella es Sofía. Sofía, él es Pietro.",
+     "de": "Pietro, das ist Sofía. Sofía, das ist Pietro."
+    },
+    {
+     "who": "Sofía",
+     "text": "¡Hola, Pietro! Mucho gusto. ¿De dónde eres?",
+     "de": "Hallo, Pietro! Freut mich. Woher kommst du?"
+    },
+    {
+     "who": "Pietro",
+     "text": "Soy suizo. Vivo en Zúrich. ¿Y tú? ¿Eres colombiana?",
+     "de": "Ich bin Schweizer. Ich wohne in Zürich. Und du? Bist du Kolumbianerin?"
+    },
+    {
+     "who": "Sofía",
+     "text": "No, soy mexicana. Soy de Guadalajara y vivo en Bogotá.",
+     "de": "Nein, ich bin Mexikanerin. Ich komme aus Guadalajara und wohne in Bogotá."
+    },
+    {
+     "who": "Sofía",
+     "text": "¡Hablas muy bien español!",
+     "de": "Du sprichst sehr gut Spanisch!"
+    },
+    {
+     "who": "Pietro",
+     "text": "Gracias. Hablo alemán, inglés y un poco de español. ¿Y tú?",
+     "de": "Danke. Ich spreche Deutsch, Englisch und ein bisschen Spanisch. Und du?"
+    },
+    {
+     "who": "Sofía",
+     "text": "Yo hablo español e inglés.",
+     "de": "Ich spreche Spanisch und Englisch."
+    }
+   ],
+   "qs": [
+    {
+     "q": "Woher kommt Sofía?",
+     "opts": [
+      "aus Kolumbien",
+      "aus Mexiko",
+      "aus der Schweiz"
+     ],
+     "a": 1,
+     "why": "Sie sagt «No, soy mexicana» (Nein, ich bin Mexikanerin) und «Soy de Guadalajara»."
+    },
+    {
+     "q": "Wo wohnt Sofía?",
+     "opts": [
+      "in Guadalajara",
+      "in Zürich",
+      "in Bogotá"
+     ],
+     "a": 2,
+     "why": "«Soy de Guadalajara y vivo en Bogotá»: Sie kommt aus Guadalajara, wohnt aber in Bogotá."
+    },
+    {
+     "q": "Welche Sprachen spricht Sofía?",
+     "opts": [
+      "Spanisch und Englisch",
+      "Spanisch, Englisch und Deutsch",
+      "Spanisch und Deutsch"
+     ],
+     "a": 0,
+     "why": "«Yo hablo español e inglés.» Deutsch spricht Pietro: «Hablo alemán, inglés y un poco de español»."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-03",
+   "level": "A1",
+   "after": "es-a1-03",
+   "title": "En la clase de español",
+   "de": "Im Spanischkurs",
+   "intro": "In der Sprachschule in Lima üben die Teilnehmenden zu zweit Fragen. Pietro fragt eine Kursteilnehmerin.",
+   "lines": [
+    {
+     "who": "Pietro",
+     "text": "Hola, ¿cómo te llamas? ¿De dónde eres?",
+     "de": "Hallo, wie heisst du? Woher kommst du?"
+    },
+    {
+     "who": "Laura",
+     "text": "Me llamo Laura. Soy de Canadá, de Toronto.",
+     "de": "Ich heisse Laura. Ich komme aus Kanada, aus Toronto."
+    },
+    {
+     "who": "Pietro",
+     "text": "¿Cuántos años tienes?",
+     "de": "Wie alt bist du?"
+    },
+    {
+     "who": "Laura",
+     "text": "Tengo treinta y seis años. ¿Y tú?",
+     "de": "Ich bin sechsunddreissig Jahre alt. Und du?"
+    },
+    {
+     "who": "Pietro",
+     "text": "Tengo cuarenta. ¿Tienes celular?",
+     "de": "Ich bin vierzig. Hast du ein Handy?"
+    },
+    {
+     "who": "Laura",
+     "text": "Sí. Es el nueve, cuatro, tres, siete, siete, cero, dos, cinco, uno.",
+     "de": "Ja. Die Nummer ist: neun, vier, drei, sieben, sieben, null, zwei, fünf, eins."
+    },
+    {
+     "who": "Pietro",
+     "text": "Nueve, cuatro, tres, siete, siete, cero, dos, cinco, siete.",
+     "de": "Neun, vier, drei, sieben, sieben, null, zwei, fünf, sieben."
+    },
+    {
+     "who": "Laura",
+     "text": "No, no: dos, cinco, uno.",
+     "de": "Nein, nein: zwei, fünf, eins."
+    }
+   ],
+   "qs": [
+    {
+     "q": "Woher kommt Laura?",
+     "opts": [
+      "aus Peru",
+      "aus Kanada",
+      "aus der Schweiz"
+     ],
+     "a": 1,
+     "why": "«Soy de Canadá, de Toronto.» Aus der Schweiz kommt Pietro, und Peru ist nur der Ort des Kurses."
+    },
+    {
+     "q": "Wie alt ist Laura?",
+     "opts": [
+      "40 Jahre",
+      "26 Jahre",
+      "36 Jahre"
+     ],
+     "a": 2,
+     "why": "«Tengo treinta y seis años»: treinta y seis = 36. Vierzig (40) ist Pietro."
+    },
+    {
+     "q": "Welche Handynummer hat Laura?",
+     "opts": [
+      "943 770 251",
+      "943 770 257",
+      "934 770 251"
+     ],
+     "a": 0,
+     "why": "Pietro wiederholt am Schluss falsch «siete» (7). Laura verbessert: «No, no: dos, cinco, uno.»"
+    }
+   ]
+  },
+  {
+   "id": "es-hv-04",
+   "level": "A1",
+   "after": "es-a1-04",
+   "title": "La familia de Laura",
+   "de": "Lauras Familie",
+   "intro": "Im Spanischkurs in Lima erzählt Laura der Gruppe von ihrer Familie.",
+   "lines": [
+    {
+     "who": "Laura",
+     "text": "Mi familia es de Toronto.",
+     "de": "Meine Familie ist aus Toronto."
+    },
+    {
+     "who": "Laura",
+     "text": "Mis padres se llaman Paul y Susan. Mi padre tiene setenta años y mi madre, sesenta y ocho.",
+     "de": "Meine Eltern heissen Paul und Susan. Mein Vater ist siebzig Jahre alt und meine Mutter achtundsechzig."
+    },
+    {
+     "who": "Laura",
+     "text": "Tengo un hermano y dos hermanas.",
+     "de": "Ich habe einen Bruder und zwei Schwestern."
+    },
+    {
+     "who": "Laura",
+     "text": "Mi hermano se llama Tom y vive en Vancouver. Mis hermanas viven en Toronto.",
+     "de": "Mein Bruder heisst Tom und wohnt in Vancouver. Meine Schwestern wohnen in Toronto."
+    },
+    {
+     "who": "Laura",
+     "text": "Mi esposo se llama Daniel. Es muy simpático.",
+     "de": "Mein Mann heisst Daniel. Er ist sehr nett."
+    },
+    {
+     "who": "Laura",
+     "text": "Tenemos un hijo, Max. Tiene doce años.",
+     "de": "Wir haben einen Sohn, Max. Er ist zwölf Jahre alt."
+    },
+    {
+     "who": "Laura",
+     "text": "Y mi abuela tiene noventa y cinco años.",
+     "de": "Und meine Grossmutter ist fünfundneunzig Jahre alt."
+    }
+   ],
+   "qs": [
+    {
+     "q": "Wie viele Geschwister hat Laura?",
+     "opts": [
+      "einen Bruder und eine Schwester",
+      "zwei Brüder und eine Schwester",
+      "einen Bruder und zwei Schwestern"
+     ],
+     "a": 2,
+     "why": "«Tengo un hermano y dos hermanas.» (Ich habe einen Bruder und zwei Schwestern.)"
+    },
+    {
+     "q": "Wo wohnt Lauras Bruder?",
+     "opts": [
+      "in Vancouver",
+      "in Toronto",
+      "in Lima"
+     ],
+     "a": 0,
+     "why": "«Mi hermano se llama Tom y vive en Vancouver.» In Toronto wohnen ihre Schwestern."
+    },
+    {
+     "q": "Wie alt ist Lauras Sohn?",
+     "opts": [
+      "zwei Jahre",
+      "zwölf Jahre",
+      "zehn Jahre"
+     ],
+     "a": 1,
+     "why": "«Tenemos un hijo, Max. Tiene doce años.» doce = 12."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-05",
+   "level": "A1",
+   "after": "es-a1-05",
+   "title": "Un mensaje de Carlos",
+   "de": "Eine Nachricht von Carlos",
+   "intro": "Pietro und Carlos haben in Bogotá ein Treffen abgemacht. Jetzt schickt Carlos eine Sprachnachricht.",
+   "lines": [
+    {
+     "who": "Carlos",
+     "text": "¡Hola, Pietro! Soy Carlos. ¿Cómo estás?",
+     "de": "Hallo, Pietro! Hier ist Carlos. Wie geht es dir?"
+    },
+    {
+     "who": "Carlos",
+     "text": "Lo siento, el domingo a las once no tengo tiempo.",
+     "de": "Tut mir leid, am Sonntag um elf Uhr habe ich keine Zeit."
+    },
+    {
+     "who": "Carlos",
+     "text": "¿Tienes tiempo el domingo a las cuatro de la tarde?",
+     "de": "Hast du am Sonntag um vier Uhr nachmittags Zeit?"
+    },
+    {
+     "who": "Carlos",
+     "text": "¿O el lunes? El lunes tengo clase de inglés a las cinco.",
+     "de": "Oder am Montag? Am Montag habe ich um fünf Uhr Englischkurs."
+    },
+    {
+     "who": "Carlos",
+     "text": "A las siete de la noche sí tengo tiempo.",
+     "de": "Aber um sieben Uhr abends habe ich Zeit."
+    },
+    {
+     "who": "Carlos",
+     "text": "¡Hasta luego!",
+     "de": "Bis später!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Wann hat Carlos am Sonntag Zeit?",
+     "opts": [
+      "um elf Uhr",
+      "um vier Uhr nachmittags",
+      "um sieben Uhr abends"
+     ],
+     "a": 1,
+     "why": "«¿Tienes tiempo el domingo a las cuatro de la tarde?» Um elf Uhr hat er keine Zeit."
+    },
+    {
+     "q": "Was hat Carlos am Montag um fünf Uhr?",
+     "opts": [
+      "Englischkurs",
+      "Spanischkurs",
+      "Zeit für Pietro"
+     ],
+     "a": 0,
+     "why": "«El lunes tengo clase de inglés a las cinco.»"
+    },
+    {
+     "q": "Wann hat Carlos am Montag Zeit?",
+     "opts": [
+      "um fünf Uhr nachmittags",
+      "um vier Uhr nachmittags",
+      "um sieben Uhr abends"
+     ],
+     "a": 2,
+     "why": "«A las siete de la noche sí tengo tiempo.» Um fünf hat er Kurs."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-06",
+   "level": "A1",
+   "after": "es-a1-06",
+   "title": "El día de Ana",
+   "de": "Anas Tag",
+   "intro": "Pietro und Ana warten in Ciudad de México auf den Bus. Pietro fragt Ana nach ihrem Alltag.",
+   "lines": [
+    {
+     "who": "Pietro",
+     "text": "Ana, ¿a qué hora te levantas?",
+     "de": "Ana, um wie viel Uhr stehst du auf?"
+    },
+    {
+     "who": "Ana",
+     "text": "Me levanto a las siete. Primero desayuno y después me ducho.",
+     "de": "Ich stehe um sieben Uhr auf. Zuerst frühstücke ich, und danach dusche ich."
+    },
+    {
+     "who": "Pietro",
+     "text": "¿Y a qué hora tomas el autobús?",
+     "de": "Und um wie viel Uhr nimmst du den Bus?"
+    },
+    {
+     "who": "Ana",
+     "text": "A las ocho y cuarto. Trabajo en una oficina.",
+     "de": "Um Viertel nach acht. Ich arbeite in einem Büro."
+    },
+    {
+     "who": "Pietro",
+     "text": "¿Comes en la oficina?",
+     "de": "Isst du im Büro zu Mittag?"
+    },
+    {
+     "who": "Ana",
+     "text": "Sí, como en la oficina a las dos.",
+     "de": "Ja, ich esse um zwei Uhr im Büro."
+    },
+    {
+     "who": "Pietro",
+     "text": "¿Y en la noche?",
+     "de": "Und am Abend?"
+    },
+    {
+     "who": "Ana",
+     "text": "Ceno a las nueve y luego estudio inglés.",
+     "de": "Ich esse um neun Uhr zu Abend, und dann lerne ich Englisch."
+    }
+   ],
+   "qs": [
+    {
+     "q": "Was macht Ana am Morgen zuerst?",
+     "opts": [
+      "Sie duscht.",
+      "Sie frühstückt.",
+      "Sie nimmt den Bus."
+     ],
+     "a": 1,
+     "why": "«Primero desayuno y después me ducho.» (Zuerst frühstücke ich, und danach dusche ich.)"
+    },
+    {
+     "q": "Wann isst Ana zu Mittag?",
+     "opts": [
+      "um zwei Uhr",
+      "um ein Uhr",
+      "um neun Uhr"
+     ],
+     "a": 0,
+     "why": "«Sí, como en la oficina a las dos.» Um neun isst sie zu Abend."
+    },
+    {
+     "q": "Um wie viel Uhr nimmt Ana den Bus?",
+     "opts": [
+      "um acht Uhr",
+      "um Viertel vor acht",
+      "um Viertel nach acht"
+     ],
+     "a": 2,
+     "why": "«A las ocho y cuarto»: y cuarto = Viertel nach."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-07",
+   "level": "A1",
+   "after": "es-a1-07",
+   "title": "Un mensaje de Lucía",
+   "de": "Eine Nachricht von Lucía",
+   "intro": "Pietro ist wieder in Lima. Lucía schickt ihm eine Sprachnachricht.",
+   "lines": [
+    {
+     "who": "Lucía",
+     "text": "¡Hola, Pietro! Soy Lucía. El domingo voy a la playa con Diego y Valeria. ¿Vas también?",
+     "de": "Hallo, Pietro! Hier ist Lucía. Am Sonntag gehe ich mit Diego und Valeria an den Strand. Kommst du auch mit?"
+    },
+    {
+     "who": "Lucía",
+     "text": "Diego siempre juega al fútbol en la playa.",
+     "de": "Diego spielt am Strand immer Fussball."
+    },
+    {
+     "who": "Lucía",
+     "text": "A Valeria le gusta mucho nadar.",
+     "de": "Valeria schwimmt sehr gern."
+    },
+    {
+     "who": "Lucía",
+     "text": "Yo nunca nado. Me gusta más leer.",
+     "de": "Ich schwimme nie. Ich lese lieber."
+    },
+    {
+     "who": "Lucía",
+     "text": "Tomamos el autobús a las nueve de la mañana.",
+     "de": "Wir nehmen den Bus um neun Uhr morgens."
+    },
+    {
+     "who": "Lucía",
+     "text": "Y a las ocho de la noche cenamos en mi casa. ¡Hasta luego!",
+     "de": "Und um acht Uhr abends essen wir bei mir zu Hause. Bis später!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Was macht Diego am Strand?",
+     "opts": [
+      "Er schwimmt.",
+      "Er spielt Fussball.",
+      "Er liest."
+     ],
+     "a": 1,
+     "why": "«Diego siempre juega al fútbol en la playa.» Schwimmen mag Valeria."
+    },
+    {
+     "q": "Was macht Lucía gern?",
+     "opts": [
+      "schwimmen",
+      "Fussball spielen",
+      "lesen"
+     ],
+     "a": 2,
+     "why": "«Yo nunca nado. Me gusta más leer.» (Ich schwimme nie. Ich lese lieber.)"
+    },
+    {
+     "q": "Um wie viel Uhr nehmen sie den Bus?",
+     "opts": [
+      "um neun Uhr morgens",
+      "um acht Uhr abends",
+      "um zehn Uhr morgens"
+     ],
+     "a": 0,
+     "why": "«Tomamos el autobús a las nueve de la mañana.» Um acht Uhr abends essen sie zu Abend."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-08",
+   "level": "A1",
+   "after": "es-a1-08",
+   "title": "Desayuno con la vecina",
+   "de": "Frühstück bei der Nachbarin",
+   "intro": "Pietro ist am Morgen bei seiner Nachbarin, Señora López, zum Frühstück eingeladen.",
+   "lines": [
+    {
+     "who": "Señora López",
+     "text": "Buenos días, Pietro. ¿Qué quiere tomar? Hay café, té y jugo.",
+     "de": "Guten Morgen, Pietro. Was möchten Sie trinken? Es gibt Kaffee, Tee und Saft."
+    },
+    {
+     "who": "Pietro",
+     "text": "Un té, por favor.",
+     "de": "Einen Tee, bitte."
+    },
+    {
+     "who": "Señora López",
+     "text": "¿Con leche?",
+     "de": "Mit Milch?"
+    },
+    {
+     "who": "Pietro",
+     "text": "No, sin leche, gracias. ¿Y usted, qué toma?",
+     "de": "Nein, ohne Milch, danke. Und Sie, was trinken Sie?"
+    },
+    {
+     "who": "Señora López",
+     "text": "Yo siempre tomo café con leche. ¿Quiere pan o fruta?",
+     "de": "Ich trinke immer Milchkaffee. Möchten Sie Brot oder Obst?"
+    },
+    {
+     "who": "Pietro",
+     "text": "Fruta, por favor. ¡Me gustan mucho las manzanas!",
+     "de": "Obst, bitte. Ich mag Äpfel sehr!"
+    },
+    {
+     "who": "Señora López",
+     "text": "Aquí tiene. Y hoy, para la cena, hay pollo con arroz. ¿Quiere cenar aquí?",
+     "de": "Bitte sehr. Und heute gibt es zum Abendessen Poulet mit Reis. Möchten Sie hier zu Abend essen?"
+    },
+    {
+     "who": "Pietro",
+     "text": "¡Sí, con mucho gusto!",
+     "de": "Ja, sehr gern!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Was trinkt Pietro?",
+     "opts": [
+      "Tee mit Milch",
+      "Tee ohne Milch",
+      "Kaffee mit Milch"
+     ],
+     "a": 1,
+     "why": "«Un té, por favor.» und «No, sin leche, gracias.» Kaffee mit Milch trinkt Señora López."
+    },
+    {
+     "q": "Was isst Pietro zum Frühstück?",
+     "opts": [
+      "Obst",
+      "Brot",
+      "Tortillas"
+     ],
+     "a": 0,
+     "why": "Sie fragt «¿Quiere pan o fruta?», und Pietro sagt «Fruta, por favor» (Obst, bitte)."
+    },
+    {
+     "q": "Was gibt es heute zum Abendessen?",
+     "opts": [
+      "Reis mit Bohnen",
+      "Suppe",
+      "Poulet mit Reis"
+     ],
+     "a": 2,
+     "why": "«Para la cena, hay pollo con arroz.»"
+    }
+   ]
+  },
+  {
+   "id": "es-hv-09",
+   "level": "A1",
+   "after": "es-a1-09",
+   "title": "Hoy en la tienda",
+   "de": "Heute im Laden",
+   "intro": "Pietro ist in Ciudad de México in einem Kleiderladen. Aus dem Lautsprecher kommt eine Durchsage.",
+   "lines": [
+    {
+     "who": "Anuncio",
+     "text": "¡Buenas tardes! Hoy, en la tienda, hay ropa muy barata.",
+     "de": "Guten Tag! Heute gibt es im Laden sehr günstige Kleider."
+    },
+    {
+     "who": "Anuncio",
+     "text": "Las camisas blancas cuestan doscientos cincuenta pesos.",
+     "de": "Die weissen Hemden kosten zweihundertfünfzig Pesos."
+    },
+    {
+     "who": "Anuncio",
+     "text": "Los pantalones negros cuestan cuatrocientos pesos.",
+     "de": "Die schwarzen Hosen kosten vierhundert Pesos."
+    },
+    {
+     "who": "Anuncio",
+     "text": "Las chaquetas azules cuestan setecientos pesos.",
+     "de": "Die blauen Jacken kosten siebenhundert Pesos."
+    },
+    {
+     "who": "Anuncio",
+     "text": "Y los zapatos rojos cuestan quinientos pesos.",
+     "de": "Und die roten Schuhe kosten fünfhundert Pesos."
+    },
+    {
+     "who": "Anuncio",
+     "text": "¡Gracias y buenas tardes!",
+     "de": "Danke und einen schönen Nachmittag!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Wie viel kosten die schwarzen Hosen?",
+     "opts": [
+      "250 Pesos",
+      "400 Pesos",
+      "700 Pesos"
+     ],
+     "a": 1,
+     "why": "«Los pantalones negros cuestan cuatrocientos pesos.» cuatrocientos = 400."
+    },
+    {
+     "q": "Was kostet 500 Pesos?",
+     "opts": [
+      "die blauen Jacken",
+      "die weissen Hemden",
+      "die roten Schuhe"
+     ],
+     "a": 2,
+     "why": "«Los zapatos rojos cuestan quinientos pesos.» quinientos = 500."
+    },
+    {
+     "q": "Welche Farbe haben die Hemden?",
+     "opts": [
+      "weiss",
+      "blau",
+      "schwarz"
+     ],
+     "a": 0,
+     "why": "«Las camisas blancas …»: blanco, blanca = weiss. Blau sind die Jacken, schwarz die Hosen."
+    }
+   ]
+  },
+  {
+   "id": "es-hv-10",
+   "level": "A1",
+   "after": "es-a1-10",
+   "title": "Cena en Bogotá",
+   "de": "Abendessen in Bogotá",
+   "intro": "Pietro und Carlos essen in einem Restaurant in Bogotá. Die Kellnerin kommt an den Tisch.",
+   "lines": [
+    {
+     "who": "Mesera",
+     "text": "¡Buenas noches! Aquí está el menú. ¿Qué desean tomar?",
+     "de": "Guten Abend! Hier ist die Speisekarte. Was möchten Sie trinken?"
+    },
+    {
+     "who": "Carlos",
+     "text": "Para mí, un jugo de mango, por favor.",
+     "de": "Für mich einen Mangosaft, bitte."
+    },
+    {
+     "who": "Pietro",
+     "text": "Yo quisiera un agua. Y para comer, el pescado con ensalada.",
+     "de": "Ich hätte gern ein Wasser. Und zum Essen den Fisch mit Salat."
+    },
+    {
+     "who": "Carlos",
+     "text": "Y yo quisiera la sopa y la carne con arroz.",
+     "de": "Und ich hätte gern die Suppe und das Fleisch mit Reis."
+    },
+    {
+     "who": "Mesera",
+     "text": "Muy bien. ¿Y de postre?",
+     "de": "Sehr gut. Und zum Dessert?"
+    },
+    {
+     "who": "Carlos",
+     "text": "Para mí, no, gracias.",
+     "de": "Für mich nicht, danke."
+    },
+    {
+     "who": "Pietro",
+     "text": "Yo sí quiero un postre. Y después, ¿me trae la cuenta, por favor?",
+     "de": "Ich möchte schon ein Dessert. Und bringen Sie mir danach bitte die Rechnung?"
+    },
+    {
+     "who": "Mesera",
+     "text": "¡Claro, con mucho gusto!",
+     "de": "Natürlich, sehr gern!"
+    }
+   ],
+   "qs": [
+    {
+     "q": "Was isst Carlos?",
+     "opts": [
+      "den Fisch mit Salat",
+      "die Suppe und das Fleisch mit Reis",
+      "einen Salat mit Poulet"
+     ],
+     "a": 1,
+     "why": "«Y yo quisiera la sopa y la carne con arroz.» Den Fisch mit Salat nimmt Pietro."
+    },
+    {
+     "q": "Was trinkt Pietro?",
+     "opts": [
+      "einen Mangosaft",
+      "einen Kaffee",
+      "ein Wasser"
+     ],
+     "a": 2,
+     "why": "«Yo quisiera un agua.» Den Mangosaft bestellt Carlos."
+    },
+    {
+     "q": "Wer möchte ein Dessert?",
+     "opts": [
+      "nur Pietro",
+      "nur Carlos",
+      "beide"
+     ],
+     "a": 0,
+     "why": "Carlos sagt «Para mí, no, gracias». Pietro sagt «Yo sí quiero un postre»."
+    }
+   ]
+  }
+ ]
+}

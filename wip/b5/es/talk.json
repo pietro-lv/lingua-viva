@@ -1,0 +1,1286 @@
+{
+ "scenes": [
+  {
+   "id": "es-talk-01",
+   "level": "A1",
+   "after": "es-a1-02",
+   "title": "En la fiesta",
+   "de": "Auf dem Fest",
+   "icon": "hola",
+   "intro": "Pietro ist auf einem Fest in Bogotá und kennt dort fast niemanden. Ein Mann kommt zu ihm und spricht ihn an: Andrés.",
+   "goal": "Stell dich Andrés vor: dein Name, woher du kommst, wo du wohnst und welche Sprachen du sprichst.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Andrés",
+     "text": "¡Hola! Buenas noches. ¿Cómo estás?",
+     "de": "Hallo! Guten Abend. Wie geht es dir?",
+     "opts": [
+      {
+       "text": "Muy bien, gracias. ¿Y tú?",
+       "de": "Sehr gut, danke. Und dir?",
+       "next": "n2"
+      },
+      {
+       "text": "Bien, gracias. Me llamo Pietro.",
+       "de": "Gut, danke. Ich heisse Pietro.",
+       "next": "n3",
+       "note": "Gut: So sagst du gleich auch deinen Namen."
+      },
+      {
+       "text": "¡Hasta luego!",
+       "de": "Bis später!",
+       "bad": "Damit verabschiedest du dich. Andrés begrüsst dich aber gerade und fragt, wie es dir geht."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Andrés",
+     "text": "Muy bien. Me llamo Andrés. ¿Y tú, cómo te llamas?",
+     "de": "Sehr gut. Ich heisse Andrés. Und du, wie heisst du?",
+     "opts": [
+      {
+       "text": "Me llamo Pietro. Mucho gusto.",
+       "de": "Ich heisse Pietro. Freut mich.",
+       "next": "n4"
+      },
+      {
+       "text": "Soy Pietro. Mucho gusto, Andrés.",
+       "de": "Ich bin Pietro. Freut mich, Andrés.",
+       "next": "n4"
+      },
+      {
+       "text": "Me llamo Andrés.",
+       "de": "Ich heisse Andrés.",
+       "bad": "Andrés heisst Andrés. Er will jetzt deinen Namen wissen: «Me llamo Pietro.»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Andrés",
+     "text": "Mucho gusto, Pietro. Yo me llamo Andrés.",
+     "de": "Freut mich, Pietro. Ich heisse Andrés.",
+     "opts": [
+      {
+       "text": "Mucho gusto, Andrés.",
+       "de": "Freut mich, Andrés.",
+       "next": "n4"
+      },
+      {
+       "text": "¿Cómo te llamas?",
+       "de": "Wie heisst du?",
+       "bad": "Andrés hat seinen Namen gerade gesagt: Er heisst Andrés."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Andrés",
+     "text": "¿De dónde eres, Pietro?",
+     "de": "Woher kommst du, Pietro?",
+     "opts": [
+      {
+       "text": "Soy de Suiza. ¿Y tú?",
+       "de": "Ich komme aus der Schweiz. Und du?",
+       "next": "n5"
+      },
+      {
+       "text": "Soy suizo, de Zúrich.",
+       "de": "Ich bin Schweizer, aus Zürich.",
+       "next": "n6"
+      },
+      {
+       "text": "Soy de Suiza. ¿Y usted?",
+       "de": "Ich komme aus der Schweiz. Und Sie?",
+       "bad": "Andrés duzt dich, und auf einem Fest sagt man unter Gleichaltrigen «tú». «usted» klingt hier steif. Frag zurück mit «¿Y tú?»."
+      },
+      {
+       "text": "Vivo en Bogotá.",
+       "de": "Ich wohne in Bogotá.",
+       "bad": "Andrés fragt, woher du kommst: «¿De dónde eres?» Du kommst aus der Schweiz und wohnst in Zürich."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Andrés",
+     "text": "Yo soy colombiano, de Bogotá. ¿Y dónde vives en Suiza?",
+     "de": "Ich bin Kolumbianer, aus Bogotá. Und wo wohnst du in der Schweiz?",
+     "opts": [
+      {
+       "text": "Vivo en Zúrich.",
+       "de": "Ich wohne in Zürich.",
+       "next": "n7"
+      },
+      {
+       "text": "Soy de Suiza.",
+       "de": "Ich komme aus der Schweiz.",
+       "bad": "Das weiss Andrés schon. Jetzt fragt er, wo du in der Schweiz wohnst: «Vivo en …»"
+      }
+     ]
+    },
+    "n6": {
+     "who": "Andrés",
+     "text": "¡De Zúrich! Yo soy colombiano, de Bogotá. ¿Hablas alemán?",
+     "de": "Aus Zürich! Ich bin Kolumbianer, aus Bogotá. Sprichst du Deutsch?",
+     "opts": [
+      {
+       "text": "Sí, hablo alemán. ¡Y un poco de español!",
+       "de": "Ja, ich spreche Deutsch. Und ein bisschen Spanisch!",
+       "next": "n8"
+      },
+      {
+       "text": "Sí, hablo alemán e inglés.",
+       "de": "Ja, ich spreche Deutsch und Englisch.",
+       "next": "n8",
+       "note": "Vor «inglés» wird «y» (und) zu «e»."
+      },
+      {
+       "text": "Sí, soy alemán.",
+       "de": "Ja, ich bin Deutscher.",
+       "bad": "Du bist Schweizer, nicht Deutscher. Andrés fragt nach der Sprache: «Sí, hablo alemán.»"
+      }
+     ]
+    },
+    "n7": {
+     "who": "Andrés",
+     "text": "¿Y hablas inglés?",
+     "de": "Und sprichst du Englisch?",
+     "opts": [
+      {
+       "text": "Sí, hablo inglés y alemán.",
+       "de": "Ja, ich spreche Englisch und Deutsch.",
+       "next": "n8"
+      },
+      {
+       "text": "Sí. Hablo alemán, inglés y un poco de español.",
+       "de": "Ja. Ich spreche Deutsch, Englisch und ein bisschen Spanisch.",
+       "next": "n8"
+      },
+      {
+       "text": "Sí, soy inglés.",
+       "de": "Ja, ich bin Engländer.",
+       "bad": "Du bist Schweizer, nicht Engländer. Andrés fragt, ob du Englisch sprichst: «Sí, hablo inglés.»"
+      }
+     ]
+    },
+    "n8": {
+     "who": "Andrés",
+     "text": "¡Hablas muy bien español!",
+     "de": "Du sprichst sehr gut Spanisch!",
+     "opts": [
+      {
+       "text": "Gracias, Andrés. ¡Hasta luego!",
+       "de": "Danke, Andrés. Bis später!",
+       "next": "end"
+      },
+      {
+       "text": "¡Gracias! ¿Y tú, hablas alemán?",
+       "de": "Danke! Und du, sprichst du Deutsch?",
+       "next": "n9"
+      },
+      {
+       "text": "Adiós, Andrés.",
+       "de": "Tschüss, Andrés.",
+       "bad": "Andrés macht dir gerade ein Kompliment. Sag zuerst «Gracias» (danke)."
+      }
+     ]
+    },
+    "n9": {
+     "who": "Andrés",
+     "text": "¿Alemán? No, no hablo alemán. Hablo español e inglés.",
+     "de": "Deutsch? Nein, ich spreche kein Deutsch. Ich spreche Spanisch und Englisch.",
+     "opts": [
+      {
+       "text": "Mucho gusto, Andrés. ¡Hasta luego!",
+       "de": "Hat mich gefreut, Andrés. Bis später!",
+       "next": "end",
+       "note": "«Mucho gusto» sagt man auch beim Abschied: «Hat mich gefreut.»"
+      },
+      {
+       "text": "Buenos días, Andrés.",
+       "de": "Guten Morgen, Andrés.",
+       "bad": "Es ist Abend, und du willst dich verabschieden. Dazu passt «¡Hasta luego!» oder «¡Adiós!»."
+      }
+     ]
+    },
+    "end": {
+     "who": "Andrés",
+     "text": "¡Hasta luego, Pietro!",
+     "de": "Bis später, Pietro!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-02",
+   "level": "A1",
+   "after": "es-a1-07",
+   "title": "Con Ana en el parque",
+   "de": "Mit Ana im Park",
+   "icon": "house",
+   "intro": "Pietro und Ana sitzen am Sonntag in einem Park in Ciudad de México. Sie erzählen einander von ihrer Familie, ihrer Arbeit und ihrer Freizeit.",
+   "goal": "Erzähl Ana von deiner Familie, deiner Arbeit und deinen Hobbys, und frag sie auch nach ihren.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Ana",
+     "text": "Pietro, ¿tienes hermanos?",
+     "de": "Pietro, hast du Geschwister?",
+     "opts": [
+      {
+       "text": "Sí, tengo una hermana. Tiene dos hijos.",
+       "de": "Ja, ich habe eine Schwester. Sie hat zwei Kinder.",
+       "next": "n2"
+      },
+      {
+       "text": "Sí, una hermana. ¿Y tú, tienes hermanos?",
+       "de": "Ja, eine Schwester. Und du, hast du Geschwister?",
+       "next": "n3"
+      },
+      {
+       "text": "No, no tengo hijos.",
+       "de": "Nein, ich habe keine Kinder.",
+       "bad": "Ana fragt nach Geschwistern (hermanos), nicht nach Kindern (hijos)."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Ana",
+     "text": "¡Qué bien! ¿Y tú tienes hijos?",
+     "de": "Wie schön! Und hast du Kinder?",
+     "opts": [
+      {
+       "text": "No, no tengo hijos.",
+       "de": "Nein, ich habe keine Kinder.",
+       "next": "n4"
+      },
+      {
+       "text": "Sí, tengo dos hijos.",
+       "de": "Ja, ich habe zwei Kinder.",
+       "bad": "Die zwei Kinder sind von deiner Schwester. Du selbst hast keine Kinder: «No, no tengo hijos.»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Ana",
+     "text": "Sí, tengo un hermano. Es muy simpático. ¿Y tú tienes hijos?",
+     "de": "Ja, ich habe einen Bruder. Er ist sehr nett. Und hast du Kinder?",
+     "opts": [
+      {
+       "text": "No, no tengo hijos. Pero mi hermana tiene dos.",
+       "de": "Nein, ich habe keine Kinder. Aber meine Schwester hat zwei.",
+       "next": "n4"
+      },
+      {
+       "text": "No, no tengo hermanos.",
+       "de": "Nein, ich habe keine Geschwister.",
+       "bad": "Ana fragt jetzt nach Kindern (hijos), nicht nach Geschwistern (hermanos). Und du hast ja eine Schwester."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Ana",
+     "text": "¿Y trabajas en Zúrich?",
+     "de": "Und arbeitest du in Zürich?",
+     "opts": [
+      {
+       "text": "Sí, trabajo en una oficina. ¿Y tú?",
+       "de": "Ja, ich arbeite in einem Büro. Und du?",
+       "next": "n5"
+      },
+      {
+       "text": "Sí, en una oficina. Tomo el autobús a las siete y media.",
+       "de": "Ja, in einem Büro. Ich nehme um halb acht den Bus.",
+       "next": "n5"
+      },
+      {
+       "text": "Sí, vivo en Zúrich.",
+       "de": "Ja, ich wohne in Zürich.",
+       "bad": "Ana fragt nach deiner Arbeit (trabajas), nicht nach deinem Wohnort (vives)."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Ana",
+     "text": "Yo también trabajo en una oficina, aquí en Ciudad de México.",
+     "de": "Ich arbeite auch in einem Büro, hier in Mexiko-Stadt.",
+     "opts": [
+      {
+       "text": "¡Qué bien! ¿Te gusta tu trabajo?",
+       "de": "Wie schön! Gefällt dir deine Arbeit?",
+       "next": "n6"
+      },
+      {
+       "text": "¿En una oficina también? ¿Y te gusta?",
+       "de": "Auch in einem Büro? Und gefällt es dir?",
+       "next": "n6"
+      },
+      {
+       "text": "¡Qué bien! ¿Le gusta su trabajo?",
+       "de": "Wie schön! Gefällt Ihnen Ihre Arbeit?",
+       "bad": "Ana ist eine Freundin, ihr duzt euch. «le gusta» und «su» sind hier die Sie-Form. Zu Ana sagst du: «¿Te gusta tu trabajo?»"
+      }
+     ]
+    },
+    "n6": {
+     "who": "Ana",
+     "text": "Sí, me gusta mucho. ¿Y qué te gusta hacer el fin de semana?",
+     "de": "Ja, sehr. Und was machst du am Wochenende gern?",
+     "opts": [
+      {
+       "text": "Me gusta cocinar y ver películas.",
+       "de": "Ich koche gern und schaue gern Filme.",
+       "next": "n7"
+      },
+      {
+       "text": "Me gusta el fútbol, pero no juego bien.",
+       "de": "Ich mag Fussball, aber ich spiele nicht gut.",
+       "next": "n8"
+      },
+      {
+       "text": "Trabajo en una oficina.",
+       "de": "Ich arbeite in einem Büro.",
+       "bad": "Das hast du schon gesagt. Ana fragt jetzt, was du am Wochenende gern machst."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Ana",
+     "text": "¡A mí también me gustan las películas! El viernes voy al cine. ¿Vas también?",
+     "de": "Ich mag Filme auch! Am Freitag gehe ich ins Kino. Kommst du auch?",
+     "opts": [
+      {
+       "text": "¡Sí, claro! ¿A qué hora?",
+       "de": "Ja, klar! Um wie viel Uhr?",
+       "next": "n9"
+      },
+      {
+       "text": "No me gusta el cine.",
+       "de": "Ich mag Kino nicht.",
+       "bad": "Du hast gerade gesagt, dass du gern Filme schaust. Das passt nicht zusammen."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Ana",
+     "text": "Yo nunca juego al fútbol. Me gusta más nadar: nado los martes. ¿Te gusta nadar?",
+     "de": "Ich spiele nie Fussball. Ich schwimme lieber: Ich schwimme dienstags. Schwimmst du gern?",
+     "opts": [
+      {
+       "text": "¡Sí, a mí también me gusta nadar!",
+       "de": "Ja, ich schwimme auch gern!",
+       "next": "n10"
+      },
+      {
+       "text": "No mucho. Me gusta más caminar.",
+       "de": "Nicht so sehr. Ich gehe lieber spazieren.",
+       "next": "n10"
+      },
+      {
+       "text": "No, no me gusta el fútbol.",
+       "de": "Nein, ich mag Fussball nicht.",
+       "bad": "Ana fragt nach Schwimmen (nadar), nicht nach Fussball. Und du magst Fussball ja."
+      }
+     ]
+    },
+    "n9": {
+     "who": "Ana",
+     "text": "A las ocho de la noche. ¡Hasta el viernes, Pietro!",
+     "de": "Um acht Uhr abends. Bis Freitag, Pietro!",
+     "end": true
+    },
+    "n10": {
+     "who": "Ana",
+     "text": "¡Uy, son las seis y media! Hasta luego, Pietro.",
+     "de": "Oh, es ist halb sieben! Bis später, Pietro.",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-03",
+   "level": "A1",
+   "after": "es-a1-10",
+   "title": "Una mesa para uno",
+   "de": "Ein Tisch für eine Person",
+   "icon": "plate",
+   "intro": "Pietro isst allein in einem kleinen Restaurant in Ciudad de México zu Mittag. Eine Kellnerin kommt zu ihm.",
+   "goal": "Bestell etwas zu trinken und zu essen, sag, wie es dir schmeckt, und bezahl am Schluss.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Mesera",
+     "text": "¡Buenas tardes! ¿Una mesa para uno?",
+     "de": "Guten Tag! Ein Tisch für eine Person?",
+     "opts": [
+      {
+       "text": "Sí, para uno, por favor.",
+       "de": "Ja, für eine Person, bitte.",
+       "next": "n2"
+      },
+      {
+       "text": "Sí. ¿Me trae el menú, por favor?",
+       "de": "Ja. Bringen Sie mir bitte die Speisekarte?",
+       "next": "n3"
+      },
+      {
+       "text": "Sí. La cuenta, por favor.",
+       "de": "Ja. Die Rechnung, bitte.",
+       "bad": "Die Rechnung kommt am Schluss. Du kommst gerade erst ins Restaurant."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Mesera",
+     "text": "Muy bien. Aquí está el menú. ¿Qué desea tomar?",
+     "de": "Sehr gut. Hier ist die Speisekarte. Was möchten Sie trinken?",
+     "opts": [
+      {
+       "text": "Quisiera un jugo de mango, por favor.",
+       "de": "Ich hätte gern einen Mangosaft, bitte.",
+       "next": "n4"
+      },
+      {
+       "text": "Un agua, por favor.",
+       "de": "Ein Wasser, bitte.",
+       "next": "n4"
+      },
+      {
+       "text": "Me gusta el café.",
+       "de": "Ich mag Kaffee.",
+       "bad": "Damit sagst du nur, dass du Kaffee allgemein magst. Zum Bestellen sagst du «Quisiera un café» oder «Un café, por favor»."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Mesera",
+     "text": "Claro, aquí tiene. ¿Y para tomar?",
+     "de": "Natürlich, bitte sehr. Und zum Trinken?",
+     "opts": [
+      {
+       "text": "¿Me trae un café con leche, por favor?",
+       "de": "Bringen Sie mir bitte einen Milchkaffee?",
+       "next": "n4"
+      },
+      {
+       "text": "Para mí, un agua, por favor.",
+       "de": "Für mich ein Wasser, bitte.",
+       "next": "n4"
+      },
+      {
+       "text": "¿Me traes un café con leche?",
+       "de": "Bringst du mir einen Milchkaffee?",
+       "bad": "Die Kellnerin kennst du nicht. Mit «traes» duzt du sie. Höflich heisst es «¿Me trae …, por favor?»."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Mesera",
+     "text": "¿Y para comer?",
+     "de": "Und zum Essen?",
+     "opts": [
+      {
+       "text": "Para mí, la sopa y el pescado, por favor.",
+       "de": "Für mich die Suppe und den Fisch, bitte.",
+       "next": "n5"
+      },
+      {
+       "text": "¿Qué hay hoy?",
+       "de": "Was gibt es heute?",
+       "next": "n6"
+      },
+      {
+       "text": "Sí, por favor.",
+       "de": "Ja, bitte.",
+       "bad": "Die Kellnerin will wissen, was du essen möchtest. Ein «Ja» reicht hier nicht: Sag, was du möchtest."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Mesera",
+     "text": "Hoy hay sopa de tortilla, pescado y carne con frijoles.",
+     "de": "Heute gibt es Tortillasuppe, Fisch und Fleisch mit Bohnen.",
+     "opts": [
+      {
+       "text": "Quisiera el pescado, por favor.",
+       "de": "Ich hätte gern den Fisch, bitte.",
+       "next": "n5"
+      },
+      {
+       "text": "Para mí, la sopa de tortilla y la carne.",
+       "de": "Für mich die Tortillasuppe und das Fleisch.",
+       "next": "n5"
+      },
+      {
+       "text": "Quiero el pollo con arroz.",
+       "de": "Ich möchte das Poulet mit Reis.",
+       "bad": "Hör genau hin: Heute gibt es Tortillasuppe, Fisch und Fleisch mit Bohnen. Poulet ist nicht dabei."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Mesera",
+     "text": "¿Todo bien? ¿Le gusta la comida?",
+     "de": "Alles gut? Schmeckt Ihnen das Essen?",
+     "opts": [
+      {
+       "text": "Sí, todo está delicioso, gracias.",
+       "de": "Ja, alles ist köstlich, danke.",
+       "next": "n7"
+      },
+      {
+       "text": "¡Sí, mucho! La comida está muy rica.",
+       "de": "Ja, sehr! Das Essen ist sehr lecker.",
+       "next": "n7"
+      },
+      {
+       "text": "Sí, son las dos.",
+       "de": "Ja, es ist zwei Uhr.",
+       "bad": "Sie fragt nicht nach der Uhrzeit, sondern ob dir das Essen schmeckt."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Mesera",
+     "text": "¿Desea un postre o un café?",
+     "de": "Möchten Sie ein Dessert oder einen Kaffee?",
+     "opts": [
+      {
+       "text": "No, gracias. ¿Me trae la cuenta, por favor?",
+       "de": "Nein, danke. Bringen Sie mir bitte die Rechnung?",
+       "next": "n8"
+      },
+      {
+       "text": "Un postre, por favor. ¿Qué hay?",
+       "de": "Ein Dessert, bitte. Was gibt es?",
+       "next": "n9"
+      },
+      {
+       "text": "Sí, gracias.",
+       "de": "Ja, danke.",
+       "bad": "Sie fragt: Dessert oder Kaffee? Ein «Ja» ist hier unklar. Sag, was du möchtest, oder «No, gracias»."
+      }
+     ]
+    },
+    "n9": {
+     "who": "Mesera",
+     "text": "Hay flan y fruta.",
+     "de": "Es gibt Flan (eine Art Caramelköpfli) und Früchte.",
+     "opts": [
+      {
+       "text": "El flan, por favor. Y después, la cuenta.",
+       "de": "Den Flan, bitte. Und danach die Rechnung.",
+       "next": "n8"
+      },
+      {
+       "text": "Fruta, por favor, y después la cuenta.",
+       "de": "Früchte, bitte, und danach die Rechnung.",
+       "next": "n8"
+      }
+     ]
+    },
+    "n8": {
+     "who": "Mesera",
+     "text": "Aquí está la cuenta. Son doscientos sesenta pesos.",
+     "de": "Hier ist die Rechnung. Das macht zweihundertsechzig Pesos.",
+     "opts": [
+      {
+       "text": "Aquí tiene trescientos pesos. Así está bien.",
+       "de": "Hier sind dreihundert Pesos. Stimmt so.",
+       "next": "end",
+       "note": "«Así está bien» heisst «stimmt so»: Die vierzig Pesos sind das Trinkgeld (la propina). In Mexiko gibt man im Restaurant meist 10 bis 15 Prozent."
+      },
+      {
+       "text": "Aquí tiene. Y la propina es para usted.",
+       "de": "Bitte sehr. Und das Trinkgeld ist für Sie.",
+       "next": "end"
+      },
+      {
+       "text": "¿Cuánto cuesta?",
+       "de": "Wie viel kostet es?",
+       "bad": "Den Preis hat sie gerade gesagt: zweihundertsechzig Pesos."
+      }
+     ]
+    },
+    "end": {
+     "who": "Mesera",
+     "text": "¡Muchas gracias, señor! Hasta luego.",
+     "de": "Vielen Dank! Auf Wiedersehen.",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-04",
+   "level": "A1",
+   "after": "es-a1-05",
+   "title": "¿Dónde está el museo?",
+   "de": "Wo ist das Museum?",
+   "icon": "chat",
+   "intro": "Pietro ist in Ciudad de México und sucht ein Museum. An einem Morgen fragt er einen älteren Herrn auf der Strasse nach dem Weg.",
+   "goal": "Frag den Herrn höflich nach dem Weg zum Museum und hör gut zu: rechts oder links, geradeaus, nah oder weit?",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Señor",
+     "text": "Buenos días.",
+     "de": "Guten Morgen.",
+     "opts": [
+      {
+       "text": "Buenos días, señor. Disculpe, ¿dónde está el museo?",
+       "de": "Guten Morgen. Entschuldigen Sie, wo ist das Museum?",
+       "next": "n2",
+       "note": "«Disculpe» (entschuldigen Sie) ist die höfliche Form für Fremde. Wo etwas ist, fragst du mit «¿Dónde está …?»."
+      },
+      {
+       "text": "Buenos días. ¿Dónde está el museo, por favor?",
+       "de": "Guten Morgen. Wo ist das Museum, bitte?",
+       "next": "n2"
+      },
+      {
+       "text": "¡Hola! ¿Cómo estás? ¿Dónde está el museo?",
+       "de": "Hallo! Wie geht es dir? Wo ist das Museum?",
+       "bad": "Den älteren Herrn kennst du nicht. Mit Fremden und älteren Menschen sprichst du mit «usted». «¿Cómo estás?» ist die Du-Form."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Señor",
+     "text": "¿El museo? Está cerca. Todo recto y después a la derecha.",
+     "de": "Das Museum? Es ist in der Nähe. Geradeaus und dann rechts.",
+     "opts": [
+      {
+       "text": "Todo recto y a la derecha. Muchas gracias.",
+       "de": "Geradeaus und rechts. Vielen Dank.",
+       "next": "n5",
+       "note": "In Mexiko hörst du für «geradeaus» oft auch «derecho». Nicht verwechseln mit «a la derecha» (rechts)."
+      },
+      {
+       "text": "Perdón, ¿a la derecha o a la izquierda?",
+       "de": "Entschuldigung, rechts oder links?",
+       "next": "n4"
+      },
+      {
+       "text": "¿Está lejos?",
+       "de": "Ist es weit?",
+       "bad": "Der Herr hat es gerade gesagt: «Está cerca», es ist in der Nähe."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Señor",
+     "text": "A la derecha. Todo recto y después a la derecha. Está a cinco minutos.",
+     "de": "Rechts. Geradeaus und dann rechts. Es sind fünf Minuten von hier.",
+     "opts": [
+      {
+       "text": "Ah, a la derecha. Muchas gracias.",
+       "de": "Ah, rechts. Vielen Dank.",
+       "next": "n5"
+      },
+      {
+       "text": "¿A cinco horas? ¡Uy, está muy lejos!",
+       "de": "Fünf Stunden? Oh, das ist sehr weit!",
+       "bad": "Er sagt «cinco minutos» (fünf Minuten), nicht fünf Stunden (horas). Das Museum ist nah."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Señor",
+     "text": "De nada. Pero hoy es lunes, ¿no? Los lunes el museo no abre.",
+     "de": "Gern geschehen. Aber heute ist Montag, oder? Montags ist das Museum geschlossen.",
+     "opts": [
+      {
+       "text": "¡Uy! ¿Y mañana? ¿A qué hora abre?",
+       "de": "Oh! Und morgen? Um wie viel Uhr öffnet es?",
+       "next": "n6"
+      },
+      {
+       "text": "¡Ay, no! Entonces voy mañana.",
+       "de": "Oh nein! Dann gehe ich morgen.",
+       "next": "n7"
+      },
+      {
+       "text": "Sí, son las diez.",
+       "de": "Ja, es ist zehn Uhr.",
+       "bad": "Er fragt nicht nach der Uhrzeit. Er sagt, dass das Museum montags geschlossen ist."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Señor",
+     "text": "Mañana es martes. Abre a las diez de la mañana.",
+     "de": "Morgen ist Dienstag. Es öffnet um zehn Uhr morgens.",
+     "opts": [
+      {
+       "text": "A las diez. Muchas gracias, señor.",
+       "de": "Um zehn. Vielen Dank.",
+       "next": "end"
+      },
+      {
+       "text": "Muy bien, a las diez de la noche.",
+       "de": "Gut, um zehn Uhr abends.",
+       "bad": "Hör genau hin: Er sagt «de la mañana», also um zehn Uhr morgens."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Señor",
+     "text": "Muy bien. Mañana abre a las diez de la mañana.",
+     "de": "Gut. Morgen öffnet es um zehn Uhr morgens.",
+     "opts": [
+      {
+       "text": "Perfecto. Muchas gracias, señor. ¡Adiós!",
+       "de": "Perfekt. Vielen Dank. Auf Wiedersehen!",
+       "next": "end"
+      },
+      {
+       "text": "Muy bien, entonces voy hoy a las diez.",
+       "de": "Gut, dann gehe ich heute um zehn.",
+       "bad": "Heute ist Montag, da ist das Museum geschlossen. Es öffnet morgen (mañana) um zehn."
+      }
+     ]
+    },
+    "end": {
+     "who": "Señor",
+     "text": "¡Con mucho gusto! Buen día.",
+     "de": "Sehr gern! Einen schönen Tag.",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-05",
+   "level": "A1",
+   "after": "es-a1-09",
+   "title": "En el hotel",
+   "de": "Im Hotel",
+   "icon": "key",
+   "intro": "Pietro kommt am Abend in Oaxaca (Mexiko) an. An der Rezeption eines kleinen Hotels fragt er nach einem Zimmer.",
+   "goal": "Frag nach einem Zimmer für dich allein, sag, wie viele Nächte du bleibst, und frag nach dem Preis.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Recepcionista",
+     "text": "Buenas noches. ¿Busca una habitación?",
+     "de": "Guten Abend. Suchen Sie ein Zimmer?",
+     "opts": [
+      {
+       "text": "Sí, una habitación para una persona, por favor.",
+       "de": "Ja, ein Zimmer für eine Person, bitte.",
+       "next": "n2",
+       "note": "la habitación = das Zimmer"
+      },
+      {
+       "text": "Sí. ¿Tiene una habitación para una persona?",
+       "de": "Ja. Haben Sie ein Zimmer für eine Person?",
+       "next": "n2"
+      },
+      {
+       "text": "Sí. ¿Tienes una habitación para mí?",
+       "de": "Ja. Hast du ein Zimmer für mich?",
+       "bad": "Die Frau an der Rezeption kennst du nicht. «¿Tienes …?» ist die Du-Form. Höflich heisst es «¿Tiene …?» (usted)."
+      },
+      {
+       "text": "No, gracias. Quiero un café.",
+       "de": "Nein, danke. Ich möchte einen Kaffee.",
+       "bad": "Du bist in einem Hotel und brauchst für die Nacht ein Zimmer (una habitación)."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Recepcionista",
+     "text": "Sí, claro. ¿Para cuántas noches?",
+     "de": "Ja, natürlich. Für wie viele Nächte?",
+     "opts": [
+      {
+       "text": "Para tres noches, por favor.",
+       "de": "Für drei Nächte, bitte.",
+       "next": "n3"
+      },
+      {
+       "text": "Para una noche. ¿Cuánto cuesta?",
+       "de": "Für eine Nacht. Wie viel kostet es?",
+       "next": "n5"
+      },
+      {
+       "text": "A las diez de la noche.",
+       "de": "Um zehn Uhr abends.",
+       "bad": "Sie fragt nicht nach der Uhrzeit, sondern für wie viele Nächte (¿cuántas noches?) du bleibst."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Recepcionista",
+     "text": "Muy bien, tres noches: hasta el jueves.",
+     "de": "Sehr gut, drei Nächte: bis Donnerstag.",
+     "opts": [
+      {
+       "text": "Perfecto. ¿Cuánto cuesta la habitación?",
+       "de": "Perfekt. Wie viel kostet das Zimmer?",
+       "next": "n5"
+      },
+      {
+       "text": "Muy bien. ¿Y cuánto cuesta una noche?",
+       "de": "Sehr gut. Und wie viel kostet eine Nacht?",
+       "next": "n5"
+      }
+     ]
+    },
+    "n5": {
+     "who": "Recepcionista",
+     "text": "Cuesta ochocientos pesos por noche, con desayuno.",
+     "de": "Es kostet achthundert Pesos pro Nacht, mit Frühstück.",
+     "opts": [
+      {
+       "text": "Muy bien. ¿A qué hora es el desayuno?",
+       "de": "Sehr gut. Um wie viel Uhr gibt es Frühstück?",
+       "next": "n6"
+      },
+      {
+       "text": "Es un poco caro. ¿Hay una habitación más barata?",
+       "de": "Das ist ein bisschen teuer. Gibt es ein günstigeres Zimmer?",
+       "next": "n7"
+      },
+      {
+       "text": "¿Cuánto cuesta la habitación?",
+       "de": "Wie viel kostet das Zimmer?",
+       "bad": "Den Preis hat sie gerade gesagt: achthundert Pesos pro Nacht."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Recepcionista",
+     "text": "El desayuno es de siete a diez de la mañana.",
+     "de": "Frühstück gibt es von sieben bis zehn Uhr morgens.",
+     "opts": [
+      {
+       "text": "Perfecto. Quiero la habitación, por favor.",
+       "de": "Perfekt. Ich möchte das Zimmer, bitte.",
+       "next": "n8"
+      },
+      {
+       "text": "Muy bien, a las siete de la noche.",
+       "de": "Gut, um sieben Uhr abends.",
+       "bad": "Frühstück gibt es am Morgen: von sieben bis zehn Uhr morgens (de la mañana)."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Recepcionista",
+     "text": "Sí, hay una habitación pequeña. Cuesta seiscientos pesos, sin desayuno.",
+     "de": "Ja, es gibt ein kleines Zimmer. Es kostet sechshundert Pesos, ohne Frühstück.",
+     "opts": [
+      {
+       "text": "Perfecto, quiero la habitación pequeña.",
+       "de": "Perfekt, ich möchte das kleine Zimmer.",
+       "next": "n8"
+      },
+      {
+       "text": "No, gracias. Quiero la habitación con desayuno.",
+       "de": "Nein, danke. Ich möchte das Zimmer mit Frühstück.",
+       "next": "n8"
+      },
+      {
+       "text": "¡Qué bien, con desayuno!",
+       "de": "Wie schön, mit Frühstück!",
+       "bad": "Hör genau hin: «sin desayuno» heisst ohne Frühstück."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Recepcionista",
+     "text": "Muy bien. ¿Cómo se llama usted?",
+     "de": "Sehr gut. Wie heissen Sie?",
+     "opts": [
+      {
+       "text": "Me llamo Pietro. Soy de Suiza.",
+       "de": "Ich heisse Pietro. Ich komme aus der Schweiz.",
+       "next": "n9"
+      },
+      {
+       "text": "Tengo cuarenta años.",
+       "de": "Ich bin vierzig Jahre alt.",
+       "bad": "Sie fragt nach deinem Namen, nicht nach deinem Alter."
+      }
+     ]
+    },
+    "n9": {
+     "who": "Recepcionista",
+     "text": "Gracias, señor. Su habitación es la número doce.",
+     "de": "Danke. Ihr Zimmer hat die Nummer zwölf.",
+     "opts": [
+      {
+       "text": "La número doce. Muchas gracias.",
+       "de": "Die Nummer zwölf. Vielen Dank.",
+       "next": "end"
+      },
+      {
+       "text": "Muchas gracias. ¡Buenas noches!",
+       "de": "Vielen Dank. Gute Nacht!",
+       "next": "end"
+      },
+      {
+       "text": "Gracias. ¡Buenos días!",
+       "de": "Danke. Guten Morgen!",
+       "bad": "Es ist Abend. Zum Abschied passt «¡Buenas noches!» (gute Nacht)."
+      }
+     ]
+    },
+    "end": {
+     "who": "Recepcionista",
+     "text": "De nada. ¡Bienvenido a Oaxaca!",
+     "de": "Gern geschehen. Willkommen in Oaxaca!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-06",
+   "level": "A1",
+   "after": "es-a1-05",
+   "title": "En el aeropuerto",
+   "de": "Am Flughafen",
+   "icon": "plane",
+   "intro": "Pietro fliegt von Bogotá nach Lima. Am Flughafen geht er zum Check-in-Schalter.",
+   "goal": "Gib deinen Pass ab, sag, wie viele Koffer du hast, und frag nach dem Gate und der Abflugzeit.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Empleada",
+     "text": "Buenos días. Su pasaporte, por favor.",
+     "de": "Guten Morgen. Ihren Pass, bitte.",
+     "opts": [
+      {
+       "text": "Buenos días. Aquí tiene.",
+       "de": "Guten Morgen. Bitte sehr.",
+       "next": "n2",
+       "note": "«Aquí tiene» sagst du, wenn du jemandem etwas gibst (usted)."
+      },
+      {
+       "text": "Sí, claro. Aquí tiene mi pasaporte.",
+       "de": "Ja, natürlich. Hier ist mein Pass.",
+       "next": "n2"
+      },
+      {
+       "text": "Hola. ¿Cómo estás?",
+       "de": "Hallo. Wie geht es dir?",
+       "bad": "Die Frau am Schalter kennst du nicht: Mit Fremden sagst du «usted», nicht «tú» (estás). Und sie will jetzt deinen Pass sehen."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Empleada",
+     "text": "Gracias. Usted es Pietro, de Suiza. ¿Viaja hoy a Lima?",
+     "de": "Danke. Sie sind Pietro, aus der Schweiz. Reisen Sie heute nach Lima?",
+     "opts": [
+      {
+       "text": "Sí, a Lima.",
+       "de": "Ja, nach Lima.",
+       "next": "n3"
+      },
+      {
+       "text": "No, soy de Bogotá.",
+       "de": "Nein, ich bin aus Bogotá.",
+       "bad": "Du kommst aus der Schweiz, das steht in deinem Pass. Sie fragt, ob du heute nach Lima reist."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Empleada",
+     "text": "Muy bien. ¿Cuántas maletas tiene?",
+     "de": "Sehr gut. Wie viele Koffer haben Sie?",
+     "opts": [
+      {
+       "text": "Tengo una maleta.",
+       "de": "Ich habe einen Koffer.",
+       "next": "n4"
+      },
+      {
+       "text": "Solo una.",
+       "de": "Nur einen.",
+       "next": "n4"
+      },
+      {
+       "text": "Sí, tengo.",
+       "de": "Ja, habe ich.",
+       "bad": "Sie fragt «wie viele» (¿cuántas?). Sag eine Zahl: «Tengo una maleta.»"
+      }
+     ]
+    },
+    "n4": {
+     "who": "Empleada",
+     "text": "Muy bien. Aquí tiene su pasaporte y su pase de abordar.",
+     "de": "Sehr gut. Hier sind Ihr Pass und Ihre Bordkarte.",
+     "opts": [
+      {
+       "text": "Gracias. ¿A qué hora sale el vuelo?",
+       "de": "Danke. Um wie viel Uhr geht der Flug?",
+       "next": "n5",
+       "note": "el vuelo = der Flug; sale = geht ab, startet"
+      },
+      {
+       "text": "Gracias. ¿Qué puerta es?",
+       "de": "Danke. Welches Gate ist es?",
+       "next": "n6",
+       "note": "la puerta = die Tür; am Flughafen: das Gate"
+      },
+      {
+       "text": "De nada.",
+       "de": "Gern geschehen.",
+       "bad": "«De nada» sagt man, wenn sich jemand bei dir bedankt. Sie gibt dir etwas, also sagst du «Gracias»."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Empleada",
+     "text": "Sale a las once y media por la puerta doce.",
+     "de": "Er geht um halb zwölf, ab Gate zwölf.",
+     "opts": [
+      {
+       "text": "A las once y media. Muy bien, gracias.",
+       "de": "Um halb zwölf. Sehr gut, danke.",
+       "next": "n7"
+      },
+      {
+       "text": "Perfecto, a las doce.",
+       "de": "Perfekt, um zwölf.",
+       "bad": "Zwölf ist die Nummer des Gates (la puerta doce). Der Flug geht um halb zwölf (a las once y media)."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Empleada",
+     "text": "La puerta doce. El vuelo sale a las once y media.",
+     "de": "Gate zwölf. Der Flug geht um halb zwölf.",
+     "opts": [
+      {
+       "text": "Puerta doce, a las once y media. Gracias.",
+       "de": "Gate zwölf, um halb zwölf. Danke.",
+       "next": "n7"
+      },
+      {
+       "text": "Muy bien: puerta dos.",
+       "de": "Gut: Gate zwei.",
+       "bad": "Hör genau hin: «doce» ist zwölf, «dos» ist zwei."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Empleada",
+     "text": "Ahora son las nueve. Tiene tiempo para un café.",
+     "de": "Jetzt ist es neun Uhr. Sie haben Zeit für einen Kaffee.",
+     "opts": [
+      {
+       "text": "¡Perfecto! Muchas gracias.",
+       "de": "Perfekt! Vielen Dank.",
+       "next": "end"
+      },
+      {
+       "text": "Muy bien. ¿Hay un café aquí?",
+       "de": "Gut. Gibt es hier ein Café?",
+       "next": "end2"
+      },
+      {
+       "text": "Gracias. ¡Buenas noches!",
+       "de": "Danke. Gute Nacht!",
+       "bad": "Es ist neun Uhr morgens. «Buenas noches» sagt man am Abend. Hier passt «Gracias» oder «Hasta luego»."
+      }
+     ]
+    },
+    "end": {
+     "who": "Empleada",
+     "text": "De nada. ¡Buen viaje!",
+     "de": "Gern geschehen. Gute Reise!",
+     "end": true
+    },
+    "end2": {
+     "who": "Empleada",
+     "text": "Sí, allá, a la izquierda. ¡Buen viaje!",
+     "de": "Ja, dort drüben links. Gute Reise!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "es-talk-07",
+   "level": "A1",
+   "after": "es-a1-05",
+   "title": "En el consultorio",
+   "de": "In der Arztpraxis",
+   "icon": "heart",
+   "intro": "Rollenspiel im Spanischkurs in Lima: Pietro spielt den Empfang einer kleinen Arztpraxis. Die Lehrerin spielt eine ältere Patientin.",
+   "goal": "Nimm die Angaben der Patientin auf: Name, Termin, Alter und Telefonnummer. Frag sie auch, wie es ihr geht. Sprich mit ihr in der Sie-Form (usted).",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Paciente",
+     "text": "Buenos días.",
+     "de": "Guten Morgen.",
+     "opts": [
+      {
+       "text": "Buenos días, señora. ¿Cómo se llama usted?",
+       "de": "Guten Morgen. Wie heissen Sie?",
+       "next": "n2"
+      },
+      {
+       "text": "Buenos días. ¿Tiene una cita?",
+       "de": "Guten Morgen. Haben Sie einen Termin?",
+       "next": "n3",
+       "note": "la cita = der Termin (zum Beispiel beim Arzt)"
+      },
+      {
+       "text": "¡Hola! ¿Cómo te llamas?",
+       "de": "Hallo! Wie heisst du?",
+       "bad": "Die Patientin ist älter, und du kennst sie nicht. In der Praxis sprichst du mit «usted»: «¿Cómo se llama usted?»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Paciente",
+     "text": "Me llamo Teresa Morales. Tengo una cita a las diez.",
+     "de": "Ich heisse Teresa Morales. Ich habe um zehn Uhr einen Termin.",
+     "opts": [
+      {
+       "text": "Muy bien, señora Morales. ¿Cuántos años tiene?",
+       "de": "Gut, Frau Morales. Wie alt sind Sie?",
+       "next": "n4"
+      },
+      {
+       "text": "Mucho gusto, Teresa. ¿Cuántos años tienes?",
+       "de": "Freut mich, Teresa. Wie alt bist du?",
+       "bad": "Die Patientin kennst du nicht. Sag «señora Morales» und frag in der Sie-Form: «¿Cuántos años tiene?»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Paciente",
+     "text": "Sí, a las diez. Me llamo Teresa Morales.",
+     "de": "Ja, um zehn Uhr. Ich heisse Teresa Morales.",
+     "opts": [
+      {
+       "text": "Gracias, señora Morales. ¿Cuántos años tiene usted?",
+       "de": "Danke, Frau Morales. Wie alt sind Sie?",
+       "next": "n4"
+      },
+      {
+       "text": "¿Cómo se llama usted?",
+       "de": "Wie heissen Sie?",
+       "bad": "Sie hat ihren Namen gerade gesagt: Teresa Morales."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Paciente",
+     "text": "Tengo sesenta y ocho años.",
+     "de": "Ich bin achtundsechzig Jahre alt.",
+     "opts": [
+      {
+       "text": "Gracias. ¿Y su número de teléfono, por favor?",
+       "de": "Danke. Und Ihre Telefonnummer, bitte?",
+       "next": "n5"
+      },
+      {
+       "text": "Sesenta y ocho. ¿Tiene celular?",
+       "de": "Achtundsechzig. Haben Sie ein Handy?",
+       "next": "n5"
+      },
+      {
+       "text": "Tengo cuarenta años.",
+       "de": "Ich bin vierzig Jahre alt.",
+       "bad": "Hier geht es nicht um dich: Du nimmst die Angaben der Patientin auf. Frag jetzt nach ihrer Telefonnummer."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Paciente",
+     "text": "Sí, claro. Es el nueve, nueve, cinco, cuatro, tres, dos, siete, uno, ocho.",
+     "de": "Ja, natürlich. Die Nummer ist: neun, neun, fünf, vier, drei, zwei, sieben, eins, acht.",
+     "opts": [
+      {
+       "text": "Nueve, nueve, cinco, cuatro, tres, dos, siete, uno, ocho. Gracias.",
+       "de": "Neun, neun, fünf, vier, drei, zwei, sieben, eins, acht. Danke.",
+       "next": "n7"
+      },
+      {
+       "text": "Nueve, nueve, quince, cuatro, tres, dos, siete, uno, ocho. Gracias.",
+       "de": "Neun, neun, fünfzehn, vier, drei, zwei, sieben, eins, acht. Danke.",
+       "bad": "Hör genau hin: Sie sagt «cinco» (fünf), nicht «quince» (fünfzehn)."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Paciente",
+     "text": "¿Qué hora es, por favor?",
+     "de": "Wie spät ist es, bitte?",
+     "opts": [
+      {
+       "text": "Son quince para las diez.",
+       "de": "Es ist Viertel vor zehn.",
+       "next": "n8"
+      },
+      {
+       "text": "Son las diez menos cuarto.",
+       "de": "Es ist Viertel vor zehn.",
+       "next": "n8"
+      },
+      {
+       "text": "A las diez.",
+       "de": "Um zehn Uhr.",
+       "bad": "Sie fragt, wie spät es jetzt ist. «A las diez» heisst «um zehn Uhr»: Das ist ihr Termin. Die Uhrzeit sagst du mit «Son las …» oder «Son quince para las …»."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Paciente",
+     "text": "Gracias, joven.",
+     "de": "Danke, junger Mann.",
+     "opts": [
+      {
+       "text": "De nada. ¿Y cómo está usted hoy, señora?",
+       "de": "Gern geschehen. Und wie geht es Ihnen heute?",
+       "next": "n9"
+      },
+      {
+       "text": "De nada. ¿Y cómo estás?",
+       "de": "Gern geschehen. Und wie geht es dir?",
+       "bad": "Mit der Patientin sprichst du in der Sie-Form: «¿Cómo está usted?» «¿Cómo estás?» sagst du zu Freunden."
+      },
+      {
+       "text": "¡Adiós, señora!",
+       "de": "Auf Wiedersehen!",
+       "bad": "Die Patientin geht noch nicht, sie wartet auf ihren Termin. Frag sie lieber, wie es ihr geht."
+      }
+     ]
+    },
+    "n9": {
+     "who": "Paciente",
+     "text": "No muy bien. Tengo dolor de cabeza.",
+     "de": "Nicht sehr gut. Ich habe Kopfschmerzen.",
+     "opts": [
+      {
+       "text": "Lo siento, señora. Su cita es a las diez.",
+       "de": "Das tut mir leid. Ihr Termin ist um zehn Uhr.",
+       "next": "end",
+       "note": "«Lo siento» heisst «das tut mir leid»."
+      },
+      {
+       "text": "Lo siento. ¿Quiere un poco de agua?",
+       "de": "Das tut mir leid. Möchten Sie etwas Wasser?",
+       "next": "end"
+      },
+      {
+       "text": "¡Qué bien!",
+       "de": "Wie schön!",
+       "bad": "Der Patientin geht es nicht gut. «¡Qué bien!» (wie schön!) passt hier nicht. Sag lieber «Lo siento» (das tut mir leid)."
+      }
+     ]
+    },
+    "end": {
+     "who": "Paciente",
+     "text": "Gracias, joven. Usted es muy amable.",
+     "de": "Danke, junger Mann. Sie sind sehr freundlich.",
+     "end": true
+    }
+   }
+  }
+ ]
+}

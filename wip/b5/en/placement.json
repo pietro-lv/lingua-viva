@@ -1,0 +1,573 @@
+{
+ "items": [
+  {
+   "id": "p01",
+   "level": "A1",
+   "skill": "hoeren",
+   "lesson": "en-a1-01",
+   "q": "Welche Antwort passt?",
+   "de": "Guten Abend! Wie geht es dir? – Mir geht es gut, danke. Und dir?",
+   "opts": [
+    "I'm fine, thanks. And you?",
+    "Good night!",
+    "I'm forty."
+   ],
+   "optsDe": [
+    "Mir geht es gut, danke. Und dir?",
+    "Gute Nacht!",
+    "Ich bin vierzig."
+   ],
+   "a": 0,
+   "say": "Good evening! How are you?",
+   "why": "Auf «How are you?» (Wie geht es dir?) antwortet man «I'm fine, thanks. And you?». «Good night» sagt man nur zum Abschied."
+  },
+  {
+   "id": "p02",
+   "level": "A1",
+   "skill": "grammatik",
+   "lesson": "en-a1-02",
+   "q": "Mrs. Miller ___ from Chicago.",
+   "de": "Mrs. Miller ist aus Chicago.",
+   "opts": [
+    "is",
+    "are",
+    "am"
+   ],
+   "optsDe": [
+    "ist",
+    "bist, sind",
+    "bin"
+   ],
+   "a": 0,
+   "why": "Nach he, she und Namen steht «is»: Mrs. Miller is …, she is …"
+  },
+  {
+   "id": "p03",
+   "level": "A1",
+   "skill": "hoeren",
+   "lesson": "en-a1-03",
+   "q": "Wie alt ist Frank?",
+   "de": "Mrs. Miller ist einundachtzig, und ihr Mann Frank ist achtzig.",
+   "opts": [
+    "18 Jahre",
+    "80 Jahre",
+    "81 Jahre"
+   ],
+   "a": 1,
+   "say": "Mrs. Miller is eighty-one, and her husband, Frank, is eighty.",
+   "why": "«Frank is eighty» heisst: Frank ist achtzig. Achtung: eighteen (18) wird hinten betont, eighty (80) vorne."
+  },
+  {
+   "id": "p04",
+   "level": "A1",
+   "skill": "grammatik",
+   "lesson": "en-a1-04",
+   "q": "Giulia has two children. ___ son is eight.",
+   "de": "Giulia hat zwei Kinder. Ihr Sohn ist acht.",
+   "opts": [
+    "Her",
+    "His",
+    "Its"
+   ],
+   "optsDe": [
+    "ihr (von ihr)",
+    "sein (von ihm)",
+    "sein (von einer Sache)"
+   ],
+   "a": 0,
+   "why": "Der Sohn gehört zu Giulia, also zu einer Frau: «her son». «his» passt zu einem Mann, «its» zu Sachen und Tieren."
+  },
+  {
+   "id": "p05",
+   "level": "A1",
+   "skill": "grammatik",
+   "lesson": "en-a1-05",
+   "q": "My English class is ___ Saturday.",
+   "de": "Mein Englischkurs ist am Samstag.",
+   "opts": [
+    "on",
+    "in",
+    "at"
+   ],
+   "optsDe": [
+    "an, am (bei Tagen)",
+    "in, am (bei Tageszeiten)",
+    "um (bei Uhrzeiten)"
+   ],
+   "a": 0,
+   "why": "Bei Wochentagen steht «on»: on Saturday, on Monday. «at» steht bei Uhrzeiten (at ten), «in» bei Tageszeiten (in the morning)."
+  },
+  {
+   "id": "p06",
+   "level": "A1",
+   "skill": "grammatik",
+   "lesson": "en-a1-06",
+   "q": "Jake ___ up at five every day.",
+   "de": "Jake steht jeden Tag um fünf auf.",
+   "opts": [
+    "gets",
+    "get",
+    "getting"
+   ],
+   "optsDe": [
+    "steht auf (er, sie, es)",
+    "stehe, stehen auf",
+    "aufstehend"
+   ],
+   "a": 0,
+   "why": "Im Present simple bekommt das Verb bei he, she, it ein -s: Jake gets up, he works, she comes."
+  },
+  {
+   "id": "p07",
+   "level": "A1",
+   "skill": "grammatik",
+   "lesson": "en-a1-07",
+   "q": "___ Jake play soccer every Saturday?",
+   "de": "Spielt Jake jeden Samstag Fussball?",
+   "opts": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "optsDe": [
+    "Hilfsverb für Fragen (he, she, it)",
+    "Hilfsverb für Fragen (I, you, we, they)",
+    "ist"
+   ],
+   "a": 0,
+   "why": "Fragen im Present simple bildet man mit do/does. Bei he, she, it (hier Jake) steht «does», das Verb bleibt ohne -s: Does Jake play …?"
+  },
+  {
+   "id": "p08",
+   "level": "A1",
+   "skill": "lesen",
+   "lesson": "en-a1-09",
+   "q": "Pietro is in a store with Emma. He likes a black jacket, but it's expensive: $89.99. Those red jackets are only $45. Pietro says: \"I'd like a red jacket, please.\"\n\nWelche Jacke möchte Pietro?",
+   "de": "Pietro ist mit Emma in einem Laden. Ihm gefällt eine schwarze Jacke, aber sie ist teuer: 89.99 Dollar. Die roten Jacken dort kosten nur 45 Dollar. Pietro sagt: «Ich hätte gern eine rote Jacke, bitte.»",
+   "opts": [
+    "eine rote für 45 Dollar",
+    "die schwarze für 89.99 Dollar",
+    "eine schwarze für 45 Dollar"
+   ],
+   "a": 0,
+   "why": "«Those red jackets are only $45» und «I'd like a red jacket»: Pietro möchte eine rote Jacke für 45 Dollar. Die schwarze ist ihm zu teuer (expensive)."
+  },
+  {
+   "id": "p09",
+   "level": "A2",
+   "skill": "grammatik",
+   "q": "Last weekend, Jake ___ to Chicago to see Emma.",
+   "de": "Letztes Wochenende ist Jake nach Chicago gekommen, um Emma zu besuchen.",
+   "opts": [
+    "came",
+    "comes",
+    "has come"
+   ],
+   "optsDe": [
+    "kam",
+    "kommt",
+    "ist gekommen (Present perfect)"
+   ],
+   "a": 0,
+   "why": "«Last weekend» ist ein abgeschlossener Zeitpunkt in der Vergangenheit: Dafür steht das Simple past. come ist unregelmässig: come – came. Das Present perfect passt nicht zu Zeitangaben wie last weekend oder yesterday."
+  },
+  {
+   "id": "p10",
+   "level": "A2",
+   "skill": "grammatik",
+   "q": "I ___ dinner when Emma called.",
+   "de": "Ich war gerade beim Abendessen, als Emma anrief.",
+   "opts": [
+    "was having",
+    "am having",
+    "have"
+   ],
+   "optsDe": [
+    "war gerade beim Essen",
+    "bin gerade beim Essen",
+    "esse"
+   ],
+   "a": 0,
+   "why": "Eine Handlung, die gerade lief (Past continuous: was/were + -ing), wird von einer kurzen Handlung unterbrochen (Simple past: called)."
+  },
+  {
+   "id": "p11",
+   "level": "A2",
+   "skill": "grammatik",
+   "q": "Look at those dark clouds! It ___ rain.",
+   "de": "Schau mal, diese dunklen Wolken! Es wird gleich regnen.",
+   "opts": [
+    "is going to",
+    "goes to",
+    "is going"
+   ],
+   "optsDe": [
+    "wird (gleich)",
+    "geht zu",
+    "geht gerade"
+   ],
+   "a": 0,
+   "why": "Wenn man schon jetzt sieht, dass etwas passieren wird, sagt man «be going to» + Grundform: It's going to rain."
+  },
+  {
+   "id": "p12",
+   "level": "A2",
+   "skill": "grammatik",
+   "q": "Chicago is much ___ than Zurich.",
+   "de": "Chicago ist viel grösser als Zürich.",
+   "opts": [
+    "bigger",
+    "more big",
+    "biggest"
+   ],
+   "optsDe": [
+    "grösser",
+    "mehr gross",
+    "am grössten"
+   ],
+   "a": 0,
+   "why": "Kurze Adjektive steigert man mit -er: big – bigger (der Konsonant wird verdoppelt). «more» steht nur bei langen Adjektiven (more expensive). Vor «than» steht nie die Höchststufe."
+  },
+  {
+   "id": "p13",
+   "level": "A2",
+   "skill": "grammatik",
+   "q": "___ you ever been to New York?",
+   "de": "Warst du schon einmal in New York?",
+   "opts": [
+    "Have",
+    "Did",
+    "Were"
+   ],
+   "optsDe": [
+    "Hilfsverb des Present perfect",
+    "Hilfsverb des Simple past",
+    "warst, wart"
+   ],
+   "a": 0,
+   "why": "«ever» (je, schon einmal) fragt nach Erfahrungen im Leben: Present perfect mit have + been. Have you ever been …? – No, I've never been there."
+  },
+  {
+   "id": "p14",
+   "level": "A2",
+   "skill": "hoeren",
+   "q": "Warum kommt Emma heute Abend nicht ins Kino?",
+   "de": "Hallo Pietro, hier ist Emma. Tut mir leid, aber ich kann heute Abend nicht ins Kino kommen. Ich muss lange arbeiten. Können wir stattdessen am Donnerstag gehen?",
+   "opts": [
+    "Sie muss lange arbeiten.",
+    "Sie ist krank.",
+    "Sie hat den Film schon gesehen."
+   ],
+   "a": 0,
+   "say": "Hi, Pietro, it's Emma. I'm sorry, but I can't come to the movies tonight. I have to work late. Can we go on Thursday instead?",
+   "why": "Emma sagt: «I have to work late» (ich muss lange arbeiten)."
+  },
+  {
+   "id": "p15",
+   "level": "A2",
+   "skill": "hoeren",
+   "q": "Wann fährt der Bus zum Flughafen heute?",
+   "de": "Achtung, bitte. Heute fährt der Bus zum Flughafen um 9.45 Uhr, nicht um 9.15 Uhr.",
+   "opts": [
+    "um 9.15 Uhr",
+    "um 9.45 Uhr",
+    "um 9.40 Uhr"
+   ],
+   "a": 1,
+   "say": "Attention, please. Today, the bus to the airport leaves at nine forty-five, not at nine fifteen.",
+   "why": "Die Durchsage sagt: «leaves at nine forty-five, not at nine fifteen» (fährt um 9.45 Uhr, nicht um 9.15 Uhr)."
+  },
+  {
+   "id": "p16",
+   "level": "A2",
+   "skill": "lesen",
+   "q": "Hi Pietro! Thanks for dinner last night. The pasta was delicious! Next time, I'm going to cook for you. Are you free on Friday? Emma\n\nWas schreibt Emma?",
+   "de": "Hallo Pietro! Danke für das Abendessen gestern Abend. Die Pasta war köstlich! Nächstes Mal koche ich für dich. Hast du am Freitag Zeit? Emma",
+   "opts": [
+    "Sie will das nächste Mal für Pietro kochen.",
+    "Sie lädt Pietro am Freitag ins Restaurant ein.",
+    "Sie hat am Freitag keine Zeit."
+   ],
+   "a": 0,
+   "why": "«Next time, I'm going to cook for you»: Nächstes Mal kocht Emma für Pietro. Sie fragt, ob er am Freitag Zeit hat («Are you free on Friday?»)."
+  },
+  {
+   "id": "p17",
+   "level": "B1",
+   "skill": "grammatik",
+   "q": "Emma ___ at the company since 2019.",
+   "de": "Emma arbeitet seit 2019 bei der Firma.",
+   "opts": [
+    "has worked",
+    "works",
+    "is working"
+   ],
+   "optsDe": [
+    "arbeitet seit (Present perfect)",
+    "arbeitet",
+    "arbeitet gerade"
+   ],
+   "a": 0,
+   "why": "Etwas hat in der Vergangenheit begonnen und dauert bis heute: Present perfect mit «since» (seit). Typischer Fehler wegen des Deutschen: «works since» ist falsch."
+  },
+  {
+   "id": "p18",
+   "level": "B1",
+   "skill": "grammatik",
+   "q": "If I ___ more free time, I would learn to play the guitar.",
+   "de": "Wenn ich mehr Freizeit hätte, würde ich Gitarre spielen lernen.",
+   "opts": [
+    "had",
+    "have",
+    "will have"
+   ],
+   "optsDe": [
+    "hätte",
+    "habe",
+    "werde haben"
+   ],
+   "a": 0,
+   "why": "Zweiter Bedingungssatz (nicht wirklich, nur vorgestellt): if + Simple past, im Hauptsatz would + Grundform. Im if-Satz steht kein will."
+  },
+  {
+   "id": "p19",
+   "level": "B1",
+   "skill": "grammatik",
+   "q": "English and Spanish ___ in many parts of the US.",
+   "de": "In vielen Teilen der USA werden Englisch und Spanisch gesprochen.",
+   "opts": [
+    "are spoken",
+    "speak",
+    "are speaking"
+   ],
+   "optsDe": [
+    "werden gesprochen",
+    "sprechen",
+    "sprechen gerade"
+   ],
+   "a": 0,
+   "why": "Die Sprachen sprechen nicht selbst, sie werden gesprochen: Passiv mit be + Partizip (spoken)."
+  },
+  {
+   "id": "p20",
+   "level": "B1",
+   "skill": "grammatik",
+   "q": "Dr. Patel is the doctor ___ helped me when I was sick.",
+   "de": "Dr. Patel ist die Ärztin, die mir geholfen hat, als ich krank war.",
+   "opts": [
+    "who",
+    "which",
+    "what"
+   ],
+   "optsDe": [
+    "die, der (für Personen)",
+    "die, der, das (für Sachen)",
+    "was"
+   ],
+   "a": 0,
+   "why": "Relativsätze über Personen beginnen mit «who» (oder that). «which» steht nur bei Sachen und Tieren, «what» ist kein Relativpronomen nach einem Nomen."
+  },
+  {
+   "id": "p21",
+   "level": "B1",
+   "skill": "lesen",
+   "q": "Frank Miller is eighty. He used to drive a bus in Chicago, but he stopped working fifteen years ago. These days, he walks in the park every morning and reads a lot.\n\nWas stimmt?",
+   "de": "Frank Miller ist achtzig. Früher war er in Chicago Busfahrer, aber er hat vor fünfzehn Jahren aufgehört zu arbeiten. Heute geht er jeden Morgen im Park spazieren und liest viel.",
+   "opts": [
+    "Frank war früher Busfahrer.",
+    "Frank ist heute noch Busfahrer.",
+    "Frank fährt jeden Morgen mit dem Bus in den Park."
+   ],
+   "a": 0,
+   "why": "«He used to drive a bus» heisst: Früher fuhr er Bus (heute nicht mehr). Er hat vor fünfzehn Jahren aufgehört, und in den Park geht er zu Fuss («he walks in the park»)."
+  },
+  {
+   "id": "p22",
+   "level": "B1",
+   "skill": "wortschatz",
+   "q": "Could you ___ me your pen for a minute?",
+   "de": "Könntest du mir kurz deinen Stift leihen?",
+   "opts": [
+    "lend",
+    "borrow",
+    "rent"
+   ],
+   "optsDe": [
+    "(jemandem etwas) leihen",
+    "(sich etwas) ausleihen",
+    "mieten"
+   ],
+   "a": 0,
+   "why": "«lend» = jemandem etwas leihen (lend me your pen). «borrow» = sich etwas ausleihen (Can I borrow your pen?). «rent» = gegen Geld mieten."
+  },
+  {
+   "id": "p23",
+   "level": "B1",
+   "skill": "hoeren",
+   "q": "Was ist der Plan, wenn es morgen regnet?",
+   "de": "Wenn es morgen regnet, gehen wir nicht an den Strand. Wir besuchen stattdessen ein Museum.",
+   "opts": [
+    "Sie gehen ins Museum.",
+    "Sie gehen trotzdem an den Strand.",
+    "Sie bleiben zu Hause."
+   ],
+   "a": 0,
+   "say": "If it rains tomorrow, we won't go to the beach. We'll visit a museum instead.",
+   "why": "«We'll visit a museum instead»: Bei Regen gehen sie stattdessen ins Museum, nicht an den Strand («we won't go to the beach»)."
+  },
+  {
+   "id": "p24",
+   "level": "B1",
+   "skill": "hoeren",
+   "q": "Was ist mit dem Termin passiert?",
+   "de": "Guten Tag, hier ist die Praxis von Dr. Patel. Ihr Termin am Dienstag wurde auf Donnerstag verschoben, zur gleichen Zeit. Bitte rufen Sie uns zurück, falls das ein Problem ist.",
+   "opts": [
+    "Er ist jetzt am Donnerstag, zur gleichen Zeit.",
+    "Er bleibt am Dienstag, aber zu einer anderen Zeit.",
+    "Er wurde abgesagt."
+   ],
+   "a": 0,
+   "say": "Hello, this is Dr. Patel's office. Your appointment on Tuesday has been moved to Thursday, at the same time. Please call us back if that's a problem.",
+   "why": "«has been moved to Thursday, at the same time»: Der Termin wurde auf Donnerstag verschoben, die Uhrzeit bleibt gleich."
+  },
+  {
+   "id": "p25",
+   "level": "B2",
+   "skill": "grammatik",
+   "q": "If we ___ earlier, we wouldn't have missed the train.",
+   "de": "Wenn wir früher losgegangen wären, hätten wir den Zug nicht verpasst.",
+   "opts": [
+    "had left",
+    "left",
+    "would leave"
+   ],
+   "optsDe": [
+    "losgegangen wären",
+    "losgingen",
+    "losgehen würden"
+   ],
+   "a": 0,
+   "why": "Dritter Bedingungssatz (über die Vergangenheit, nicht mehr änderbar): if + Past perfect (had left), im Hauptsatz would have + Partizip (wouldn't have missed)."
+  },
+  {
+   "id": "p26",
+   "level": "B2",
+   "skill": "grammatik",
+   "q": "I'm so tired. I wish I ___ to bed so late last night.",
+   "de": "Ich bin so müde. Wäre ich gestern Abend nur nicht so spät ins Bett gegangen!",
+   "opts": [
+    "hadn't gone",
+    "didn't go",
+    "haven't gone"
+   ],
+   "optsDe": [
+    "nicht gegangen wäre",
+    "nicht ging",
+    "nicht gegangen bin"
+   ],
+   "a": 0,
+   "why": "Bedauern über die Vergangenheit: I wish + Past perfect (hadn't gone). Für Wünsche über die Gegenwart steht das Simple past (I wish I had more time)."
+  },
+  {
+   "id": "p27",
+   "level": "B2",
+   "skill": "grammatik",
+   "q": "Emma isn't answering her phone. She ___ it at the office yesterday.",
+   "de": "Emma geht nicht ans Telefon. Sie muss es gestern im Büro liegen gelassen haben.",
+   "opts": [
+    "must have left",
+    "must leave",
+    "should leave"
+   ],
+   "optsDe": [
+    "muss liegen gelassen haben",
+    "muss liegen lassen",
+    "sollte liegen lassen"
+   ],
+   "a": 0,
+   "why": "Eine sichere Vermutung über die Vergangenheit (yesterday): must have + Partizip. «must leave» und «should leave» beziehen sich auf jetzt oder später und passen nicht zu yesterday."
+  },
+  {
+   "id": "p28",
+   "level": "B2",
+   "skill": "grammatik",
+   "q": "Mrs. Miller asked me where ___ in Switzerland.",
+   "de": "Mrs. Miller hat mich gefragt, wo ich in der Schweiz wohne.",
+   "opts": [
+    "I lived",
+    "did I live",
+    "do I live"
+   ],
+   "optsDe": [
+    "ich wohne (wohnte)",
+    "wohnte ich (Frage)",
+    "wohne ich (Frage)"
+   ],
+   "a": 0,
+   "why": "In der indirekten Frage steht die normale Satzstellung ohne do/did: where I lived. Nach einem Einleitungsverb in der Vergangenheit (asked) rückt die Zeit oft zurück: live → lived."
+  },
+  {
+   "id": "p29",
+   "level": "B2",
+   "skill": "wortschatz",
+   "q": "Because Emma is sick, we've had to ___ the meeting until next week.",
+   "de": "Weil Emma krank ist, mussten wir die Sitzung auf nächste Woche verschieben.",
+   "opts": [
+    "put off",
+    "put up",
+    "put out"
+   ],
+   "optsDe": [
+    "verschieben",
+    "aufhängen, unterbringen",
+    "löschen, hinausstellen"
+   ],
+   "a": 0,
+   "why": "«put off» = verschieben (put off the meeting until next week). «put up» = aufhängen oder jemanden unterbringen, «put out» = löschen (ein Feuer) oder hinausstellen."
+  },
+  {
+   "id": "p30",
+   "level": "B2",
+   "skill": "lesen",
+   "q": "Notice to all residents: Due to repair work, the elevator will be out of service from Monday to Wednesday. Residents who need help carrying heavy items during this time are asked to contact the building manager in advance. We apologize for any inconvenience.\n\nWas sollen Bewohner tun, die Hilfe beim Tragen brauchen?",
+   "de": "Mitteilung an alle Bewohner: Wegen Reparaturarbeiten ist der Lift von Montag bis Mittwoch ausser Betrieb. Bewohner, die in dieser Zeit Hilfe beim Tragen schwerer Gegenstände brauchen, werden gebeten, sich im Voraus bei der Hausverwaltung zu melden. Wir entschuldigen uns für die Unannehmlichkeiten.",
+   "opts": [
+    "sich im Voraus bei der Hausverwaltung melden",
+    "bis Donnerstag warten und dann den Lift benutzen",
+    "sich nach der Reparatur bei der Hausverwaltung beschweren"
+   ],
+   "a": 0,
+   "why": "«are asked to contact the building manager in advance»: Sie sollen sich im Voraus (in advance) bei der Hausverwaltung (building manager) melden."
+  },
+  {
+   "id": "p31",
+   "level": "B2",
+   "skill": "hoeren",
+   "q": "Was wird kritisiert?",
+   "de": "Ehrlich gesagt habe ich von diesem Restaurant nicht viel erwartet, aber das Essen war dann grossartig. Das Einzige, worüber ich mich beschweren würde, ist, wie lange wir auf einen Tisch warten mussten.",
+   "opts": [
+    "die lange Wartezeit auf einen Tisch",
+    "das Essen",
+    "die hohen Preise"
+   ],
+   "a": 0,
+   "say": "To be honest, I didn't expect much from that restaurant, but the food turned out to be amazing. The only thing I'd complain about is how long we had to wait for a table.",
+   "why": "«The only thing I'd complain about is how long we had to wait for a table»: Kritisiert wird nur die Wartezeit. Das Essen war grossartig («turned out to be amazing»), über Preise wird nichts gesagt."
+  },
+  {
+   "id": "p32",
+   "level": "B2",
+   "skill": "hoeren",
+   "q": "Kommt die Person am Samstag?",
+   "de": "Ich würde am Samstag sehr gern mitkommen, aber ich habe versprochen, meiner Schwester beim Umzug zu helfen. Wenn wir früh fertig sind, komme ich vielleicht am Abend vorbei.",
+   "opts": [
+    "Vielleicht am Abend, wenn sie früh fertig ist.",
+    "Ja, schon am Morgen.",
+    "Nein, sie hat keine Lust."
+   ],
+   "a": 0,
+   "say": "I'd love to join you on Saturday, but I've promised to help my sister move. If we finish early, I might come by in the evening.",
+   "why": "«If we finish early, I might come by in the evening»: Vielleicht (might) kommt die Person am Abend, wenn der Umzug der Schwester früh fertig ist. Lust hätte sie («I'd love to join you»)."
+  }
+ ]
+}

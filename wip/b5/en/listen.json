@@ -1,0 +1,194 @@
+{
+ "items": [
+  {
+   "id": "en-hv-01", "level": "A1", "after": "en-a1-01",
+   "title": "At the office", "de": "Im Büro",
+   "intro": "Pietro kommt ins Büro in Chicago. Emma ist schon da und noch jemand.",
+   "lines": [
+    {"who": "Emma", "text": "Good morning, Pietro! How are you?", "de": "Guten Morgen, Pietro! Wie geht es dir?"},
+    {"who": "Pietro", "text": "Hi, Emma! I'm fine, thanks. And you?", "de": "Hallo, Emma! Mir geht es gut, danke. Und dir?"},
+    {"who": "Emma", "text": "I'm good, thank you.", "de": "Mir geht es gut, danke."},
+    {"who": "Sarah", "text": "Hello! I'm Sarah.", "de": "Hallo! Ich bin Sarah."},
+    {"who": "Pietro", "text": "Hi, Sarah! I'm Pietro. Nice to meet you.", "de": "Hallo, Sarah! Ich bin Pietro. Freut mich."},
+    {"who": "Sarah", "text": "Nice to meet you, too, Pietro.", "de": "Freut mich auch, Pietro."},
+    {"who": "Emma", "text": "OK, see you later! Bye!", "de": "Okay, bis später! Tschüss!"}
+   ],
+   "qs": [
+    {"q": "Welche Tageszeit ist es?", "opts": ["Morgen", "Nachmittag", "Abend"], "a": 0, "why": "Emma sagt «Good morning» (Guten Morgen). Das sagt man bis etwa Mittag."},
+    {"q": "Wen lernt Pietro neu kennen?", "opts": ["Emma", "Sarah", "Mrs. Miller"], "a": 1, "why": "Zu Sarah sagt Pietro «Nice to meet you» (Freut mich). Das sagt man nur beim ersten Treffen."},
+    {"q": "Was sagt Emma zum Schluss?", "opts": ["Freut mich!", "Gute Nacht!", "Bis später!"], "a": 2, "why": "Emma sagt «See you later! Bye!» (Bis später! Tschüss!)."}
+   ]
+  },
+  {
+   "id": "en-hv-02", "level": "A1", "after": "en-a1-02",
+   "title": "A new colleague", "de": "Ein neuer Kollege",
+   "intro": "Emma stellt Pietro einem Kollegen vor. Die beiden Männer erzählen, woher sie kommen.",
+   "lines": [
+    {"who": "Emma", "text": "Pietro, this is Daniel. He's my colleague.", "de": "Pietro, das ist Daniel. Er ist mein Kollege."},
+    {"who": "Daniel", "text": "Hi, Pietro! Nice to meet you. Where are you from?", "de": "Hallo, Pietro! Freut mich. Woher kommst du?"},
+    {"who": "Pietro", "text": "I'm from Switzerland. I live in Zurich. And you?", "de": "Ich komme aus der Schweiz. Ich wohne in Zürich. Und du?"},
+    {"who": "Daniel", "text": "I'm from Texas, but I live in Chicago.", "de": "Ich komme aus Texas, aber ich wohne in Chicago."},
+    {"who": "Daniel", "text": "Do you speak German, Pietro?", "de": "Sprichst du Deutsch, Pietro?"},
+    {"who": "Pietro", "text": "Yes, I speak German and Italian. And you?", "de": "Ja, ich spreche Deutsch und Italienisch. Und du?"},
+    {"who": "Daniel", "text": "I speak English and Spanish. And a little German!", "de": "Ich spreche Englisch und Spanisch. Und ein bisschen Deutsch!"}
+   ],
+   "qs": [
+    {"q": "Woher kommt Daniel?", "opts": ["aus Chicago", "aus Texas", "aus der Schweiz"], "a": 1, "why": "Daniel sagt: «I'm from Texas» (Ich komme aus Texas). In Chicago wohnt er nur."},
+    {"q": "Wo wohnt Daniel?", "opts": ["in Chicago", "in Texas", "in Zürich"], "a": 0, "why": "Daniel sagt: «but I live in Chicago» (aber ich wohne in Chicago)."},
+    {"q": "Welche Sprachen spricht Daniel?", "opts": ["Englisch, Deutsch und ein bisschen Spanisch", "Englisch, Italienisch und ein bisschen Deutsch", "Englisch, Spanisch und ein bisschen Deutsch"], "a": 2, "why": "Daniel sagt: «I speak English and Spanish. And a little German!» (Ich spreche Englisch und Spanisch. Und ein bisschen Deutsch!)"}
+   ]
+  },
+  {
+   "id": "en-hv-03", "level": "A1", "after": "en-a1-03",
+   "title": "A voicemail from Emma", "de": "Eine Nachricht von Emma",
+   "intro": "Pietro hört eine Nachricht auf seiner Combox. Emma hat angerufen.",
+   "lines": [
+    {"who": "Emma", "text": "Hi, Pietro! It's Emma.", "de": "Hallo, Pietro! Hier ist Emma."},
+    {"who": "Emma", "text": "Here's my new cell phone number.", "de": "Hier ist meine neue Handynummer."},
+    {"who": "Emma", "text": "It's three-one-two, five-five-five, oh-eight-six-two.", "de": "Sie lautet 312-555-0862."},
+    {"who": "Emma", "text": "Again: three-one-two, five-five-five, oh-eight-six-two.", "de": "Noch einmal: 312-555-0862."},
+    {"who": "Emma", "text": "And my new email address is emma thirteen at zmail dot com.", "de": "Und meine neue E-Mail-Adresse ist emma13@zmail.com."},
+    {"who": "Emma", "text": "OK, see you later! Bye!", "de": "Okay, bis später! Tschüss!"}
+   ],
+   "qs": [
+    {"q": "Wie lautet Emmas neue Handynummer?", "opts": ["312-555-0826", "312-555-0862", "312-555-0147"], "a": 1, "why": "Emma sagt zweimal: «three-one-two, five-five-five, oh-eight-six-two», also 312-555-0862."},
+    {"q": "Wie lautet Emmas neue E-Mail-Adresse?", "opts": ["emma13@zmail.com", "emma30@zmail.com", "emma3@zmail.com"], "a": 0, "why": "Emma sagt «emma thirteen at zmail dot com». thirteen (13) ist hinten betont, thirty (30) vorne."}
+   ]
+  },
+  {
+   "id": "en-hv-04", "level": "A1", "after": "en-a1-04",
+   "title": "Emma's family", "de": "Emmas Familie",
+   "intro": "Pietro sieht bei Emma ein Familienfoto und fragt nach.",
+   "lines": [
+    {"who": "Pietro", "text": "Emma, is this your family?", "de": "Emma, ist das deine Familie?"},
+    {"who": "Emma", "text": "Yes! This is my mother, Linda, and this is my father, Tom.", "de": "Ja! Das ist meine Mutter, Linda, und das ist mein Vater, Tom."},
+    {"who": "Pietro", "text": "They're very young! How old are they?", "de": "Sie sind sehr jung! Wie alt sind sie?"},
+    {"who": "Emma", "text": "My mother is sixty-two, and my father is sixty-six.", "de": "Meine Mutter ist zweiundsechzig, und mein Vater ist sechsundsechzig."},
+    {"who": "Pietro", "text": "And is this your grandmother?", "de": "Und ist das deine Grossmutter?"},
+    {"who": "Emma", "text": "Yes, that's my grandmother, Rose. She's ninety-one!", "de": "Ja, das ist meine Grossmutter, Rose. Sie ist einundneunzig!"},
+    {"who": "Pietro", "text": "Ninety-one? Wow! And where's Jake?", "de": "Einundneunzig? Wow! Und wo ist Jake?"},
+    {"who": "Emma", "text": "Jake isn't in the photo. He's in Seattle.", "de": "Jake ist nicht auf dem Foto. Er ist in Seattle."}
+   ],
+   "qs": [
+    {"q": "Wie heisst Emmas Mutter?", "opts": ["Rose", "Anna", "Linda"], "a": 2, "why": "Emma sagt: «This is my mother, Linda» (Das ist meine Mutter, Linda). Rose ist ihre Grossmutter."},
+    {"q": "Wie alt ist Emmas Vater?", "opts": ["62", "66", "76"], "a": 1, "why": "Emma sagt: «my father is sixty-six» (mein Vater ist sechsundsechzig). Die Mutter ist zweiundsechzig."},
+    {"q": "Wie alt ist Emmas Grossmutter?", "opts": ["81", "91", "19"], "a": 1, "why": "Emma sagt: «She's ninety-one!» (Sie ist einundneunzig!)"}
+   ]
+  },
+  {
+   "id": "en-hv-05", "level": "A1", "after": "en-a1-05",
+   "title": "At the language school", "de": "In der Sprachschule",
+   "intro": "Pietro ist am Montag in der Sprachschule in Chicago. Da kommt eine Durchsage zu den Englischkursen.",
+   "lines": [
+    {"who": "Durchsage", "text": "Good morning, everyone!", "de": "Guten Morgen, alle zusammen!"},
+    {"who": "Durchsage", "text": "Today, the English class is at eleven thirty, not at eleven o'clock.", "de": "Heute ist der Englischkurs um halb zwölf, nicht um elf Uhr."},
+    {"who": "Durchsage", "text": "Tomorrow, the class is at eleven o'clock.", "de": "Morgen ist der Kurs um elf Uhr."},
+    {"who": "Durchsage", "text": "On Thursday, the class is in the afternoon, at a quarter past two.", "de": "Am Donnerstag ist der Kurs am Nachmittag, um Viertel nach zwei."},
+    {"who": "Durchsage", "text": "There's no class on Friday.", "de": "Am Freitag gibt es keinen Kurs."},
+    {"who": "Durchsage", "text": "Thank you, and have a nice day!", "de": "Danke, und einen schönen Tag!"}
+   ],
+   "qs": [
+    {"q": "Um wie viel Uhr ist der Kurs heute?", "opts": ["um 11.00 Uhr", "um 10.30 Uhr", "um 11.30 Uhr"], "a": 2, "why": "«Today, the English class is at eleven thirty, not at eleven o'clock» (Heute ist der Kurs um halb zwölf, nicht um elf Uhr)."},
+    {"q": "Wann ist der Kurs am Donnerstag?", "opts": ["um 14.15 Uhr", "um 13.45 Uhr", "um 14.30 Uhr"], "a": 0, "why": "«at a quarter past two» heisst «um Viertel nach zwei», also 14.15 Uhr. «a quarter to two» wäre 13.45 Uhr."},
+    {"q": "An welchem Tag gibt es keinen Kurs?", "opts": ["am Dienstag", "am Freitag", "am Donnerstag"], "a": 1, "why": "«There's no class on Friday» (Am Freitag gibt es keinen Kurs)."}
+   ]
+  },
+  {
+   "id": "en-hv-06", "level": "A1", "after": "en-a1-06",
+   "title": "Jake's day", "de": "Jakes Tag",
+   "intro": "Emma erzählt Pietro, wie ein normaler Tag ihres Bruders Jake in Seattle aussieht.",
+   "lines": [
+    {"who": "Emma", "text": "My brother Jake gets up at five every day.", "de": "Mein Bruder Jake steht jeden Tag um fünf auf."},
+    {"who": "Emma", "text": "First, he has breakfast. Then he takes a shower.", "de": "Zuerst frühstückt er. Dann duscht er."},
+    {"who": "Emma", "text": "At six thirty, he goes to work by bus.", "de": "Um halb sieben fährt er mit dem Bus zur Arbeit."},
+    {"who": "Emma", "text": "He works in an office in Seattle.", "de": "Er arbeitet in Seattle in einem Büro."},
+    {"who": "Emma", "text": "He has lunch at eleven thirty.", "de": "Um halb zwölf isst er zu Mittag."},
+    {"who": "Emma", "text": "He comes home at three.", "de": "Um drei kommt er nach Hause."},
+    {"who": "Emma", "text": "In the evening, he has dinner at six, and he goes to bed at nine thirty.", "de": "Am Abend isst er um sechs, und um halb zehn geht er ins Bett."}
+   ],
+   "qs": [
+    {"q": "Was macht Jake nach dem Aufstehen zuerst?", "opts": ["Er duscht.", "Er frühstückt.", "Er fährt zur Arbeit."], "a": 1, "why": "Emma sagt: «First, he has breakfast. Then he takes a shower.» (Zuerst frühstückt er. Dann duscht er.)"},
+    {"q": "Um wie viel Uhr isst Jake zu Mittag?", "opts": ["um 11.30 Uhr", "um 12.30 Uhr", "um 6.30 Uhr"], "a": 0, "why": "«He has lunch at eleven thirty» (Um halb zwölf isst er zu Mittag). Um halb sieben fährt er zur Arbeit."},
+    {"q": "Wann geht Jake ins Bett?", "opts": ["um 22.30 Uhr", "um 18.00 Uhr", "um 21.30 Uhr"], "a": 2, "why": "«he goes to bed at nine thirty» (um halb zehn geht er ins Bett), also 21.30 Uhr. Um sechs isst er zu Abend."}
+   ]
+  },
+  {
+   "id": "en-hv-07", "level": "A1", "after": "en-a1-07",
+   "title": "Free time with Mrs. Miller", "de": "Freizeit bei Mrs. Miller",
+   "intro": "Pietro trifft Mrs. Miller vor dem Haus. Sie reden darüber, was sie in der Freizeit machen.",
+   "lines": [
+    {"who": "Pietro", "text": "Mrs. Miller, what do you do in your free time?", "de": "Mrs. Miller, was machen Sie in Ihrer Freizeit?"},
+    {"who": "Mrs. Miller", "text": "I read a lot. I always read in the park in the morning.", "de": "Ich lese viel. Am Morgen lese ich immer im Park."},
+    {"who": "Pietro", "text": "Does Frank read, too?", "de": "Liest Frank auch?"},
+    {"who": "Mrs. Miller", "text": "No, he doesn't. Frank likes sports. He walks every day, and sometimes he swims.", "de": "Nein. Frank mag Sport. Er geht jeden Tag spazieren, und manchmal schwimmt er."},
+    {"who": "Mrs. Miller", "text": "And you, Pietro? Do you like dancing?", "de": "Und Sie, Pietro? Tanzen Sie gern?"},
+    {"who": "Pietro", "text": "No, I never dance! But I like cooking.", "de": "Nein, ich tanze nie! Aber ich koche gern."},
+    {"who": "Mrs. Miller", "text": "Frank and I like dancing. We dance every Friday evening.", "de": "Frank und ich tanzen gern. Wir tanzen jeden Freitagabend."}
+   ],
+   "qs": [
+    {"q": "Was macht Mrs. Miller am Morgen im Park?", "opts": ["Sie geht spazieren.", "Sie liest.", "Sie tanzt."], "a": 1, "why": "Mrs. Miller sagt: «I always read in the park in the morning» (Am Morgen lese ich immer im Park)."},
+    {"q": "Was macht Frank jeden Tag?", "opts": ["Er geht spazieren.", "Er schwimmt.", "Er liest."], "a": 0, "why": "«He walks every day, and sometimes he swims» (Er geht jeden Tag spazieren, und manchmal schwimmt er). Lesen tut Frank nicht: «No, he doesn't.»"},
+    {"q": "Wann tanzen Mrs. Miller und Frank?", "opts": ["jeden Samstagabend", "nie", "jeden Freitagabend"], "a": 2, "why": "«We dance every Friday evening» (Wir tanzen jeden Freitagabend). Nie tanzt nur Pietro: «I never dance!»"}
+   ]
+  },
+  {
+   "id": "en-hv-08", "level": "A1", "after": "en-a1-08",
+   "title": "Lunch on Sunday", "de": "Mittagessen am Sonntag",
+   "intro": "Pietro ist am Sonntag bei Mrs. Miller und ihrem Mann Frank zum Mittagessen eingeladen.",
+   "lines": [
+    {"who": "Mrs. Miller", "text": "Hello, Pietro! Would you like some tea?", "de": "Hallo, Pietro! Möchten Sie Tee?"},
+    {"who": "Pietro", "text": "No, thank you. Can I have a coffee, please?", "de": "Nein, danke. Kann ich einen Kaffee haben, bitte?"},
+    {"who": "Mrs. Miller", "text": "Of course! With milk?", "de": "Natürlich! Mit Milch?"},
+    {"who": "Pietro", "text": "No milk, thanks. And some water, please.", "de": "Ohne Milch, danke. Und etwas Wasser, bitte."},
+    {"who": "Mrs. Miller", "text": "For lunch, we have chicken and rice. Frank always cooks on Sundays!", "de": "Zum Mittagessen gibt es Poulet mit Reis. Am Sonntag kocht immer Frank!"},
+    {"who": "Pietro", "text": "Mmm, the chicken is delicious, Frank!", "de": "Mmm, das Poulet ist köstlich, Frank!"},
+    {"who": "Frank", "text": "Thank you! Would you like some fruit? We have apples.", "de": "Danke! Möchten Sie etwas Obst? Wir haben Äpfel."},
+    {"who": "Pietro", "text": "Yes, please!", "de": "Ja, gern!"}
+   ],
+   "qs": [
+    {"q": "Was möchte Pietro trinken?", "opts": ["Tee mit Milch", "Kaffee ohne Milch und Wasser", "Kaffee mit Milch und Saft"], "a": 1, "why": "Pietro sagt «No, thank you» zum Tee, dann: «Can I have a coffee, please?» und «No milk, thanks. And some water, please.»"},
+    {"q": "Was gibt es zum Mittagessen?", "opts": ["Poulet mit Reis", "Poulet mit Brot", "Eier mit Reis"], "a": 0, "why": "Mrs. Miller sagt: «For lunch, we have chicken and rice» (Zum Mittagessen gibt es Poulet mit Reis)."},
+    {"q": "Wer kocht am Sonntag?", "opts": ["Mrs. Miller", "Pietro", "Frank"], "a": 2, "why": "Mrs. Miller sagt: «Frank always cooks on Sundays!» (Am Sonntag kocht immer Frank!)"}
+   ]
+  },
+  {
+   "id": "en-hv-09", "level": "A1", "after": "en-a1-09",
+   "title": "Today in the store", "de": "Heute im Laden",
+   "intro": "Pietro ist in einem Kleiderladen in Chicago. Da kommt eine Durchsage.",
+   "lines": [
+    {"who": "Durchsage", "text": "Good afternoon, and welcome to our store!", "de": "Guten Tag und willkommen in unserem Laden!"},
+    {"who": "Durchsage", "text": "Today, all jackets are only fifty-nine dollars.", "de": "Heute kosten alle Jacken nur 59 Dollar."},
+    {"who": "Durchsage", "text": "We have black, blue, and red jackets in all sizes.", "de": "Wir haben schwarze, blaue und rote Jacken in allen Grössen."},
+    {"who": "Durchsage", "text": "The white shirts are only nineteen ninety-nine.", "de": "Die weissen Hemden kosten nur 19.99 Dollar."},
+    {"who": "Durchsage", "text": "The black pants are forty dollars.", "de": "Die schwarzen Hosen kosten 40 Dollar."},
+    {"who": "Durchsage", "text": "And the shoes are cheap today, too: only thirty dollars!", "de": "Und auch die Schuhe sind heute günstig: nur 30 Dollar!"},
+    {"who": "Durchsage", "text": "Thank you, and have a nice afternoon!", "de": "Danke, und einen schönen Nachmittag!"}
+   ],
+   "qs": [
+    {"q": "Wie viel kosten die Jacken heute?", "opts": ["19.99 Dollar", "49 Dollar", "59 Dollar"], "a": 2, "why": "«Today, all jackets are only fifty-nine dollars» (Heute kosten alle Jacken nur 59 Dollar)."},
+    {"q": "Was kostet 40 Dollar?", "opts": ["die schwarzen Hosen", "die weissen Hemden", "die Schuhe"], "a": 0, "why": "«The black pants are forty dollars» (Die schwarzen Hosen kosten 40 Dollar). Die Hemden kosten 19.99, die Schuhe 30 Dollar."},
+    {"q": "Wie viel kosten die Schuhe?", "opts": ["13 Dollar", "30 Dollar", "40 Dollar"], "a": 1, "why": "«only thirty dollars» (nur 30 Dollar). thirty (30) ist vorne betont, thirteen (13) hinten."}
+   ]
+  },
+  {
+   "id": "en-hv-10", "level": "A1", "after": "en-a1-10",
+   "title": "Dinner with Jake", "de": "Abendessen mit Jake",
+   "intro": "Jake ist wieder in Chicago zu Besuch. Am Abend gehen Pietro, Emma und Jake zusammen ins Restaurant.",
+   "lines": [
+    {"who": "Server", "text": "Good evening! What would you like?", "de": "Guten Abend! Was möchten Sie?"},
+    {"who": "Jake", "text": "Can I get the fish, please? And a green salad.", "de": "Kann ich den Fisch haben, bitte? Und einen grünen Salat."},
+    {"who": "Emma", "text": "I'd like the chicken soup, please.", "de": "Ich hätte gern die Hühnersuppe, bitte."},
+    {"who": "Pietro", "text": "Could I have the steak, please? And water for me.", "de": "Könnte ich das Steak haben, bitte? Und für mich Wasser."},
+    {"who": "Pietro", "text": "Excuse me, where's the restroom?", "de": "Entschuldigung, wo ist die Toilette?"},
+    {"who": "Server", "text": "It's over there.", "de": "Sie ist dort drüben."},
+    {"who": "Emma", "text": "Could we have the check, please?", "de": "Könnten wir die Rechnung haben, bitte?"},
+    {"who": "Server", "text": "Of course. That's seventy-four dollars.", "de": "Natürlich. Das macht 74 Dollar."}
+   ],
+   "qs": [
+    {"q": "Was bestellt Jake?", "opts": ["das Steak", "den Fisch und einen Salat", "die Hühnersuppe"], "a": 1, "why": "Jake sagt: «Can I get the fish, please? And a green salad.» (Kann ich den Fisch haben, bitte? Und einen grünen Salat.)"},
+    {"q": "Wer bestellt das Steak?", "opts": ["Pietro", "Emma", "Jake"], "a": 0, "why": "Pietro sagt: «Could I have the steak, please?» (Könnte ich das Steak haben, bitte?)"},
+    {"q": "Wie viel kostet das Essen?", "opts": ["47 Dollar", "64 Dollar", "74 Dollar"], "a": 2, "why": "Der Kellner sagt: «That's seventy-four dollars» (Das macht 74 Dollar)."}
+   ]
+  }
+ ]
+}

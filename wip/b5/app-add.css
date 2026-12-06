@@ -1,0 +1,7 @@
+/* Block 5: Konversation, Hörverständnis, Einstufungstest, Sprachcoach */
+.uicon{flex:0 0 52px;height:52px;border-radius:14px;background:var(--u);color:#fff;display:grid;place-items:center}.uicon svg{width:34px;height:34px}
+.talk .line.me{flex-direction:row-reverse;text-align:right}.talk .line.me .es{color:var(--acc)}
+.qs .q{padding:14px 0;border-top:1px solid var(--line)}.qs .q:first-child{border-top:0}
+.lvbar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}.lvbar span{padding:8px 4px;border-radius:10px;text-align:center;font-weight:600;background:var(--line)}.lvbar span.on{background:var(--acc);color:#fff}
+.coachtip{display:flex;gap:12px;align-items:flex-start}.coachtip .say{flex:0 0 auto}
+mark{background:var(--acc2);color:inherit;border-radius:4px;padding:0 2px}

@@ -1,0 +1,1276 @@
+{
+ "scenes": [
+  {
+   "id": "en-talk-01",
+   "level": "A1",
+   "after": "en-a1-02",
+   "title": "First day at the office",
+   "de": "Der erste Tag im Büro",
+   "icon": "badge",
+   "intro": "Pietros erster Arbeitstag im Büro in Chicago. Am Morgen kommt eine neue Kollegin, Megan, an seinen Schreibtisch.",
+   "goal": "Begrüsse Megan, stell dich vor, sag, woher du kommst und welche Sprachen du sprichst, und frag auch nach ihr.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Megan",
+     "text": "Good morning! Are you Pietro?",
+     "de": "Guten Morgen! Bist du Pietro?",
+     "opts": [
+      {
+       "text": "Yes, I am. Good morning!",
+       "de": "Ja, bin ich. Guten Morgen!",
+       "next": "n2",
+       "note": "Kurze Antwort mit «am»: «Yes, I am.» Die Kurzform «I'm» steht nie am Satzende."
+      },
+      {
+       "text": "Yes, I'm Pietro. Hi!",
+       "de": "Ja, ich bin Pietro. Hallo!",
+       "next": "n2"
+      },
+      {
+       "text": "Good night!",
+       "de": "Gute Nacht!",
+       "bad": "«Good night» sagst du nur zum Abschied am Abend, nie zur Begrüssung. Am Morgen: «Good morning!»"
+      },
+      {
+       "text": "Yes, I'm fine, thanks.",
+       "de": "Ja, mir geht es gut, danke.",
+       "bad": "Megan fragt nicht, wie es dir geht, sondern ob du Pietro bist."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Megan",
+     "text": "Hi, Pietro! I'm Megan. Welcome to Chicago!",
+     "de": "Hallo, Pietro! Ich bin Megan. Willkommen in Chicago!",
+     "opts": [
+      {
+       "text": "Thank you, Megan! Nice to meet you.",
+       "de": "Danke, Megan! Freut mich.",
+       "next": "n3"
+      },
+      {
+       "text": "Thanks! Nice to meet you, Megan.",
+       "de": "Danke! Freut mich, Megan.",
+       "next": "n3"
+      },
+      {
+       "text": "Nice to meet you, too.",
+       "de": "Freut mich auch.",
+       "bad": "«too» (auch) passt erst als Antwort, wenn Megan zuerst «Nice to meet you» sagt. Sag es selbst zuerst: «Nice to meet you.»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Megan",
+     "text": "Nice to meet you, too. Where are you from?",
+     "de": "Freut mich auch. Woher kommst du?",
+     "opts": [
+      {
+       "text": "I'm from Switzerland.",
+       "de": "Ich komme aus der Schweiz.",
+       "next": "n4"
+      },
+      {
+       "text": "I'm Swiss. I live in Zurich.",
+       "de": "Ich bin Schweizer. Ich wohne in Zürich.",
+       "next": "n5",
+       "note": "Die Nationalität steht ohne «from»: «I'm Swiss.» Mit «from» kommt das Land: «I'm from Switzerland.»"
+      },
+      {
+       "text": "My name is Pietro.",
+       "de": "Ich heisse Pietro.",
+       "bad": "Deinen Namen kennt Megan schon. Sie fragt, woher du kommst: «I'm from …»."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Megan",
+     "text": "Oh, Switzerland! Where do you live in Switzerland?",
+     "de": "Oh, die Schweiz! Wo wohnst du in der Schweiz?",
+     "opts": [
+      {
+       "text": "I live in Zurich.",
+       "de": "Ich wohne in Zürich.",
+       "next": "n5"
+      },
+      {
+       "text": "In Zurich.",
+       "de": "In Zürich.",
+       "next": "n5",
+       "note": "Auch eine kurze Antwort ist hier natürlich."
+      },
+      {
+       "text": "I speak German.",
+       "de": "Ich spreche Deutsch.",
+       "bad": "Megan fragt, wo du wohnst, nicht welche Sprache du sprichst: «I live in …»."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Megan",
+     "text": "Zurich! Do you speak German?",
+     "de": "Zürich! Sprichst du Deutsch?",
+     "opts": [
+      {
+       "text": "Yes, I speak German and Italian.",
+       "de": "Ja, ich spreche Deutsch und Italienisch.",
+       "next": "n6",
+       "note": "Sprachen schreibt man im Englischen immer gross: German, Italian."
+      },
+      {
+       "text": "Yes. German, Italian, and a little Spanish.",
+       "de": "Ja. Deutsch, Italienisch und ein bisschen Spanisch.",
+       "next": "n6"
+      },
+      {
+       "text": "Yes, I live in Zurich.",
+       "de": "Ja, ich wohne in Zürich.",
+       "bad": "Megan fragt nach der Sprache, nicht nach dem Wohnort: «Yes, I speak German.»"
+      }
+     ]
+    },
+    "n6": {
+     "who": "Megan",
+     "text": "Wow! And your English is very good.",
+     "de": "Wow! Und dein Englisch ist sehr gut.",
+     "opts": [
+      {
+       "text": "Thanks! And you, Megan? Are you from Chicago?",
+       "de": "Danke! Und du, Megan? Bist du aus Chicago?",
+       "next": "n7"
+      },
+      {
+       "text": "Thank you! Where are you from, Megan?",
+       "de": "Danke! Woher kommst du, Megan?",
+       "next": "n7"
+      },
+      {
+       "text": "I'm fine, thanks.",
+       "de": "Mir geht es gut, danke.",
+       "bad": "Megan fragt nicht, wie es dir geht. Sie macht dir ein Kompliment: Bedank dich mit «Thanks!» oder «Thank you!»."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Megan",
+     "text": "I'm from Chicago, and I speak English and a little Spanish.",
+     "de": "Ich komme aus Chicago, und ich spreche Englisch und ein bisschen Spanisch.",
+     "opts": [
+      {
+       "text": "Great! I speak a little Spanish, too.",
+       "de": "Super! Ich spreche auch ein bisschen Spanisch.",
+       "next": "n8"
+      },
+      {
+       "text": "Spanish? Great!",
+       "de": "Spanisch? Super!",
+       "next": "n8"
+      },
+      {
+       "text": "Nice to meet you.",
+       "de": "Freut mich.",
+       "bad": "«Nice to meet you» sagt man nur am Anfang, beim ersten Treffen. Das habt ihr euch schon gesagt."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Megan",
+     "text": "OK, Pietro, see you later!",
+     "de": "Also, Pietro, bis später!",
+     "opts": [
+      {
+       "text": "Bye, Megan! See you later!",
+       "de": "Tschüss, Megan! Bis später!",
+       "next": "end"
+      },
+      {
+       "text": "Thanks, Megan. See you!",
+       "de": "Danke, Megan. Bis dann!",
+       "next": "end"
+      },
+      {
+       "text": "Good evening, Megan!",
+       "de": "Guten Abend, Megan!",
+       "bad": "«Good evening» ist eine Begrüssung am Abend, kein Abschied, und jetzt ist Morgen. Sag «Bye!» oder «See you later!»."
+      }
+     ]
+    },
+    "end": {
+     "who": "Megan",
+     "text": "Bye, Pietro!",
+     "de": "Tschüss, Pietro!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-02",
+   "level": "A1",
+   "after": "en-a1-07",
+   "title": "A walk in the park",
+   "de": "Ein Spaziergang im Park",
+   "icon": "house",
+   "intro": "Sonntag in Chicago: Pietro geht mit Emma im Park spazieren. Emma möchte mehr über seine Familie und seine Freizeit wissen.",
+   "goal": "Erzähl Emma von deiner Familie und deiner Freizeit, und frag nach ihrem Bruder Jake und seiner Arbeit.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Emma",
+     "text": "Pietro, do you have brothers or sisters?",
+     "de": "Pietro, hast du Geschwister?",
+     "opts": [
+      {
+       "text": "Yes, I have a sister. Her name is Giulia.",
+       "de": "Ja, ich habe eine Schwester. Sie heisst Giulia.",
+       "next": "n2"
+      },
+      {
+       "text": "Yes, one sister, Giulia. She has two children.",
+       "de": "Ja, eine Schwester, Giulia. Sie hat zwei Kinder.",
+       "next": "n3",
+       "note": "Bei she heisst es «has», nicht «have»."
+      },
+      {
+       "text": "I'm forty.",
+       "de": "Ich bin vierzig.",
+       "bad": "Emma fragt nach Geschwistern (brothers or sisters), nicht nach deinem Alter."
+      }
+     ]
+    },
+    "n2": {
+     "who": "Emma",
+     "text": "Giulia! That's a nice name. Does she have children?",
+     "de": "Giulia! Das ist ein schöner Name. Hat sie Kinder?",
+     "opts": [
+      {
+       "text": "Yes, she does. A son and a daughter.",
+       "de": "Ja. Einen Sohn und eine Tochter.",
+       "next": "n3",
+       "note": "Emma fragt mit «does» nach Giulia (she), darum die kurze Antwort «Yes, she does.»"
+      },
+      {
+       "text": "Yes, two children: a son and a daughter.",
+       "de": "Ja, zwei Kinder: einen Sohn und eine Tochter.",
+       "next": "n3"
+      },
+      {
+       "text": "No, I don't.",
+       "de": "Nein.",
+       "bad": "Emma fragt nach Giulia, nicht nach dir. Und Giulia hat zwei Kinder: «Yes, she does.»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Emma",
+     "text": "Oh, how old are they?",
+     "de": "Oh, wie alt sind sie?",
+     "opts": [
+      {
+       "text": "Her son is eight, and her daughter is five.",
+       "de": "Ihr Sohn ist acht, und ihre Tochter ist fünf.",
+       "next": "n4"
+      },
+      {
+       "text": "They're eight and five.",
+       "de": "Sie sind acht und fünf.",
+       "next": "n4"
+      },
+      {
+       "text": "They're in Switzerland.",
+       "de": "Sie sind in der Schweiz.",
+       "bad": "Emma fragt nach dem Alter (How old …?), nicht danach, wo die Kinder sind."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Emma",
+     "text": "Nice! And what do you do on weekends in Zurich?",
+     "de": "Schön! Und was machst du am Wochenende in Zürich?",
+     "opts": [
+      {
+       "text": "I swim in the lake, and sometimes I play soccer.",
+       "de": "Ich schwimme im See, und manchmal spiele ich Fussball.",
+       "next": "n5"
+      },
+      {
+       "text": "I read a lot, and I like movies.",
+       "de": "Ich lese viel, und ich mag Filme.",
+       "next": "n6"
+      },
+      {
+       "text": "I go to work by bus.",
+       "de": "Ich fahre mit dem Bus zur Arbeit.",
+       "bad": "Emma fragt nach dem Wochenende. Zur Arbeit fährst du unter der Woche."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Emma",
+     "text": "You like sports! My brother Jake plays soccer every Saturday.",
+     "de": "Du magst Sport! Mein Bruder Jake spielt jeden Samstag Fussball.",
+     "opts": [
+      {
+       "text": "Really? Where does Jake work?",
+       "de": "Wirklich? Wo arbeitet Jake?",
+       "next": "n7"
+      },
+      {
+       "text": "Great! And what does Jake do?",
+       "de": "Super! Und was macht Jake beruflich?",
+       "next": "n7",
+       "note": "«What does he do?» fragt meist nach dem Beruf: Was macht er beruflich?"
+      },
+      {
+       "text": "I don't like sports.",
+       "de": "Ich mag Sport nicht.",
+       "bad": "Das passt nicht: Du hast gerade gesagt, dass du schwimmst und Fussball spielst."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Emma",
+     "text": "I like movies, too! But my brother Jake never reads.",
+     "de": "Ich mag auch Filme! Aber mein Bruder Jake liest nie.",
+     "opts": [
+      {
+       "text": "Ha! And what does Jake do?",
+       "de": "Ha! Und was macht Jake beruflich?",
+       "next": "n7",
+       "note": "«What does he do?» fragt meist nach dem Beruf: Was macht er beruflich?"
+      },
+      {
+       "text": "Really? Where does Jake work?",
+       "de": "Wirklich? Wo arbeitet Jake?",
+       "next": "n7"
+      },
+      {
+       "text": "Does Jake like reading?",
+       "de": "Liest Jake gern?",
+       "bad": "Emma hat es gerade gesagt: Jake liest nie (never reads)."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Emma",
+     "text": "He works in an office in Seattle. He gets up at five every day!",
+     "de": "Er arbeitet in einem Büro in Seattle. Er steht jeden Tag um fünf auf!",
+     "opts": [
+      {
+       "text": "At five? That's very early!",
+       "de": "Um fünf? Das ist sehr früh!",
+       "next": "n8"
+      },
+      {
+       "text": "Wow! I get up at six.",
+       "de": "Wow! Ich stehe um sechs auf.",
+       "next": "n8"
+      },
+      {
+       "text": "Oh! Does he work in Chicago?",
+       "de": "Oh! Arbeitet er in Chicago?",
+       "bad": "Emma hat es gerade gesagt: Jake arbeitet in Seattle."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Emma",
+     "text": "Jake is in Chicago on Saturday. Let's play soccer with him in the park!",
+     "de": "Jake ist am Samstag in Chicago. Spielen wir mit ihm im Park Fussball!",
+     "opts": [
+      {
+       "text": "Good idea! What time?",
+       "de": "Gute Idee! Um wie viel Uhr?",
+       "next": "end"
+      },
+      {
+       "text": "I have a class on Saturday morning. Is the afternoon OK?",
+       "de": "Am Samstagvormittag habe ich Unterricht. Geht es am Nachmittag?",
+       "next": "end2",
+       "note": "So sagst du freundlich, wann es dir nicht passt, und machst gleich einen Vorschlag."
+      },
+      {
+       "text": "No.",
+       "de": "Nein.",
+       "bad": "Ein blosses «No.» klingt sehr unfreundlich. Wenn es dir nicht passt, sag kurz, warum, zum Beispiel: «I have a class on Saturday morning.»"
+      }
+     ]
+    },
+    "end": {
+     "who": "Emma",
+     "text": "At three o'clock, here in the park. See you on Saturday!",
+     "de": "Um drei Uhr, hier im Park. Bis Samstag!",
+     "end": true
+    },
+    "end2": {
+     "who": "Emma",
+     "text": "Sure, no problem! Saturday at three, here in the park.",
+     "de": "Klar, kein Problem! Am Samstag um drei, hier im Park.",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-03",
+   "level": "A1",
+   "after": "en-a1-10",
+   "title": "At the diner",
+   "de": "Im Diner",
+   "icon": "plate",
+   "intro": "Pietro isst am Mittag allein in einem Diner in Chicago, einem einfachen, typisch amerikanischen Restaurant. Die Bedienung begrüsst ihn am Eingang.",
+   "goal": "Bestell höflich etwas zu trinken und zu essen, verlang die Rechnung und gib Trinkgeld, wie es in den USA üblich ist.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Server",
+     "text": "Hi, welcome! A table for one?",
+     "de": "Hallo, willkommen! Ein Tisch für eine Person?",
+     "opts": [
+      {
+       "text": "Yes, please.",
+       "de": "Ja, bitte.",
+       "next": "n2"
+      },
+      {
+       "text": "Yes, a table for one, please.",
+       "de": "Ja, einen Tisch für eine Person, bitte.",
+       "next": "n2"
+      },
+      {
+       "text": "I want a table.",
+       "de": "Ich will einen Tisch.",
+       "bad": "«I want …» klingt im Restaurant fordernd. Höflicher: «Yes, please.» oder «A table for one, please.»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Server",
+     "text": "Here's the menu. What would you like to drink?",
+     "de": "Hier ist die Speisekarte. Was möchten Sie trinken?",
+     "opts": [
+      {
+       "text": "Can I get a coffee, please?",
+       "de": "Kann ich einen Kaffee haben, bitte?",
+       "next": "n3",
+       "note": "«Can I get …?» ist typisch amerikanisch und höflich."
+      },
+      {
+       "text": "Could I have some water, please?",
+       "de": "Könnte ich etwas Wasser haben, bitte?",
+       "next": "n4"
+      },
+      {
+       "text": "Give me a coffee.",
+       "de": "Geben Sie mir einen Kaffee.",
+       "bad": "Ein Befehl wie «Give me …» wirkt unhöflich. Frag lieber: «Can I get a coffee, please?»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Server",
+     "text": "Sure. With milk?",
+     "de": "Gern. Mit Milch?",
+     "opts": [
+      {
+       "text": "Yes, please.",
+       "de": "Ja, bitte.",
+       "next": "n4"
+      },
+      {
+       "text": "No, thanks.",
+       "de": "Nein, danke.",
+       "next": "n4"
+      }
+     ]
+    },
+    "n4": {
+     "who": "Server",
+     "text": "Sure. And what would you like to eat?",
+     "de": "Gern. Und was möchten Sie essen?",
+     "opts": [
+      {
+       "text": "I'd like the chicken soup and a salad, please.",
+       "de": "Ich hätte gern die Hühnersuppe und einen Salat, bitte.",
+       "next": "n5"
+      },
+      {
+       "text": "Can I get the fish, please?",
+       "de": "Kann ich den Fisch haben, bitte?",
+       "next": "n5"
+      },
+      {
+       "text": "Could I have the check, please?",
+       "de": "Könnte ich die Rechnung haben, bitte?",
+       "bad": "Du hast noch gar nichts gegessen. Die Rechnung verlangst du am Schluss."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Server",
+     "text": "Would you like some dessert?",
+     "de": "Möchten Sie ein Dessert?",
+     "opts": [
+      {
+       "text": "Yes, please. What do you have?",
+       "de": "Ja, gern. Was haben Sie?",
+       "next": "n6"
+      },
+      {
+       "text": "No, thanks. Could I have the check, please?",
+       "de": "Nein, danke. Könnte ich die Rechnung haben, bitte?",
+       "next": "n7"
+      },
+      {
+       "text": "I want the check.",
+       "de": "Ich will die Rechnung.",
+       "bad": "«I want …» klingt fordernd. Höflich fragst du: «Could I have the check, please?»"
+      }
+     ]
+    },
+    "n6": {
+     "who": "Server",
+     "text": "We have apple pie and ice cream.",
+     "de": "Wir haben Apfelkuchen und Glace.",
+     "opts": [
+      {
+       "text": "Apple pie, please. And could I have the check, too?",
+       "de": "Apfelkuchen, bitte. Und könnte ich auch die Rechnung haben?",
+       "next": "n7"
+      },
+      {
+       "text": "Ice cream, please. And can I get the check?",
+       "de": "Glace, bitte. Und kann ich die Rechnung haben?",
+       "next": "n7"
+      },
+      {
+       "text": "Can I get the steak, please?",
+       "de": "Kann ich das Steak haben, bitte?",
+       "bad": "Die Bedienung fragt nach dem Dessert. Ein Steak ist kein Nachtisch."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Server",
+     "text": "Sure. Here's your check. It's twenty-five dollars.",
+     "de": "Gern. Hier ist Ihre Rechnung. Das macht fünfundzwanzig Dollar.",
+     "opts": [
+      {
+       "text": "Here's thirty dollars. Keep the change!",
+       "de": "Hier sind dreissig Dollar. Der Rest ist für Sie!",
+       "next": "end",
+       "note": "Fünf Dollar Trinkgeld auf 25 Dollar sind 20 Prozent, in den USA sind 15 bis 20 Prozent üblich. «Keep the change» heisst wörtlich: Behalten Sie das Wechselgeld."
+      },
+      {
+       "text": "Can I pay by card?",
+       "de": "Kann ich mit Karte zahlen?",
+       "next": "n8"
+      },
+      {
+       "text": "Here's twenty-five dollars.",
+       "de": "Hier sind fünfundzwanzig Dollar.",
+       "bad": "Genau 25 Dollar heisst: kein Trinkgeld. In den USA gibt man im Restaurant 15 bis 20 Prozent dazu, hier also etwa vier bis fünf Dollar."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Server",
+     "text": "Of course. You can write the tip here.",
+     "de": "Natürlich. Das Trinkgeld können Sie hier eintragen.",
+     "opts": [
+      {
+       "text": "OK. Five dollars for the tip. Thank you!",
+       "de": "Gut. Fünf Dollar Trinkgeld. Danke!",
+       "next": "end2",
+       "note": "Fünf Dollar auf 25 Dollar sind 20 Prozent: ein übliches Trinkgeld in den USA."
+      },
+      {
+       "text": "No tip, thanks.",
+       "de": "Kein Trinkgeld, danke.",
+       "bad": "In den USA gehört Trinkgeld im Restaurant dazu, etwa 15 bis 20 Prozent. Ohne Trinkgeld wirkt das sehr unhöflich."
+      }
+     ]
+    },
+    "end": {
+     "who": "Server",
+     "text": "Thank you so much! Have a nice day!",
+     "de": "Vielen Dank! Einen schönen Tag noch!",
+     "end": true
+    },
+    "end2": {
+     "who": "Server",
+     "text": "Thanks a lot! Have a great day!",
+     "de": "Herzlichen Dank! Einen schönen Tag noch!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-04",
+   "level": "A1",
+   "after": "en-a1-05",
+   "title": "Where is the park?",
+   "de": "Wo ist der Park?",
+   "icon": "chat",
+   "intro": "Samstagnachmittag in Chicago. Pietro sucht den Millennium Park, einen grossen Park im Stadtzentrum. Eine Frau auf der Strasse sieht, dass er den Weg sucht.",
+   "goal": "Frag höflich nach dem Weg, versteh die Richtungen und bedank dich.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Woman",
+     "text": "Hi! Can I help you?",
+     "de": "Hallo! Kann ich Ihnen helfen?",
+     "opts": [
+      {
+       "text": "Yes, please. Where is Millennium Park?",
+       "de": "Ja, bitte. Wo ist der Millennium Park?",
+       "next": "n2"
+      },
+      {
+       "text": "Hi! Yes, please. Is Millennium Park near here?",
+       "de": "Hallo! Ja, bitte. Ist der Millennium Park hier in der Nähe?",
+       "next": "n3",
+       "note": "«near» heisst nah, in der Nähe; «near here» heisst hier in der Nähe."
+      },
+      {
+       "text": "I want Millennium Park.",
+       "de": "Ich will den Millennium Park.",
+       "bad": "«I want …» klingt fordernd, und man versteht nicht genau, was du willst. Frag höflich: «Where is Millennium Park, please?»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Woman",
+     "text": "Millennium Park? It's not far. Go straight on this street.",
+     "de": "Der Millennium Park? Er ist nicht weit. Gehen Sie auf dieser Strasse geradeaus.",
+     "opts": [
+      {
+       "text": "Go straight. OK. And then?",
+       "de": "Geradeaus. Okay. Und dann?",
+       "next": "n4"
+      },
+      {
+       "text": "Thanks, bye!",
+       "de": "Danke, tschüss!",
+       "bad": "Warte noch: Die Frau erklärt den Weg erst. Bis jetzt weisst du nur «geradeaus» (go straight)."
+      },
+      {
+       "text": "Turn right? OK.",
+       "de": "Rechts abbiegen? Okay.",
+       "bad": "Die Frau hat «go straight» gesagt: geradeaus gehen, nicht rechts abbiegen."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Woman",
+     "text": "Yes, it's near. Ten minutes on foot. Go straight on this street.",
+     "de": "Ja, er ist in der Nähe. Zehn Minuten zu Fuss. Gehen Sie auf dieser Strasse geradeaus.",
+     "opts": [
+      {
+       "text": "Great! Straight on this street. And then?",
+       "de": "Super! Auf dieser Strasse geradeaus. Und dann?",
+       "next": "n4"
+      },
+      {
+       "text": "Is it far?",
+       "de": "Ist es weit?",
+       "bad": "Die Frau hat es gerade gesagt: «It's near.» Der Park ist nah, zehn Minuten zu Fuss."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Woman",
+     "text": "Then turn left on Michigan Avenue. The park is on the right.",
+     "de": "Dann biegen Sie links in die Michigan Avenue ab. Der Park ist auf der rechten Seite.",
+     "opts": [
+      {
+       "text": "Turn left, and the park is on the right. Thank you!",
+       "de": "Links abbiegen, und der Park ist auf der rechten Seite. Danke!",
+       "next": "n5",
+       "note": "Den Weg kurz wiederholen ist höflich und zeigt, dass du alles verstanden hast."
+      },
+      {
+       "text": "Left on Michigan Avenue. Thanks a lot!",
+       "de": "Links in die Michigan Avenue. Vielen Dank!",
+       "next": "n5"
+      },
+      {
+       "text": "Turn right on Michigan Avenue? OK, thanks!",
+       "de": "Rechts in die Michigan Avenue abbiegen? Okay, danke!",
+       "bad": "Hör genau: «turn left» heisst links abbiegen. Rechts (on the right) liegt nur der Park."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Woman",
+     "text": "You're welcome! Are you from Chicago?",
+     "de": "Gern geschehen! Sind Sie aus Chicago?",
+     "opts": [
+      {
+       "text": "No, I'm from Switzerland. I'm here for work.",
+       "de": "Nein, ich komme aus der Schweiz. Ich bin wegen der Arbeit hier.",
+       "next": "n6"
+      },
+      {
+       "text": "No, I'm from Zurich, in Switzerland.",
+       "de": "Nein, ich komme aus Zürich, in der Schweiz.",
+       "next": "n6"
+      },
+      {
+       "text": "Yes, I'm from Chicago.",
+       "de": "Ja, ich komme aus Chicago.",
+       "bad": "Das stimmt nicht: Du kommst aus der Schweiz und bist nur einige Wochen in Chicago."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Woman",
+     "text": "Oh, Switzerland! Welcome to Chicago! Have a nice afternoon.",
+     "de": "Oh, die Schweiz! Willkommen in Chicago! Einen schönen Nachmittag noch.",
+     "opts": [
+      {
+       "text": "Thank you! Have a nice afternoon, too!",
+       "de": "Danke! Ihnen auch einen schönen Nachmittag!",
+       "next": "end"
+      },
+      {
+       "text": "Thanks! Bye!",
+       "de": "Danke! Tschüss!",
+       "next": "end"
+      },
+      {
+       "text": "Good morning!",
+       "de": "Guten Morgen!",
+       "bad": "«Good morning» ist eine Begrüssung am Morgen, kein Abschied, und jetzt ist Nachmittag. Sag zum Beispiel «Thanks! Bye!»."
+      }
+     ]
+    },
+    "end": {
+     "who": "Woman",
+     "text": "Bye! Enjoy the park!",
+     "de": "Tschüss! Viel Spass im Park!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-05",
+   "level": "A1",
+   "after": "en-a1-09",
+   "title": "A room for the weekend",
+   "de": "Ein Zimmer fürs Wochenende",
+   "icon": "key",
+   "intro": "Pietro möchte ein Wochenende in Seattle verbringen, wo Emmas Bruder Jake wohnt. Er ruft im Pine Street Hotel an, um ein Zimmer zu reservieren.",
+   "goal": "Reservier am Telefon höflich ein Einzelzimmer für zwei Nächte und frag nach dem Preis.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Receptionist",
+     "text": "Good morning, Pine Street Hotel. How can I help you?",
+     "de": "Guten Morgen, Pine Street Hotel. Wie kann ich Ihnen helfen?",
+     "opts": [
+      {
+       "text": "Good morning! I'd like a room, please.",
+       "de": "Guten Morgen! Ich hätte gern ein Zimmer, bitte.",
+       "next": "n2"
+      },
+      {
+       "text": "Hi! Do you have a room for this weekend?",
+       "de": "Hallo! Haben Sie ein Zimmer für dieses Wochenende?",
+       "next": "n3"
+      },
+      {
+       "text": "Hello. I want a room.",
+       "de": "Hallo. Ich will ein Zimmer.",
+       "bad": "«I want …» klingt fordernd. Am Telefon höflicher: «I'd like a room, please.»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Receptionist",
+     "text": "Of course. For which nights?",
+     "de": "Natürlich. Für welche Nächte?",
+     "opts": [
+      {
+       "text": "For Friday and Saturday night, please.",
+       "de": "Für die Nächte von Freitag und Samstag, bitte.",
+       "next": "n4"
+      },
+      {
+       "text": "From Friday to Sunday.",
+       "de": "Von Freitag bis Sonntag.",
+       "next": "n4"
+      },
+      {
+       "text": "At eleven o'clock.",
+       "de": "Um elf Uhr.",
+       "bad": "Die Frau an der Rezeption fragt nach den Nächten, also nach den Tagen, nicht nach der Uhrzeit."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Receptionist",
+     "text": "This weekend? Yes, we do. Friday and Saturday night?",
+     "de": "Dieses Wochenende? Ja, haben wir. Die Nächte von Freitag und Samstag?",
+     "opts": [
+      {
+       "text": "Yes, please. Two nights.",
+       "de": "Ja, bitte. Zwei Nächte.",
+       "next": "n4"
+      },
+      {
+       "text": "Yes, a table for two, please.",
+       "de": "Ja, einen Tisch für zwei, bitte.",
+       "bad": "Das sagst du im Restaurant. Hier geht es um Nächte im Hotel: «Yes, two nights.»"
+      }
+     ]
+    },
+    "n4": {
+     "who": "Receptionist",
+     "text": "Two nights. A single room or a double room?",
+     "de": "Zwei Nächte. Ein Einzelzimmer oder ein Doppelzimmer?",
+     "opts": [
+      {
+       "text": "A single room, please. It's only for me.",
+       "de": "Ein Einzelzimmer, bitte. Es ist nur für mich.",
+       "next": "n5"
+      },
+      {
+       "text": "A single room, please.",
+       "de": "Ein Einzelzimmer, bitte.",
+       "next": "n5"
+      },
+      {
+       "text": "Yes, please.",
+       "de": "Ja, bitte.",
+       "bad": "Die Frau fragt: Einzelzimmer oder Doppelzimmer? Darauf ist «Yes» keine Antwort. Sag, welches Zimmer du möchtest: «A single room, please.»"
+      }
+     ]
+    },
+    "n5": {
+     "who": "Receptionist",
+     "text": "A single room is ninety-nine dollars a night.",
+     "de": "Ein Einzelzimmer kostet neunundneunzig Dollar pro Nacht.",
+     "opts": [
+      {
+       "text": "OK, that's fine. I'd like the room, please.",
+       "de": "Gut, das passt. Ich hätte gern das Zimmer, bitte.",
+       "next": "n7"
+      },
+      {
+       "text": "Is there breakfast?",
+       "de": "Gibt es Frühstück?",
+       "next": "n6"
+      },
+      {
+       "text": "How much is it?",
+       "de": "Wie viel kostet es?",
+       "bad": "Den Preis hat die Frau gerade genannt: ninety-nine dollars a night (99 Dollar pro Nacht)."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Receptionist",
+     "text": "Yes, there is. Breakfast is from seven to ten.",
+     "de": "Ja, gibt es. Frühstück gibt es von sieben bis zehn.",
+     "opts": [
+      {
+       "text": "Great! I'd like the room, please.",
+       "de": "Super! Ich hätte gern das Zimmer, bitte.",
+       "next": "n7"
+      },
+      {
+       "text": "OK. I want breakfast at six.",
+       "de": "Okay. Ich will um sechs frühstücken.",
+       "bad": "Frühstück gibt es erst ab sieben. Und «I want …» klingt fordernd."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Receptionist",
+     "text": "Perfect. Can I have your name and phone number, please?",
+     "de": "Perfekt. Kann ich bitte Ihren Namen und Ihre Telefonnummer haben?",
+     "opts": [
+      {
+       "text": "Sure. My name is Pietro, and my number is three-one-two, five-five-five, oh-one-four-seven.",
+       "de": "Gern. Ich heisse Pietro, und meine Nummer ist 312-555-0147.",
+       "next": "n8",
+       "note": "Telefonnummern sagt man Ziffer für Ziffer, die 0 meist als «oh»."
+      },
+      {
+       "text": "I'm forty, and I'm from Switzerland.",
+       "de": "Ich bin vierzig und komme aus der Schweiz.",
+       "bad": "Gefragt sind dein Name und deine Telefonnummer, nicht Alter und Herkunft."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Receptionist",
+     "text": "Thank you, Pietro. Check-in is at three in the afternoon. See you on Friday!",
+     "de": "Danke, Pietro. Einchecken können Sie ab drei Uhr nachmittags. Bis Freitag!",
+     "opts": [
+      {
+       "text": "Thank you! See you on Friday. Goodbye!",
+       "de": "Danke! Bis Freitag. Auf Wiederhören!",
+       "next": "end"
+      },
+      {
+       "text": "Great, thank you. Bye!",
+       "de": "Super, danke. Tschüss!",
+       "next": "end"
+      },
+      {
+       "text": "See you on Sunday!",
+       "de": "Bis Sonntag!",
+       "bad": "Du kommst am Freitag an, nicht am Sonntag. Am Sonntag reist du wieder ab."
+      }
+     ]
+    },
+    "end": {
+     "who": "Receptionist",
+     "text": "You're welcome. Have a nice day!",
+     "de": "Gern geschehen. Einen schönen Tag noch!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-06",
+   "level": "A1",
+   "after": "en-a1-05",
+   "title": "Check-in at O'Hare",
+   "de": "Check-in am Flughafen O'Hare",
+   "icon": "plane",
+   "intro": "Pietro fliegt von Chicago zurück nach Zürich. Am Nachmittag steht er am Check-in-Schalter im Flughafen O'Hare.",
+   "goal": "Sag, wohin du fliegst, zeig deinen Pass, gib dein Gepäck auf und frag nach dem Gate und der Abflugzeit.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Agent",
+     "text": "Good afternoon! Where are you flying today?",
+     "de": "Guten Tag! Wohin fliegen Sie heute?",
+     "opts": [
+      {
+       "text": "Good afternoon! To Zurich, please.",
+       "de": "Guten Tag! Nach Zürich, bitte.",
+       "next": "n2"
+      },
+      {
+       "text": "Hi! I'm flying to Zurich.",
+       "de": "Hallo! Ich fliege nach Zürich.",
+       "next": "n2"
+      },
+      {
+       "text": "I'm from Zurich.",
+       "de": "Ich komme aus Zürich.",
+       "bad": "Die Frau fragt, wohin du fliegst (Where are you flying?), nicht woher du kommst. Sag: «To Zurich.»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Agent",
+     "text": "Can I see your passport, please?",
+     "de": "Kann ich bitte Ihren Pass sehen?",
+     "opts": [
+      {
+       "text": "Sure. Here you go.",
+       "de": "Klar. Bitte schön.",
+       "next": "n3",
+       "note": "«Here you go» sagst du, wenn du jemandem etwas gibst."
+      },
+      {
+       "text": "Yes, here it is.",
+       "de": "Ja, hier ist er.",
+       "next": "n3"
+      },
+      {
+       "text": "No. Why?",
+       "de": "Nein. Warum?",
+       "bad": "Das klingt unfreundlich, und ohne Pass gibt es keinen Check-in. Sag einfach: «Sure. Here you go.»"
+      }
+     ]
+    },
+    "n3": {
+     "who": "Agent",
+     "text": "Thank you. Do you have any bags to check?",
+     "de": "Danke. Haben Sie Gepäck zum Aufgeben?",
+     "opts": [
+      {
+       "text": "Yes, one bag.",
+       "de": "Ja, einen Koffer.",
+       "next": "n4"
+      },
+      {
+       "text": "No, I don't. I only have this bag.",
+       "de": "Nein. Ich habe nur diese Tasche.",
+       "next": "n5",
+       "note": "Auf «Do you have …?» antwortest du kurz: «Yes, I do.» oder «No, I don't.»"
+      },
+      {
+       "text": "Yes, I have a passport.",
+       "de": "Ja, ich habe einen Pass.",
+       "bad": "Den Pass hast du schon gezeigt. Die Frau fragt nach Gepäck zum Aufgeben (bags to check)."
+      }
+     ]
+    },
+    "n4": {
+     "who": "Agent",
+     "text": "OK, please put it here. Forty-four pounds. That's fine.",
+     "de": "Gut, stellen Sie ihn bitte hierhin. Vierundvierzig Pfund (etwa zwanzig Kilo). Das ist in Ordnung.",
+     "opts": [
+      {
+       "text": "Great, thank you.",
+       "de": "Super, danke.",
+       "next": "n5"
+      },
+      {
+       "text": "OK, thanks.",
+       "de": "Okay, danke.",
+       "next": "n5",
+       "note": "In den USA wiegt man in Pfund (pounds): ein Pfund ist etwa ein halbes Kilo."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Agent",
+     "text": "Here's your boarding pass. Your gate is M eleven.",
+     "de": "Hier ist Ihre Bordkarte. Ihr Gate ist M11.",
+     "opts": [
+      {
+       "text": "Thank you. What time is the flight?",
+       "de": "Danke. Um wie viel Uhr ist der Flug?",
+       "next": "n6"
+      },
+      {
+       "text": "Thanks! Is gate M eleven far?",
+       "de": "Danke! Ist das Gate M11 weit?",
+       "next": "n7"
+      },
+      {
+       "text": "What time is it?",
+       "de": "Wie spät ist es?",
+       "bad": "Du willst wissen, wann der Flug geht, nicht wie spät es jetzt ist: «What time is the flight?»"
+      }
+     ]
+    },
+    "n6": {
+     "who": "Agent",
+     "text": "It's at six thirty in the evening. Boarding is at five forty-five.",
+     "de": "Er ist um halb sieben am Abend. Das Boarding ist um Viertel vor sechs.",
+     "opts": [
+      {
+       "text": "Six thirty in the evening. Thank you!",
+       "de": "Halb sieben am Abend. Danke!",
+       "next": "end"
+      },
+      {
+       "text": "Boarding at five forty-five. OK, thanks!",
+       "de": "Boarding um Viertel vor sechs. Okay, danke!",
+       "next": "end"
+      },
+      {
+       "text": "Six thirty in the morning? OK, thanks.",
+       "de": "Halb sieben am Morgen? Okay, danke.",
+       "bad": "Hör genau: «in the evening» heisst am Abend, nicht am Morgen."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Agent",
+     "text": "No, it's near. And boarding is at five forty-five.",
+     "de": "Nein, es ist nah. Und das Boarding ist um Viertel vor sechs.",
+     "opts": [
+      {
+       "text": "Five forty-five. Great, thank you!",
+       "de": "Viertel vor sechs. Super, danke!",
+       "next": "end"
+      },
+      {
+       "text": "Is it far?",
+       "de": "Ist es weit?",
+       "bad": "Das hast du gerade gefragt. Die Antwort war: «it's near», das Gate ist nah."
+      }
+     ]
+    },
+    "end": {
+     "who": "Agent",
+     "text": "You're welcome. Have a nice flight!",
+     "de": "Gern geschehen. Guten Flug!",
+     "end": true
+    }
+   }
+  },
+  {
+   "id": "en-talk-07",
+   "level": "A1",
+   "after": "en-a1-05",
+   "title": "At Dr. Patel's office",
+   "de": "In der Praxis von Dr. Patel",
+   "icon": "plaster",
+   "intro": "Rollenspiel im Englischkurs: Pietro spielt den Empfang in der Praxis von Dr. Patel, einer Ärztin in Chicago. Der Kursleiter spielt einen älteren Patienten.",
+   "goal": "Frag den Patienten höflich nach Name, Alter, Telefonnummer und Termin, und frag, wie es ihm geht.",
+   "start": "n1",
+   "nodes": {
+    "n1": {
+     "who": "Patient",
+     "text": "Good morning! I have an appointment with Dr. Patel.",
+     "de": "Guten Morgen! Ich habe einen Termin bei Dr. Patel.",
+     "opts": [
+      {
+       "text": "Good morning! What's your name, please?",
+       "de": "Guten Morgen! Wie heissen Sie, bitte?",
+       "next": "n2"
+      },
+      {
+       "text": "What do you want?",
+       "de": "Was wollen Sie?",
+       "bad": "Das klingt unfreundlich, und der Patient hat schon gesagt, dass er einen Termin hat. Frag freundlich nach dem Namen: «What's your name, please?»"
+      }
+     ]
+    },
+    "n2": {
+     "who": "Patient",
+     "text": "Robert Brown.",
+     "de": "Robert Brown.",
+     "opts": [
+      {
+       "text": "Thank you, Mr. Brown. Are you a new patient?",
+       "de": "Danke, Mr. Brown. Sind Sie ein neuer Patient?",
+       "next": "n3"
+      },
+      {
+       "text": "Thank you, Mr. Brown. How old are you, please?",
+       "de": "Danke, Mr. Brown. Wie alt sind Sie, bitte?",
+       "next": "n4",
+       "note": "Am Empfang gehört die Frage nach dem Alter dazu, darum ist sie hier nicht unhöflich."
+      },
+      {
+       "text": "Hi, Robert! How are you?",
+       "de": "Hallo, Robert! Wie geht's?",
+       "bad": "Zu locker: Am Empfang sprichst du einen älteren Patienten mit «Mr. Brown» an, nicht mit dem Vornamen."
+      }
+     ]
+    },
+    "n3": {
+     "who": "Patient",
+     "text": "No, I'm not. Dr. Patel is my doctor.",
+     "de": "Nein. Dr. Patel ist meine Ärztin.",
+     "opts": [
+      {
+       "text": "OK, thank you. How old are you, please?",
+       "de": "Gut, danke. Wie alt sind Sie, bitte?",
+       "next": "n4"
+      },
+      {
+       "text": "Nice to meet you, too.",
+       "de": "Freut mich auch.",
+       "bad": "«too» (auch) passt nur als Antwort auf «Nice to meet you», und das hat Mr. Brown nicht gesagt. Frag weiter: «How old are you, please?»"
+      }
+     ]
+    },
+    "n4": {
+     "who": "Patient",
+     "text": "I'm seventy-two.",
+     "de": "Ich bin zweiundsiebzig.",
+     "opts": [
+      {
+       "text": "Thank you. And what's your phone number, please?",
+       "de": "Danke. Und wie ist Ihre Telefonnummer, bitte?",
+       "next": "n5"
+      },
+      {
+       "text": "Seventy-two? You're very old!",
+       "de": "Zweiundsiebzig? Sie sind sehr alt!",
+       "bad": "Das ist unhöflich. Bedank dich einfach und stell die nächste Frage."
+      }
+     ]
+    },
+    "n5": {
+     "who": "Patient",
+     "text": "It's seven-seven-three, five-five-five, oh-one-eight-two.",
+     "de": "Sie lautet 773-555-0182.",
+     "opts": [
+      {
+       "text": "Oh-one-eight-two. Thank you. And what time is your appointment?",
+       "de": "0182. Danke. Und um wie viel Uhr ist Ihr Termin?",
+       "next": "n6",
+       "note": "Am Empfang wiederholt man Nummern gern: So merkst du sofort, wenn du dich verhört hast."
+      },
+      {
+       "text": "Oh-one-two-eight. Thank you. And what time is your appointment?",
+       "de": "0128. Danke. Und um wie viel Uhr ist Ihr Termin?",
+       "bad": "Hör genau hin: Die Nummer endet auf oh-one-eight-two (0182), nicht auf oh-one-two-eight (0128)."
+      }
+     ]
+    },
+    "n6": {
+     "who": "Patient",
+     "text": "At ten thirty. Am I early?",
+     "de": "Um halb elf. Bin ich zu früh?",
+     "opts": [
+      {
+       "text": "Yes, a little. It's ten fifteen now.",
+       "de": "Ja, ein bisschen. Es ist jetzt Viertel nach zehn.",
+       "next": "n7"
+      },
+      {
+       "text": "A little, but that's OK. How are you today, Mr. Brown?",
+       "de": "Ein bisschen, aber das macht nichts. Wie geht es Ihnen heute, Mr. Brown?",
+       "next": "n8"
+      },
+      {
+       "text": "Yes. Come back tomorrow.",
+       "de": "Ja. Kommen Sie morgen wieder.",
+       "bad": "Das wäre unfreundlich und falsch: Der Termin ist heute um halb elf. Eine Viertelstunde zu früh ist kein Problem."
+      }
+     ]
+    },
+    "n7": {
+     "who": "Patient",
+     "text": "OK. No problem, I can wait.",
+     "de": "Gut. Kein Problem, ich kann warten.",
+     "opts": [
+      {
+       "text": "Thank you. And how are you today, Mr. Brown?",
+       "de": "Danke. Und wie geht es Ihnen heute, Mr. Brown?",
+       "next": "n8"
+      },
+      {
+       "text": "OK. Goodbye, Mr. Brown!",
+       "de": "Gut. Auf Wiedersehen, Mr. Brown!",
+       "bad": "Mr. Brown wartet hier auf Dr. Patel, ein Abschied passt jetzt nicht. Frag lieber, wie es ihm geht."
+      }
+     ]
+    },
+    "n8": {
+     "who": "Patient",
+     "text": "Not so good. I'm very tired.",
+     "de": "Nicht so gut. Ich bin sehr müde.",
+     "opts": [
+      {
+       "text": "Oh, I'm sorry. Dr. Patel is free at ten thirty.",
+       "de": "Oh, das tut mir leid. Dr. Patel hat um halb elf Zeit.",
+       "next": "end",
+       "note": "«I'm sorry» heisst hier: Das tut mir leid."
+      },
+      {
+       "text": "I'm sorry, Mr. Brown. Dr. Patel is very nice.",
+       "de": "Das tut mir leid, Mr. Brown. Dr. Patel ist sehr nett.",
+       "next": "end"
+      },
+      {
+       "text": "Great! Thank you.",
+       "de": "Super! Danke.",
+       "bad": "Mr. Brown geht es nicht gut, da passt «Great!» nicht. Zeig Mitgefühl: «Oh, I'm sorry.»"
+      }
+     ]
+    },
+    "end": {
+     "who": "Patient",
+     "text": "Thank you, Pietro. You're very nice.",
+     "de": "Danke, Pietro. Sie sind sehr freundlich.",
+     "end": true
+    }
+   }
+  }
+ ]
+}

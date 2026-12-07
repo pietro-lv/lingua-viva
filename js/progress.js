@@ -1,7 +1,7 @@
 /* ================= Fortschritt (progress) ================= */
-const SCHEMA = 1, APP = '1.4.4';
+const SCHEMA = 1, APP = '1.5.0';
 const newLang = () => ({lessons:{}, cards:{}, fav:{}, answers:[], days:{}});
-const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true, voiceMode:'rec'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
+const fresh = () => ({schema:SCHEMA, app:APP, settings:{rate:0.85, goal:20, lang:'es', sound:true, voice:'', photos:true, voiceMode:'rec', theme:'auto'}, langs:{es:newLang(), en:newLang()}, meta:{created:Date.now(), saved:0, lastBackup:0}});
 function migrate(s){
  if (!s || typeof s !== 'object' || typeof s.schema !== 'number') return null;
  if (s.schema > SCHEMA) throw new Error('newer');

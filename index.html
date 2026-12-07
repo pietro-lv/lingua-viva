@@ -7,6 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Lingua Viva">
 <meta name="theme-color" content="#d4202e">
+<script>try{var t=localStorage.getItem("lv-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
@@ -17,6 +18,7 @@
 <div class="app">
  <header class="top">
   <div class="brand"><span class="logo">LV</span>Lingua <span>Viva</span></div>
+  <button class="chip" id="themeBtn" data-act="theme" aria-label="Hell oder Dunkel wechseln" style="padding:0 10px"></button>
   <button class="chip" id="langEs" data-act="lang" data-l="es" aria-pressed="true" aria-label="Spanisch"><span class="lf">Spanisch</span><span class="ls">ES</span></button>
   <button class="chip" id="langEn" data-act="lang" data-l="en" aria-pressed="false" aria-label="Englisch" disabled><span class="lf">Englisch</span><span class="ls">EN</span></button>
  </header>

@@ -18,7 +18,20 @@ const ICON = {
  chat:'<path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
  gear:'<circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
  coach:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+ sun:'<circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>',
+ moon:'<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>',
  hint:'<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5v6m0 3v.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'
 };
 const svg = (k, w = 24) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" aria-hidden="true">${ICON[k]}</svg>`;
 const sayBtn = (text, label) => `<button class="say" data-act="say" data-say="${esc(text)}" aria-label="${esc(label || 'Vorlesen: ' + text)}">${svg('speak')}</button>`;
+
+/* Hell/Dunkel: settings.theme = 'auto' (Gerät), 'light' oder 'dark'; localStorage nur als Spiegel, damit beim Start nichts aufblitzt */
+const darkNow = () => document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+function applyTheme(){
+ const t = (S && S.settings && S.settings.theme) || 'auto', h = document.documentElement;
+ if (t === 'auto') h.removeAttribute('data-theme'); else h.dataset.theme = t;
+ try { localStorage.setItem('lv-theme', t); } catch (e) {}
+ const dk = darkNow(), m = document.querySelector('meta[name=theme-color]'); if (m) m.content = dk ? '#111214' : '#d4202e';
+ const b = document.getElementById('themeBtn'); if (b) { b.innerHTML = svg(dk ? 'sun' : 'moon', 20); b.setAttribute('aria-label', dk ? 'Zum hellen Modus wechseln' : 'Zum dunklen Modus wechseln'); }
+}
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => applyTheme());

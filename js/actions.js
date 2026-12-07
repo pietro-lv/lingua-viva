@@ -84,10 +84,12 @@ const act = {
   dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Sicherung gefunden</h3><p>Erstellt: ${fmtDate(v.created)}<br>${sum('es')}<br>${sum('en')}</p>${older ? '<p class="fb warn" style="margin-top:0">Diese Sicherung ist älter als dein aktueller Stand. Neuere Fortschritte gehen verloren.</p>' : ''}<p class="note">Dein aktueller Stand wird vorher intern gesichert.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="importYes">Ersetzen</button></div></div></div>`;
   render();
  },
- async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
+ async importYes(){ const v = act._pending; if (!v) return; await Store.set('pre-import', S); S = v.data; applyTheme(); act._pending = null; dialog = null; save(); toast('Sicherung eingelesen.'); },
  swUpdate(){ dialog = null; Media.halt = true; render(true); if (act._sw) act._sw.postMessage('skipWaiting'); },
  sound(b){ S.settings.sound = b.dataset.o === '1'; save(); render(true); if (S.settings.sound) Sound.play('ok'); },
  voiceMode(b){ S.settings.voiceMode = b.dataset.o; save(); render(true); },
+ theme(){ S.settings.theme = darkNow() ? 'light' : 'dark'; save(); applyTheme(); render(true); },
+ themeSet(b){ S.settings.theme = b.dataset.o; save(); applyTheme(); render(true); },
  photos(b){ S.settings.photos = b.dataset.o === '1'; save(); render(true); },
  soundTest(){ const on = S.settings.sound; S.settings.sound = true; Sound.play('ok'); setTimeout(() => { Sound.play('bad'); S.settings.sound = on; }, 650); },
  resetAsk(){ dialog = `<div class="dlg"><div class="card" role="dialog" aria-modal="true"><h3>Wirklich alles zurücksetzen?</h3><p class="note">Aller Lernfortschritt auf diesem Gerät wird gelöscht. Erstelle vorher eine Sicherung, wenn du ihn behalten willst.</p><div class="row"><button class="btn sec sp" data-act="closeDlg">Abbrechen</button><button class="btn sp" data-act="resetYes">Zurücksetzen</button></div></div></div>`; render(); },

@@ -10,7 +10,7 @@ function verbs(){
  const L = VL(), v = L.VB[vb.v] || L.VERBS[0], r = L.CONJ(v), T = L.TN[vb.t] || L.TENSES[0], t = T[0];
  const rows = conjRows(L, v, t), none = rows.every(x => x[1] == null);
  const note = L.lang === 'es' && (t === 'imp' || t === 'ind') ? 'Indefinido und Imperfecto heissen auf Deutsch oft gleich. Der Unterschied liegt in der Verwendung: einmalig abgeschlossen (Indefinido) oder Gewohnheit und Hintergrund (Imperfecto).'
-  : none ? `«${v.i}» ist ein Zustandsverb (Gefühl, Wissen, Wahrnehmung) und wird normalerweise nicht in der Verlaufsform (-ing) oder im Imperativ verwendet.` : '';
+  : none ? (t === 'impv' ? `«${v.i}» ist ein Zustandsverb (Gefühl, Wissen, Wahrnehmung) und wird normalerweise nicht im Imperativ verwendet.` : `«${v.i}» ist ein Zustandsverb (Gefühl, Wissen, Wahrnehmung) und wird normalerweise nicht in der Verlaufsform (-ing) verwendet.`) : '';
  return `<h1>Konjugation</h1><p class="mute">${L.intro}</p>
  <div class="card"><select id="vsel" class="search" aria-label="Verb wählen">${L.groups.map(([g, n]) => `<optgroup label="${n}">${L.VERBS.filter(x => x.g === g).map(x => `<option value="${esc(x.i)}" ${x.i === v.i ? 'selected' : ''}>${esc(x.i)} · ${esc(x.de)}</option>`).join('')}</optgroup>`).join('')}</select>
  <div class="row"><div class="sp"><div class="es" lang="${L.lang}">${esc(L.lang === 'en' ? 'to ' + v.i : v.i)}</div><div class="mute">${esc(v.de)}</div></div>${sayBtn(v.i)}</div>

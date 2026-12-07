@@ -115,7 +115,8 @@
    "ex": "Voy al trabajo en metro.",
    "exde": "Ich fahre mit der U-Bahn zur Arbeit.",
    "emoji": "🚇",
-   "photoHint": "metro train at underground platform"
+   "photoHint": "metro train at underground platform",
+   "photo": "subway"
   },
   {
    "id": "es-la-estacion",
@@ -127,7 +128,8 @@
    "note": "«la estación de metro» = U-Bahn-Station, «la estación de autobuses» = Busbahnhof. Auch die Jahreszeit heisst «la estación».",
    "ex": "La estación está cerca del parque.",
    "exde": "Die Station ist in der Nähe des Parks.",
-   "emoji": "🚉"
+   "emoji": "🚉",
+   "photo": "station"
   },
   {
    "id": "es-cruzar",

@@ -135,7 +135,8 @@
    "ex": "There was a storm in Chicago last night.",
    "exde": "In Chicago gab es letzte Nacht ein Gewitter.",
    "emoji": "⛈️",
-   "photoHint": "thunderstorm clouds over city"
+   "photoHint": "thunderstorm clouds over city",
+   "photo": "storm"
   },
   {
    "id": "en-light",
@@ -157,7 +158,8 @@
    "ex": "Mrs. Miller was holding two candles.",
    "exde": "Mrs. Miller hat zwei Kerzen gehalten.",
    "emoji": "🕯️",
-   "photoHint": "burning candle"
+   "photoHint": "burning candle",
+   "photo": "candle"
   },
   {
    "id": "en-knock",

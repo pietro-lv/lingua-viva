@@ -123,7 +123,8 @@
    "ex": "Mi maleta es azul.",
    "exde": "Mein Koffer ist blau.",
    "emoji": "🧳",
-   "photoHint": "blue suitcase at airport"
+   "photoHint": "blue suitcase at airport",
+   "photo": "suitcase"
   },
   {
    "id": "es-la-foto",
@@ -148,7 +149,8 @@
    "ex": "El mar de Cartagena es muy azul.",
    "exde": "Das Meer bei Cartagena ist sehr blau.",
    "emoji": "🌊",
-   "photoHint": "Caribbean sea beach coast"
+   "photoHint": "Caribbean sea beach coast",
+   "photo": "sea"
   },
   {
    "id": "es-el-calor",

@@ -136,7 +136,8 @@
    "ex": "Esta tarde habrá tormenta.",
    "exde": "Heute Nachmittag wird es ein Gewitter geben.",
    "emoji": "⛈️",
-   "photoHint": "thunderstorm clouds"
+   "photoHint": "thunderstorm clouds",
+   "photo": "storm"
   },
   {
    "id": "es-la-nube",
@@ -149,7 +150,8 @@
    "ex": "Hay muchas nubes sobre las montañas.",
    "exde": "Über den Bergen sind viele Wolken.",
    "emoji": "☁️",
-   "photoHint": "clouds sky"
+   "photoHint": "clouds sky",
+   "photo": "cloud"
   },
   {
    "id": "es-probablemente",

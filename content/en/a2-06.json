@@ -135,7 +135,8 @@
    "ex": "The pharmacy is next to the café.",
    "exde": "Die Apotheke ist neben dem Café.",
    "emoji": "💊",
-   "photoHint": "pharmacy store front"
+   "photoHint": "pharmacy store front",
+   "photo": "pharmacy"
   },
   {
    "id": "en-prescription",

@@ -186,7 +186,8 @@
    "ex": "Perdí las llaves del hotel.",
    "exde": "Ich habe die Hotelschlüssel verloren.",
    "emoji": "🔑",
-   "photoHint": "set of keys on a table"
+   "photoHint": "set of keys on a table",
+   "photo": "key"
   },
   {
    "id": "es-perder",

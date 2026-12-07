@@ -1391,5 +1391,373 @@
    0.5
   ],
   "unified": true
+ },
+ {
+  "id": "airport",
+  "motiv": "Flughafen mit Fluggastbrücke",
+  "file": "File:Jet bridge, Paris-Charles de Gaulle Airport, Roissy (SIAE2156).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jet_bridge,_Paris-Charles_de_Gaulle_Airport,_Roissy_(SIAE2156).jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+  "spec": [
+   "Jet bridge, Paris-Charles de Gaulle Airport, Roissy (SIAE2156).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "cable-car",
+  "motiv": "Seilbahn über einem Wald",
+  "file": "File:Seoraksan Cable Car 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seoraksan_Cable_Car_04.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Seoraksan Cable Car 04.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "candle",
+  "motiv": "Brennende Kerze",
+  "file": "File:Candle light projected through a glass orb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg",
+  "artist": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Candle light projected through a glass orb.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "cloud",
+  "motiv": "Wolken am Morgenhimmel",
+  "file": "File:Cirrus uncinus clouds in the morning sky.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg",
+  "artist": "ADARSHluck",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Cirrus uncinus clouds in the morning sky.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "fruit-bowl",
+  "motiv": "Obstkorb",
+  "file": "File:A basket of fruits.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_basket_of_fruits.jpg",
+  "artist": "Suyash Dwivedi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "A basket of fruits.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "key",
+  "motiv": "Alter Schlüssel",
+  "file": "File:003 2019 06 25 Schluessel und Schluesselloecher.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:003_2019_06_25_Schluessel_und_Schluesselloecher.jpg",
+  "artist": "Friedrich Haag",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "003 2019 06 25 Schluessel und Schluesselloecher.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "lake",
+  "motiv": "See mit schneebedecktem Berg",
+  "file": "File:Mount Shasta, Lake Siskiyou, SW view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg",
+  "artist": "Radomianin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Mount Shasta, Lake Siskiyou, SW view.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "landscape",
+  "motiv": "Tal mit Bergen",
+  "file": "File:Pahalgam Valley.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pahalgam_Valley.jpg",
+  "artist": "KennyOMG",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Pahalgam Valley.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "mountain",
+  "motiv": "Berggipfel in der Sonne",
+  "file": "File:Peak Sakharny Pseashkho.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Peak_Sakharny_Pseashkho.JPG",
+  "artist": "SKas",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Peak Sakharny Pseashkho.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "pharmacy",
+  "motiv": "Regale in einer Apotheke",
+  "file": "File:Pharmacie in Paulista Avenue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pharmacie_in_Paulista_Avenue.jpg",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Pharmacie in Paulista Avenue.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "pizza",
+  "motiv": "Pizza mit Pizzaschneider",
+  "file": "File:Pizza Tradición Napolitana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pizza_Tradici%C3%B3n_Napolitana.jpg",
+  "artist": "Rjcastillo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Pizza Tradición Napolitana.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "post-office",
+  "motiv": "Postfiliale mit Briefkasten",
+  "file": "File:EdithburghPostOffice.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:EdithburghPostOffice.JPG",
+  "artist": "Mattinbgn",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "EdithburghPostOffice.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "school",
+  "motiv": "Schulhaus",
+  "file": "File:Elementary school in Sansac-de-Marmiesse (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elementary_school_in_Sansac-de-Marmiesse_(1).jpg",
+  "artist": "Tournasol7",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Elementary school in Sansac-de-Marmiesse (1).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "sea",
+  "motiv": "Strand und Meer",
+  "file": "File:Second Beach Olympic June 2018 008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Second_Beach_Olympic_June_2018_008.jpg",
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Second Beach Olympic June 2018 008.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "snow",
+  "motiv": "Verschneite Tannen",
+  "file": "File:Snow-covered trees on the summit of Obidowiec in the Gorce Mountains, 20260103 1202 6765.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains,_20260103_1202_6765.jpg",
+  "artist": "Jakub Hałun",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Snow-covered trees on the summit of Obidowiec in the Gorce Mountains, 20260103 1202 6765.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "station",
+  "motiv": "Kleiner Bahnhof",
+  "file": "File:Venyov (Tula Oblast) 03-2014 img14 train station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Venyov_(Tula_Oblast)_03-2014_img14_train_station.jpg",
+  "artist": "A.Savin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Venyov (Tula Oblast) 03-2014 img14 train station.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "storm",
+  "motiv": "Gewitterwolke",
+  "file": "File:Chmura burzowa na wschód od Krakowa, 20250904 1851 4432.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chmura_burzowa_na_wsch%C3%B3d_od_Krakowa,_20250904_1851_4432.jpg",
+  "artist": "Jakub Hałun",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Chmura burzowa na wschód od Krakowa, 20250904 1851 4432.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "subway",
+  "motiv": "U-Bahn-Station",
+  "file": "File:Munich subway station Am Hart.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Munich_subway_station_Am_Hart.JPG",
+  "artist": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Munich subway station Am Hart.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "suitcase",
+  "motiv": "Alte Koffer am Bahnsteig",
+  "file": "File:Arley railway station MMB 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arley_railway_station_MMB_01.jpg",
+  "artist": "mattbuck (category)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Arley railway station MMB 01.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "toy",
+  "motiv": "Holzbauklötze",
+  "file": "File:Holzbaukasten BW 2025-12-27 19-29-26.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Holzbaukasten_BW_2025-12-27_19-29-26.jpg",
+  "artist": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Holzbaukasten BW 2025-12-27 19-29-26.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "traffic-light",
+  "motiv": "Rote Ampel",
+  "file": "File:Brug over de Slingerrak in de Huiberweg 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brug_over_de_Slingerrak_in_de_Huiberweg_05.jpg",
+  "artist": "Dominicus Johannes Bergsma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Brug over de Slingerrak in de Huiberweg 05.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "village",
+  "motiv": "Dorf am Hang in Spanien",
+  "file": "File:Moros, Zaragoza, España, 2013-01-07, DD 11-13 HDR.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Moros,_Zaragoza,_Espa%C3%B1a,_2013-01-07,_DD_11-13_HDR.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Moros, Zaragoza, España, 2013-01-07, DD 11-13 HDR.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "volcano",
+  "motiv": "Vulkankrater",
+  "file": "File:Irazú Volcano 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iraz%C3%BA_Volcano_02.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Irazú Volcano 02.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
  }
 ]

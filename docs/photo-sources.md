@@ -93,3 +93,26 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `en-black` | Schwarzer Regenschirm mit Regentropfen | [Black umbrella splashing in the garden.jpg](https://commons.wikimedia.org/wiki/File:Black_umbrella_splashing_in_the_garden.jpg) | Shixart1985 | CC BY 2.0 |
 | `en-white` | Weisse Handtücher | [InterContinental Grand Yokohoma 17 (47853039322).jpg](https://commons.wikimedia.org/wiki/File:InterContinental_Grand_Yokohoma_17_(47853039322).jpg) | Blake Handley from Victoria, Canada | CC BY 2.0 |
 | `en-cheap` | Blaues Sparschwein | [Münster, Domplatz, Sparschwein -- 2022 -- 0863.jpg](https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Domplatz,_Sparschwein_--_2022_--_0863.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
+| `airport` | Flughafen mit Fluggastbrücke | [Jet bridge, Paris-Charles de Gaulle Airport, Roissy (SIAE2156).jpg](https://commons.wikimedia.org/wiki/File:Jet_bridge,_Paris-Charles_de_Gaulle_Airport,_Roissy_(SIAE2156).jpg) | Matti Blume | CC BY-SA 4.0 |
+| `cable-car` | Seilbahn über einem Wald | [Seoraksan Cable Car 04.jpg](https://commons.wikimedia.org/wiki/File:Seoraksan_Cable_Car_04.jpg) | Bernard Gagnon | CC0 |
+| `candle` | Brennende Kerze | [Candle light projected through a glass orb.jpg](https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg) | W.carter | CC BY-SA 4.0 |
+| `cloud` | Wolken am Morgenhimmel | [Cirrus uncinus clouds in the morning sky.jpg](https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg) | ADARSHluck | CC BY-SA 4.0 |
+| `fruit-bowl` | Obstkorb | [A basket of fruits.jpg](https://commons.wikimedia.org/wiki/File:A_basket_of_fruits.jpg) | Suyash Dwivedi | CC BY-SA 4.0 |
+| `key` | Alter Schlüssel | [003 2019 06 25 Schluessel und Schluesselloecher.jpg](https://commons.wikimedia.org/wiki/File:003_2019_06_25_Schluessel_und_Schluesselloecher.jpg) | Friedrich Haag | CC BY-SA 4.0 |
+| `lake` | See mit schneebedecktem Berg | [Mount Shasta, Lake Siskiyou, SW view.jpg](https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg) | Radomianin | CC BY-SA 4.0 |
+| `landscape` | Tal mit Bergen | [Pahalgam Valley.jpg](https://commons.wikimedia.org/wiki/File:Pahalgam_Valley.jpg) | KennyOMG | CC BY-SA 3.0 |
+| `mountain` | Berggipfel in der Sonne | [Peak Sakharny Pseashkho.JPG](https://commons.wikimedia.org/wiki/File:Peak_Sakharny_Pseashkho.JPG) | SKas | CC BY-SA 4.0 |
+| `pharmacy` | Regale in einer Apotheke | [Pharmacie in Paulista Avenue.jpg](https://commons.wikimedia.org/wiki/File:Pharmacie_in_Paulista_Avenue.jpg) | Wilfredo Rodríguez (Wilfredor) | CC BY-SA 4.0 |
+| `pizza` | Pizza mit Pizzaschneider | [Pizza Tradición Napolitana.jpg](https://commons.wikimedia.org/wiki/File:Pizza_Tradici%C3%B3n_Napolitana.jpg) | Rjcastillo | CC BY-SA 4.0 |
+| `post-office` | Postfiliale mit Briefkasten | [EdithburghPostOffice.JPG](https://commons.wikimedia.org/wiki/File:EdithburghPostOffice.JPG) | Mattinbgn | CC BY-SA 3.0 |
+| `school` | Schulhaus | [Elementary school in Sansac-de-Marmiesse (1).jpg](https://commons.wikimedia.org/wiki/File:Elementary_school_in_Sansac-de-Marmiesse_(1).jpg) | Tournasol7 | CC BY 4.0 |
+| `sea` | Strand und Meer | [Second Beach Olympic June 2018 008.jpg](https://commons.wikimedia.org/wiki/File:Second_Beach_Olympic_June_2018_008.jpg) | King of Hearts | CC BY-SA 4.0 |
+| `snow` | Verschneite Tannen | [Snow-covered trees on the summit of Obidowiec in the Gorce Mountains, 20260103 1202 6765.jpg](https://commons.wikimedia.org/wiki/File:Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains,_20260103_1202_6765.jpg) | Jakub Hałun | CC BY 4.0 |
+| `station` | Kleiner Bahnhof | [Venyov (Tula Oblast) 03-2014 img14 train station.jpg](https://commons.wikimedia.org/wiki/File:Venyov_(Tula_Oblast)_03-2014_img14_train_station.jpg) | A.Savin | CC BY-SA 3.0 |
+| `storm` | Gewitterwolke | [Chmura burzowa na wschód od Krakowa, 20250904 1851 4432.jpg](https://commons.wikimedia.org/wiki/File:Chmura_burzowa_na_wsch%C3%B3d_od_Krakowa,_20250904_1851_4432.jpg) | Jakub Hałun | CC BY 4.0 |
+| `subway` | U-Bahn-Station | [Munich subway station Am Hart.JPG](https://commons.wikimedia.org/wiki/File:Munich_subway_station_Am_Hart.JPG) | Martin Falbisoner | CC BY-SA 4.0 |
+| `suitcase` | Alte Koffer am Bahnsteig | [Arley railway station MMB 01.jpg](https://commons.wikimedia.org/wiki/File:Arley_railway_station_MMB_01.jpg) | mattbuck (category) | CC BY-SA 3.0 |
+| `toy` | Holzbauklötze | [Holzbaukasten BW 2025-12-27 19-29-26.jpg](https://commons.wikimedia.org/wiki/File:Holzbaukasten_BW_2025-12-27_19-29-26.jpg) | Berthold Werner | CC BY-SA 4.0 |
+| `traffic-light` | Rote Ampel | [Brug over de Slingerrak in de Huiberweg 05.jpg](https://commons.wikimedia.org/wiki/File:Brug_over_de_Slingerrak_in_de_Huiberweg_05.jpg) | Dominicus Johannes Bergsma | CC BY-SA 4.0 |
+| `village` | Dorf am Hang in Spanien | [Moros, Zaragoza, España, 2013-01-07, DD 11-13 HDR.JPG](https://commons.wikimedia.org/wiki/File:Moros,_Zaragoza,_Espa%C3%B1a,_2013-01-07,_DD_11-13_HDR.JPG) | Diego Delso | CC BY-SA 3.0 |
+| `volcano` | Vulkankrater | [Irazú Volcano 02.jpg](https://commons.wikimedia.org/wiki/File:Iraz%C3%BA_Volcano_02.jpg) | Bernard Gagnon | CC0 |

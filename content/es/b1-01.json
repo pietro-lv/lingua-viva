@@ -170,7 +170,8 @@
    "ex": "El paisaje de los Andes es increíble.",
    "exde": "Die Landschaft der Anden ist unglaublich.",
    "emoji": "🏞️",
-   "photoHint": "mountain landscape Andes"
+   "photoHint": "mountain landscape Andes",
+   "photo": "landscape"
   },
   {
    "id": "es-la-montana",
@@ -183,7 +184,8 @@
    "ex": "Vivo cerca de las montañas.",
    "exde": "Ich wohne in der Nähe der Berge.",
    "emoji": "⛰️",
-   "photoHint": "mountains with snow"
+   "photoHint": "mountains with snow",
+   "photo": "mountain"
   },
   {
    "id": "es-el-volcan",
@@ -196,7 +198,8 @@
    "ex": "Mexiko tiene muchos volcanes.",
    "exde": "Mexiko hat viele Vulkane.",
    "emoji": "🌋",
-   "photoHint": "volcano"
+   "photoHint": "volcano",
+   "photo": "volcano"
   },
   {
    "id": "es-el-teleferico",
@@ -209,7 +212,8 @@
    "ex": "Subimos en el teleférico.",
    "exde": "Wir sind mit der Seilbahn hinaufgefahren.",
    "emoji": "🚡",
-   "photoHint": "cable car mountain"
+   "photoHint": "cable car mountain",
+   "photo": "cable-car"
   },
   {
    "id": "es-increible",

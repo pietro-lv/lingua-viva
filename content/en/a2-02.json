@@ -96,7 +96,8 @@
    "ex": "Jake met me at the airport.",
    "exde": "Jake hat mich am Flughafen abgeholt.",
    "emoji": "🛫",
-   "photoHint": "airport terminal interior"
+   "photoHint": "airport terminal interior",
+   "photo": "airport"
   },
   {
    "id": "en-hotel",
@@ -118,7 +119,8 @@
    "ex": "We took our luggage to the hotel.",
    "exde": "Wir haben unser Gepäck ins Hotel gebracht.",
    "emoji": "🧳",
-   "photoHint": "suitcase luggage at airport"
+   "photoHint": "suitcase luggage at airport",
+   "photo": "suitcase"
   },
   {
    "id": "en-ticket",

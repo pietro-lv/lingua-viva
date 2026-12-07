@@ -695,5 +695,189 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Blaues Sparschwein"
+ },
+ {
+  "id": "airport",
+  "file": "Jet bridge, Paris-Charles de Gaulle Airport, Roissy (SIAE2156).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Flughafen mit Fluggastbrücke"
+ },
+ {
+  "id": "cable-car",
+  "file": "Seoraksan Cable Car 04.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Seilbahn über einem Wald"
+ },
+ {
+  "id": "candle",
+  "file": "Candle light projected through a glass orb.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Brennende Kerze"
+ },
+ {
+  "id": "cloud",
+  "file": "Cirrus uncinus clouds in the morning sky.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wolken am Morgenhimmel"
+ },
+ {
+  "id": "fruit-bowl",
+  "file": "A basket of fruits.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Obstkorb"
+ },
+ {
+  "id": "key",
+  "file": "003 2019 06 25 Schluessel und Schluesselloecher.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Alter Schlüssel"
+ },
+ {
+  "id": "lake",
+  "file": "Mount Shasta, Lake Siskiyou, SW view.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "See mit schneebedecktem Berg"
+ },
+ {
+  "id": "landscape",
+  "file": "Pahalgam Valley.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Tal mit Bergen"
+ },
+ {
+  "id": "mountain",
+  "file": "Peak Sakharny Pseashkho.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Berggipfel in der Sonne"
+ },
+ {
+  "id": "pharmacy",
+  "file": "Pharmacie in Paulista Avenue.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Regale in einer Apotheke"
+ },
+ {
+  "id": "pizza",
+  "file": "Pizza Tradición Napolitana.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Pizza mit Pizzaschneider"
+ },
+ {
+  "id": "post-office",
+  "file": "EdithburghPostOffice.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Postfiliale mit Briefkasten"
+ },
+ {
+  "id": "school",
+  "file": "Elementary school in Sansac-de-Marmiesse (1).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schulhaus"
+ },
+ {
+  "id": "sea",
+  "file": "Second Beach Olympic June 2018 008.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Strand und Meer"
+ },
+ {
+  "id": "snow",
+  "file": "Snow-covered trees on the summit of Obidowiec in the Gorce Mountains, 20260103 1202 6765.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Verschneite Tannen"
+ },
+ {
+  "id": "station",
+  "file": "Venyov (Tula Oblast) 03-2014 img14 train station.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Kleiner Bahnhof"
+ },
+ {
+  "id": "storm",
+  "file": "Chmura burzowa na wschód od Krakowa, 20250904 1851 4432.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gewitterwolke"
+ },
+ {
+  "id": "subway",
+  "file": "Munich subway station Am Hart.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "U-Bahn-Station"
+ },
+ {
+  "id": "suitcase",
+  "file": "Arley railway station MMB 01.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Alte Koffer am Bahnsteig"
+ },
+ {
+  "id": "toy",
+  "file": "Holzbaukasten BW 2025-12-27 19-29-26.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Holzbauklötze"
+ },
+ {
+  "id": "traffic-light",
+  "file": "Brug over de Slingerrak in de Huiberweg 05.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Rote Ampel"
+ },
+ {
+  "id": "village",
+  "file": "Moros, Zaragoza, España, 2013-01-07, DD 11-13 HDR.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Dorf am Hang in Spanien"
+ },
+ {
+  "id": "volcano",
+  "file": "Irazú Volcano 02.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Vulkankrater"
  }
 ]

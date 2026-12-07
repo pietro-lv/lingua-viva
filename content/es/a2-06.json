@@ -136,7 +136,8 @@
    "ex": "Voy a la farmacia ahora.",
    "exde": "Ich gehe jetzt in die Apotheke.",
    "emoji": "💊",
-   "photoHint": "pharmacy storefront with green cross"
+   "photoHint": "pharmacy storefront with green cross",
+   "photo": "pharmacy"
   },
   {
    "id": "es-la-receta",
@@ -215,7 +216,8 @@
    "ex": "Como fruta todos los días.",
    "exde": "Ich esse jeden Tag Obst.",
    "emoji": "🍓",
-   "photoHint": "fresh tropical fruit at a market"
+   "photoHint": "fresh tropical fruit at a market",
+   "photo": "fruit-bowl"
   },
   {
    "id": "es-la-manzana",

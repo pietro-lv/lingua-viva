@@ -85,7 +85,8 @@
    "ex": "I walked to school every day.",
    "exde": "Ich bin jeden Tag zur Schule gelaufen.",
    "emoji": "🏫",
-   "photoHint": "school building exterior"
+   "photoHint": "school building exterior",
+   "photo": "school"
   },
   {
    "id": "en-grandparents",
@@ -116,7 +117,8 @@
    "ex": "He bought me a new toy.",
    "exde": "Er hat mir ein neues Spielzeug gekauft.",
    "emoji": "🧸",
-   "photoHint": "child toys wooden toy"
+   "photoHint": "child toys wooden toy",
+   "photo": "toy"
   },
   {
    "id": "en-village",
@@ -127,7 +129,8 @@
    "ex": "I grew up in a small village.",
    "exde": "Ich bin in einem kleinen Dorf aufgewachsen.",
    "emoji": "🏘️",
-   "photoHint": "small village in the mountains"
+   "photoHint": "small village in the mountains",
+   "photo": "village"
   },
   {
    "id": "en-grow-up",

@@ -97,7 +97,8 @@
    "ex": "Take the subway to the airport.",
    "exde": "Nimm die U-Bahn zum Flughafen.",
    "emoji": "🚇",
-   "photoHint": "subway train platform"
+   "photoHint": "subway train platform",
+   "photo": "subway"
   },
   {
    "id": "en-station",
@@ -108,7 +109,8 @@
    "ex": "Is there a subway station near here?",
    "exde": "Gibt es hier in der Nähe eine U-Bahn-Station?",
    "emoji": "🚉",
-   "photoHint": "train station platform"
+   "photoHint": "train station platform",
+   "photo": "station"
   },
   {
    "id": "en-cross",
@@ -190,7 +192,8 @@
    "ex": "Turn left at the traffic light.",
    "exde": "Biegen Sie an der Ampel links ab.",
    "emoji": "🚦",
-   "photoHint": "traffic light at intersection"
+   "photoHint": "traffic light at intersection",
+   "photo": "traffic-light"
   },
   {
    "id": "en-post-office",
@@ -201,7 +204,8 @@
    "ex": "The post office is across from the bank.",
    "exde": "Die Post liegt gegenüber der Bank.",
    "emoji": "📮",
-   "photoHint": "post office building USA"
+   "photoHint": "post office building USA",
+   "photo": "post-office"
   }
  ],
  "grammar": "<h2>Der Imperativ: Anweisungen und Wegbeschreibungen</h2>\n<p>Für Anweisungen nimmst du einfach die <b>Grundform</b> des Verbs. Es gibt nur eine Form für «du», «Sie» und «ihr». Mit <b>please</b> klingt es höflicher. Verbieten kannst du mit <b>Don't</b> + Grundform.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>Go</b> straight.</td><td>Geh / Gehen Sie geradeaus.</td></tr>\n<tr><td><b>Turn</b> left at the traffic light.</td><td>Biege an der Ampel links ab.</td></tr>\n<tr><td><b>Cross</b> the street, please.</td><td>Überquere die Strasse, bitte.</td></tr>\n<tr><td><b>Don't</b> take the subway.</td><td>Nimm nicht die U-Bahn.</td></tr>\n<tr><td><b>Don't</b> cross here!</td><td>Überquere die Strasse hier nicht!</td></tr></table>\n<p>Falsch ist «You turn left» (das ist eine Aussage) oder «Turns left». Beim Imperativ steht <b>kein «you»</b> und <b>kein -s</b>.</p>\n<h2>Orte und Bewegung: Präpositionen</h2>\n<table><tr><th>Englisch</th><th>Deutsch</th><th>Beispiel</th></tr>\n<tr><td><b>next to</b></td><td>neben</td><td>The station is next to the café.</td></tr>\n<tr><td><b>across from</b></td><td>gegenüber von</td><td>The post office is across from the bank.</td></tr>\n<tr><td><b>in front of</b> / <b>behind</b></td><td>vor / hinter</td><td>The bank is in front of the park.</td></tr>\n<tr><td><b>between</b></td><td>zwischen</td><td>The bank is between the café and the station.</td></tr>\n<tr><td><b>on the corner (of)</b></td><td>an der Ecke (von)</td><td>It's on the corner of Main Street and Oak Street.</td></tr>\n<tr><td><b>on</b> Main Street, <b>at</b> the traffic light</td><td>in der / an der …</td><td>I live on Oak Street.</td></tr></table>\n<p>Für Bewegung brauchst du oft diese Wörter: <b>along</b> (entlang): walk along the lake. <b>across</b> (über): walk across the street. <b>past</b> (vorbei an): go past the bank. <b>to</b> (nach, zu): go to the station.</p>\n<h2>How do I get to …?</h2>\n<p>So fragst du nach dem Weg und so kann die Antwort lauten:</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td>Excuse me, <b>how do I get to</b> the post office?</td><td>Entschuldigung, wie komme ich zur Post?</td></tr>\n<tr><td><b>Where is</b> the subway station?</td><td>Wo ist die U-Bahn-Station?</td></tr>\n<tr><td><b>Is there</b> a pharmacy near here?</td><td>Gibt es hier in der Nähe eine Apotheke?</td></tr>\n<tr><td>Go straight for two blocks.</td><td>Gehen Sie zwei Häuserblocks geradeaus.</td></tr>\n<tr><td>It's <b>on your left</b> / <b>on your right</b>.</td><td>Es ist auf Ihrer linken / rechten Seite.</td></tr>\n<tr><td>It's about five minutes <b>on foot</b>.</td><td>Es sind etwa fünf Minuten zu Fuss.</td></tr></table>\n<p>«wie komme ich» heisst <b>how do I get</b>, nicht «how do I come»: <b>get to</b> heisst hinkommen, gelangen. In den USA misst man Wege oft in <b>blocks</b>.</p>",

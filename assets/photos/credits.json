@@ -1759,5 +1759,181 @@
    0.5
   ],
   "unified": true
+ },
+ {
+  "id": "bicycle",
+  "motiv": "Altes Damenfahrrad an einer Steinmauer",
+  "file": "File:Raleigh lady's loop frame bicycle 1930s.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raleigh_lady%27s_loop_frame_bicycle_1930s.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Raleigh lady's loop frame bicycle 1930s.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "book",
+  "motiv": "Gefülltes Bücherregal",
+  "file": "File:Bookshelf (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bookshelf_(Unsplash).jpg",
+  "artist": "kazuend kazuend",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Bookshelf (Unsplash).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "hotel",
+  "motiv": "Hotelzimmer mit Doppelbett",
+  "file": "File:Bed in hotel room 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg",
+  "artist": "Kurt Kaiser",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Bed in hotel room 2.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "street",
+  "motiv": "Enge Gasse in der Altstadt",
+  "file": "File:Narrow stone-paved street in the old town, Palma de Mallorca (IMG 2631).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Narrow_stone-paved_street_in_the_old_town,_Palma_de_Mallorca_(IMG_2631).jpg",
+  "artist": "Tomasz Chralowicz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Narrow stone-paved street in the old town, Palma de Mallorca (IMG 2631).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "rain",
+  "motiv": "Regentropfen auf einem blauen Regenschirm",
+  "file": "File:Rain on a blue umbrella.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rain_on_a_blue_umbrella.jpg",
+  "artist": "CorraleH",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Rain on a blue umbrella.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "museum",
+  "motiv": "Museumsgebäude in der Dämmerung",
+  "file": "File:Deutsches Historisches Museum, Berlin-Mitte, 170128, ako.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Historisches_Museum,_Berlin-Mitte,_170128,_ako.jpg",
+  "artist": "Ansgar Koreng",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "spec": [
+   "Deutsches Historisches Museum, Berlin-Mitte, 170128, ako.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "calendar",
+  "motiv": "Wandkalender",
+  "file": "File:WallCalendar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
+  "artist": "Claudio Elias",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "WallCalendar.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "saxophone",
+  "motiv": "Saxofon",
+  "file": "File:A Saxophone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Saxophone.jpg",
+  "artist": "Sally V",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "A Saxophone.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "gym",
+  "motiv": "Bunte Hanteln im Fitnessstudio",
+  "file": "File:Colorful pile of dumbbells at the gym 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorful_pile_of_dumbbells_at_the_gym_2.jpg",
+  "artist": "Ser Amantio di Nicolao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Colorful pile of dumbbells at the gym 2.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "towel",
+  "motiv": "Gefaltete Handtücher",
+  "file": "File:HSY- Folded Towels.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg",
+  "artist": "HanSangYoon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "HSY- Folded Towels.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "landfill",
+  "motiv": "Mülldeponie in der Ferne",
+  "file": "File:Waste landfill in Derhachi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Waste_landfill_in_Derhachi.jpg",
+  "artist": "I.Shevtsov",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Waste landfill in Derhachi.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
  }
 ]

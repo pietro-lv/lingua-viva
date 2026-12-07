@@ -139,7 +139,8 @@
    "ex": "Hoy hay mucha lluvia en Bogotá.",
    "exde": "Heute gibt es viel Regen in Bogotá.",
    "emoji": "🌧️",
-   "photoHint": "rain on a street in Bogotá"
+   "photoHint": "rain on a street in Bogotá",
+   "photo": "rain"
   },
   {
    "id": "es-el-ruido",

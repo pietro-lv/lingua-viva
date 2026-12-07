@@ -175,7 +175,8 @@
    "ex": "I'll check my calendar.",
    "exde": "Ich schaue in meinen Kalender.",
    "emoji": "📅",
-   "photoHint": "wall calendar on desk"
+   "photoHint": "wall calendar on desk",
+   "photo": "calendar"
   },
   {
    "id": "en-tonight",

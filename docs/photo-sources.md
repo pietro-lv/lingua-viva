@@ -116,3 +116,14 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `traffic-light` | Rote Ampel | [Brug over de Slingerrak in de Huiberweg 05.jpg](https://commons.wikimedia.org/wiki/File:Brug_over_de_Slingerrak_in_de_Huiberweg_05.jpg) | Dominicus Johannes Bergsma | CC BY-SA 4.0 |
 | `village` | Dorf am Hang in Spanien | [Moros, Zaragoza, España, 2013-01-07, DD 11-13 HDR.JPG](https://commons.wikimedia.org/wiki/File:Moros,_Zaragoza,_Espa%C3%B1a,_2013-01-07,_DD_11-13_HDR.JPG) | Diego Delso | CC BY-SA 3.0 |
 | `volcano` | Vulkankrater | [Irazú Volcano 02.jpg](https://commons.wikimedia.org/wiki/File:Iraz%C3%BA_Volcano_02.jpg) | Bernard Gagnon | CC0 |
+| `bicycle` | Altes Damenfahrrad an einer Steinmauer | [Raleigh lady's loop frame bicycle 1930s.jpg](https://commons.wikimedia.org/wiki/File:Raleigh_lady%27s_loop_frame_bicycle_1930s.jpg) | DeFacto | CC BY-SA 4.0 |
+| `book` | Gefülltes Bücherregal | [Bookshelf (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Bookshelf_(Unsplash).jpg) | kazuend kazuend | CC0 |
+| `hotel` | Hotelzimmer mit Doppelbett | [Bed in hotel room 2.jpg](https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg) | Kurt Kaiser | CC0 |
+| `street` | Enge Gasse in der Altstadt | [Narrow stone-paved street in the old town, Palma de Mallorca (IMG 2631).jpg](https://commons.wikimedia.org/wiki/File:Narrow_stone-paved_street_in_the_old_town,_Palma_de_Mallorca_(IMG_2631).jpg) | Tomasz Chralowicz | CC BY-SA 4.0 |
+| `rain` | Regentropfen auf einem blauen Regenschirm | [Rain on a blue umbrella.jpg](https://commons.wikimedia.org/wiki/File:Rain_on_a_blue_umbrella.jpg) | CorraleH | CC0 |
+| `museum` | Museumsgebäude in der Dämmerung | [Deutsches Historisches Museum, Berlin-Mitte, 170128, ako.jpg](https://commons.wikimedia.org/wiki/File:Deutsches_Historisches_Museum,_Berlin-Mitte,_170128,_ako.jpg) | Ansgar Koreng | CC BY-SA 3.0 de |
+| `calendar` | Wandkalender | [WallCalendar.jpg](https://commons.wikimedia.org/wiki/File:WallCalendar.jpg) | Claudio Elias | Public domain |
+| `saxophone` | Saxofon | [A Saxophone.jpg](https://commons.wikimedia.org/wiki/File:A_Saxophone.jpg) | Sally V | CC BY-SA 4.0 |
+| `gym` | Bunte Hanteln im Fitnessstudio | [Colorful pile of dumbbells at the gym 2.jpg](https://commons.wikimedia.org/wiki/File:Colorful_pile_of_dumbbells_at_the_gym_2.jpg) | Ser Amantio di Nicolao | CC BY-SA 4.0 |
+| `towel` | Gefaltete Handtücher | [HSY- Folded Towels.jpg](https://commons.wikimedia.org/wiki/File:HSY-_Folded_Towels.jpg) | HanSangYoon | CC BY-SA 4.0 |
+| `landfill` | Mülldeponie in der Ferne | [Waste landfill in Derhachi.jpg](https://commons.wikimedia.org/wiki/File:Waste_landfill_in_Derhachi.jpg) | I.Shevtsov | CC BY-SA 4.0 |

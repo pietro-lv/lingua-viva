@@ -879,5 +879,93 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Vulkankrater"
+ },
+ {
+  "id": "bicycle",
+  "file": "Raleigh lady's loop frame bicycle 1930s.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Altes Damenfahrrad an einer Steinmauer"
+ },
+ {
+  "id": "book",
+  "file": "Bookshelf (Unsplash).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gefülltes Bücherregal"
+ },
+ {
+  "id": "hotel",
+  "file": "Bed in hotel room 2.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Hotelzimmer mit Doppelbett"
+ },
+ {
+  "id": "street",
+  "file": "Narrow stone-paved street in the old town, Palma de Mallorca (IMG 2631).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Enge Gasse in der Altstadt"
+ },
+ {
+  "id": "rain",
+  "file": "Rain on a blue umbrella.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Regentropfen auf einem blauen Regenschirm"
+ },
+ {
+  "id": "museum",
+  "file": "Deutsches Historisches Museum, Berlin-Mitte, 170128, ako.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Museumsgebäude in der Dämmerung"
+ },
+ {
+  "id": "calendar",
+  "file": "WallCalendar.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wandkalender"
+ },
+ {
+  "id": "saxophone",
+  "file": "A Saxophone.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Saxofon"
+ },
+ {
+  "id": "gym",
+  "file": "Colorful pile of dumbbells at the gym 2.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Bunte Hanteln im Fitnessstudio"
+ },
+ {
+  "id": "towel",
+  "file": "HSY- Folded Towels.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gefaltete Handtücher"
+ },
+ {
+  "id": "landfill",
+  "file": "Waste landfill in Derhachi.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Mülldeponie in der Ferne"
  }
 ]

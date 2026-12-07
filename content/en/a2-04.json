@@ -190,7 +190,8 @@
    "ex": "It was raining when I came home.",
    "exde": "Es hat geregnet, als ich nach Hause kam.",
    "emoji": "🌧️",
-   "photoHint": "rain falling on street"
+   "photoHint": "rain falling on street",
+   "photo": "rain"
   },
   {
    "id": "en-dark",

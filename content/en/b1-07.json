@@ -176,7 +176,8 @@
    "ex": "You have to bring your own towel.",
    "exde": "Sie müssen Ihr eigenes Handtuch mitbringen.",
    "emoji": "🧖",
-   "photoHint": "white towels folded"
+   "photoHint": "white towels folded",
+   "photo": "towel"
   },
   {
    "id": "en-gym",
@@ -187,7 +188,8 @@
    "ex": "Emma goes to the gym on Tuesdays.",
    "exde": "Emma geht dienstags ins Fitnessstudio.",
    "emoji": "🏋️",
-   "photoHint": "gym with weight machines"
+   "photoHint": "gym with weight machines",
+   "photo": "gym"
   },
   {
    "id": "en-safety",

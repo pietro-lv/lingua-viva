@@ -181,7 +181,8 @@
    "ex": "I live on Oak Street.",
    "exde": "Ich wohne an der Oak Street.",
    "emoji": "🛣️",
-   "photoHint": "city street with shops"
+   "photoHint": "city street with shops",
+   "photo": "street"
   },
   {
    "id": "en-traffic-light",

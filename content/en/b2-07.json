@@ -42,8 +42,8 @@
   },
   {
    "who": "Pietro",
-   "text": "That is a real promotion for you, isn't it? What about the salary and the benefits?",
-   "de": "Das ist für dich eine echte Beförderung, oder? Wie sieht es mit dem Gehalt und den Zusatzleistungen aus?"
+   "text": "That is a real step up for you, isn't it? What about the salary and the benefits?",
+   "de": "Das ist für dich ein echter Aufstieg, oder? Wie sieht es mit dem Gehalt und den Zusatzleistungen aus?"
   },
   {
    "who": "Megan",
@@ -372,9 +372,9 @@
    "type": "order",
    "tag": "en-b2-deduction",
    "words": [
-    "en-promotion"
+    "en-position"
    ],
-   "q": "Bilde den Satz: «Du musst dich über die Beförderung sehr gefreut haben.»",
+   "q": "Bilde den Satz: «Du musst dich über die neue Stelle sehr gefreut haben.»",
    "tokens": [
     "You",
     "must",
@@ -384,13 +384,14 @@
     "happy",
     "about",
     "the",
-    "promotion.",
+    "new",
+    "position.",
     "be"
    ],
    "answers": [
-    "You must have been very happy about the promotion."
+    "You must have been very happy about the new position."
    ],
-   "de": "Du musst dich über die Beförderung sehr gefreut haben.",
+   "de": "Du musst dich über die neue Stelle sehr gefreut haben.",
    "explain": "must have been + Adjektiv: eine sichere Vermutung über die Vergangenheit. «be» ist überzählig."
   },
   {

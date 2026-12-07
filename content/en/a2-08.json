@@ -556,16 +556,16 @@
     "en-kitchen"
    ],
    "q": "Hör zu. Was hörst du?",
-   "say": "The kitchen is bigger than the bedroom.",
+   "say": "Emma's kitchen is bigger than her bedroom.",
    "opts": [
-    "The kitchen is bigger than the bedroom.",
-    "The kitchen is smaller than the bedroom.",
-    "The bedroom is bigger than the kitchen."
+    "Emma's kitchen is bigger than her bedroom.",
+    "Emma's kitchen is smaller than her bedroom.",
+    "Emma's bedroom is bigger than her kitchen."
    ],
    "optsDe": [
-    "Die Küche ist grösser als das Schlafzimmer.",
-    "Die Küche ist kleiner als das Schlafzimmer.",
-    "Das Schlafzimmer ist grösser als die Küche."
+    "Emmas Küche ist grösser als ihr Schlafzimmer.",
+    "Emmas Küche ist kleiner als ihr Schlafzimmer.",
+    "Emmas Schlafzimmer ist grösser als ihre Küche."
    ],
    "a": 0,
    "explain": "Du hast «kitchen» zuerst und «bigger than» gehört. Achte auf «bigger» (grösser) und «smaller» (kleiner)."

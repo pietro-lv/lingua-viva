@@ -108,7 +108,7 @@
    "type": "Substantiv",
    "gender": "f",
    "plural": "las tareas",
-   "note": "Auch die Hausaufgabe («la tarea» in der Schule). «tarea» ist weiblich, obwohl es auf -a endet: kein Problem, die Regel gilt.",
+   "note": "Auch die Hausaufgabe («la tarea» in der Schule). «tarea» endet auf -a und ist weiblich.",
    "ex": "Mi tarea es preparar el informe.",
    "exde": "Meine Aufgabe ist es, den Bericht vorzubereiten.",
    "emoji": "📌"
@@ -200,7 +200,7 @@
    "text": "entregar",
    "de": "abgeben, übergeben, liefern",
    "type": "Verb",
-   "note": "Stammwechsel e → ie: entrego, entregas, entrega, entregamos. Rechtschreibung: «entregue» (usted).",
+   "note": "Regelmässiges Verb (kein Stammwechsel): entrego, entregas, entrega, entregamos. Rechtschreibung: g wird vor e zu gu: «entregue» (usted).",
    "ex": "Tenemos que entregar el informe el viernes.",
    "exde": "Wir müssen den Bericht am Freitag abgeben.",
    "emoji": "📦"

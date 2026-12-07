@@ -354,8 +354,7 @@
    "after": "camisa.",
    "de": "Mir gefällt dieses Hemd.",
    "answers": [
-    "esta",
-    "esa"
+    "esta"
    ],
    "wrongs": {
     "este": "«camisa» ist weiblich (la camisa), darum «esta». Auf Deutsch heisst es «das Hemd», aber im Spanischen gibt es kein sächliches Geschlecht.",

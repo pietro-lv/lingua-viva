@@ -444,11 +444,8 @@
    "de": "Bist du letzte Woche nach Seattle gefahren?",
    "answers": [
     "Did you go to Seattle last week?",
-    "Did you go to Seattle a week ago?",
     "Did you travel to Seattle last week?",
-    "Did you travel to Seattle a week ago?",
-    "Did you fly to Seattle last week?",
-    "Did you fly to Seattle a week ago?"
+    "Did you fly to Seattle last week?"
    ],
    "wrongs": {
     "did you went to seattle last week": "Nach «Did you» steht die Grundform: «go», nicht «went».",
@@ -588,7 +585,7 @@
     "en-enjoy",
     "en-trip"
    ],
-   "q": "Wie fragst du Emma, ob ihr die Reise gefallen hat?",
+   "q": "Emma fragt Pietro nach seiner Reise. Welcher Satz ist richtig?",
    "opts": [
     "Did you enjoyed the trip?",
     "Did you enjoy the trip?",

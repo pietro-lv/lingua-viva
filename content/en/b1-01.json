@@ -397,9 +397,9 @@
    "tag": "en-b1-ever-never",
    "words": [
     "en-already",
-    "en-twice"
+    "en-once"
    ],
-   "q": "Bilde den Satz: «Emma war schon zweimal auf dem Turm.»",
+   "q": "Bilde den Satz: «Emma war schon einmal auf dem Turm.»",
    "tokens": [
     "Emma",
     "has",
@@ -408,14 +408,14 @@
     "to",
     "the",
     "tower",
-    "twice.",
+    "once.",
     "have"
    ],
    "answers": [
-    "Emma has already been to the tower twice.",
-    "Emma has been to the tower twice already."
+    "Emma has already been to the tower once.",
+    "Emma has been to the tower once already."
    ],
-   "de": "Emma war schon zweimal auf dem Turm.",
+   "de": "Emma war schon einmal auf dem Turm.",
    "explain": "«already» steht meist zwischen «has» und dem Partizip, kann aber auch am Ende stehen. Zu «Emma» (3. Person) gehört «has», nicht «have»."
   },
   {

@@ -50,11 +50,11 @@
  },
  {
   "id": "es-hasta-luego",
-  "file": "Northampton railway station MMB 09 350164.jpg",
+  "file": "An airplane takes off in the sunset.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Bahnsteig in der Sonne"
+  "motiv": "Flugzeug startet im Abendrot"
  },
  {
   "id": "es-adios",
@@ -66,11 +66,11 @@
  },
  {
   "id": "countries-map",
-  "file": "Bellerby & Co Desk Globe Range.jpg",
+  "file": "Mercator projection SW.jpg",
   "ar": 1.3333,
-  "fx": 0.5,
+  "fx": 0.0,
   "fy": 0.5,
-  "motiv": "Vier Globen auf einem Tisch"
+  "motiv": "Weltkarte mit Kontinenten"
  },
  {
   "id": "city",
@@ -442,11 +442,11 @@
  },
  {
   "id": "bill",
-  "file": "Antique cash register in a cafe, Darjeeling.jpg",
+  "file": "Credit card terminal in Laos.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Alte Registrierkasse"
+  "motiv": "Kartenzahlgerät mit Kreditkarte"
  },
  {
   "id": "toilet-sign",
@@ -530,11 +530,11 @@
  },
  {
   "id": "tip",
-  "file": "One stands out 004 2025 06 08.jpg",
+  "file": "One stands out 002 2025 01 01.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Münzen verschiedener Länder"
+  "motiv": "Euro-Geldscheine"
  },
  {
   "id": "afternoon",

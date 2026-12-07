@@ -12,9 +12,9 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `es-buenas-noches` | Paseo de la Reforma in Ciudad de México bei Nacht | [Reforma noche.jpg](https://commons.wikimedia.org/wiki/File:Reforma_noche.jpg) | victor_kappa | CC BY 2.0 |
 | `es-bien-gracias` | Daumen hoch | [Hitchhiker's thumb.jpg](https://commons.wikimedia.org/wiki/File:Hitchhiker%27s_thumb.jpg) | Alexis Lours | CC BY 4.0 |
 | `es-mucho-gusto` | Händedruck | [Hermandad - friendship.jpg](https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg) | Rufino | CC BY-SA 2.0 |
-| `es-hasta-luego` | Bahnsteig in der Sonne | [Northampton railway station MMB 09 350164.jpg](https://commons.wikimedia.org/wiki/File:Northampton_railway_station_MMB_09_350164.jpg) | mattbuck (category) | CC BY-SA 3.0 |
+| `es-hasta-luego` | Flugzeug startet im Abendrot | [An airplane takes off in the sunset.jpg](https://commons.wikimedia.org/wiki/File:An_airplane_takes_off_in_the_sunset.jpg) | Liuboyoupeter | CC BY-SA 4.0 |
 | `es-adios` | Abschied von einem auslaufenden Segelschiff | [Waving sail-out parade Tall Ships Aarhus.jpg](https://commons.wikimedia.org/wiki/File:Waving_sail-out_parade_Tall_Ships_Aarhus.jpg) | Ciara Ní Riain | CC BY-SA 4.0 |
-| `countries-map` | Vier Globen auf einem Tisch | [Bellerby & Co Desk Globe Range.jpg](https://commons.wikimedia.org/wiki/File:Bellerby_%26_Co_Desk_Globe_Range.jpg) | Peter Bellerby | CC BY-SA 3.0 |
+| `countries-map` | Weltkarte mit Kontinenten | [Mercator projection SW.jpg](https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg) | Strebe | CC BY-SA 3.0 |
 | `city` | Skyline von Bogotá, Kolumbien | [Skyline downtown Bogota.jpg](https://commons.wikimedia.org/wiki/File:Skyline_downtown_Bogota.jpg) | Tijs Zwinkels | CC BY-SA 2.0 |
 | `birthday-cake` | Geburtstagstorte mit Zahlenkerzen | [Tim Tams and Nuts on a Birthday Cake With Candles.jpg](https://commons.wikimedia.org/wiki/File:Tim_Tams_and_Nuts_on_a_Birthday_Cake_With_Candles.jpg) | Brassluff | CC0 |
 | `phone-keypad` | Tastenfeld eines Telefons | [Telephone keypad.jpg](https://commons.wikimedia.org/wiki/File:Telephone_keypad.jpg) | Maksym Kozlenko | CC BY-SA 4.0 |
@@ -61,7 +61,7 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `grilled-fish` | Gebratener Fisch mit Zitrone | [Grilled Fish with Wild Greens.jpg](https://commons.wikimedia.org/wiki/File:Grilled_Fish_with_Wild_Greens.jpg) | Christin568 | CC BY-SA 4.0 |
 | `salad` | Gemischter Salat in einer Schale | [Salad on the house.jpg](https://commons.wikimedia.org/wiki/File:Salad_on_the_house.jpg) | E4024 | CC BY-SA 4.0 |
 | `flan` | Flan mit Karamell | [Postre dulce, flan con caramelo.jpg](https://commons.wikimedia.org/wiki/File:Postre_dulce,_flan_con_caramelo.jpg) | Juan Emilio Prades Bel | CC BY-SA 4.0 |
-| `bill` | Alte Registrierkasse | [Antique cash register in a cafe, Darjeeling.jpg](https://commons.wikimedia.org/wiki/File:Antique_cash_register_in_a_cafe,_Darjeeling.jpg) | Subhrajyoti07 | CC BY-SA 4.0 |
+| `bill` | Kartenzahlgerät mit Kreditkarte | [Credit card terminal in Laos.jpg](https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg) | Basile Morin | CC BY-SA 4.0 |
 | `toilet-sign` | Wegweiser zur Toilette | [Toilet sign typeface curving wooden wall Aarhus City Hall.jpg](https://commons.wikimedia.org/wiki/File:Toilet_sign_typeface_curving_wooden_wall_Aarhus_City_Hall.jpg) | Ciara Ní Riain | CC BY-SA 4.0 |
 | `alarm-clock` | Wecker auf einem Holzbrett am Fenster | [Classic alarm clock 20180513.jpg](https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
 | `dinner` | Gedeckter Tisch mit Kerzen am Abend | [Candle light dinner (306970309).jpg](https://commons.wikimedia.org/wiki/File:Candle_light_dinner_(306970309).jpg) | Till Krech from Berlin, Germany | CC BY 2.0 |
@@ -72,7 +72,7 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `table` | Runder Holztisch mit Stühlen | [Zemplín Museum in Michalovce - History permanent exhibition - Dining room - Late Art Nouveau furniture set, dining table, chairs, early 20th century 02.jpg](https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_Dining_room_-_Late_Art_Nouveau_furniture_set,_dining_table,_chairs,_early_20th_century_02.jpg) | ZemplinTemplar | CC BY-SA 4.0 |
 | `parents` | Älteres Paar spaziert, von hinten | [Senior-3336451 1920.jpg](https://commons.wikimedia.org/wiki/File:Senior-3336451_1920.jpg) | https://pixabay.com/users/pasja1000-6355831/ | CC0 |
 | `groom` | Anstecker am Anzug des Bräutigams | [Groom's Boutonniere (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Groom%27s_Boutonniere_(Unsplash).jpg) | Sweet Ice Cream Photography sweeticecreamphotography | CC0 |
-| `tip` | Münzen verschiedener Länder | [One stands out 004 2025 06 08.jpg](https://commons.wikimedia.org/wiki/File:One_stands_out_004_2025_06_08.jpg) | Friedrich Haag | CC BY-SA 4.0 |
+| `tip` | Euro-Geldscheine | [One stands out 002 2025 01 01.jpg](https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg) | Friedrich Haag | CC BY-SA 4.0 |
 | `afternoon` | Sonnige Strasse mit Kolonialhäusern in Mexiko | [Oaxaca 2020 07.jpg](https://commons.wikimedia.org/wiki/File:Oaxaca_2020_07.jpg) | Brett Spangler | CC BY-SA 2.0 |
 | `bride` | Hände eines Brautpaars, Brautstrauss und weisses Kleid | [PSX 20180429 075750.jpg](https://commons.wikimedia.org/wiki/File:PSX_20180429_075750.jpg) | Kevithozo Casavi | CC BY-SA 4.0 |
 | `mother-baby-hand` | Babyhand hält den Finger der Mutter | [The start of Unconditional Eternal Love.jpg](https://commons.wikimedia.org/wiki/File:The_start_of_Unconditional_Eternal_Love.jpg) | Faysal9 | CC BY-SA 4.0 |

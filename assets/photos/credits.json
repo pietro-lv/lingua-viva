@@ -98,14 +98,14 @@
  },
  {
   "id": "es-hasta-luego",
-  "motiv": "Bahnsteig in der Sonne",
-  "file": "File:Northampton railway station MMB 09 350164.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Northampton_railway_station_MMB_09_350164.jpg",
-  "artist": "mattbuck (category)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "motiv": "Flugzeug startet im Abendrot",
+  "file": "File:An airplane takes off in the sunset.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:An_airplane_takes_off_in_the_sunset.jpg",
+  "artist": "Liuboyoupeter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Northampton railway station MMB 09 350164.jpg",
+   "An airplane takes off in the sunset.jpg",
    1.3333,
    0.5,
    0.5
@@ -130,16 +130,16 @@
  },
  {
   "id": "countries-map",
-  "motiv": "Vier Globen auf einem Tisch",
-  "file": "File:Bellerby & Co Desk Globe Range.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bellerby_%26_Co_Desk_Globe_Range.jpg",
-  "artist": "Peter Bellerby",
+  "motiv": "Weltkarte mit Kontinenten",
+  "file": "File:Mercator projection SW.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg",
+  "artist": "Strebe",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "spec": [
-   "Bellerby & Co Desk Globe Range.jpg",
+   "Mercator projection SW.jpg",
    1.3333,
-   0.5,
+   0.0,
    0.5
   ],
   "unified": true
@@ -882,14 +882,14 @@
  },
  {
   "id": "bill",
-  "motiv": "Alte Registrierkasse",
-  "file": "File:Antique cash register in a cafe, Darjeeling.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Antique_cash_register_in_a_cafe,_Darjeeling.jpg",
-  "artist": "Subhrajyoti07",
+  "motiv": "Kartenzahlgerät mit Kreditkarte",
+  "file": "File:Credit card terminal in Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Credit_card_terminal_in_Laos.jpg",
+  "artist": "Basile Morin",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Antique cash register in a cafe, Darjeeling.jpg",
+   "Credit card terminal in Laos.jpg",
    1.3333,
    0.5,
    0.5
@@ -1058,14 +1058,14 @@
  },
  {
   "id": "tip",
-  "motiv": "Münzen verschiedener Länder",
-  "file": "File:One stands out 004 2025 06 08.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:One_stands_out_004_2025_06_08.jpg",
+  "motiv": "Euro-Geldscheine",
+  "file": "File:One stands out 002 2025 01 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
   "artist": "Friedrich Haag",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "One stands out 004 2025 06 08.jpg",
+   "One stands out 002 2025 01 01.jpg",
    1.3333,
    0.5,
    0.5

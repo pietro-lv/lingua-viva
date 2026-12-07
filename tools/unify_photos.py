@@ -44,7 +44,7 @@ def unify(im, night=False):
 
 
 def save(im, path):
-    for q in (80, 74, 68, 62, 56, 48, 40):
+    for q in (80, 74, 68, 62, 56, 48, 40, 32, 26, 20):
         buf = BytesIO(); im.save(buf, "WEBP", quality=q, method=6)
         if buf.tell() < 80_000:
             break

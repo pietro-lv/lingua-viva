@@ -20,8 +20,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "assets", "photos")
 
 
-def crop(im, ar, fx, fy):
+def crop(im, ar, fx, fy, zoom=1.0):
     w, h = im.size
+    if zoom != 1.0:  # Ausschnitt näher heranholen
+        zw, zh = int(w / zoom), int(h / zoom)
+        x, y = int((w - zw) * fx), int((h - zh) * fy)
+        im = im.crop((x, y, x + zw, y + zh)); w, h = im.size
     if w / h > ar:
         nw = int(h * ar); x = int((w - nw) * fx)
         return im.crop((x, 0, x + nw, h))
@@ -30,7 +34,7 @@ def crop(im, ar, fx, fy):
 
 
 def spec(p):
-    return [p["file"], p["ar"], p["fx"], p["fy"]]
+    return [p["file"], p["ar"], p["fx"], p["fy"]] + ([p["zoom"]] if "zoom" in p else [])
 
 
 def main():
@@ -50,7 +54,7 @@ def main():
         if not commons.FREE.match(e["license"]):
             print("keine freie Lizenz, übersprungen:", p["file"], e["license"]); continue
         im = Image.open(BytesIO(commons.get(e["thumb"], pause=2))).convert("RGB")
-        im = crop(im, p["ar"], p["fx"], p["fy"]).resize((800, round(800 / p["ar"])), Image.LANCZOS)
+        im = crop(im, p["ar"], p["fx"], p["fy"], p.get("zoom", 1.0)).resize((800, round(800 / p["ar"])), Image.LANCZOS)
         for quality in (72, 64, 56, 48, 40, 32):
             buf = BytesIO(); im.save(buf, "WEBP", quality=quality, method=6)
             if buf.tell() < 80_000:

@@ -1,35 +1,28 @@
 [
  {
   "id": "intro",
-  "file": "Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
+  "file": "Angel Flores Mazatlán.jpg",
   "ar": 2.0,
   "fx": 0.5,
-  "fy": 0.55,
-  "motiv": "Calle Madero in Ciudad de México am frühen Morgen"
- },
- {
-  "id": "es-hola",
-  "file": "Een zwaaiende man (non-verbale groet).jpg",
-  "ar": 1.3333,
-  "fx": 0.5,
-  "fy": 0.35,
-  "motiv": "Ein Mann winkt zur Begrüssung"
+  "fy": 0.5,
+  "motiv": "Bunte Strasse in Mazatlán, Mexiko"
  },
  {
   "id": "es-buenos-dias",
-  "file": "Amanecer. Ciudad de México - 14044017723.jpg",
+  "file": "Sun rising over a blanket of clouds, Nandi Hills, Karnataka (edit).jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Sonnenaufgang über Ciudad de México"
+  "motiv": "Sonnenaufgang über den Wolken"
  },
  {
   "id": "es-buenas-tardes",
   "file": "View Of Guanajuato From The Street (16536560374).jpg",
   "ar": 1.3333,
   "fx": 0.5,
-  "fy": 0.5,
-  "motiv": "Sonniger Nachmittag in Guanajuato, Mexiko"
+  "fy": 0.0,
+  "motiv": "Kirche in Guanajuato, Mexiko, bei Sonnenschein",
+  "zoom": 1.7
  },
  {
   "id": "es-buenas-noches",
@@ -57,11 +50,11 @@
  },
  {
   "id": "es-hasta-luego",
-  "file": "Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
+  "file": "Northampton railway station MMB 09 350164.jpg",
   "ar": 1.3333,
-  "fx": 0.55,
-  "fy": 0.7,
-  "motiv": "Bodenpersonal winkt einem abfliegenden Flugzeug nach"
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Bahnsteig in der Sonne"
  },
  {
   "id": "es-adios",
@@ -73,11 +66,11 @@
  },
  {
   "id": "countries-map",
-  "file": "Central America and the Caribbean Political Map CIA World Factbook.png",
+  "file": "Bellerby & Co Desk Globe Range.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Landkarte von Mittelamerika und der Karibik mit Ländergrenzen"
+  "motiv": "Vier Globen auf einem Tisch"
  },
  {
   "id": "city",
@@ -113,11 +106,11 @@
  },
  {
   "id": "at-sign",
-  "file": "At-dynamic-color.png",
+  "file": "ASUS ROG Strix G15 (G513QY-HQ012T)-top keyboard WASD PNr°0888.jpg",
   "ar": 1.3333,
-  "fx": 0.5,
+  "fx": 0.3,
   "fy": 0.5,
-  "motiv": "At-Zeichen @ (E-Mail)"
+  "motiv": "Tastatur mit @-Zeichen auf der Taste Q"
  },
  {
   "id": "family",
@@ -193,11 +186,11 @@
  },
  {
   "id": "study-desk",
-  "file": "New Desk in use (15550685686).jpg",
+  "file": "USVI IMG 5202 - Minimalist desk with colorful pencils in a cardboard holder a cup holding pens and scissors and a notebook with botanical patterns all under soft light.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Schreibtisch mit Büchern und Notizen"
+  "motiv": "Aufgeräumter heller Schreibtisch mit Farbstiften"
  },
  {
   "id": "bus",
@@ -209,11 +202,11 @@
  },
  {
   "id": "office",
-  "file": "Open Plan Office of Editors in Seznam cz.jpg",
+  "file": "Minimalist meeting room (Unsplash).jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Grossraumbüro mit Schreibtischen und Computern"
+  "motiv": "Heller Besprechungsraum mit Tisch und Stühlen"
  },
  {
   "id": "soccer-ball",
@@ -225,11 +218,11 @@
  },
  {
   "id": "swimming-pool",
-  "file": "Public Swimming Pool in Melbourne VIC Australia.jpg",
+  "file": "Swimming Pool in a hotel in Tamil Nadu 03.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Schwimmbecken mit Schwimmern in den Bahnen"
+  "motiv": "Blaues Schwimmbecken mit Spiegelungen"
  },
  {
   "id": "open-book",
@@ -353,19 +346,19 @@
  },
  {
   "id": "clothing-shop",
-  "file": "StoreZipolite.JPG",
+  "file": "Blue and white clothes shop Guadeloupe 2010-03-27.JPG",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Kleiderladen mit Kleidern vor dem Eingang"
+  "motiv": "Kleiderladen mit blauen und weissen Kleidern"
  },
  {
   "id": "market",
-  "file": "Tlacolula Market 230122 24.jpg",
+  "file": "Saúde food street market, São Paulo, Brazil 2.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Marktstand mit Obst und Gemüse"
+  "motiv": "Obststand mit geordneten Früchten"
  },
  {
   "id": "shirts",
@@ -393,11 +386,11 @@
  },
  {
   "id": "menu",
-  "file": "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+  "file": "Restaurant Näsinneula.jpg",
   "ar": 1.3333,
-  "fx": 0.0,
+  "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Speisekarte auf einem Restauranttisch"
+  "motiv": "Gedeckte Tische in einem hellen Restaurant"
  },
  {
   "id": "waiter-tray",
@@ -449,11 +442,11 @@
  },
  {
   "id": "bill",
-  "file": "Bill Vishwanand 2026-01-28.jpg",
+  "file": "Antique cash register in a cafe, Darjeeling.jpg",
   "ar": 1.3333,
   "fx": 0.5,
-  "fy": 0.4,
-  "motiv": "Restaurantrechnung"
+  "fy": 0.5,
+  "motiv": "Alte Registrierkasse"
  },
  {
   "id": "toilet-sign",
@@ -537,11 +530,11 @@
  },
  {
   "id": "tip",
-  "file": "Tip jar at Sherwood Gourmet Deli.jpg",
+  "file": "One stands out 004 2025 06 08.jpg",
   "ar": 1.3333,
   "fx": 0.5,
-  "fy": 0.6,
-  "motiv": "Trinkgeldglas mit Münzen und Scheinen"
+  "fy": 0.5,
+  "motiv": "Münzen verschiedener Länder"
  },
  {
   "id": "afternoon",
@@ -590,14 +583,6 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Mondsichel am Nachthimmel"
- },
- {
-  "id": "en-name",
-  "file": "Hello My Name Is (15283079263).jpg",
-  "ar": 1.3333,
-  "fx": 0.5,
-  "fy": 0.5,
-  "motiv": "Namensschilder «Hello, my name is»"
  },
  {
   "id": "en-the-united-states",
@@ -705,10 +690,10 @@
  },
  {
   "id": "en-cheap",
-  "file": "Clothes... (58987235).jpg",
+  "file": "Münster, Domplatz, Sparschwein -- 2022 -- 0863.jpg",
   "ar": 1.3333,
   "fx": 0.5,
   "fy": 0.5,
-  "motiv": "Preisschild «$10.00 each» an einem Kleiderständer"
+  "motiv": "Blaues Sparschwein"
  }
 ]

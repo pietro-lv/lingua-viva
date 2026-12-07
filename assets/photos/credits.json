@@ -1,52 +1,39 @@
 [
  {
   "id": "intro",
-  "motiv": "Calle Madero in Ciudad de México am frühen Morgen",
-  "file": "File:Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Calle_peatonal_Francisco_I._Madero_de_la_Ciudad_de_M%C3%A9xico_al_amanecer_06.jpg",
-  "artist": "Isaacvp",
+  "motiv": "Bunte Strasse in Mazatlán, Mexiko",
+  "file": "File:Angel Flores Mazatlán.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Angel_Flores_Mazatl%C3%A1n.jpg",
+  "artist": "Gzzz",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Calle peatonal Francisco I. Madero de la Ciudad de México al amanecer 06.jpg",
+   "Angel Flores Mazatlán.jpg",
    2.0,
    0.5,
-   0.55
-  ]
- },
- {
-  "id": "es-hola",
-  "motiv": "Ein Mann winkt zur Begrüssung",
-  "file": "File:Een zwaaiende man (non-verbale groet).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Een_zwaaiende_man_(non-verbale_groet).jpg",
-  "artist": "Industrees",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "spec": [
-   "Een zwaaiende man (non-verbale groet).jpg",
-   1.3333,
-   0.5,
-   0.35
-  ]
+   0.5
+  ],
+  "unified": true
  },
  {
   "id": "es-buenos-dias",
-  "motiv": "Sonnenaufgang über Ciudad de México",
-  "file": "File:Amanecer. Ciudad de México - 14044017723.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Amanecer._Ciudad_de_M%C3%A9xico_-_14044017723.jpg",
-  "artist": "CliNKer *",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "motiv": "Sonnenaufgang über den Wolken",
+  "file": "File:Sun rising over a blanket of clouds, Nandi Hills, Karnataka (edit).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sun_rising_over_a_blanket_of_clouds,_Nandi_Hills,_Karnataka_(edit).jpg",
+  "artist": "Original: Sri Chakra Pranav Derivative work: UnpetitproleX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Amanecer. Ciudad de México - 14044017723.jpg",
+   "Sun rising over a blanket of clouds, Nandi Hills, Karnataka (edit).jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "es-buenas-tardes",
-  "motiv": "Sonniger Nachmittag in Guanajuato, Mexiko",
+  "motiv": "Kirche in Guanajuato, Mexiko, bei Sonnenschein",
   "file": "File:View Of Guanajuato From The Street (16536560374).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:View_Of_Guanajuato_From_The_Street_(16536560374).jpg",
   "artist": "Bud Ellison from McMinnville, Oregon, USA",
@@ -56,8 +43,10 @@
    "View Of Guanajuato From The Street (16536560374).jpg",
    1.3333,
    0.5,
-   0.5
-  ]
+   0.0,
+   1.7
+  ],
+  "unified": true
  },
  {
   "id": "es-buenas-noches",
@@ -72,7 +61,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "es-bien-gracias",
@@ -87,7 +77,8 @@
    1.3333,
    0.5,
    0.15
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "es-mucho-gusto",
@@ -102,22 +93,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "es-hasta-luego",
-  "motiv": "Bodenpersonal winkt einem abfliegenden Flugzeug nach",
-  "file": "File:Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Airport_ground_crew_waving_goodbye_at_flight_May_2025.jpg",
-  "artist": "4300streetcar",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "motiv": "Bahnsteig in der Sonne",
+  "file": "File:Northampton railway station MMB 09 350164.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northampton_railway_station_MMB_09_350164.jpg",
+  "artist": "mattbuck (category)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "spec": [
-   "Taiwan Taoyuan Airport ground crew waving goodbye at flight May 2025.jpg",
+   "Northampton railway station MMB 09 350164.jpg",
    1.3333,
-   0.55,
-   0.7
-  ]
+   0.5,
+   0.5
+  ],
+  "unified": true
  },
  {
   "id": "es-adios",
@@ -132,22 +125,24 @@
    1.3333,
    1.0,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "countries-map",
-  "motiv": "Landkarte von Mittelamerika und der Karibik mit Ländergrenzen",
-  "file": "File:Central America and the Caribbean Political Map CIA World Factbook.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Central_America_and_the_Caribbean_Political_Map_CIA_World_Factbook.png",
-  "artist": "Central Intelligence Agency (CIA)",
-  "license": "Public domain",
-  "licenseUrl": "",
+  "motiv": "Vier Globen auf einem Tisch",
+  "file": "File:Bellerby & Co Desk Globe Range.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellerby_%26_Co_Desk_Globe_Range.jpg",
+  "artist": "Peter Bellerby",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "spec": [
-   "Central America and the Caribbean Political Map CIA World Factbook.png",
+   "Bellerby & Co Desk Globe Range.jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "city",
@@ -162,7 +157,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "birthday-cake",
@@ -177,7 +173,8 @@
    1.3333,
    0.5,
    0.4
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "phone-keypad",
@@ -192,7 +189,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "smartphone",
@@ -207,22 +205,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "at-sign",
-  "motiv": "At-Zeichen @ (E-Mail)",
-  "file": "File:At-dynamic-color.png",
-  "page": "https://commons.wikimedia.org/wiki/File:At-dynamic-color.png",
-  "artist": "Vijay Verma",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "motiv": "Tastatur mit @-Zeichen auf der Taste Q",
+  "file": "File:ASUS ROG Strix G15 (G513QY-HQ012T)-top keyboard WASD PNr°0888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ASUS_ROG_Strix_G15_(G513QY-HQ012T)-top_keyboard_WASD_PNr%C2%B00888.jpg",
+  "artist": "D-Kuru",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "At-dynamic-color.png",
+   "ASUS ROG Strix G15 (G513QY-HQ012T)-top keyboard WASD PNr°0888.jpg",
    1.3333,
-   0.5,
+   0.3,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "family",
@@ -237,7 +237,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "father-son",
@@ -252,7 +253,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "grandfather",
@@ -267,7 +269,8 @@
    1.3333,
    0.5,
    0.45
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "clock",
@@ -282,7 +285,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "morning",
@@ -297,7 +301,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "night",
@@ -312,7 +317,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "shower",
@@ -327,7 +333,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "breakfast",
@@ -342,7 +349,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "bed",
@@ -357,22 +365,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "study-desk",
-  "motiv": "Schreibtisch mit Büchern und Notizen",
-  "file": "File:New Desk in use (15550685686).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:New_Desk_in_use_(15550685686).jpg",
-  "artist": "brewbooks from near Seattle, USA",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "motiv": "Aufgeräumter heller Schreibtisch mit Farbstiften",
+  "file": "File:USVI IMG 5202 - Minimalist desk with colorful pencils in a cardboard holder a cup holding pens and scissors and a notebook with botanical patterns all under soft light.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:USVI_IMG_5202_-_Minimalist_desk_with_colorful_pencils_in_a_cardboard_holder_a_cup_holding_pens_and_scissors_and_a_notebook_with_botanical_patterns_all_under_soft_light.jpg",
+  "artist": "Category:Government of the United States Virgin Islands",
+  "license": "Public domain",
+  "licenseUrl": "",
   "spec": [
-   "New Desk in use (15550685686).jpg",
+   "USVI IMG 5202 - Minimalist desk with colorful pencils in a cardboard holder a cup holding pens and scissors and a notebook with botanical patterns all under soft light.jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "bus",
@@ -387,22 +397,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "office",
-  "motiv": "Grossraumbüro mit Schreibtischen und Computern",
-  "file": "File:Open Plan Office of Editors in Seznam cz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg",
-  "artist": "Mojmir Churavy",
+  "motiv": "Heller Besprechungsraum mit Tisch und Stühlen",
+  "file": "File:Minimalist meeting room (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg",
+  "artist": "Breather breather",
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "spec": [
-   "Open Plan Office of Editors in Seznam cz.jpg",
+   "Minimalist meeting room (Unsplash).jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "soccer-ball",
@@ -417,22 +429,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "swimming-pool",
-  "motiv": "Schwimmbecken mit Schwimmern in den Bahnen",
-  "file": "File:Public Swimming Pool in Melbourne VIC Australia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Public_Swimming_Pool_in_Melbourne_VIC_Australia.jpg",
-  "artist": "KeepActive Australia from Melbourne, VIC, Australia",
+  "motiv": "Blaues Schwimmbecken mit Spiegelungen",
+  "file": "File:Swimming Pool in a hotel in Tamil Nadu 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swimming_Pool_in_a_hotel_in_Tamil_Nadu_03.jpg",
+  "artist": "Kritzolina",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Public Swimming Pool in Melbourne VIC Australia.jpg",
+   "Swimming Pool in a hotel in Tamil Nadu 03.jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "open-book",
@@ -447,7 +461,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "headphones",
@@ -462,7 +477,8 @@
    1.3333,
    0.5,
    0.45
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "cinema",
@@ -477,7 +493,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "beach",
@@ -492,7 +509,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "cooking",
@@ -507,7 +525,8 @@
    1.3333,
    0.5,
    0.55
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "walking",
@@ -522,7 +541,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "park",
@@ -537,7 +557,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "water",
@@ -552,7 +573,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "coffee",
@@ -567,7 +589,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "orange-juice",
@@ -582,7 +605,8 @@
    1.3333,
    0.5,
    0.6
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "bread",
@@ -597,7 +621,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "rice",
@@ -612,7 +637,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "black-beans",
@@ -627,7 +653,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "roast-chicken",
@@ -642,7 +669,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "tortillas",
@@ -657,37 +685,40 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "clothing-shop",
-  "motiv": "Kleiderladen mit Kleidern vor dem Eingang",
-  "file": "File:StoreZipolite.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:StoreZipolite.JPG",
-  "artist": "AlejandroLinaresGarcia",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "motiv": "Kleiderladen mit blauen und weissen Kleidern",
+  "file": "File:Blue and white clothes shop Guadeloupe 2010-03-27.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_and_white_clothes_shop_Guadeloupe_2010-03-27.JPG",
+  "artist": "Kim Hansen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "spec": [
-   "StoreZipolite.JPG",
+   "Blue and white clothes shop Guadeloupe 2010-03-27.JPG",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "market",
-  "motiv": "Marktstand mit Obst und Gemüse",
-  "file": "File:Tlacolula Market 230122 24.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tlacolula_Market_230122_24.jpg",
-  "artist": "Bluerasberry",
+  "motiv": "Obststand mit geordneten Früchten",
+  "file": "File:Saúde food street market, São Paulo, Brazil 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAde_food_street_market,_S%C3%A3o_Paulo,_Brazil_2.jpg",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Tlacolula Market 230122 24.jpg",
+   "Saúde food street market, São Paulo, Brazil 2.jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "shirts",
@@ -702,7 +733,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "shoes",
@@ -717,7 +749,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "restaurant",
@@ -732,22 +765,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "menu",
-  "motiv": "Speisekarte auf einem Restauranttisch",
-  "file": "File:DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:DZ6_2642_An_intimate_table_for_two_soft_light_fresh_orchids_and_a_menu_waiting_to_be_opened.jpg",
-  "artist": "PattayaPatrol",
+  "motiv": "Gedeckte Tische in einem hellen Restaurant",
+  "file": "File:Restaurant Näsinneula.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurant_N%C3%A4sinneula.jpg",
+  "artist": "kallerna",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "DZ6 2642 An intimate table for two soft light fresh orchids and a menu waiting to be opened.jpg",
+   "Restaurant Näsinneula.jpg",
    1.3333,
-   0.0,
+   0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "waiter-tray",
@@ -762,7 +797,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "soup",
@@ -777,7 +813,8 @@
    1.3333,
    0.5,
    0.6
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "steak",
@@ -792,7 +829,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "grilled-fish",
@@ -807,7 +845,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "salad",
@@ -822,7 +861,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "flan",
@@ -837,22 +877,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "bill",
-  "motiv": "Restaurantrechnung",
-  "file": "File:Bill Vishwanand 2026-01-28.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bill_Vishwanand_2026-01-28.jpg",
-  "artist": "Sakurakat",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "motiv": "Alte Registrierkasse",
+  "file": "File:Antique cash register in a cafe, Darjeeling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antique_cash_register_in_a_cafe,_Darjeeling.jpg",
+  "artist": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Bill Vishwanand 2026-01-28.jpg",
+   "Antique cash register in a cafe, Darjeeling.jpg",
    1.3333,
    0.5,
-   0.4
-  ]
+   0.5
+  ],
+  "unified": true
  },
  {
   "id": "toilet-sign",
@@ -867,7 +909,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "alarm-clock",
@@ -882,7 +925,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "dinner",
@@ -897,7 +941,8 @@
    1.3333,
    0.5,
    0.7
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "house",
@@ -912,7 +957,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "lunch",
@@ -927,7 +973,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "milk",
@@ -942,7 +989,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "trousers",
@@ -957,7 +1005,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "table",
@@ -972,7 +1021,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "parents",
@@ -987,7 +1037,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "groom",
@@ -1002,22 +1053,24 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "tip",
-  "motiv": "Trinkgeldglas mit Münzen und Scheinen",
-  "file": "File:Tip jar at Sherwood Gourmet Deli.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tip_jar_at_Sherwood_Gourmet_Deli.jpg",
-  "artist": "Ser Amantio di Nicolao",
+  "motiv": "Münzen verschiedener Länder",
+  "file": "File:One stands out 004 2025 06 08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:One_stands_out_004_2025_06_08.jpg",
+  "artist": "Friedrich Haag",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Tip jar at Sherwood Gourmet Deli.jpg",
+   "One stands out 004 2025 06 08.jpg",
    1.3333,
    0.5,
-   0.6
-  ]
+   0.5
+  ],
+  "unified": true
  },
  {
   "id": "afternoon",
@@ -1032,7 +1085,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "bride",
@@ -1047,7 +1101,8 @@
    1.3333,
    1.0,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "mother-baby-hand",
@@ -1062,7 +1117,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "grandmother",
@@ -1077,7 +1133,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "intro-en",
@@ -1092,7 +1149,8 @@
    2.0,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-good-night",
@@ -1107,22 +1165,8 @@
    1.3333,
    0.5,
    0.5
-  ]
- },
- {
-  "id": "en-name",
-  "motiv": "Namensschilder «Hello, my name is»",
-  "file": "File:Hello My Name Is (15283079263).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hello_My_Name_Is_(15283079263).jpg",
-  "artist": "Travis Wise from Bay Area, California, United States",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "spec": [
-   "Hello My Name Is (15283079263).jpg",
-   1.3333,
-   0.5,
-   0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-the-united-states",
@@ -1137,7 +1181,8 @@
    1.3333,
    0.5,
    0.3
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-switzerland",
@@ -1152,7 +1197,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-go-to-work",
@@ -1167,7 +1213,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-come-home",
@@ -1182,7 +1229,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-tea",
@@ -1197,7 +1245,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-fruit",
@@ -1212,7 +1261,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-apple",
@@ -1227,7 +1277,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-egg",
@@ -1242,7 +1293,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-jacket",
@@ -1257,7 +1309,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-red",
@@ -1272,7 +1325,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-blue",
@@ -1287,7 +1341,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-black",
@@ -1302,7 +1357,8 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-white",
@@ -1317,21 +1373,23 @@
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  },
  {
   "id": "en-cheap",
-  "motiv": "Preisschild «$10.00 each» an einem Kleiderständer",
-  "file": "File:Clothes... (58987235).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Clothes..._(58987235).jpg",
-  "artist": "Diego Torres Silvestre from Sao Paulo, Brazil",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "motiv": "Blaues Sparschwein",
+  "file": "File:Münster, Domplatz, Sparschwein -- 2022 -- 0863.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Domplatz,_Sparschwein_--_2022_--_0863.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "spec": [
-   "Clothes... (58987235).jpg",
+   "Münster, Domplatz, Sparschwein -- 2022 -- 0863.jpg",
    1.3333,
    0.5,
    0.5
-  ]
+  ],
+  "unified": true
  }
 ]

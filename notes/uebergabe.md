@@ -1,4 +1,4 @@
-# Übergabe (Stand 7.12.2026, Version 1.3.4)
+# Übergabe (Stand 7.12.2026, Version 1.4.0)
 
 ## Fertig (auf main, alle 12 Prüfungen von `python3 tests/run_all.py` im Simulator bestanden)
 
@@ -6,6 +6,7 @@
 - 1.1.x: A2 mit Stufentest, Fotos für A1 (89, Bildnachweis in Mehr › Bilder).
 - 1.2.x: B1 mit Stufentest; Stimmenliste ohne Duplikate, bei «Automatisch» männliche iOS-Stimme bevorzugt.
 - 1.3.1 bis 1.3.4: Fotos überarbeitet (Kriterien `docs/photo-criteria.md`, Prüfung `docs/photo-review.md`), 17 ersetzt, alle auf 4:3 und gleiche Helligkeit, 34 neue Fotos für A2–B2-Wörter, 4 schwache ersetzt; Bildnachweis 121 Fotos.
+- 1.4.0: neues Farbdesign (Rot #d4202e, blaue Umrandung #2f6fdb, Symbol und Theme-Farbe rot), nur im Simulator geprüft.
 - 1.3.0: B2 Spanisch und Englisch (je 10 Lektionen), Tonaufnahmen, Stufentest B2. Hilfsskript `tools/add_level.py`.
 
 ## Offen, Prüfung durch Pietro (echtes iPhone/iPad)

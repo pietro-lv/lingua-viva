@@ -1935,5 +1935,437 @@
    0.5
   ],
   "unified": true
+ },
+ {
+  "id": "flower",
+  "motiv": "Mohnblüte in Grossaufnahme",
+  "file": "File:Poppy closeup of a single blossom 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Poppy_closeup_of_a_single_blossom_3.jpg",
+  "artist": "MatthiasKabel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Poppy closeup of a single blossom 3.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "gift",
+  "motiv": "Rosa Geschenkschachtel mit Schleife",
+  "file": "File:Open Pink Gifft Box with White Ribbon.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Open_Pink_Gifft_Box_with_White_Ribbon.JPG",
+  "artist": "Jpquidores",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Open Pink Gifft Box with White Ribbon.JPG",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "window",
+  "motiv": "Blick durch ein Fenster auf Herbstlandschaft",
+  "file": "File:View of a frosty evening through a window on a Scottish farm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_a_frosty_evening_through_a_window_on_a_Scottish_farm.jpg",
+  "artist": "Michal Klajban",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "View of a frosty evening through a window on a Scottish farm.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "balcony",
+  "motiv": "Balkon mit Pflanzen",
+  "file": "File:Plants on balcony D220624.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plants_on_balcony_D220624.jpg",
+  "artist": "Tangopaso",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Plants on balcony D220624.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "kitchen",
+  "motiv": "Helle Küche mit Essbereich",
+  "file": "File:Modern kitchen and dining area with stylish furnishings and natural light in a contemporary home setting.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Modern_kitchen_and_dining_area_with_stylish_furnishings_and_natural_light_in_a_contemporary_home_setting.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Modern kitchen and dining area with stylish furnishings and natural light in a contemporary home setting.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "apartment",
+  "motiv": "Rosa Fassade eines Mehrfamilienhauses",
+  "file": "File:Pink apartment building facade, Rio de Janeiro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pink_apartment_building_facade,_Rio_de_Janeiro.jpg",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Pink apartment building facade, Rio de Janeiro.jpg",
+   1.3333,
+   0.5,
+   0.4
+  ],
+  "unified": true
+ },
+ {
+  "id": "passport",
+  "motiv": "Roter Reisepass auf Holztisch",
+  "file": "File:Japanese passport on a table.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_passport_on_a_table.jpg",
+  "artist": "Evisa Express",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Japanese passport on a table.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "elevator",
+  "motiv": "Innenraum eines Aufzugs",
+  "file": "File:Schindler 330A hydraulic elevator interior with cascading doors.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg",
+  "artist": "Baron Maddock",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Schindler 330A hydraulic elevator interior with cascading doors.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "thermometer",
+  "motiv": "Fieberthermometer",
+  "file": "File:2023 Rtęciowy termometr lekarski.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Rt%C4%99ciowy_termometr_lekarski.jpg",
+  "artist": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "2023 Rtęciowy termometr lekarski.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "pills",
+  "motiv": "Tabletten auf einem Teller",
+  "file": "File:Medicine Drug Pills on Plate.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Medicine_Drug_Pills_on_Plate.png",
+  "artist": "epSos .de",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Medicine Drug Pills on Plate.png",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "stethoscope",
+  "motiv": "Stethoskop",
+  "file": "File:2023 Stetoskop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg",
+  "artist": "Jacek Halicki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "2023 Stetoskop.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "concert",
+  "motiv": "Grosser Konzertsaal von innen",
+  "file": "File:Tianjin Grand Theater Concert Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tianjin_Grand_Theater_Concert_Hall.jpg",
+  "artist": "北京驱动文化传媒有限公司",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "spec": [
+   "Tianjin Grand Theater Concert Hall.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "mural",
+  "motiv": "Wandbild an einem Hochhaus",
+  "file": "File:Mural Farbige Tierwelt Fio Silva Mentelinstraße 45 Berlin-Oberschöneweide 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mural_Farbige_Tierwelt_Fio_Silva_Mentelinstra%C3%9Fe_45_Berlin-Obersch%C3%B6neweide_01.jpg",
+  "artist": "Singlespeedfahrer",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Mural Farbige Tierwelt Fio Silva Mentelinstraße 45 Berlin-Oberschöneweide 01.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "laptop",
+  "motiv": "Laptop auf Holztisch",
+  "file": "File:Desk-laptop-working-technology (24299511976).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg",
+  "artist": "www.Pixel.la Free Stock Photos",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Desk-laptop-working-technology (24299511976).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "megaphone",
+  "motiv": "Megafon auf einem Tisch",
+  "file": "File:Seikaku ER-56 20190217.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seikaku_ER-56_20190217.jpg",
+  "artist": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Seikaku ER-56 20190217.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "microphone",
+  "motiv": "Mikrofon in Grossaufnahme",
+  "file": "File:Microphone closeup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Microphone_closeup.jpg",
+  "artist": "Angie from Sawara, Chiba-ken, Japan",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Microphone closeup.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "recycling",
+  "motiv": "Recycling-Container",
+  "file": "File:Recycling bins Drammen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Recycling_bins_Drammen.jpg",
+  "artist": "Peulle",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Recycling bins Drammen.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "solar",
+  "motiv": "Solarzellen auf einem Dach",
+  "file": "File:Solar panels on a roof.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solar_panels_on_a_roof.jpg",
+  "artist": "Pujanak",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "Solar panels on a roof.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "garden",
+  "motiv": "Gemüsegarten mit Beeten",
+  "file": "File:Kitchen garden at Los Poblanos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kitchen_garden_at_Los_Poblanos.jpg",
+  "artist": "PralineCoffee",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Kitchen garden at Los Poblanos.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "factory",
+  "motiv": "Fabrikschornstein mit Rauch",
+  "file": "File:Factory Chimney Smoke (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Factory_Chimney_Smoke_(Unsplash).jpg",
+  "artist": "veeterzy veeterzy",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Factory Chimney Smoke (Unsplash).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "globe",
+  "motiv": "Globus vor gelbem Hintergrund",
+  "file": "File:Globe with yellow background 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Globe_with_yellow_background_1.jpg",
+  "artist": "Wendy Cope",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Globe with yellow background 1.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "turbine",
+  "motiv": "Windrad auf dem Feld",
+  "file": "File:Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
+  "artist": "Crisco 1492",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "gallery",
+  "motiv": "Kunstgalerie mit Bildern",
+  "file": "File:Christchurch art gallery interior 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christchurch_art_gallery_interior_002.jpg",
+  "artist": "Sgerbic",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Christchurch art gallery interior 002.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "sculpture",
+  "motiv": "Skulptur im Park",
+  "file": "File:Middelheimpark.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Middelheimpark.jpg",
+  "artist": "Jules Grandgagnage",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Middelheimpark.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "plastic-bottles",
+  "motiv": "Plastikflaschen zum Recycling",
+  "file": "File:Plastic bottles for recycling.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plastic_bottles_for_recycling.jpg",
+  "artist": "Radulf del Maresme",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Plastic bottles for recycling.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "lottery-balls",
+  "motiv": "Bingo-Kugeln in der Trommel",
+  "file": "File:Bingo balls in bingo drum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bingo_balls_in_bingo_drum.jpg",
+  "artist": "elizaIO",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "Bingo balls in bingo drum.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "lockers",
+  "motiv": "Holzschliessfächer mit Nummern",
+  "file": "File:DSC 6896 Rows of numbered wooden lockers with metal handles in a quiet changing room - locker 193 and 194 in focus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC_6896_Rows_of_numbered_wooden_lockers_with_metal_handles_in_a_quiet_changing_room_-_locker_193_and_194_in_focus.jpg",
+  "artist": "PattayaPatrol",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "DSC 6896 Rows of numbered wooden lockers with metal handles in a quiet changing room - locker 193 and 194 in focus.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
  }
 ]

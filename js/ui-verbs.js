@@ -18,7 +18,8 @@ function verbs(){
  <div class="tenses">${L.moods.map(m => `<div class="tg"><small>${m}</small><div class="chips">${L.TENSES.filter(x => x[2] === m).map(x => `<button class="chip" data-act="tense" data-t="${x[0]}" aria-pressed="${t === x[0]}">${x[1]} <span class="lv">${x[3]}</span></button>`).join('')}</div></div>`).join('')}</div>
  <div class="card"><div class="row"><h2 class="sp" style="margin:0">${T[1]}</h2><span class="tag">${T[3]}</span></div><p class="note" style="margin:6px 0 0">${esc(T[4])}</p>
  ${conjTable(rows, true)}${note ? `<p class="note" style="margin:8px 0 0">${esc(note)}</p>` : ''}
- <div class="row" style="margin-top:12px;flex-wrap:nowrap"><div class="sp"><b lang="${L.lang}">${esc(T[5])}</b><div class="note">${esc(T[6])}</div></div>${sayBtn(T[5])}</div></div>
+ ${rows.some(x => x[1] && T[5].toLowerCase().includes(String(x[1]).toLowerCase())) ? '' : '<p class="note" style="margin:12px 0 0">Beispielsatz zur Zeitform (mit einem anderen Verb als «' + esc(v.i) + '»):</p>'}
+ <div class="row" style="margin-top:${rows.some(x => x[1] && T[5].toLowerCase().includes(String(x[1]).toLowerCase())) ? 12 : 4}px;flex-wrap:nowrap"><div class="sp"><b lang="${L.lang}">${esc(T[5])}</b><div class="note">${esc(T[6])}</div></div>${sayBtn(T[5])}</div></div>
  <div class="card"><h3>Üben</h3><p class="note">Wähle eine oder mehrere Zeitformen. Du bekommst 10 Aufgaben.</p><div class="chips" style="margin-bottom:12px">${L.TENSES.map(x => `<button class="chip" data-act="selT" data-t="${x[0]}" aria-pressed="${vb.sel.includes(x[0])}">${x[1]}</button>`).join('')}</div>
  <div class="seg" style="margin-bottom:12px"><button data-act="only" data-o="0" aria-pressed="${!vb.only}">Alle Verben</button><button data-act="only" data-o="1" aria-pressed="${vb.only}">Nur «${esc(v.i)}»</button></div>
  <button class="btn wide" data-act="drillStart" ${vb.sel.length ? '' : 'disabled'}>10 Aufgaben starten</button></div>`;

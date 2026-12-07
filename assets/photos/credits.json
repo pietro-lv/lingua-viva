@@ -2161,38 +2161,6 @@
   "unified": true
  },
  {
-  "id": "megaphone",
-  "motiv": "Megafon auf einem Tisch",
-  "file": "File:Seikaku ER-56 20190217.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Seikaku_ER-56_20190217.jpg",
-  "artist": "Solomon203",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "spec": [
-   "Seikaku ER-56 20190217.jpg",
-   1.3333,
-   0.5,
-   0.5
-  ],
-  "unified": true
- },
- {
-  "id": "microphone",
-  "motiv": "Mikrofon in Grossaufnahme",
-  "file": "File:Microphone closeup.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Microphone_closeup.jpg",
-  "artist": "Angie from Sawara, Chiba-ken, Japan",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "spec": [
-   "Microphone closeup.jpg",
-   1.3333,
-   0.5,
-   0.5
-  ],
-  "unified": true
- },
- {
   "id": "recycling",
   "motiv": "Recycling-Container",
   "file": "File:Recycling bins Drammen.jpg",
@@ -2266,22 +2234,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "spec": [
    "Globe with yellow background 1.jpg",
-   1.3333,
-   0.5,
-   0.5
-  ],
-  "unified": true
- },
- {
-  "id": "turbine",
-  "motiv": "Windrad auf dem Feld",
-  "file": "File:Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg",
-  "artist": "Crisco 1492",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "spec": [
-   "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
    1.3333,
    0.5,
    0.5

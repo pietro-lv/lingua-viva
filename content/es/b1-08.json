@@ -172,7 +172,8 @@
    "note": "Im Spanischen ist «la agenda» der Kalender (nicht die Tagesordnung). Die Tagesordnung heisst «el orden del día».",
    "ex": "Anoto la cita en mi agenda.",
    "exde": "Ich trage den Termin in meinen Kalender ein.",
-   "emoji": "📒"
+   "emoji": "📒",
+   "photo": "calendar"
   },
   {
    "id": "es-enviar",

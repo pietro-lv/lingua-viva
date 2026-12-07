@@ -194,7 +194,8 @@
    "note": "Meist in der Mehrzahl: «las energías renovables». Beispiele: «la energía solar», «la energía eólica» (Windenergie).",
    "ex": "La energía solar es una energía renovable.",
    "exde": "Solarenergie ist eine erneuerbare Energie.",
-   "emoji": "☀️"
+   "emoji": "☀️",
+   "photo": "solar"
   },
   {
    "id": "es-el-huerto",
@@ -207,7 +208,8 @@
    "ex": "Plantamos tomates en el huerto.",
    "exde": "Wir pflanzen Tomaten im Gemüsegarten.",
    "emoji": "🥬",
-   "photoHint": "community vegetable garden"
+   "photoHint": "community vegetable garden",
+   "photo": "garden"
   },
   {
    "id": "es-reducir",

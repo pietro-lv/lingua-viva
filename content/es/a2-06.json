@@ -112,7 +112,8 @@
    "note": "«tener fiebre» = Fieber haben, ohne Artikel: «Tengo fiebre.»",
    "ex": "Tengo un poco de fiebre.",
    "exde": "Ich habe ein bisschen Fieber.",
-   "emoji": "🌡️"
+   "emoji": "🌡️",
+   "photo": "thermometer"
   },
   {
    "id": "es-la-gripe",
@@ -161,7 +162,8 @@
    "note": "Betonung auf «mé»: MÉ-di-co (Akzent). Als Anrede: «doctor / doctora» (zum Beispiel «doctora Vargas»).",
    "ex": "Mañana voy al médico.",
    "exde": "Morgen gehe ich zum Arzt.",
-   "emoji": "🧑‍⚕️"
+   "emoji": "🧑‍⚕️",
+   "photo": "stethoscope"
   },
   {
    "id": "es-descansar",
@@ -203,7 +205,8 @@
    "note": "Mit Akzent! «te» ohne Akzent heisst «dich» oder «dir». «té de manzanilla» = Kamillentee.",
    "ex": "Quiero un té, por favor.",
    "exde": "Ich möchte einen Tee, bitte.",
-   "emoji": "🍵"
+   "emoji": "🍵",
+   "photo": "tea"
   },
   {
    "id": "es-la-fruta",
@@ -230,7 +233,8 @@
    "ex": "Como una manzana por la mañana.",
    "exde": "Ich esse am Morgen einen Apfel.",
    "emoji": "🍎",
-   "photoHint": "red apples in a basket"
+   "photoHint": "red apples in a basket",
+   "photo": "en-apple"
   }
  ],
  "grammar": "<h2>Es tut weh: doler</h2><p>Für Schmerzen sagst du auf Spanisch nicht «ich habe Kopf», sondern «mir tut der Kopf weh». <b>doler</b> funktioniert genau wie <b>gustar</b>: Das, was wehtut, bestimmt, ob <b>duele</b> (Einzahl) oder <b>duelen</b> (Mehrzahl) steht. Das o wird dabei zu <b>ue</b>.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Me duele</b> la cabeza.</td><td>Mir tut der Kopf weh. (Ich habe Kopfschmerzen.)</td></tr><tr><td><b>Me duelen</b> el estómago y la garganta.</td><td>Mir tun der Magen und der Hals weh.</td></tr><tr><td>¿<b>Te duele</b> el estómago?</td><td>Tut dir der Magen weh?</td></tr><tr><td>¿Qué <b>le duele</b>, señora?</td><td>Was tut Ihnen weh, gnädige Frau?</td></tr><tr><td>A Ana <b>le duele</b> la garganta.</td><td>Ana hat Halsschmerzen.</td></tr></table><p>Vor dem Körperteil steht der <b>Artikel</b> (la, el), nie «mi»: «Me duele <b>la</b> cabeza.» Typischer Fehler: «Me duele mi cabeza». Die Personen: <b>me</b> (mir), <b>te</b> (dir), <b>le</b> (ihm, ihr, Ihnen), <b>nos</b> (uns), <b>les</b> (ihnen, euch, Ihnen).</p><h2>Krank sein: tener, estar und ¿Qué le pasa?</h2><p>Eine Krankheit hast du auf Spanisch: <b>tener</b> + Krankheit, <b>ohne Artikel</b>. Krank sein ist ein Zustand: <b>estar enfermo</b>.</p><table><tr><th>Spanisch</th><th>Deutsch</th></tr><tr><td><b>Tengo</b> fiebre.</td><td>Ich habe Fieber.</td></tr><tr><td><b>Tengo</b> gripe.</td><td>Ich bin erkältet / habe die Grippe.</td></tr><tr><td><b>Tengo</b> dolor de cabeza.</td><td>Ich habe Kopfschmerzen.</td></tr><tr><td><b>Estoy</b> enfermo.</td><td>Ich bin krank.</td></tr><tr><td>¿Qué <b>le pasa</b>?</td><td>Was fehlt Ihnen? (zu einem Fremden)</td></tr><tr><td>¿Qué <b>te pasa</b>?</td><td>Was ist los mit dir?</td></tr></table><p>«dolor de» + Körperteil ist eine zweite Möglichkeit für Schmerzen: «dolor de cabeza» (Kopfschmerzen), «dolor de garganta» (Halsschmerzen), «dolor de estómago» (Bauchschmerzen).</p><h2>Ratschläge: deber, tener que und die Befehlsform</h2><p>Ärztinnen und Freunde geben dir Ratschläge. Mit <b>deber</b> + Infinitiv sagst du «sollte», mit <b>tener que</b> + Infinitiv «muss». Nach beiden steht immer der <b>Infinitiv</b>.</p><table><tr><th>Person</th><th>deber (sollen)</th><th>tener que (müssen)</th></tr><tr><td>yo</td><td><b>debo</b> descansar</td><td><b>tengo que</b> descansar</td></tr><tr><td>tú</td><td><b>debes</b> descansar</td><td><b>tienes que</b> descansar</td></tr><tr><td>él, ella, usted</td><td><b>debe</b> descansar</td><td><b>tiene que</b> descansar</td></tr><tr><td>nosotros</td><td><b>debemos</b> descansar</td><td><b>tenemos que</b> descansar</td></tr><tr><td>ustedes, ellos</td><td><b>deben</b> descansar</td><td><b>tienen que</b> descansar</td></tr></table><p>Direkte Ratschläge gibst du mit der Befehlsform, die du schon kennst: <b>Descanse</b> y <b>tome</b> té. (usted: Ruhen Sie sich aus und trinken Sie Tee.) <b>Descansa</b> y <b>toma</b> té. (tú.) Verneint: <b>No tome</b> café. (Trinken Sie keinen Kaffee.) / <b>No tomes</b> café. (tú.)</p>",

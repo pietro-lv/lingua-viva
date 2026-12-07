@@ -85,7 +85,8 @@
    "note": "Aussprache: ‹NO-wel›. Ein langes erfundenes Buch. Ein Kurzroman heisst «novella», eine Geschichte «story». Als Adjektiv heisst «novel» neuartig: a novel idea. Nicht mit «Novelle» verwechseln.",
    "ex": "I would like to read the novel the film is based on.",
    "exde": "Ich möchte den Roman lesen, auf dem der Film beruht.",
-   "emoji": "📖"
+   "emoji": "📖",
+   "photo": "open-book"
   },
   {
    "id": "en-filmmaker",
@@ -105,7 +106,8 @@
    "note": "Aussprache: ‹ek-si-BI-schen›. Man sagt «an exhibition of paintings» oder «see an exhibition». Amerikanisch sagt man oft auch «exhibit» (ein Ausstellungsstück) oder «show». Das Verb ist «exhibit».",
    "ex": "The exhibition opened last week.",
    "exde": "Die Ausstellung wurde letzte Woche eröffnet.",
-   "emoji": "🖼️"
+   "emoji": "🖼️",
+   "photo": "gallery"
   },
   {
    "id": "en-review",
@@ -126,7 +128,8 @@
    "ex": "The gallery has three floors.",
    "exde": "Die Galerie hat drei Stockwerke.",
    "emoji": "🏛️",
-   "photoHint": "art gallery interior with paintings"
+   "photoHint": "art gallery interior with paintings",
+   "photo": "gallery"
   },
   {
    "id": "en-sculpture",
@@ -137,7 +140,8 @@
    "ex": "The sculpture is made of bronze.",
    "exde": "Die Skulptur besteht aus Bronze.",
    "emoji": "🗿",
-   "photoHint": "bronze sculpture in a museum"
+   "photoHint": "bronze sculpture in a museum",
+   "photo": "sculpture"
   },
   {
    "id": "en-masterpiece",

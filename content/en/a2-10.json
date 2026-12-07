@@ -85,7 +85,8 @@
    "note": "Aussprache: ‹KAM-pe-ni›, Betonung vorne, mit kurzem a-Laut wie in «but». Auch «Gesellschaft» (bei Freunden): I like his company.",
    "ex": "I work for a company in Zurich.",
    "exde": "Ich arbeite für eine Firma in Zürich.",
-   "emoji": "🏢"
+   "emoji": "🏢",
+   "photo": "office"
   },
   {
    "id": "en-resume",
@@ -125,7 +126,8 @@
    "note": "Aussprache: ‹foun kool›. «have a phone call» heisst telefonieren, «make a call» heisst anrufen. «Phone call» ist auch der Anruf selbst.",
    "ex": "We have a phone call every Friday.",
    "exde": "Wir telefonieren jeden Freitag.",
-   "emoji": "📞"
+   "emoji": "📞",
+   "photo": "smartphone"
   },
   {
    "id": "en-experience",
@@ -166,7 +168,8 @@
    "ex": "We have a meeting at ten o'clock.",
    "exde": "Wir haben um zehn Uhr eine Besprechung.",
    "emoji": "👥",
-   "photoHint": "business meeting room with table"
+   "photoHint": "business meeting room with table",
+   "photo": "office"
   },
   {
    "id": "en-manager",

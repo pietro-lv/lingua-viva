@@ -84,7 +84,8 @@
    "note": "Aussprache: ‹in-WAI-ren-ment›, das n vor dem m wird oft leise gesprochen. «the environment» heisst die Umwelt (Natur). Das Adjektiv ist «environmental»: environmental protection (Umweltschutz).",
    "ex": "Flying is bad for the environment.",
    "exde": "Fliegen ist schlecht für die Umwelt.",
-   "emoji": "🌍"
+   "emoji": "🌍",
+   "photo": "globe"
   },
   {
    "id": "en-tourism",
@@ -114,7 +115,8 @@
    "note": "Aussprache: ‹ri-SAI-kel›, Betonung auf der zweiten Silbe. Wertstoffe wie Glas und Papier werden wiederverwertet. Das Substantiv ist «recycling», der Behälter «recycling bin».",
    "ex": "In Switzerland, we recycle almost everything.",
    "exde": "In der Schweiz recyceln wir fast alles.",
-   "emoji": "♻️"
+   "emoji": "♻️",
+   "photo": "recycling"
   },
   {
    "id": "en-save",
@@ -135,7 +137,8 @@
    "ex": "I use less plastic now.",
    "exde": "Ich benutze jetzt weniger Plastik.",
    "emoji": "🧴",
-   "photoHint": "plastic bottles"
+   "photoHint": "plastic bottles",
+   "photo": "plastic-bottles"
   },
   {
    "id": "en-energy",
@@ -145,7 +148,8 @@
    "note": "Aussprache: ‹E-ner-dschi›, Betonung vorne. Nicht zählbar: save energy (Energie sparen). Auch die persönliche Energie: I have a lot of energy today. Das Adjektiv ist «energetic».",
    "ex": "We should save energy.",
    "exde": "Wir sollten Energie sparen.",
-   "emoji": "⚡"
+   "emoji": "⚡",
+   "photo": "solar"
   },
   {
    "id": "en-reduce",
@@ -165,7 +169,8 @@
    "note": "Aussprache: ‹pe-LU-schen›. Nicht zählbar: air pollution (Luftverschmutzung), noise pollution (Lärm). Das Verb heisst «pollute», das Gegenteil «clean».",
    "ex": "Pollution is a problem in big cities.",
    "exde": "Die Verschmutzung ist in grossen Städten ein Problem.",
-   "emoji": "🏭"
+   "emoji": "🏭",
+   "photo": "factory"
   },
   {
    "id": "en-destination",
@@ -205,7 +210,8 @@
    "note": "Aussprache: ‹weist›. «waste» ist Abfall (household waste) und Verschwendung (a waste of time). Das Verb heisst «waste»: Don't waste energy. Garbage und trash sind amerikanische Wörter für Müll.",
    "ex": "If you produce a lot of waste, you pay more.",
    "exde": "Wer viel Abfall produziert, zahlt mehr.",
-   "emoji": "🗑️"
+   "emoji": "🗑️",
+   "photo": "landfill"
   }
  ],
  "grammar": "<h2>Conditionals im Überblick</h2>\n<p>Du kennst jetzt drei Bedingungssätze. Der Unterschied liegt darin, wie wahrscheinlich die Bedingung ist.</p>\n<table><tr><th>Typ</th><th>Form</th><th>Beispiel</th><th>Deutsch</th></tr>\n<tr><td><b>zero conditional</b> (immer so)</td><td>if + present, present</td><td>If you produce a lot of waste, you <b>pay</b> more.</td><td>Wenn man viel Abfall produziert, zahlt man mehr (immer).</td></tr>\n<tr><td><b>first conditional</b> (möglich)</td><td>if + present, will</td><td>If you fly, you <b>will save</b> time.</td><td>Wenn du fliegst, sparst du Zeit.</td></tr>\n<tr><td><b>second conditional</b> (unwahrscheinlich)</td><td>if + past, would</td><td>If I had more time, I <b>would</b> take the train.</td><td>Wenn ich mehr Zeit hätte, würde ich den Zug nehmen.</td></tr></table>\n<p>Merke: Nach <b>if</b> steht nie «will» und nie «would». Beim zero conditional kannst du «if» oft durch «when» ersetzen («When you produce a lot of waste, …»), weil es immer gilt.</p>\n<h2>Gerund oder Infinitiv: -ing oder to?</h2>\n<p>Nach manchen Verben steht ein Verb mit <b>-ing</b> (gerund), nach anderen <b>to</b> + Grundform, nach einigen beides. Du musst das zu den Verben lernen.</p>\n<table><tr><th>Muster</th><th>Verben</th><th>Beispiel</th></tr>\n<tr><td>Verb + <b>-ing</b></td><td>enjoy, finish, stop, avoid, suggest, mind, regret</td><td>I enjoy <b>traveling</b>. / She stopped <b>buying</b> bottles.</td></tr>\n<tr><td>Verb + <b>to</b> + Grundform</td><td>decide, want, plan, hope, learn, agree, would like</td><td>I decided <b>to stop</b>. / I'd like <b>to visit</b> Seattle.</td></tr>\n<tr><td>beides (kaum Unterschied)</td><td>like, love, prefer, start</td><td>I love <b>traveling</b> / <b>to travel</b>.</td></tr></table>\n<p>Bei <b>stop</b> ändert sich die Bedeutung: «She stopped <b>buying</b> bottles» (Sie hört damit auf), aber «She stopped <b>to buy</b> a bottle» (Sie hielt an, um eine zu kaufen). Nach Präpositionen steht immer -ing: «interested <b>in learning</b>», «instead <b>of flying</b>».</p>\n<h2>Wiederholung B1 auf einen Blick</h2>\n<table><tr><th>Thema</th><th>Beispiel</th></tr>\n<tr><td>present perfect (Erfahrung)</td><td>Have you <b>ever been</b> to Seattle?</td></tr>\n<tr><td>past perfect</td><td>When I arrived, he <b>had left</b>.</td></tr>\n<tr><td>used to / would</td><td>We <b>used to</b> walk along the lake.</td></tr>\n<tr><td>Zukunft, first conditional</td><td>If it snows, we <b>will</b> stay home.</td></tr>\n<tr><td>Bitten und Ratschläge</td><td><b>Would you mind</b> helping? You <b>should</b> go.</td></tr>\n<tr><td>second conditional, wish</td><td>If I <b>were</b> you, I <b>would</b> …  I <b>wish</b> I <b>had</b> time.</td></tr>\n<tr><td>tag question</td><td>It's good, <b>isn't it</b>?</td></tr>\n<tr><td>must / have to / allowed to</td><td>You <b>mustn't</b> … You <b>don't have to</b> …</td></tr>\n<tr><td>Relativsatz, although</td><td>The client <b>who</b> called … <b>Although</b> it's long, …</td></tr>\n<tr><td>Passiv, indirekte Rede</td><td>It <b>was written</b> by … She <b>said</b> that she <b>was</b> tired.</td></tr></table>",

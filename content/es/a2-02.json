@@ -72,7 +72,8 @@
    "note": "Nicht mit dem Verb «viajar» (reisen) verwechseln. «¡Buen viaje!» heisst «Gute Reise!».",
    "ex": "El viaje a Cartagena fue fantástico.",
    "exde": "Die Reise nach Cartagena war fantastisch.",
-   "emoji": "🧳"
+   "emoji": "🧳",
+   "photo": "suitcase"
   },
   {
    "id": "es-el-hotel",
@@ -99,7 +100,8 @@
    "ex": "El vuelo fue muy corto.",
    "exde": "Der Flug war sehr kurz.",
    "emoji": "🛫",
-   "photoHint": "airplane taking off at airport"
+   "photoHint": "airplane taking off at airport",
+   "photo": "airport"
   },
   {
    "id": "es-el-boleto",

@@ -87,7 +87,8 @@
    "note": "Wochentage schreibt man im Englischen immer gross. Aussprache: ‹mandei›.",
    "ex": "My English class is on Monday.",
    "exde": "Mein Englischkurs ist am Montag.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-tuesday",
@@ -97,7 +98,8 @@
    "note": "Aussprache amerikanisch: ‹tuusdei›, britisch eher ‹tjuusdei›.",
    "ex": "Today is Tuesday.",
    "exde": "Heute ist Dienstag.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-wednesday",
@@ -107,7 +109,8 @@
    "note": "Aussprache: ‹wensdei›. Das erste d und das zweite e hört man nicht. Schreiben hilft: Wed-nes-day.",
    "ex": "Emma is in Seattle on Wednesday.",
    "exde": "Emma ist am Mittwoch in Seattle.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-thursday",
@@ -117,7 +120,8 @@
    "note": "Aussprache: ‹thörsdei›. Beim th liegt die Zungenspitze leicht zwischen den Zähnen, wie ein gelispeltes s.",
    "ex": "Tomorrow is Thursday.",
    "exde": "Morgen ist Donnerstag.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-friday",
@@ -127,7 +131,8 @@
    "note": "Aussprache: ‹fraidei›.",
    "ex": "See you on Friday!",
    "exde": "Bis Freitag!",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-saturday",
@@ -137,7 +142,8 @@
    "note": "Aussprache: ‹säterdei›. In Amerika klingt das t in der Mitte fast wie ein weiches d: ‹säderdei›.",
    "ex": "Are you free on Saturday?",
    "exde": "Hast du am Samstag Zeit?",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-sunday",
@@ -147,7 +153,8 @@
    "note": "Aussprache: ‹sandei›. In amerikanischen Kalendern beginnt die Woche meist mit Sunday.",
    "ex": "On Sunday evening, Jake is in Seattle.",
    "exde": "Am Sonntagabend ist Jake in Seattle.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "en-today",

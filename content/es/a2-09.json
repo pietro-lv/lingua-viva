@@ -89,7 +89,8 @@
    "note": "Einzahl und Mehrzahl sind gleich: el cumpleaños, los cumpleaños. «¡Feliz cumpleaños!» = Alles Gute zum Geburtstag!",
    "ex": "Mañana es mi cumpleaños.",
    "exde": "Morgen habe ich Geburtstag.",
-   "emoji": "🎂"
+   "emoji": "🎂",
+   "photo": "birthday-cake"
   },
   {
    "id": "es-regalar",
@@ -99,7 +100,8 @@
    "note": "Nicht mit dem deutschen «Regal» verwechseln! Regelmässig: regalé, regalaste, regaló.",
    "ex": "Ana me regaló un libro.",
    "exde": "Ana hat mir ein Buch geschenkt.",
-   "emoji": "🎁"
+   "emoji": "🎁",
+   "photo": "gift"
   },
   {
    "id": "es-el-regalo",
@@ -111,7 +113,8 @@
    "note": "Falscher Freund: «el regalo» ist ein Geschenk, kein Regal. Ein Regal heisst «el estante».",
    "ex": "Este regalo es para ti.",
    "exde": "Dieses Geschenk ist für dich.",
-   "emoji": "🎁"
+   "emoji": "🎁",
+   "photo": "gift"
   },
   {
    "id": "es-la-boda",
@@ -123,7 +126,8 @@
    "note": "Gross gefeiert, oft mit Musik und Tanz. Auch «el casamiento» (vor allem in Südamerika).",
    "ex": "Mañana voy a una boda.",
    "exde": "Morgen gehe ich zu einer Hochzeit.",
-   "emoji": "💒"
+   "emoji": "💒",
+   "photo": "bride"
   },
   {
    "id": "es-el-dia-de-muertos",
@@ -160,7 +164,8 @@
    "ex": "Compré una chaqueta verde.",
    "exde": "Ich habe eine grüne Jacke gekauft.",
    "emoji": "🧥",
-   "photoHint": "green jacket on hanger"
+   "photoHint": "green jacket on hanger",
+   "photo": "en-jacket"
   },
   {
    "id": "es-verde",
@@ -205,7 +210,8 @@
    "ex": "Compré flores en el mercado.",
    "exde": "Ich habe auf dem Markt Blumen gekauft.",
    "emoji": "🌸",
-   "photoHint": "bunch of orange marigold flowers market"
+   "photoHint": "bunch of orange marigold flowers market",
+   "photo": "flower"
   },
   {
    "id": "es-el-pastel",
@@ -218,7 +224,8 @@
    "ex": "El pastel es de chocolate.",
    "exde": "Der Kuchen ist aus Schokolade.",
    "emoji": "🍰",
-   "photoHint": "birthday cake with candles"
+   "photoHint": "birthday cake with candles",
+   "photo": "birthday-cake"
   },
   {
    "id": "es-celebrar",

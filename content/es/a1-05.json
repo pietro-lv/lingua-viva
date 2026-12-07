@@ -91,7 +91,8 @@
    "note": "Wochentage schreibt man klein. «el lunes» heisst auch «am Montag», ohne «en».",
    "ex": "El lunes tengo clase.",
    "exde": "Am Montag habe ich Kurs.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-martes",
@@ -103,7 +104,8 @@
    "note": "Betonung auf «mar». Mehrzahl gleich: los martes (dienstags).",
    "ex": "La clase de español es el martes.",
    "exde": "Der Spanischkurs ist am Dienstag.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-miercoles",
@@ -115,7 +117,8 @@
    "note": "Akzent auf dem ersten e: miércoles.",
    "ex": "Hoy es miércoles.",
    "exde": "Heute ist Mittwoch.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-jueves",
@@ -127,7 +130,8 @@
    "note": "Das j klingt wie ein weiches «ch» in «Bach»: «chuewes».",
    "ex": "El jueves tengo tiempo.",
    "exde": "Am Donnerstag habe ich Zeit.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-viernes",
@@ -139,7 +143,8 @@
    "note": "Das v klingt fast wie ein b: «biernes».",
    "ex": "El viernes es la fiesta.",
    "exde": "Am Freitag ist das Fest.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-sabado",
@@ -151,7 +156,8 @@
    "note": "Akzent auf dem ersten a. Mehrzahl mit s: los sábados (samstags).",
    "ex": "El sábado no tengo clase.",
    "exde": "Am Samstag habe ich keinen Kurs.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-el-domingo",
@@ -163,7 +169,8 @@
    "note": "Mehrzahl mit s: los domingos (sonntags).",
    "ex": "Los domingos tengo tiempo.",
    "exde": "Sonntags habe ich Zeit.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-hoy",

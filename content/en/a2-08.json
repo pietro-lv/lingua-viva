@@ -75,7 +75,8 @@
    "ex": "Pietro lives in an apartment in Chicago.",
    "exde": "Pietro wohnt in Chicago in einer Wohnung.",
    "emoji": "🏢",
-   "photoHint": "apartment building exterior"
+   "photoHint": "apartment building exterior",
+   "photo": "apartment"
   },
   {
    "id": "en-kitchen",
@@ -86,7 +87,8 @@
    "ex": "The kitchen is small, but nice.",
    "exde": "Die Küche ist klein, aber schön.",
    "emoji": "🍳",
-   "photoHint": "small kitchen interior"
+   "photoHint": "small kitchen interior",
+   "photo": "kitchen"
   },
   {
    "id": "en-bedroom",
@@ -97,7 +99,8 @@
    "ex": "My bedroom is bigger than the kitchen.",
    "exde": "Mein Schlafzimmer ist grösser als die Küche.",
    "emoji": "🛏️",
-   "photoHint": "bedroom interior with bed"
+   "photoHint": "bedroom interior with bed",
+   "photo": "bed"
   },
   {
    "id": "en-bathroom",
@@ -170,7 +173,8 @@
    "ex": "There's a small balcony.",
    "exde": "Es gibt einen kleinen Balkon.",
    "emoji": "🌿",
-   "photoHint": "apartment balcony with plants"
+   "photoHint": "apartment balcony with plants",
+   "photo": "balcony"
   },
   {
    "id": "en-elevator",
@@ -180,7 +184,8 @@
    "note": "Aussprache: ‹EL-e-vej-ter›. Amerikanisch. Britisch sagt man «lift».",
    "ex": "There isn't an elevator in the building.",
    "exde": "Im Haus gibt es keinen Aufzug.",
-   "emoji": "🛗"
+   "emoji": "🛗",
+   "photo": "elevator"
   },
   {
    "id": "en-floor",
@@ -201,7 +206,8 @@
    "ex": "There are two windows in the kitchen.",
    "exde": "In der Küche gibt es zwei Fenster.",
    "emoji": "🪟",
-   "photoHint": "apartment window with curtains"
+   "photoHint": "apartment window with curtains",
+   "photo": "window"
   }
  ],
  "grammar": "<h2>Der Komparativ: grösser als …</h2>\n<p>Um zwei Dinge zu vergleichen, brauchst du den <b>Komparativ</b> und das Wort <b>than</b> (als). Kurze Adjektive bekommen <b>-er</b>, lange Adjektive bekommen <b>more</b> davor.</p>\n<table><tr><th>Regel</th><th>Grundform</th><th>Komparativ</th><th>Deutsch</th></tr>\n<tr><td>kurz: + -er</td><td>small, quiet, cheap</td><td>smaller, quieter, cheaper</td><td>kleiner, ruhiger, billiger</td></tr>\n<tr><td>kurzer Vokal + 1 Konsonant: doppelt</td><td>big</td><td>bigger</td><td>grösser</td></tr>\n<tr><td>Endung -y: -ier</td><td>noisy</td><td>noisier</td><td>lauter</td></tr>\n<tr><td>lang: more + Adjektiv</td><td>expensive</td><td>more expensive</td><td>teurer</td></tr>\n<tr><td>unregelmässig</td><td>good / bad</td><td>better / worse</td><td>besser / schlechter</td></tr></table>\n<p><b>My apartment is smaller than yours.</b> (Meine Wohnung ist kleiner als deine.) Falsch ist «smaller as» und «more cheaper»: Nur eins von beiden, entweder -er oder more.</p>\n<h2>Der Superlativ: am grössten</h2>\n<p>Für «der/die/das … -ste» brauchst du <b>the</b> und <b>-est</b> oder <b>the most</b>. Danach nennst du den Bereich mit <b>in</b> (ein Ort) oder <b>of</b> (eine Gruppe).</p>\n<table><tr><th>Grundform</th><th>Superlativ</th><th>Deutsch</th></tr>\n<tr><td>big, small</td><td>the <b>biggest</b>, the <b>smallest</b></td><td>der grösste, der kleinste</td></tr>\n<tr><td>noisy</td><td>the <b>noisiest</b></td><td>der lauteste</td></tr>\n<tr><td>expensive</td><td>the <b>most expensive</b></td><td>der teuerste</td></tr>\n<tr><td>good</td><td>the <b>best</b></td><td>der beste</td></tr></table>\n<p><b>It's the noisiest apartment in the building.</b> (Es ist die lauteste Wohnung im Haus.) Das «the» gehört immer dazu: «noisiest apartment» allein ist falsch.</p>\n<h2>there is / there are und some / any</h2>\n<p>Mit <b>there is</b> und <b>there are</b> sagst du, dass etwas <b>da ist</b>. Einzahl und nicht zählbar: <b>there is</b> (there's). Mehrzahl: <b>there are</b>.</p>\n<table><tr><th>Englisch</th><th>Deutsch</th></tr>\n<tr><td><b>There's</b> a small balcony.</td><td>Es gibt einen kleinen Balkon.</td></tr>\n<tr><td><b>There are</b> two windows.</td><td>Es gibt zwei Fenster.</td></tr>\n<tr><td><b>There isn't</b> an elevator.</td><td>Es gibt keinen Aufzug.</td></tr>\n<tr><td><b>Is there</b> a balcony? / <b>Are there</b> any shops?</td><td>Gibt es einen Balkon? / Gibt es Läden?</td></tr></table>\n<p><b>some</b> und <b>any</b> sagen «etwas» oder «ein paar». <b>some</b> steht in Aussagen und in Angeboten (Would you like <b>some</b> coffee?). <b>any</b> steht in Verneinungen und Fragen (Do you have <b>any</b> milk? There isn't <b>any</b> sugar.). Sie stehen vor nicht zählbaren Wörtern (milk) und vor Mehrzahl (windows).</p>",

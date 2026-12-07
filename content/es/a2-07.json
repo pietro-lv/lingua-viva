@@ -84,7 +84,8 @@
    "note": "Für einen Arzttermin oder ein Treffen zu zweit. «tener una cita» = einen Termin haben.",
    "ex": "Tengo una cita con el médico.",
    "exde": "Ich habe einen Termin beim Arzt.",
-   "emoji": "📅"
+   "emoji": "📅",
+   "photo": "calendar"
   },
   {
    "id": "es-la-proxima-semana",
@@ -187,7 +188,8 @@
    "ex": "El concierto es esta noche.",
    "exde": "Das Konzert ist heute Abend.",
    "emoji": "🎶",
-   "photoHint": "open air concert in a park at dusk"
+   "photoHint": "open air concert in a park at dusk",
+   "photo": "concert"
   },
   {
    "id": "es-quizas",

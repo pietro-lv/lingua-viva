@@ -172,7 +172,8 @@
    "note": "Ohne Mehrzahl, wenn man den Müll allgemein meint. «sacar la basura» = den Müll hinausbringen. «el bote de basura» = der Abfalleimer.",
    "ex": "Saco la basura los martes.",
    "exde": "Ich bringe dienstags den Müll hinaus.",
-   "emoji": "🗑️"
+   "emoji": "🗑️",
+   "photo": "landfill"
   },
   {
    "id": "es-el-ascensor",
@@ -185,7 +186,8 @@
    "ex": "El ascensor está roto.",
    "exde": "Der Aufzug ist kaputt.",
    "emoji": "🛗",
-   "photoHint": "elevator building"
+   "photoHint": "elevator building",
+   "photo": "elevator"
   },
   {
    "id": "es-la-luz",

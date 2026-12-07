@@ -86,7 +86,8 @@
    "note": "Wörtlich «das Mittel Umgebung». Immer mit Artikel: «cuidar el medio ambiente» (die Umwelt schützen). Mehrzahl ungebräuchlich.",
    "ex": "Debemos cuidar el medio ambiente.",
    "exde": "Wir müssen die Umwelt schützen.",
-   "emoji": "🌍"
+   "emoji": "🌍",
+   "photo": "globe"
   },
   {
    "id": "es-el-turismo",
@@ -119,7 +120,8 @@
    "note": "Regelmässig. «el reciclaje» ist das Recycling. «Reciclo el papel y el vidrio.»",
    "ex": "Reciclo el papel y el plástico.",
    "exde": "Ich recycle Papier und Plastik.",
-   "emoji": "♻️"
+   "emoji": "♻️",
+   "photo": "recycling"
   },
   {
    "id": "es-ahorrar",
@@ -140,7 +142,8 @@
    "note": "Endung -ción: weiblich. Das Verb: «contaminar» (verschmutzen). «la contaminación del aire» = die Luftverschmutzung.",
    "ex": "Hay mucha contaminación en la ciudad.",
    "exde": "In der Stadt gibt es viel Luftverschmutzung.",
-   "emoji": "🏭"
+   "emoji": "🏭",
+   "photo": "factory"
   },
   {
    "id": "es-la-naturaleza",
@@ -172,7 +175,8 @@
    "note": "«el transporte» ist männlich. In Mexiko-Stadt gehören Metro, Bus («metrobús») und Trolebus dazu.",
    "ex": "Uso el transporte público todos los días.",
    "exde": "Ich benutze jeden Tag den öffentlichen Verkehr.",
-   "emoji": "🚌"
+   "emoji": "🚌",
+   "photo": "bus"
   },
   {
    "id": "es-el-planeta",
@@ -184,7 +188,8 @@
    "note": "Männlich, obwohl es auf -a endet (wie «el día», «el tema»). Mehrzahl: los planetas.",
    "ex": "Debemos proteger el planeta.",
    "exde": "Wir müssen den Planeten schützen.",
-   "emoji": "🪐"
+   "emoji": "🪐",
+   "photo": "globe"
   },
   {
    "id": "es-el-pasaporte",
@@ -197,7 +202,8 @@
    "ex": "No olvides tu pasaporte.",
    "exde": "Vergiss deinen Pass nicht.",
    "emoji": "🛂",
-   "photoHint": "passport on table"
+   "photoHint": "passport on table",
+   "photo": "passport"
   },
   {
    "id": "es-la-mochila",

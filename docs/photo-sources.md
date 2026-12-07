@@ -141,14 +141,11 @@ Wörter ohne gutes Foto (zum Beispiel tú/usted, Fragewörter) behalten die eige
 | `concert` | Grosser Konzertsaal von innen | [Tianjin Grand Theater Concert Hall.jpg](https://commons.wikimedia.org/wiki/File:Tianjin_Grand_Theater_Concert_Hall.jpg) | 北京驱动文化传媒有限公司 | CC BY-SA 3.0 |
 | `mural` | Wandbild an einem Hochhaus | [Mural Farbige Tierwelt Fio Silva Mentelinstraße 45 Berlin-Oberschöneweide 01.jpg](https://commons.wikimedia.org/wiki/File:Mural_Farbige_Tierwelt_Fio_Silva_Mentelinstra%C3%9Fe_45_Berlin-Obersch%C3%B6neweide_01.jpg) | Singlespeedfahrer | CC0 |
 | `laptop` | Laptop auf Holztisch | [Desk-laptop-working-technology (24299511976).jpg](https://commons.wikimedia.org/wiki/File:Desk-laptop-working-technology_(24299511976).jpg) | www.Pixel.la Free Stock Photos | CC0 |
-| `megaphone` | Megafon auf einem Tisch | [Seikaku ER-56 20190217.jpg](https://commons.wikimedia.org/wiki/File:Seikaku_ER-56_20190217.jpg) | Solomon203 | CC BY-SA 4.0 |
-| `microphone` | Mikrofon in Grossaufnahme | [Microphone closeup.jpg](https://commons.wikimedia.org/wiki/File:Microphone_closeup.jpg) | Angie from Sawara, Chiba-ken, Japan | CC BY 2.0 |
 | `recycling` | Recycling-Container | [Recycling bins Drammen.jpg](https://commons.wikimedia.org/wiki/File:Recycling_bins_Drammen.jpg) | Peulle | CC0 |
 | `solar` | Solarzellen auf einem Dach | [Solar panels on a roof.jpg](https://commons.wikimedia.org/wiki/File:Solar_panels_on_a_roof.jpg) | Pujanak | Public domain |
 | `garden` | Gemüsegarten mit Beeten | [Kitchen garden at Los Poblanos.jpg](https://commons.wikimedia.org/wiki/File:Kitchen_garden_at_Los_Poblanos.jpg) | PralineCoffee | CC0 |
 | `factory` | Fabrikschornstein mit Rauch | [Factory Chimney Smoke (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Factory_Chimney_Smoke_(Unsplash).jpg) | veeterzy veeterzy | CC0 |
 | `globe` | Globus vor gelbem Hintergrund | [Globe with yellow background 1.jpg](https://commons.wikimedia.org/wiki/File:Globe_with_yellow_background_1.jpg) | Wendy Cope | CC BY 2.0 |
-| `turbine` | Windrad auf dem Feld | [Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg](https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg) | Crisco 1492 | CC BY-SA 4.0 |
 | `gallery` | Kunstgalerie mit Bildern | [Christchurch art gallery interior 002.jpg](https://commons.wikimedia.org/wiki/File:Christchurch_art_gallery_interior_002.jpg) | Sgerbic | CC BY-SA 4.0 |
 | `sculpture` | Skulptur im Park | [Middelheimpark.jpg](https://commons.wikimedia.org/wiki/File:Middelheimpark.jpg) | Jules Grandgagnage | CC BY-SA 4.0 |
 | `plastic-bottles` | Plastikflaschen zum Recycling | [Plastic bottles for recycling.jpg](https://commons.wikimedia.org/wiki/File:Plastic_bottles_for_recycling.jpg) | Radulf del Maresme | CC BY-SA 4.0 |

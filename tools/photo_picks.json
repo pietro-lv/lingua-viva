@@ -1081,22 +1081,6 @@
   "motiv": "Laptop auf Holztisch"
  },
  {
-  "id": "megaphone",
-  "file": "Seikaku ER-56 20190217.jpg",
-  "ar": 1.3333,
-  "fx": 0.5,
-  "fy": 0.5,
-  "motiv": "Megafon auf einem Tisch"
- },
- {
-  "id": "microphone",
-  "file": "Microphone closeup.jpg",
-  "ar": 1.3333,
-  "fx": 0.5,
-  "fy": 0.5,
-  "motiv": "Mikrofon in Grossaufnahme"
- },
- {
   "id": "recycling",
   "file": "Recycling bins Drammen.jpg",
   "ar": 1.3333,
@@ -1135,14 +1119,6 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Globus vor gelbem Hintergrund"
- },
- {
-  "id": "turbine",
-  "file": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
-  "ar": 1.3333,
-  "fx": 0.5,
-  "fy": 0.5,
-  "motiv": "Windrad auf dem Feld"
  },
  {
   "id": "gallery",

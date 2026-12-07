@@ -115,7 +115,8 @@
    "ex": "The forecast says it will snow.",
    "exde": "Der Wetterbericht sagt, dass es schneien wird.",
    "emoji": "🌤️",
-   "photoHint": "weather forecast map on a screen"
+   "photoHint": "weather forecast map on a screen",
+   "photo": "cloud"
   },
   {
    "id": "en-chance",

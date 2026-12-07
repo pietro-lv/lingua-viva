@@ -1,4 +1,4 @@
-# Übergabe (Stand 7.12.2026, Version 1.4.0)
+# Übergabe (Stand 7.12.2026, Version 1.4.2)
 
 ## Fertig (auf main, alle 12 Prüfungen von `python3 tests/run_all.py` im Simulator bestanden)
 

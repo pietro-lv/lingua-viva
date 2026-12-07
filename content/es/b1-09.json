@@ -191,7 +191,8 @@
    "ex": "Descargué una aplicación de noticias.",
    "exde": "Ich habe eine Nachrichten-App heruntergeladen.",
    "emoji": "📲",
-   "photoHint": "smartphone screen apps"
+   "photoHint": "smartphone screen apps",
+   "photo": "smartphone"
   },
   {
    "id": "es-el-canal",

@@ -78,7 +78,8 @@
    "ex": "Mi apartamento está en el centro.",
    "exde": "Meine Wohnung ist im Zentrum.",
    "emoji": "🏢",
-   "photoHint": "apartment building balcony Bogotá"
+   "photoHint": "apartment building balcony Bogotá",
+   "photo": "apartment"
   },
   {
    "id": "es-la-cocina",
@@ -91,7 +92,8 @@
    "ex": "La cocina es pequeña, pero cómoda.",
    "exde": "Die Küche ist klein, aber gemütlich.",
    "emoji": "🍳",
-   "photoHint": "small kitchen with window"
+   "photoHint": "small kitchen with window",
+   "photo": "kitchen"
   },
   {
    "id": "es-el-dormitorio",
@@ -103,7 +105,8 @@
    "note": "In Mexiko sagt man auch «la recámara», in Kolumbien «la habitación» oder «el cuarto». Von «dormir» (schlafen).",
    "ex": "El dormitorio está a la derecha.",
    "exde": "Das Schlafzimmer ist rechts.",
-   "emoji": "🛏️"
+   "emoji": "🛏️",
+   "photo": "bed"
   },
   {
    "id": "es-la-sala",
@@ -127,7 +130,8 @@
    "note": "Ein Doppelbett: «una cama doble». Auch «hacer la cama» = das Bett machen.",
    "ex": "La cama es muy cómoda.",
    "exde": "Das Bett ist sehr bequem.",
-   "emoji": "🛏️"
+   "emoji": "🛏️",
+   "photo": "bed"
   },
   {
    "id": "es-la-silla",
@@ -140,7 +144,8 @@
    "ex": "Necesito una silla más.",
    "exde": "Ich brauche noch einen Stuhl.",
    "emoji": "🪑",
-   "photoHint": "wooden chair"
+   "photoHint": "wooden chair",
+   "photo": "table"
   },
   {
    "id": "es-la-ventana",
@@ -152,7 +157,8 @@
    "note": "Achtung bei der Aussprache: ven-TA-na. Nicht mit «la puerta» (Tür) verwechseln.",
    "ex": "La ventana de la sala es grande.",
    "exde": "Das Fenster im Wohnzimmer ist gross.",
-   "emoji": "🪟"
+   "emoji": "🪟",
+   "photo": "window"
   },
   {
    "id": "es-el-balcon",
@@ -164,7 +170,8 @@
    "note": "Betonung auf der letzten Silbe, darum der Akzent: bal-CÓN. Mehrzahl ohne Akzent: los balcones.",
    "ex": "El apartamento tiene un balcón pequeño.",
    "exde": "Die Wohnung hat einen kleinen Balkon.",
-   "emoji": "🌇"
+   "emoji": "🌇",
+   "photo": "balcony"
   },
   {
    "id": "es-el-alquiler",
@@ -219,7 +226,8 @@
    "ex": "El edificio es nuevo.",
    "exde": "Das Gebäude ist neu.",
    "emoji": "🏬",
-   "photoHint": "apartment building facade Colombia"
+   "photoHint": "apartment building facade Colombia",
+   "photo": "apartment"
   },
   {
    "id": "es-luminoso",

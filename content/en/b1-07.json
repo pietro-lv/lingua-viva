@@ -134,7 +134,8 @@
    "note": "Aussprache: ‹fii›. Eine Gebühr für eine Mitgliedschaft oder einen Dienst: a monthly fee (eine Monatsgebühr). Für Dinge im Laden sagt man «price».",
    "ex": "The monthly fee is fifty dollars.",
    "exde": "Die Monatsgebühr beträgt fünfzig Dollar.",
-   "emoji": "💵"
+   "emoji": "💵",
+   "photo": "tip"
   },
   {
    "id": "en-locker",
@@ -145,7 +146,8 @@
    "ex": "You can leave your bag in a locker.",
    "exde": "Du kannst deine Tasche in einem Spind lassen.",
    "emoji": "🔐",
-   "photoHint": "row of metal lockers"
+   "photoHint": "row of metal lockers",
+   "photo": "lockers"
   },
   {
    "id": "en-member",

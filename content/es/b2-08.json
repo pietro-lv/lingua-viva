@@ -87,7 +87,8 @@
    "note": "Auch «la telenovela» (Fernsehserie, in Lateinamerika sehr beliebt). «novela corta» = Novelle. Der Autor: «el novelista».",
    "ex": "Estoy leyendo una novela muy larga.",
    "exde": "Ich lese gerade einen sehr langen Roman.",
-   "emoji": "📕"
+   "emoji": "📕",
+   "photo": "open-book"
   },
   {
    "id": "es-el-cineasta",
@@ -111,7 +112,8 @@
    "note": "Endung -ción: weiblich. «visitar una exposición», «inaugurar una exposición» (eröffnen).",
    "ex": "La exposición está abierta hasta el domingo.",
    "exde": "Die Ausstellung ist bis Sonntag geöffnet.",
-   "emoji": "🖼️"
+   "emoji": "🖼️",
+   "photo": "gallery"
   },
   {
    "id": "es-resenar",
@@ -182,7 +184,8 @@
    "ex": "Hay un mural enorme en esa calle.",
    "exde": "In dieser Strasse gibt es ein riesiges Wandgemälde.",
    "emoji": "🎨",
-   "photoHint": "large street mural"
+   "photoHint": "large street mural",
+   "photo": "mural"
   },
   {
    "id": "es-la-trama",

@@ -89,7 +89,8 @@
    "note": "Auch «la compañía». Nicht mit «el empresario» (Unternehmer) verwechseln.",
    "ex": "Trabajo en una empresa grande.",
    "exde": "Ich arbeite in einem grossen Unternehmen.",
-   "emoji": "🏢"
+   "emoji": "🏢",
+   "photo": "office"
   },
   {
    "id": "es-el-curriculum",
@@ -135,7 +136,8 @@
    "note": "Auch «llamar por teléfono». «llamarse» (heissen) kennst du: me llamo. Regelmässig: llamo, llamas, llama.",
    "ex": "Mañana te llamo.",
    "exde": "Morgen rufe ich dich an.",
-   "emoji": "📞"
+   "emoji": "📞",
+   "photo": "smartphone"
   },
   {
    "id": "es-la-experiencia",
@@ -171,7 +173,8 @@
    "note": "Betonung auf der letzten Silbe: re-u-NIÓN. Mehrzahl: las reuniones.",
    "ex": "Tengo una reunión a las tres.",
    "exde": "Ich habe um drei Uhr eine Besprechung.",
-   "emoji": "🗓️"
+   "emoji": "🗓️",
+   "photo": "office"
   },
   {
    "id": "es-el-mensaje",

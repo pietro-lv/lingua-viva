@@ -74,7 +74,8 @@
    "note": "Aussprache: ‹trip›. Eine «trip» ist meist kurz: a trip to Seattle (ein Ausflug nach Seattle). Man sagt «have a nice trip» (gute Reise).",
    "ex": "We took a trip to Seattle.",
    "exde": "Wir haben eine Reise nach Seattle gemacht.",
-   "emoji": "🧳"
+   "emoji": "🧳",
+   "photo": "suitcase"
   },
   {
    "id": "en-flight",
@@ -85,7 +86,8 @@
    "ex": "The flight took four hours.",
    "exde": "Der Flug hat vier Stunden gedauert.",
    "emoji": "✈️",
-   "photoHint": "airplane in the sky"
+   "photoHint": "airplane in the sky",
+   "photo": "airport"
   },
   {
    "id": "en-airport",

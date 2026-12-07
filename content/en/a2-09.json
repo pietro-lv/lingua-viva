@@ -85,7 +85,8 @@
    "ex": "I bought a gift for Lily.",
    "exde": "Ich habe ein Geschenk für Lily gekauft.",
    "emoji": "🎁",
-   "photoHint": "wrapped gift box with ribbon"
+   "photoHint": "wrapped gift box with ribbon",
+   "photo": "gift"
   },
   {
    "id": "en-wedding",
@@ -96,7 +97,8 @@
    "ex": "We're going to a wedding on Saturday.",
    "exde": "Wir gehen am Samstag auf eine Hochzeit.",
    "emoji": "💒",
-   "photoHint": "wedding cake and flowers"
+   "photoHint": "wedding cake and flowers",
+   "photo": "bride"
   },
   {
    "id": "en-holiday",
@@ -126,7 +128,8 @@
    "note": "Aussprache: ‹BÖRTH-dej›, mit weichem th. «My birthday is in May» (Mein Geburtstag ist im Mai). Zum Geburtstag: Happy birthday!",
    "ex": "Lily's birthday is next week.",
    "exde": "Lilys Geburtstag ist nächste Woche.",
-   "emoji": "🎂"
+   "emoji": "🎂",
+   "photo": "birthday-cake"
   },
   {
    "id": "en-thanksgiving",
@@ -157,7 +160,8 @@
    "ex": "I'll make a chocolate cake.",
    "exde": "Ich backe einen Schokoladenkuchen.",
    "emoji": "🍰",
-   "photoHint": "birthday cake with candles"
+   "photoHint": "birthday cake with candles",
+   "photo": "birthday-cake"
   },
   {
    "id": "en-guest",
@@ -187,7 +191,8 @@
    "note": "Aussprache: ‹HÄ-pi BÖRTH-dej›. Man sagt auch «Happy birthday to you!» Singen gehört dazu: Das Lied «Happy Birthday to You» kennt in den USA jeder.",
    "ex": "Happy birthday, Lily!",
    "exde": "Alles Gute zum Geburtstag, Lily!",
-   "emoji": "🎈"
+   "emoji": "🎈",
+   "photo": "birthday-cake"
   },
   {
    "id": "en-congratulations",

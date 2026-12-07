@@ -84,7 +84,8 @@
    "note": "Aussprache: ‹FII-ver›. Man sagt «a fever»: I have a fever. Die Temperatur in den USA wird in Fahrenheit gemessen: 100 °F sind etwa 38 °C.",
    "ex": "Do you have a fever?",
    "exde": "Hast du Fieber?",
-   "emoji": "🌡️"
+   "emoji": "🌡️",
+   "photo": "thermometer"
   },
   {
    "id": "en-cold",
@@ -166,7 +167,8 @@
    "note": "Aussprache: ‹MED-i-sin› oder kurz ‹MED-sin›. «medicine» ist nicht zählbar: some medicine, not «a medicine».",
    "ex": "Take some medicine.",
    "exde": "Nimm ein Medikament.",
-   "emoji": "💊"
+   "emoji": "💊",
+   "photo": "pills"
   },
   {
    "id": "en-doctor",
@@ -176,7 +178,8 @@
    "note": "Aussprache: ‹DOK-ter›. Männer und Frauen heissen gleich. Mit Namen: Dr. Patel (gesprochen: ‹DOK-ter pe-TEL›). «see a doctor» heisst zum Arzt gehen.",
    "ex": "You should see a doctor.",
    "exde": "Du solltest zum Arzt gehen.",
-   "emoji": "🧑‍⚕️"
+   "emoji": "🧑‍⚕️",
+   "photo": "stethoscope"
   },
   {
    "id": "en-hurt",

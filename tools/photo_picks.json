@@ -967,5 +967,221 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Mülldeponie in der Ferne"
+ },
+ {
+  "id": "flower",
+  "file": "Poppy closeup of a single blossom 3.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Mohnblüte in Grossaufnahme"
+ },
+ {
+  "id": "gift",
+  "file": "Open Pink Gifft Box with White Ribbon.JPG",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Rosa Geschenkschachtel mit Schleife"
+ },
+ {
+  "id": "window",
+  "file": "View of a frosty evening through a window on a Scottish farm.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Blick durch ein Fenster auf Herbstlandschaft"
+ },
+ {
+  "id": "balcony",
+  "file": "Plants on balcony D220624.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Balkon mit Pflanzen"
+ },
+ {
+  "id": "kitchen",
+  "file": "Modern kitchen and dining area with stylish furnishings and natural light in a contemporary home setting.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Helle Küche mit Essbereich"
+ },
+ {
+  "id": "apartment",
+  "file": "Pink apartment building facade, Rio de Janeiro.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.4,
+  "motiv": "Rosa Fassade eines Mehrfamilienhauses"
+ },
+ {
+  "id": "passport",
+  "file": "Japanese passport on a table.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Roter Reisepass auf Holztisch"
+ },
+ {
+  "id": "elevator",
+  "file": "Schindler 330A hydraulic elevator interior with cascading doors.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Innenraum eines Aufzugs"
+ },
+ {
+  "id": "thermometer",
+  "file": "2023 Rtęciowy termometr lekarski.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Fieberthermometer"
+ },
+ {
+  "id": "pills",
+  "file": "Medicine Drug Pills on Plate.png",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Tabletten auf einem Teller"
+ },
+ {
+  "id": "stethoscope",
+  "file": "2023 Stetoskop.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Stethoskop"
+ },
+ {
+  "id": "concert",
+  "file": "Tianjin Grand Theater Concert Hall.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Grosser Konzertsaal von innen"
+ },
+ {
+  "id": "mural",
+  "file": "Mural Farbige Tierwelt Fio Silva Mentelinstraße 45 Berlin-Oberschöneweide 01.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Wandbild an einem Hochhaus"
+ },
+ {
+  "id": "laptop",
+  "file": "Desk-laptop-working-technology (24299511976).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Laptop auf Holztisch"
+ },
+ {
+  "id": "megaphone",
+  "file": "Seikaku ER-56 20190217.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Megafon auf einem Tisch"
+ },
+ {
+  "id": "microphone",
+  "file": "Microphone closeup.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Mikrofon in Grossaufnahme"
+ },
+ {
+  "id": "recycling",
+  "file": "Recycling bins Drammen.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Recycling-Container"
+ },
+ {
+  "id": "solar",
+  "file": "Solar panels on a roof.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Solarzellen auf einem Dach"
+ },
+ {
+  "id": "garden",
+  "file": "Kitchen garden at Los Poblanos.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Gemüsegarten mit Beeten"
+ },
+ {
+  "id": "factory",
+  "file": "Factory Chimney Smoke (Unsplash).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Fabrikschornstein mit Rauch"
+ },
+ {
+  "id": "globe",
+  "file": "Globe with yellow background 1.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Globus vor gelbem Hintergrund"
+ },
+ {
+  "id": "turbine",
+  "file": "Wind turbines along North Middle Road, Essex County, Ontario, 2025-06-29.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Windrad auf dem Feld"
+ },
+ {
+  "id": "gallery",
+  "file": "Christchurch art gallery interior 002.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Kunstgalerie mit Bildern"
+ },
+ {
+  "id": "sculpture",
+  "file": "Middelheimpark.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Skulptur im Park"
+ },
+ {
+  "id": "plastic-bottles",
+  "file": "Plastic bottles for recycling.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Plastikflaschen zum Recycling"
+ },
+ {
+  "id": "lottery-balls",
+  "file": "Bingo balls in bingo drum.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Bingo-Kugeln in der Trommel"
+ },
+ {
+  "id": "lockers",
+  "file": "DSC 6896 Rows of numbered wooden lockers with metal handles in a quiet changing room - locker 193 and 194 in focus.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Holzschliessfächer mit Nummern"
  }
 ]

@@ -4,9 +4,9 @@
    PICTURE: der Tagesring auf der Startseite, die Übung selbst in der Lektion
    COLOUR and TYPE: Weiss/Graphit, Rot als Akzent, blaue Umrandung der weissen Kästen (ab 1.4.0); iOS-Systemschrift (offline, keine externen Schriften)
    LAYOUT: iPhone mit Reiterleiste unten; iPad ab 900px mit Seitenleiste */
-:root{color-scheme:light dark;--bg:#f3f2ef;--card:#ffffff;--ink:#1b1a18;--mute:#66645f;--line:#e4e2dd;--acc:#d4202e;--acc2:#fdecee;--bd:#2f6fdb;--ok:#1d7f46;--okb:#e3f4ea;--warn:#b5600c;--warnb:#fbefe1;--sh1:rgba(0,0,0,.05);--sh2:rgba(0,0,0,.07);--cb:transparent}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#a3a3a0;--line:#2e2f33;--acc:#ff5a68;--acc2:#3a1d21;--bd:#5b9bff;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}}
-:root[data-theme=dark]{--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#a3a3a0;--line:#2e2f33;--acc:#ff5a68;--acc2:#3a1d21;--bd:#5b9bff;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}
+:root{color-scheme:light dark;--bg:#f3f2ef;--card:#ffffff;--ink:#000000;--mute:#000000;--line:#e4e2dd;--acc:#d4202e;--acc2:#fdecee;--bd:#2f6fdb;--ok:#1d7f46;--okb:#e3f4ea;--warn:#b5600c;--warnb:#fbefe1;--sh1:rgba(0,0,0,.05);--sh2:rgba(0,0,0,.07);--cb:transparent}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#f2f2f0;--line:#2e2f33;--acc:#ff5a68;--acc2:#3a1d21;--bd:#5b9bff;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}}
+:root[data-theme=dark]{--bg:#111214;--card:#1c1d20;--ink:#f2f2f0;--mute:#f2f2f0;--line:#2e2f33;--acc:#ff5a68;--acc2:#3a1d21;--bd:#5b9bff;--ok:#55c785;--okb:#16301f;--warn:#f2a650;--warnb:#33261a;--sh1:transparent;--sh2:transparent;--cb:#2a2b2f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}

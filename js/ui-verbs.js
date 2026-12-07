@@ -5,6 +5,18 @@ function conjRows(L, v, t){
  return t === 'impv' ? [1,2,3,4].map(p => [L.IMPV_P[p], r.impv[p], L.DE(v.i, 'impv', p)]) : L.PERS.map((p, i) => [p, r[t][i], L.DE(v.i, t, i)]);
 }
 const conjTable = (rows, say) => `<table class="conj">${rows.map(([p, f, d]) => `<tr><td>${esc(p)}</td><td>${f == null ? '–' : esc(f)}<span class="tr">${esc(d)}</span></td><td>${say && f != null ? sayBtn(f) : ''}</td></tr>`).join('')}</table>`;
+/* Beispiel mit dem gewählten Verb: Zeitwort + Form (Sätze je Verb gibt es nicht, darum eine kurze Form) */
+const EX_MARK = {
+ es:{pres:['Todos los días','Jeden Tag'],ind:['Ayer','Gestern'],imp:['De niño','Als Kind'],perf:['Hoy','Heute'],plusc:['Antes','Davor'],fut:['Mañana','Morgen'],futp:['Para las diez','Bis zehn']},
+ en:{pres:['Every day','Jeden Tag'],prog:['Right now','Gerade jetzt'],past:['Yesterday','Gestern'],pastprog:['Last night','Gestern Abend'],perf:['Already','Schon'],perfprog:['Since eight','Seit acht'],plusc:['Before that','Davor'],goingto:['Tomorrow','Morgen'],will:['Tomorrow','Morgen'],futprog:['At ten','Um zehn'],futp:['By six','Bis sechs']}
+};
+function ownEx(L, v, t){
+ const p = t === 'impv' ? 1 : 0;
+ const f = L.CONJ(v)[t][p]; if (f == null) return '';
+ const m = (EX_MARK[L.lang] || {})[t], de = String(L.DE(v.i, t, p)).split(' · ')[0];
+ const en = (m ? m[0] + ': ' : '') + (t === 'impv' ? f + '!' : (L.lang === 'en' ? 'I' : 'yo') + ' ' + f), dd = (m ? m[1] + ': ' : '') + de;
+ return `<p class="note" style="margin:12px 0 0">Mit «${esc(v.i)}» (nur die Form, kein ganzer Satz):</p><div class="row" style="flex-wrap:nowrap"><div class="sp"><b lang="${L.lang}">${esc(en)}</b><div class="note">${esc(dd)}</div></div></div>`;
+}
 function verbs(){
  if (D) return drill();
  const L = VL(), v = L.VB[vb.v] || L.VERBS[0], r = L.CONJ(v), T = L.TN[vb.t] || L.TENSES[0], t = T[0];
@@ -18,8 +30,8 @@ function verbs(){
  <div class="tenses">${L.moods.map(m => `<div class="tg"><small>${m}</small><div class="chips">${L.TENSES.filter(x => x[2] === m).map(x => `<button class="chip" data-act="tense" data-t="${x[0]}" aria-pressed="${t === x[0]}">${x[1]} <span class="lv">${x[3]}</span></button>`).join('')}</div></div>`).join('')}</div>
  <div class="card"><div class="row"><h2 class="sp" style="margin:0">${T[1]}</h2><span class="tag">${T[3]}</span></div><p class="note" style="margin:6px 0 0">${esc(T[4])}</p>
  ${conjTable(rows, true)}${note ? `<p class="note" style="margin:8px 0 0">${esc(note)}</p>` : ''}
- ${rows.some(x => x[1] && T[5].toLowerCase().includes(String(x[1]).toLowerCase())) ? '' : '<p class="note" style="margin:12px 0 0">Beispielsatz zur Zeitform (mit einem anderen Verb als «' + esc(v.i) + '»):</p>'}
- <div class="row" style="margin-top:${rows.some(x => x[1] && T[5].toLowerCase().includes(String(x[1]).toLowerCase())) ? 12 : 4}px;flex-wrap:nowrap"><div class="sp"><b lang="${L.lang}">${esc(T[5])}</b><div class="note">${esc(T[6])}</div></div>${sayBtn(T[5])}</div></div>
+ <div class="row" style="margin-top:12px;flex-wrap:nowrap"><div class="sp"><b lang="${L.lang}">${esc(T[5])}</b><div class="note">${esc(T[6])}</div></div>${sayBtn(T[5])}</div>
+ ${ownEx(L, v, t)}</div></div>
  <div class="card"><h3>Üben</h3><p class="note">Wähle eine oder mehrere Zeitformen. Du bekommst 10 Aufgaben.</p><div class="chips" style="margin-bottom:12px">${L.TENSES.map(x => `<button class="chip" data-act="selT" data-t="${x[0]}" aria-pressed="${vb.sel.includes(x[0])}">${x[1]}</button>`).join('')}</div>
  <div class="seg" style="margin-bottom:12px"><button data-act="only" data-o="0" aria-pressed="${!vb.only}">Alle Verben</button><button data-act="only" data-o="1" aria-pressed="${vb.only}">Nur «${esc(v.i)}»</button></div>
  <button class="btn wide" data-act="drillStart" ${vb.sel.length ? '' : 'disabled'}>10 Aufgaben starten</button></div>`;

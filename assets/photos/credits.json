@@ -962,14 +962,14 @@
  },
  {
   "id": "lunch",
-  "motiv": "Teller mit Reis, schwarzen Bohnen, Salat und Kochbananen",
-  "file": "File:Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_casado_at_Restaurante_La_Amistad,_Alajuela.jpg",
-  "artist": "Grendelkhan",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "motiv": "Belegtes Sandwich mit Salat auf einem Teller",
+  "file": "File:Vegetarian lunch sandwich at Boulenc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_lunch_sandwich_at_Boulenc.jpg",
+  "artist": "https://www.flickr.com/photos/charlieontravel/",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "spec": [
-   "Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
+   "Vegetarian lunch sandwich at Boulenc.jpg",
    1.3333,
    0.5,
    0.5
@@ -1058,14 +1058,14 @@
  },
  {
   "id": "tip",
-  "motiv": "Euro-Geldscheine",
-  "file": "File:One stands out 002 2025 01 01.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:One_stands_out_002_2025_01_01.jpg",
-  "artist": "Friedrich Haag",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "motiv": "Hand mit 20-Dollar-Noten",
+  "file": "File:Folding money (20 dollar US banknotes).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Folding_money_(20_dollar_US_banknotes).jpg",
+  "artist": "United States Department of the Treasury",
+  "license": "Public domain",
+  "licenseUrl": "",
   "spec": [
-   "One stands out 002 2025 01 01.jpg",
+   "Folding money (20 dollar US banknotes).jpg",
    1.3333,
    0.5,
    0.5

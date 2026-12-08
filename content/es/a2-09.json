@@ -77,7 +77,8 @@
    "note": "«hacer una fiesta» = ein Fest geben. Auch ein Feiertag: «la fiesta nacional».",
    "ex": "La fiesta es en mi casa.",
    "exde": "Die Party ist bei mir zu Hause.",
-   "emoji": "🎉"
+   "emoji": "🎉",
+   "photo": "party"
   },
   {
    "id": "es-el-cumpleanos",
@@ -151,7 +152,8 @@
    "note": "In Argentinien und Uruguay sagt man «la pollera». Bei einem Berg heisst «la falda» auch der Hang.",
    "ex": "Me gusta tu falda roja.",
    "exde": "Mir gefällt dein roter Rock.",
-   "emoji": "👗"
+   "emoji": "👗",
+   "photo": "skirt"
   },
   {
    "id": "es-la-chaqueta",
@@ -197,7 +199,8 @@
    "note": "Von «vestir» (kleiden), «vestirse» = sich anziehen. Männlich, obwohl es ein Frauenkleid ist.",
    "ex": "Tu vestido blanco es precioso.",
    "exde": "Dein weisses Kleid ist wunderschön.",
-   "emoji": "👗"
+   "emoji": "👗",
+   "photo": "dress"
   },
   {
    "id": "es-la-flor",

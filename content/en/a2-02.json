@@ -134,7 +134,8 @@
    "ex": "I bought a ticket at the airport.",
    "exde": "Ich habe am Flughafen ein Ticket gekauft.",
    "emoji": "🎫",
-   "photoHint": "paper plane ticket and boarding pass"
+   "photoHint": "paper plane ticket and boarding pass",
+   "photo": "ticket"
   },
   {
    "id": "en-enjoy",

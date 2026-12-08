@@ -1159,5 +1159,61 @@
   "fx": 0.5,
   "fy": 0.5,
   "motiv": "Holzschliessfächer mit Nummern"
+ },
+ {
+  "id": "dress",
+  "file": "Mannequin Miami Design District - Little Black Dress.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Schwarzes Kleid an einer Schaufensterpuppe"
+ },
+ {
+  "id": "skirt",
+  "file": "1950s 'Prep Talk' wool plaid skirt suit by Bobbie Brooks (9088329477).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Karierter Rock mit Blazer"
+ },
+ {
+  "id": "party",
+  "file": "Birthday party decoration.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Geburtstagsdekoration mit Ballons und Girlande"
+ },
+ {
+  "id": "ticket",
+  "file": "NWA Airline Ticket JL2703.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Flugticket (Muster)"
+ },
+ {
+  "id": "backpack",
+  "file": "Ankara backpack made in Uganda.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Rucksack mit buntem Stoff"
+ },
+ {
+  "id": "newspaper",
+  "file": "Newspaper issues - total lunar eclipse (Tagaytay, Cavite)(2018-02-01).jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Zeitungen am Kiosk-Ständer"
+ },
+ {
+  "id": "contract",
+  "file": "Legal Contract & Signature - Warm Tones.jpg",
+  "ar": 1.3333,
+  "fx": 0.5,
+  "fy": 0.5,
+  "motiv": "Vertrag mit Füllfeder"
  }
 ]

@@ -2319,5 +2319,117 @@
    0.5
   ],
   "unified": true
+ },
+ {
+  "id": "dress",
+  "motiv": "Schwarzes Kleid an einer Schaufensterpuppe",
+  "file": "File:Mannequin Miami Design District - Little Black Dress.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mannequin_Miami_Design_District_-_Little_Black_Dress.jpg",
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Mannequin Miami Design District - Little Black Dress.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "skirt",
+  "motiv": "Karierter Rock mit Blazer",
+  "file": "File:1950s 'Prep Talk' wool plaid skirt suit by Bobbie Brooks (9088329477).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1950s_%27Prep_Talk%27_wool_plaid_skirt_suit_by_Bobbie_Brooks_(9088329477).jpg",
+  "artist": "Bess Georgette",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "spec": [
+   "1950s 'Prep Talk' wool plaid skirt suit by Bobbie Brooks (9088329477).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "party",
+  "motiv": "Geburtstagsdekoration mit Ballons und Girlande",
+  "file": "File:Birthday party decoration.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Birthday_party_decoration.jpg",
+  "artist": "Abinayasekar357",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "spec": [
+   "Birthday party decoration.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "ticket",
+  "motiv": "Flugticket (Muster)",
+  "file": "File:NWA Airline Ticket JL2703.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NWA_Airline_Ticket_JL2703.jpg",
+  "artist": "Cassiopeia sweet",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "spec": [
+   "NWA Airline Ticket JL2703.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "backpack",
+  "motiv": "Rucksack mit buntem Stoff",
+  "file": "File:Ankara backpack made in Uganda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ankara_backpack_made_in_Uganda.jpg",
+  "artist": "Owobusingye",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "spec": [
+   "Ankara backpack made in Uganda.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "newspaper",
+  "motiv": "Zeitungen am Kiosk-Ständer",
+  "file": "File:Newspaper issues - total lunar eclipse (Tagaytay, Cavite)(2018-02-01).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Newspaper_issues_-_total_lunar_eclipse_(Tagaytay,_Cavite)(2018-02-01).jpg",
+  "artist": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "spec": [
+   "Newspaper issues - total lunar eclipse (Tagaytay, Cavite)(2018-02-01).jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
+ },
+ {
+  "id": "contract",
+  "motiv": "Vertrag mit Füllfeder",
+  "file": "File:Legal Contract & Signature - Warm Tones.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+  "artist": "Blogtrepreneur",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "spec": [
+   "Legal Contract & Signature - Warm Tones.jpg",
+   1.3333,
+   0.5,
+   0.5
+  ],
+  "unified": true
  }
 ]
